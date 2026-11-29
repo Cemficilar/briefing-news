@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T10:00:47+01:00",
+ "generatedAt": "2026-11-29T11:00:49+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -10,27 +10,6 @@
    "icon": "bitcoin",
    "tint": "orange",
    "items": [
-    {
-     "title": "Bitcoin: Bärenmarkt-Rückzieher?",
-     "summary": "Berichtet von FinanzNachrichten.de, Ariva, Börse Global.",
-     "time": "2026-11-29T05:52:21+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "FinanzNachrichten.de",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXhQcVFoX3R6SGhJQ01vN1hwOTR1RHA4em0xSHB4S0pnOWdHLU1pTjAxaWpwaG1mQzNacXd2aE1ScE9mYjZFQ211dnNJTU1sNjBhS3JvczhjdmMwV2pkMVJXT04zRHVKX3U4N1kyOXFBOWVJeTBla3dWY0RoaDJoWW9HdktCWkpGS19VU3BMYXRNNUQzX01qSXlpTDVhUnlzd3BIQngyYmhWWDdKUnVzX0VIenk4ODV5YXN2YUIzNnZxRnc?oc=5"
-      },
-      {
-       "name": "Ariva",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdTZuQ1BvSTItNG9PcjZ3Mi1WS2FyMUZubUt1SUFQazZObTh2M1hLU2ZZblBkR0xtYXRSRWFUdFk4dkZ6clVvckNyOFVTVGZrTGVfZ1pJcUlhNHB6YmR3eHF6R0VvcEJpLXFlbXFCT1JVWEZFeUR4WWlMbVVsOEZpRGhLNW50LXNlMVJQQkh0aWsxdVJHT0tFQXhB?oc=5"
-      },
-      {
-       "name": "Börse Global",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DTFp6V3RUV3FXNmNoekJmZTdueUMwMTNLVU1POXFkMkZNTjRkYURMZ1lDdTNPVlRUb2FDRFdDWXV6dS1CWDQ3dTVTVUpQRlplaG5sMTIxVzVJTHhlaU9JWU1QTGRobHZ5cXhjVEQtLVFVbzctdUE?oc=5"
-      }
-     ],
-     "verified": true
-    },
     {
      "title": "Bitcoin fällt erneut unter 60'000 Dollar: Wie gross ist das nächste Absturzrisiko?",
      "summary": "Berichtet von BTC-ECHO, Finanzen.net, finanzen.ch.",
@@ -67,6 +46,20 @@
      "singleSource": true
     },
     {
+     "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
+     "summary": "Binance is hiring for equity capital markets roles, including an analyst to develop tokenized equity products and assess prospective issuers.",
+     "time": "2026-11-27T14:44:00+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Bitcoin notiert nahe 59.000 Dollar: Verluste befeuern Debatte um Markttief",
      "summary": "Berichtet von Investing.com Deutsch, aktien.news.",
      "time": "2026-11-29T08:42:12+01:00",
@@ -79,6 +72,23 @@
       {
        "name": "aktien.news",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQalZnbUZFb1BmSnlFcjRMOVNTR1g1dlpiWVFfb0ZmVU9CTUNoYk51a2t1eTdpSGJkaWRHUTFTN2VybVlDbDZRcUFVQjNIcXF0TWdsTkpwdXlqTlp3c2tCcXZmRGFYejRGWTRnTWlmM3BMSUlvQ2FJS1psQ0JQRS0xOUE2eWFMRWFKT2VCYlNVd1BJeS1xVDRjVFNMQVU?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bitcoin: Bärenmarkt-Rückzieher?",
+     "summary": "Berichtet von FinanzNachrichten.de, Börse Global.",
+     "time": "2026-11-29T05:52:21+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "FinanzNachrichten.de",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMXhQcVFoX3R6SGhJQ01vN1hwOTR1RHA4em0xSHB4S0pnOWdHLU1pTjAxaWpwaG1mQzNacXd2aE1ScE9mYjZFQ211dnNJTU1sNjBhS3JvczhjdmMwV2pkMVJXT04zRHVKX3U4N1kyOXFBOWVJeTBla3dWY0RoaDJoWW9HdktCWkpGS19VU3BMYXRNNUQzX01qSXlpTDVhUnlzd3BIQngyYmhWWDdKUnVzX0VIenk4ODV5YXN2YUIzNnZxRnc?oc=5"
+      },
+      {
+       "name": "Börse Global",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DTFp6V3RUV3FXNmNoekJmZTdueUMwMTNLVU1POXFkMkZNTjRkYURMZ1lDdTNPVlRUb2FDRFdDWXV6dS1CWDQ3dTVTVUpQRlplaG5sMTIxVzVJTHhlaU9JWU1QTGRobHZ5cXhjVEQtLVFVbzctdUE?oc=5"
       }
      ],
      "verified": true
@@ -118,28 +128,28 @@
      "verified": true
     },
     {
-     "title": "Binance to launch tokenized IPO program after regulatory approval: Yi He",
-     "summary": "Binance is hiring for equity capital markets roles, including an analyst to develop tokenized equity products and assess prospective issuers.",
-     "time": "2026-11-27T14:44:00+01:00",
-     "importance": "medium",
+     "title": "KULR Technology Aktie: Bitcoin verkauft, Umsatz verdreifacht – und an der Börse kaum mehr wert als die eigene Kasse",
+     "summary": "Meldung von AktienCheck.de.",
+     "time": "2026-11-29T10:38:05+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/binance-ipo-program-regulatory-approval-yi-he?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMWhoT0lrRXBPZnFZdWZLTzBYS1NQczBQOXEtcnAyYnFEUlZPQ0h1c25qU1MtVVFNMWxHUHJQaHh6Z2lIWUh1X29kU1paT3VIeWFGc25TSWthOUU2NEpTRG9iblE2ZHZ0Y1pvS2JRRXZ4dGVSN090VlVrQWFsNTZzMl9aWldoQXVZcGpPVFBzdkxBVDB4MlZWNFdqMjdQSVhvQk1rb2oyeUtPM28?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Digitalwährungen im Fokus: So bewegen sich Bitcoin & Co. am Sonntagvormittag",
-     "summary": "Meldung von finanzen.ch.",
+     "title": "Top-Kryptos: Bitcoin, Ripple, Bitcoin Cash, Ethereum – Kurs-Check am Vormittag",
+     "summary": "Meldung von Finanzen.net.",
      "time": "2026-11-29T09:48:20+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "finanzen.ch",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQblVHaElTMWkwbGFUaG9pak1mMEplMkRGZXZLRTVIR0tWWG1waUI3MzIwYkhfRFRsaHZFRW9VLTFGbWhxY2dzbGZrc2lnYl9mN19LUENrZVZsZEo2WTgtM0U4U21zeUZZTGwwVzQ4R1NhdjFvaGgxWnMwQXk3RGc3cUExbFBHMWR6OUZWZzRuTnJ4cDExQUFIOFpaX3o4a2dEM3dIMVFsTkxtaDlmZmlsUjNycmltWjVGeVU4TUtrM1czdzM3?oc=5"
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNmk2MDZSbEhtNXJLbXZGeXItT3RKUU9RRzU4UEx1SUNaMHFsNzhEcXFCUUZPYzVGaVptcllxSkhSTFR6eGE4SzhCUnFsWUpCeEdyaFlicmVWbXRyMXotd1o3VC1EZU1TNU04WHNEcTktUXA5RWxSaEtjV3pNdXhzMmJYSGZHUVBSZEF0czN5RDYzMEVHQXh0MmFqM29wN0VDdU1ldDgtMTM?oc=5"
       }
      ],
      "verified": false,
@@ -186,20 +196,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-     "summary": "Demand has ​increased with the growth of AI companies, spurring massive investment in data centers.",
-     "time": "2026-11-29T08:55:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/musk-says-google-is-interested-in-renting-more-computing-capacity-from-spacex?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -242,17 +238,17 @@
     },
     {
      "title": "iShares MSCI World ETF: 5,5 Prozent Plus in sieben Tagen",
-     "summary": "Berichtet von Finanzen.net, Admirals, Börse Express, Börse Global.",
+     "summary": "Berichtet von Admirals, Finanzen.net, Börse Express, Börse Global.",
      "time": "2026-11-29T04:24:07+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMzFpMFcwZEhGX0pWMXNyUmxMN0RBbjN2RnhOV3hmMVkyNHE0WmRrenBjaG9SbjBkMVAwZEFtMTBxakVnNlpPSnR1OHVaUEI1WE9CN3JjaU1meE1NSm4wWUEwSjZ2c0xPMDJQUXFTTW5MdUhHM0o1bnMzU3hWZHFVUkk4QXhpRU5ZbUhXN2FJQ3FFSnVjS3RIbg?oc=5"
-      },
-      {
        "name": "Admirals",
        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSkJ3NFBLbW5DVEs3YTVVdDV6NTR3M1h4YkZxaW0wZDFaSlNka0RISWlodFBXb3hqQUhNZVh1MFd0bjFrdWFoUEZLSWR2d2g2WWluYUEwTnR0YzdCOE4zSjU1X29MTnN0YXE0c2p3WkU1WmNHdXVRbG5pTWQ0WXYwM0Z5TTRuY0k2U210SFZWS0xCdw?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZzUtZW1vLUpPV1g1RUVLc05fanBZbVVKMm8zWGR4OWxRcGNaVmwzOXV5RFd0WW11dEdxT0l3dm1hMjRaVjctYkFRZUpLQi1jbEpBVXk4SkFXNGh5M1R3VmlvVlJfRDN6WEhYTmpWTHBXNFlmSlV5Qkc5ZHc0WDdyR1lXcXJvdVJObEdqTXVLQzN5TVV1WEFxTHczSU94d2Z2bzVBTkUzSlJlaEk4OF94Tw?oc=5"
       },
       {
        "name": "Börse Express",
@@ -269,6 +265,23 @@
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzhWbHNwT3J0VnRYX3pBWENmSVdOREwzN1cyWE01dG9xekhxbHVtR0RWS09QczExVGVsVTVqYVRQc250S1dSRkhDUFI5eE9oa0lTRFdILWxuRkxRdlNSaktSVi1TMHh2cHhQRnNJQWNwNDlPNDhSSEp4cGRlZW1OYXA0WVExVEZ5UFZkcTh1Y0p0SHlRdkZjSEFzbw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Smart-Beta-Momentum-ETF SPMO: Warum der Top-Pick jetzt mit Abschlag gehandelt wird",
+     "summary": "Berichtet von Ariva, FinanzNachrichten.de.",
+     "time": "2026-11-29T10:11:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Ariva",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVI2eC1TcTZHTEtWTUQ0NV9WRm5GYkRlYzBBVWFOVHhzaERiakplcTlZeVVHT0ozYTJxZ2g4Tk1ZT25ySVNPY2VrR2pXbkR6ZnVLZ3RqZ2RPMXZYV0F1ZnBOemM0LVRidURMVmVqOGJJUTRycWRRaHVFRm5tblpiZm40eXFLMGZCR2J2M2NmemhWdmEzMWMw?oc=5"
+      },
+      {
+       "name": "FinanzNachrichten.de",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYkFTVnB1RkF0TnBrbDdJV09WSG1aaGktaGVNSWs2TU00VXVFaTlHbGRPbllIc0lwYnBBTThid3JFQ0licHFWaFlWOXlYelVGVDY5M1psclV2N3hNRjJCZFM4Y0ZSMUktN3l0ZG9sdlpSQ3N6aklKRE5VRjJtNDR0V3lXNGFrSGtiWmoxZFg3ZlV5T1gtMnRiQzQyWDNEQjFUS1pJWklPUUcwYVVRZVNWSTFSVW1CWFEwMWRkU3gwbGdBN04yY29jQ0xSYk5DR29kS0UxYWpfRjJDME0wYWVEYThmZFRZdw?oc=5"
       }
      ],
      "verified": true
@@ -291,18 +304,18 @@
      "verified": true
     },
     {
-     "title": "iShares Global Clean Energy ETF: 58,2 Mio Dollar Abflüsse trotz 3,9% Plus",
-     "summary": "Berichtet von Finanzen.net, Börse Express.",
-     "time": "2026-11-28T15:55:07+01:00",
+     "title": "Bitcoin Kurs bei 59.600 Dollar: achter ETF-Abflusstag",
+     "summary": "Berichtet von AktienCheck.de, CryptoTicker.io.",
+     "time": "2026-11-28T09:47:30+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNazRkRklUOHAyRWZUYi05anRiRXI2d0JnTnN0dWRtdXlPUy1sUE92eHE4NHAyU1EtcGk1RVFObVc5TkZlc2NrYjNnMHRLUHBOOVgyRnJMdEd3azVIMWdmWHp6THpINnJWSGNqLWEtb281cE9jTmIwVkJFTlB1aEJTcnBkSmR1N3ljVGVyTGNHVzhyLVk4YldvelhIOTJMM2tYTTFnTTRn?oc=5"
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRHRaRUNNV2FRalQ4TlpJQkozWEtpT1JCT3phV0lRMUluWmhwbXRXaS00SUI3dC16bTVfakRQUTZxZkpLVDFzaDhzYjJ1ZlpCOEFXTm95TmFIcE15Ujh3eEE5QUpVV29DRVFqOWRKSzNUTkd2eVpNUkVIVGZaMGg5cnlrUmQ1bFRaTmFxVWdCRFZrZl8ydUJaWDRsMmp0SnF2SVAtcVFDdTFqdlljVXdj?oc=5"
       },
       {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVTZ2VHpJaFE0WXlHb3p2TkpaZ2dyOHFhLUppS1lBX2t5T0xzNjl4TXNTZGROdXB3TjlaanI4ZGtxMGFURGx2LW8xek50RGxNWlJxMXo5TjM2eU1Qa19QQ0t6dzZMZUxkTHZVenNaOG84SGsySEUtVXNtT25tT0dJekxBU3NFRVkwQ2pGaFRpT193OEtTcy1nc3Q3bzA5TDNnTzZuRkI5Smw0cC1qbTNnVUlPSGRxdVVuWXlyQ0g3QQ?oc=5"
+       "name": "CryptoTicker.io",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fWGtwb0EwUWhUUktsc01rN28yOWVPQ3ZRN0VVZ1c3dWZVOVYzWmtWUVBoLTAtRDJqVnhxZzRZUjlpRzRDMW1KZTQ1WG9JOUZhM3hRYzRkYWluWjlrYnVkYVlTMjgtRWhzclJtektNQ0NfeHFCamRTSzFhWWg3MEE?oc=5"
       }
      ],
      "verified": true
@@ -340,20 +353,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "Smart-Beta-Momentum-ETF SPMO: Warum der Top-Pick jetzt mit Abschlag gehandelt wird - 29.11.26 - News",
-     "summary": "Meldung von Ariva.",
-     "time": "2026-11-29T09:42:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Ariva",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNWVI2eC1TcTZHTEtWTUQ0NV9WRm5GYkRlYzBBVWFOVHhzaERiakplcTlZeVVHT0ozYTJxZ2g4Tk1ZT25ySVNPY2VrR2pXbkR6ZnVLZ3RqZ2RPMXZYV0F1ZnBOemM0LVRidURMVmVqOGJJUTRycWRRaHVFRm5tblpiZm40eXFLMGZCR2J2M2NmemhWdmEzMWMw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     },
     {
      "title": "Diese Vorteile und Nachteile hat das Altersvorsorgedepot als Riester-Nachfolger",
@@ -720,6 +719,51 @@
      "verified": true
     },
     {
+     "title": "T-Online-Mail: Telekom sperrt IMAP und POP3 für Zugriffe aus dem Ausland",
+     "summary": "Berichtet von Golem, ad-hoc-news.de.",
+     "time": "2026-11-29T03:53:03+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Golem",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNeW93VWVQNGNTRmQ2R05GT0ZrTFg0TG1fQkREZlBDZnF3ZjFYVjItWkJDWmVfcF9QUG5qTmYwRWxabDd4dW83TWQzVmZPZE4wNXJRNG1UNVktMmtEQmRNYWtVaDVHWnZpSFJ2WkxUdWE3UVhYNHRfUFEzOXhQNFpBX3N6TjUyZjNYTW85ZHhPSW5URi01TFJPWHlaTDRib1Y0UlJlVlVJSmU0R0pQamhsdXBxaHVkR2xodFBWX3RxRjVSUjdYMXktbUM5LU10VDg?oc=5"
+      },
+      {
+       "name": "ad-hoc-news.de",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJLTkRyQlBzN2JPbjRqSnltM1dMTlphTFREaDJUQWVkZHVHZnZpbl9DcWR4Nkx6SmJrM0dTOFBqLVgwSDQ5UDBOcVZodUN1LWt1UmI4MmwwNTI5Tjg5cG54YVJkYkRmbEYzWDliTEE4Wnotb3RNd2o2dENYRUlmUnRBZFJWLVkyTDljdV9ONVBtN0hFaHFQWDNkRDVBbmpnQThHa3BZYzRhekF2dHlhdVhoekZFX0NtMWNuSWpR?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Handyticket.de-Ausfall: Apps zeigen Deutschlandticket nicht an",
+     "summary": "Meldung von Teltarif.",
+     "time": "2026-11-29T09:30:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Teltarif",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOTS1ZUHg3VHBhRmpwRjlsUE95cFVHNzJzSDgtNk56UHVwMGdjU21FVEVRMkFhcVRqOXZQWEwzSU1RTzMzdG01S3VUMTNOYzRoY3J2ZVp2S2FwWEpJTmQzTURiT0VZc3h5dWgzUHdTSUpKNUkyd1RmYkRLeTlGT2VyUC1KTzBXUldwWXBWek5JNExLdXFfTjlLM3REd3JmcS1UTVVpN1lFU1BnMzg?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "ServiceNow Aktie: Fast jede befragte Firma hatte KI-Ärger",
+     "summary": "Meldung von Börse Express.",
+     "time": "2026-11-29T06:51:10+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHp5dEwtUFNkQ2tLbkt0UGxJbHREMk9ZbkNEcG5ja0laYmtiT18wR3RLTEI0QTVQOTJiTFphaUd3NmVNSHM0Smp2X0ZJeEdmcWJyeUFxdUlTTjlGVHpaVm5YdWtVRjVLNGhBYUFvQVFjLXotdnJHU3BfWk9XeG9vZGlvUm1HWWZzMG45cl9nanljVmhhZU1rNEdsSVNya200V082NE94ZGs0ckV0Wnc?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Microsoft Aktie: Anleger kehren KI-Werten den Rücken",
      "summary": "Meldung von Finanztrends.",
      "time": "2026-11-29T06:00:35+01:00",
@@ -728,20 +772,6 @@
       {
        "name": "Finanztrends",
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZC1aX280MVJnNGhHMGt5QXh3SnFnVVF0TmlhWU9Nbkp3REYyXzRzenhZblpJYnJ4MVIyblRsMVhWYTR0bGNzV2g5OTc2V1ZSWTRpcmpfcEk4UDZMTzBsQi1yYVhvX3F4N0x3eTJmYVhkRllpZk5MWWg3bHdDYURVSDhObXQzV0o1YVE?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "T-Online-Mail: Telekom sperrt IMAP und POP3 für Zugriffe aus dem Ausland",
-     "summary": "Meldung von ad-hoc-news.de.",
-     "time": "2026-11-29T03:53:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ad-hoc-news.de",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJLTkRyQlBzN2JPbjRqSnltM1dMTlphTFREaDJUQWVkZHVHZnZpbl9DcWR4Nkx6SmJrM0dTOFBqLVgwSDQ5UDBOcVZodUN1LWt1UmI4MmwwNTI5Tjg5cG54YVJkYkRmbEYzWDliTEE4Wnotb3RNd2o2dENYRUlmUnRBZFJWLVkyTDljdV9ONVBtN0hFaHFQWDNkRDVBbmpnQThHa3BZYzRhekF2dHlhdVhoekZFX0NtMWNuSWpR?oc=5"
       }
      ],
      "verified": false,
@@ -762,6 +792,48 @@
      "singleSource": true
     },
     {
+     "title": "Handyticket.de: Technische Störung legt Ticket-Apps bundesweit lahm",
+     "summary": "Meldung von BornCity.",
+     "time": "2026-11-29T00:49:04+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BornCity",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeVNMTXVLWDBqX2M5R1BkR0RhSkV1QlEtbExLM0hGc0J0Uy02dnpqTUZBdm15Szc1QVdHUGtNWnlKLVZ3XzRUUnRXekNEcmRrV2EyQ2hjN1dGdmZzZXBwY3JMUUNCX1lMa0V2WUJmTWh3MFlYbGlyM0Jfa0xJWG9ucFdpMUVueTN3NzNpcy0xNGdGRndyZTF2MFln?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "30 Stunden Chaos, jetzt Code Red: Microsoft ruft höchste Alarmstufe aus",
+     "summary": "Meldung von Der Bund.",
+     "time": "2026-11-28T19:08:54+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Der Bund",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMjdJbXpacE5EM0EybnZjSWxEQmJmcW1fNEwyWFUtbUtab1JEbER3T2Z3WUh2OEhjaEFNaGpSZ0k3M1pIXzVTbnVkMU94QTc4LUpERFRublo1ZjBKTEVHSnloQnZfU0FGME0zLUJfaUwySjF0MllDR19HZkloVkt3dA?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Deutschlandticket-App down: Das hilft bei der Kontrolle",
+     "summary": "Meldung von Macwelt.",
+     "time": "2026-11-28T18:53:36+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Macwelt",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM2ttNWtGOHhVbDVNR0o1WlVETmRPd0NIY0dqWVNZQmdxNGZuc3NnbFB4SmF2WEdXMFFSdjFrZUtPa2NzX2N4czBtcHcxWUR5T0VUNlMwU1ZiREJ6N2dBcnAzYXJVWjZfRDBGOFBGY25lOVdsUldaeXpxX2pfOUw5ajFLeWF4Q1FlZnQxb0RxMnRzTnIzM0FFSnVySGR0ZUE?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Störung bei handyticket.de: Zahlreiche ÖPNV-Apps betroffen",
      "summary": "Meldung von Dosya Haber.",
      "time": "2026-11-28T18:18:00+01:00",
@@ -776,6 +848,20 @@
      "singleSource": true
     },
     {
+     "title": "handyticket.de ausgefallen – zahlreiche Fahrkarten-Apps gestört",
+     "summary": "Meldung von heise online.",
+     "time": "2026-11-28T18:04:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNOWxWMkV6SjN3U3FKeDBnVGVsajlJZU9TLUg0OGgycnFrVjR0ZE1BTmY3WXh0Vm9LcUxqNnp1cnhpSkdiVjh1VnNIZUhPUzZRcllsLU83RTFzVFNFQTVqVDBadzV2eUN2bmZ4LVN2Sk5PS0UyYnJ4YzhOc3Rwd3Z5ZzBfY0h5WFZxMkU2YUpLSTkzQ3VMN1Rvb3A1T0ZRVFp0WkFlMw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Internet in Jungingen funktioniert nicht: Vodafone: Privatkunde verursacht Störung bis hin zum Totalausfall",
      "summary": "Meldung von swp.de.",
      "time": "2026-11-28T15:00:00+01:00",
@@ -784,90 +870,6 @@
       {
        "name": "swp.de",
        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxObUVZMVVTSWdid2VYQTdDQnZWQ196T1U2Rk1aUC13eDRSQnd4UVFxR0kzVTgwWTQxY0FLZV9SNllJeElPM0NqWEpocHM1T3NqZVhuem11WlJJVE5RSi1SX3EwWXk2MWZLM0dmNHB2dXFOY0hLV3NWUEEyMFAzc3N4RFY0WWpoOTFBNU14cjl3NXVRTVNSRE5CUTJhak1Za1RHQ3p4T2pSMnJLU29wWTh4eHhERU4zVGRHc25LLTU3ZDE0WFdILU5CLVVlOVZOdjJEaTQzLTIwcW82UEJ3c2RFYUFEaVlPZw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Microsoft 365: Bericht zu Ursache und Wiederherstellung",
-     "summary": "Meldung von NeoTeo.",
-     "time": "2026-11-28T12:32:38+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRTJlWDBHV0VXY3dfS2VNWVRtSXBBUmhvdjIwRW5IMXFrOFp6bmV4cWpTUl9vcl84WkltRkl2b1VpaFZGcl9tYjd3YnNzM2d3MmxTalJnTWF4QmV5TFV5LUN5RE9XLWZpMU9ZcmFrZDAzS19qMkM1dDVHdzZjZmNwX25BdjZBUWowS2hobQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Microsoft-Chef warnt: »Der nächste IT-Ausfall droht schon bald",
-     "summary": "Meldung von techbook.",
-     "time": "2026-11-28T12:27:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "techbook",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVGpQU2JfSTFPanJMbzBtR3NQcmYxRS1Td09zMWhCcGdrUWVUT2pwVjBpTFdBNDZ1TW9IYlpoeWVqUWpnMGdCVmwxbHloR2IweDNPOVQ5QW9xM1pXOWt5MTNMRUlIVnlEQ3JVeVR0dFZNODhWSGFCVFR0LU1fV0VRXw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Digitaler Stammtisch Schule: Kritischen Ausfall erkennen, was Eltern wissen müssen",
-     "summary": "Meldung von Lausitzer Rundschau.",
-     "time": "2026-11-28T11:30:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Lausitzer Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObnJ1Ry1aSkUydnQwcGduaEdZT3hMbExRV18yZUJQaHljdG5zRVVlSllBQkJ6MmM5SWF6b2gyMEl6U0c0M0U2NHNtT3lFSzI3V2pQckpqOHJXaFZYc1EzOHIyaWQwdDBKekRGalo3Q2wta1FUSWtlSFpobGNZTmcwT3oxV21aa1BXM0Z1LWlHVU1kNXd6c3JZWTNRa0RoSkN0TFl2UFVQNmNXeHg1dVBGR3lSczVMaDJZYnpMUlFqRHpEaTJ2aEZncFAzNVR2UmFlbnNiajZJUzBucHlz?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Microsoft 365: „Code Red“ soll Wiederherstellung nach Ausfällen auf eine Stunde verkürzen",
-     "summary": "Meldung von ad-hoc-news.de.",
-     "time": "2026-11-28T10:23:30+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ad-hoc-news.de",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOX19FZUJBYmRWcUpxVVVaUkRtQkJjUnQ3S0EyOEpKN1FMckNkMEI3ek9wR2xEUml5RkhkTUFPUFI1cE5JeWMwZ1hubzNuNHVEVjg1Rno3aW5ja0pRdF9MakxJT1UtYm56cm5yVGpITXhhZWFNVHM2enN5bXVlQWVCVFVxUVdvM1RLOXVtZ2ZsMkVERE13S2xHc2NORWRhSnNqTXV0TThLWGRQM3o0MC0wb1lWbEpERWY3RnQzV1FNNE9qNkgyVWFrQXNNUkNYU3puRUhR?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Outlook und GitHub: Nutzer melden erneut Login- und Nachrichtenprobleme",
-     "summary": "Meldung von BornCity.",
-     "time": "2026-11-28T06:19:05+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BornCity",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTkJCWXhDTzlITXZveWdxSUhXc2JZNEtGSTNHNVA1Y0NzZFM2WDNzSlhmVzhMYjN5NF9FZ2RYRjREeTBCaWkxQmhrOFFxMEhqNzBud29HODN2djFFVmNYWTBtQUN2bWNvTzhiVDlwUGVzNlQ0WVMtbEVRNUNsaWFUeUFGYzRpM1hmUWxJWUlVbVNhX2xqM2lwOEl0U2E?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Was, wenn Microsoft 365 erneut ausfällt, Regierungsrat Tännler?",
-     "summary": "Meldung von Nau.",
-     "time": "2026-11-28T03:17:37+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Nau",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWm05OUpiYktyV29GaWc0aF9YWEZnaWpoNzV2eEd6TTdudVJlbWd6MjVKeXJ6ZWxmMkxtVWJXLTFrWlVhY1pNbE9CSFQxMFFFaUhoSnpheWZIM0l0QmVoWi1VZHRPRndZeGlQZG9fNUVmX3prWnRzT0c3NVJ0TUJIU2xHUzZCN2ZkcER5R0pEUXQzR3JPSXBCSnBzaE5YM09TWGhUdlhSZjU?oc=5"
       }
      ],
      "verified": false,
@@ -955,6 +957,118 @@
      "verified": true
     },
     {
+     "title": "Hochschule Albstadt-Sigmaringen: Künstliche Intelligenz ist neuer Schwerpunkt",
+     "summary": "Meldung von swp.de.",
+     "time": "2026-11-29T10:55:08+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "swp.de",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN0hnekFWMVVDMnNDSk5wemZKYmtKTUZNbXJqY2RvRmxJNEYtOFlEYW55NWZ2eV9tZm9sMnRfdEM4YkhjLTk0VXlKZHAyd0hwMjhKR1BmSzN4UnBiT3dJbzVkcDFOZUtNWXVuTmRRYkhfSS05ZmZVaTVGek91ZXVWWHczVE9vWnF4THVSVmViem5nWnZSdVhlTGppc3UyaHJzdlNjRHVfM3lFNzlYTlo1LXllYWZqV281aE1lSXMzdW0xeDROU3c?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Anthropic Aktie: 73,85 Dollar am Tiefpunkt, 91,88 Dollar zum Wochenschluss – die erste volle Börsenwoche war ein Nervenkrieg",
+     "summary": "Meldung von AktienCheck.de.",
+     "time": "2026-11-29T10:32:07+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWURxbFRrczVQNUFhclZteDN4WXhoRnpXQm10dFFFeS1RdGtmSW1BejVOTEZXZ3pTaTZNYzNjVUFhS2VZRDBDYV9nQ3o0Qk10RE82Mm1QcW5rRkE2RFZkSUprQ1lFN3lmc195SGRkZExVUV85blFJWVNhS2dEbVVhV3E1SGZsVXlNSk9VRE1HTm1iMkdJUTVQWEJoNE8?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "7 Exklusivinterviews zu Drohnen-Geheimtipp, Nvidia-Hype und KI-Chancen",
+     "summary": "Meldung von Der Aktionär.",
+     "time": "2026-11-29T10:31:16+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Der Aktionär",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUzRWYkZwTEdnVjJrcnVMajl5X050R1dmbXFka3JKTWhEUW05dGVOel9JSmxSQndDeUcyamk2TkRiQjF2a3piS0JMV0M4ZVdBd1ZJWWhIN1V5OHhIZlI2akpTajVnOGpTSldUTEllYUZUUVM4UE1IYWZycUpoWFBSaEctTGRfYmJjMWRuT3F5MWltclhOOVNySGRORlNDQk4xUDJMTVlUR2VrUTFYbWV5M0JZMjFOd1o0OFFtbmh5TzdUTFJR?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Anthropic: Wie geht es weiter mit der Aktie?",
+     "summary": "Meldung von Der Aktionär.",
+     "time": "2026-11-29T10:19:03+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Der Aktionär",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZVhtX1ZhNng1aXd3MUk2aGhYazFlclo0d1J4dDVKWkl5NlhMVnZHbGJZZmpYb1UyeWs0VDdBUy1EUDNQaE9iaS1TVVduMVdDVHV6eDlReG9jeGtqdUhELWVBeDc3LVhEMXFtb2ZZaG1PYm5UaFlzNW0yZFloOWpaS25OS2NZWklKa3YtVWY2LTNRSVZFOVdIeVBGREFMLUQyUXRXbVIzNVZJUUdqNzlXZ3d3?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Chiara Schoras über KI im ARD-Film \"Der größte Wunsch\" und ihre \"schönste Lebensphase\"",
+     "summary": "Meldung von Prisma.",
+     "time": "2026-11-29T10:09:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Prisma",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYVB0ZmczRTBIS0hMQkZwUWRxeGdsV2M3cVNOazAyLTFNS1phaGltQUNHOGd1by1sSUtiM1A5UjVpTi11bEdrRnIyZzFnU3NNTjg2VFRBVUlKVzIzVGQ0SERmaGRsUlcyOFQyU0FKdlNkaXc3bnFPM0VrYkw5S2kzM3dncTEwUDdqdXhRT2dfdWRNQllVWFFwOTM3TVVpY0oxd2RKV2phOHp0bjI2Y1RLbzFmQ3hrTHh1LXNzampzQjFjU29Zcmc0?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "TÜV-Organisationen gehen 2027 mit ihrem gemeinsamen KI-Zertifizierungsprogramm in den Regelbetrieb",
+     "summary": "Meldung von verbaende.com.",
+     "time": "2026-11-29T10:07:43+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "verbaende.com",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdndPTlNJQ19xd0xjcV91c3dxZ3M5eE5yNzNndW10TXc3elVwVjhEc1d4Y0NQTTZfSmtTb1p6Z205TTM3bUVGRERidElZaDE5bGZUTTl4VHdteUk0VVlRaHFTV2FFRmVoYlVEUW9mOHZjeGJ0N2d6SHJHb0hQcy1pdWpYN3BrNERvek1kNktXdjZVemJYa1BYdk5pdy1SOVJya3pNcFZxNE1DMExtSXlhaFNwQ3B4WVY0V2toenFIUUVTSjZp?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "(HBm+) Wie Sie mit KI arbeiten, ohne Ihr Urteilsvermögen zu verlieren",
+     "summary": "Meldung von Manager Magazin.",
+     "time": "2026-11-29T10:02:55+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Manager Magazin",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOcXFrZmhnbTlaSHlWRUc0ZXF1M21pMnl2QVJzajJnRUpEZGpOLXdHSFRFYXJBanhTbGlHbjVlX3pyakZCdF9PVTNqVHlLaldwei1kSzU3YnNnNi1YVV9tUXowNUVZU0d1dThuLXRYWXNmVmtka2JTR0FjU3Jtd1gtdW4zTXd6RW1XSkpPWS11MUZ2cTBJR0twVTlkM1FtSmJuZEszcUE3MEJRaGoxRmVvNGlwY3JZcEVldFYxUjQxUV9VLThUb2x5MXdrdDhOSEtwcHdHYlhmWWFIVV9ldFdfakt4V3Y4U0dJc284MFZ4SmI0UkllZ08w?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "KI-Destillation: Europa braucht ein Recht auf Training mit fremden KI-Antworten",
+     "summary": "Meldung von FAZ.",
+     "time": "2026-11-29T09:57:44+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "FAZ",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPQnEwbk1fRnk3eTduTnhxVjFScDVEWW9tVXVaTTA3OE8tckVPM3k4dHJsOUVXZUU3ejlMVWZyUC1kemZ3TTFPU3lPN3pOSm1xUUJnNnNLZHBPMFpZZGpsWjJMVnFoQ0J3bG1QYzhLY1EydGtWUzk2S2tDSlo4UHpvNUxXUHRSVEpLSWVCVW5qRWU1MXJ1eEQxQ3ExbUQ4WktOa1VNcmF4VFVKNXFXeWdLNEt1Ni1tYWlhbDZVZTUwRjNKdUZGa1ctVjB6M1NfOGdfa2VLQ2Z3dWFPUHpIVlV4SlQ1TXFnaVV2YXRqTm1qOURadzVIa1hQaXBsMmc?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Anthropic Aktie: Google und Microsoft greifen zu",
      "summary": "Meldung von Börse Express.",
      "time": "2026-11-29T09:40:07+01:00",
@@ -963,118 +1077,6 @@
       {
        "name": "Börse Express",
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZnRGYWNXX01LSmtIRmp4T2ZEWWFwMGpZVXJ2VWU0eTJTem5KbXZKdEFNOVR0cktIaGEtazRMMEFmUkczVW53NlZBbXNfTERHNjNuS2U0SUtqOVc1ZGVkYWQtNE5aRWNoXzJ5c0ZreF9IVTNONlU1aXg4ZHphOFp4RmpZZ05mZ1QwZGJHcFNJQmpQaktvcGpXbThVbFVPOXNN?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Terence Tao warnt: KI beendet die romantische Ära der Mathematik",
-     "summary": "Meldung von Business Insider Deutschland.",
-     "time": "2026-11-29T09:39:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Business Insider Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdG9NcTRDTDZNNTRIRTVUQk9SNWF2U2dOXzExU0NINXM2cXNMWGpBTENET3VLZFZFUExvNklnRzl3azNibDBMTFJQUG13eXE5ZWkyLU82NUs4YTdiN2JmVDk4a284c1U4LS1tREFTUkk4X2YzeklPUm5Nb1c5dHAtYXBvYzFMX0lzd2lHYkhFUHJGU245Mk43QVR5cWpYUXdPRmJQanlmdVBkTkU?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Linux-Kernel: KI-Fehlerberichte besiegeln das Aus eines alten Treibers",
-     "summary": "Meldung von ComputerBase.",
-     "time": "2026-11-29T09:30:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ComputerBase",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVjMwVktYZTlnMFc5alJEWWd6ekdCZTZlQWVpbC0ybXFNVXYtWXR0aV9saTBtZmZnYkgwamx0MHRLakxjV2RSUTdrVVkwMThLRy14ejhFYkU2U0ZON3otd1JBVnc0WENxdFRodVRGcHl2ak9LLUJYLTVRWHYwVmZLS3JDNUNzbFpsV3Zhc25fTXZZT2tLVnpGT3d2c2JNNE5OOVdrLVo5V1NnRmtsZkxyamhoOW9KOW5lVkhHUE1zQU83eGFK?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Samsung SDI Aktie: Plus 8 Prozent an einem Tag – der Stromhunger der KI macht den Batteriebauer wieder profitabel",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-11-29T09:25:57+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMW9HUi1TZ2xkQmU3ZU1EeGYzTTg5SDBvS0dxR0NmWGdzRWRUalBfcjNVd2o1UDRQUy1HZkpOXzZodkc2VFNoOTBaQWJQQkhhLW5HVHFhVWVfTUJKR0RxQldZLVMzYnlsZjlMSFRDM2VONUdFSHVmN0dkbXBWeWcxdmNxT0tTWllRMzdXVVhNYkdUSVJDQUkzM19rcEhEWlhMV2NVN1kzVlhwbVhQb3c?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "onsemi Aktie: KI-Umsatz plus 175 Prozent, Kurs 51 Prozent unter dem Hoch – der Siliziumkarbid-Spezialist meldet sich zurück",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-11-29T09:25:14+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOVo5X3FoV2dyNXdDSE16S0MySXNNS1ZWblV2bHZCSnd2MFV2RjdseDNQLVRZUWEtZUdtY2t6SXpGZml6Q1k5RU0tZnhyUEtyV2o5aDNxeDRFSjhTZlk3a1hKY2Y1LTZvS3pweTVqNWhYU0ZQaDJiUEhKRkVFNEVBZi1VZDE5bW9DY3UyQk83cFhBRmx5RzZLeG42TVRYWGd5bnFra3FTSkc?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Debatte über KI-Kunst im Kulturbahnhof Hersbruck",
-     "summary": "Meldung von NN.de.",
-     "time": "2026-11-29T09:21:22+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "NN.de",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcXFSX2dTT1NPT2FHTVE0MnhEdy1PZ3V1M2lsM2RkR1k1NENUTFNhVkhoNEU2TVU0RHVyWWh0OG9vNlRQb19sSlZGZVpudzRBaGR1ZkVoeXk5b1JwekVYSzJCRjdNXzFEQzFaUGpXSkhXcDdQUUhLMERGelZrdkN1cWw1aUlTNUJlVWlLT1lGdVFrUVl1SVNoQjNyTUxKWElrMWRn?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "SpaceX-KI-Satelliten: FCC-Auflagen für Starmind",
-     "summary": "Meldung von NeoTeo.",
-     "time": "2026-11-29T09:20:18+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYWpyb0htMHJFQzRWMkJ5S194cmFlZVBTOFR1OUdScjVld3ZsWGlhQXhoeF93OEduY0RFOF82WkN4RWc4QTYxVU1GR3pZZ01qclp2cWx6RWstdHN4UFBUSU02aVdxRFFJeTRkWVYzeDJSQ2c3RmdMWktDMXY4eEdPLWdHRmM2Z1ZON2pCZkIwNnRlc244TUFhQWJJZVI?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Die Zukunft des Films: Träumt die KI von Hollywood?",
-     "summary": "Meldung von Kurier.",
-     "time": "2026-11-29T09:06:16+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Kurier",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYVpjd1ZjUERXa3czenlUTFRHdHNvdmkyMTFMeU9pY2F3N3Y1MkxIRDFpcC1CemdmWjVuR05UNnhyQmhfazItZFZLZER2R3hsWldKemxMWnZwU0Fzd0F5LTNYR1RBZUlCMmdqX2FkTjQxbGtqdmEzNlIwRlpZQkxtT21SMnRsZ3VzdHNrZkJLU3RHcVRhbmF3bUFYTTJ2MXIzdjBaaHMwVy0?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "KI-Sicherheit: Warum Anthropic seine Modelle absichtlich in Fallen lockt",
-     "summary": "Meldung von t3n.",
-     "time": "2026-11-29T09:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "t3n",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZnZ3dVczMmxlZ25fRENZejRFV3RJT2RJOUNpSmdDTktSa0JCN1ZMMnBCMnBMR1YtUk4wVkg0ckp0aWhCSTMtRHVsLXBBVU5kb0tOY3dHWXVXYWx0eVpSMjNUdmdmVGI0UFlVdmhoTXZlcHNCcXZCZ3BJZ3MwU2M?oc=5"
       }
      ],
      "verified": false,
@@ -1214,13 +1216,17 @@
     },
     {
      "title": "Staatsausgaben - Bundestag verabschiedet Haushalt für das kommende Jahr",
-     "summary": "Berichtet von Deutschlandfunk, DIE ZEIT, SRF, NDR.de.",
+     "summary": "Berichtet von Deutschlandfunk, SZ.de, DIE ZEIT, SRF.",
      "time": "2026-11-27T23:48:42+01:00",
      "importance": "high",
      "sources": [
       {
        "name": "Deutschlandfunk",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcDBWa19WWktrNVVTRHpsOGVPbnJoZnZFRU1obWZRVHFfUEdyLThRelI2SjFCWXBMeldXbzF6aXc2aElMT196WTR3VkJxa05zc3NuaGxudTJEY0ZnWkYtRzhka2tJdm5lcGs5RzFQYTNlaE5CYjMtVTZjak9vcjVGUmg2RFliTGFUd0FTMTFfV1VlMlVnVFZNUi14dw?oc=5"
+      },
+      {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWGJTTUZuWUJfRDMwN1RyX05fQWZCMUJKZUVqbEFNTVFwNTdXYUNUblJ3S1NrTWU1dE1BZDhSRXRQX29tbE5wWm84MnhhRExUQ1cyNXFRZWxRUzJLTk5mbWRjNUM3cVhONG9CY2E0aTE0cjN2NnVxdkRxTkhUUXpJZ05MeWF6TF9IcmlmUk1sSkZURnQ4WGNTbWlWVzZnMi1kT2t5Z3ZVMURVZmpCc3Baaw?oc=5"
       },
       {
        "name": "DIE ZEIT",
@@ -1272,23 +1278,6 @@
      "verified": true
     },
     {
-     "title": "ifo-Umfrage: Wirtschaft benotet Bundesregierung nur mit Note 4,5",
-     "summary": "Berichtet von Tagesspiegel, aktien.news.",
-     "time": "2026-11-28T15:48:24+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3VRako1S2YyeFJzUmcwTndCeEhGRktPSjl0ZnFINnVFS1R2QnBzakJHNHJoR0otb3ZNQXZoSUVBZWNTSFdzQzUxWFVRT3Uzbk02d0gtaDhKT2xPUmQ2UVU3emsyZ2NvN3B6Y1EwRTlCM3hTZndSUUlRYXBIRHl0RXE3RkROUV9RY3VaWXo5VDlkNWhYSWQ5RTBES3pIYWV2M1FPbjREZy1ld0tGRUp0bFN2d0tXLWR5eVZlZzA2eGM?oc=5"
-      },
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTRHb1FJQ0cyTFNTNDlHdGgzTUljYjFJOE9FUk5qN3l3VE5GXzE5LWVqQnhDRWxKTXoxVzU2andJQzFQWkE4Yl85SmRLai1KbEtWajhKN2F0d2FmZHlvdm1tb3FaTUZwbFBuZ2ZTOXptLVhrZUVwT3pmMmtiRzNqb2dlTWR5SGFublpKemdQaw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "BSW und AfD: Fabio De Masi wirbt für sachbezogene Zusammenarbeit",
      "summary": "Die Zusammenarbeit mit der AfD rettet das BSW vor der Bedeutungslosigkeit, so sehen es offenbar viele in der Partei. Ihr Co-Chef De Masi spricht sich deshalb dafür aus, »strategisch klug« vorzugehen.",
      "time": "2026-11-28T13:27:00+01:00",
@@ -1323,6 +1312,40 @@
      "verified": true
     },
     {
+     "title": "Große Enttäuschung in der Wirtschaft über Bundesregierung",
+     "summary": "Berichtet von Tagesspiegel, WELT.",
+     "time": "2026-11-28T04:34:03+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZ3VRako1S2YyeFJzUmcwTndCeEhGRktPSjl0ZnFINnVFS1R2QnBzakJHNHJoR0otb3ZNQXZoSUVBZWNTSFdzQzUxWFVRT3Uzbk02d0gtaDhKT2xPUmQ2UVU3emsyZ2NvN3B6Y1EwRTlCM3hTZndSUUlRYXBIRHl0RXE3RkROUV9RY3VaWXo5VDlkNWhYSWQ5RTBES3pIYWV2M1FPbjREZy1ld0tGRUp0bFN2d0tXLWR5eVZlZzA2eGM?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUXhsd1BjNktBaVYxbzNuSGtMVFVLNmNOcXkzVDlXeEF0clJLUnljV1o1Qkp3V1RxdEh0RS1sdUQxQzI4czdwSnRuLTBvQU5kaTNnN2pld2lyMWtjWXFQS1p6Qi1oanNQNWZSLVU3VV9BRnhibmpNaWNVcmVMWjQ4eTJEMXJPOGF2RHBDcDR5cUFYVDlENU9VUEwwcHRXdnUzMHczUGlocFVQaTBHUjN0WUN4eWhqOEV4WVRYcWllc04waWlQVzVyek1wR3FDaF9zN05tSnBmZWY1eGE2eHBMcWJKYVVub25reDN0bllieUhyMkU?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Friedrich Merz: Grüne und Linke fordern wegen Flug Transparenz",
+     "summary": "Friedrich Merz könnte mit dem Flugzeug eines Unternehmers aus seinem Wahlkreis zu Parteiterminen geflogen sein. Die Linke will Aufklärung, ein Grüner spricht von einer »unglaublichen Geschmacklosigkeit«.",
+     "time": "2026-11-27T17:16:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Frankfurter Rundschau",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNblZVcVF5NzZQbk9CTUFRQkFXUTJ3Q3BWY0RHajFQQVBpYWg0dlFiWGVVQXpMQU1pU1pKUnZFbHJJc0JxaEZDV1cyWWpJcjR6aE5EbEdacDJvRVZvX2oyTUQ2X25rYVFDcEtObklvX2tyY1B1TEdmSWxmTXdKUFY4dHM5cTRhT2tqd1dPQlM1ZThidHlfTzdFWEo0UjhTS3JVcFc0b1Bn?oc=5"
+      },
+      {
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-gruene-und-linke-fordern-wegen-flug-transparenz-a-1ed0603a-a6b1-4dad-85c9-7d505a740195#ref=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Zentralrat der Juden reagiert scharf auf Kritik von AfD-Chefin Weidel",
      "summary": "Der Zentralrat der Juden positioniert sich seit Langem klar gegen die AfD. Parteichefin Weidel warf der Organisation nun vor, sie sei von der CDU \"fremdgesteuert\". Der Präsident des Zentralrats reagierte mit deutlichen Worten.",
      "time": "2026-11-27T15:13:55+01:00",
@@ -1340,42 +1363,28 @@
      "verified": true
     },
     {
-     "title": "Vorgezogene Neuwahl in Spanien: 39 Millionen Spanierinnen und Spanier zur Parlamentswahl aufgerufen",
-     "summary": "Zur Neuwahl in Spanien deuten Umfragen auf eine Abwahl der Sozialisten von Pedro Sánchez. Stattdessen könnten erstmals seit Francos Tod wieder Rechtsextreme mitregieren.",
-     "time": "2026-11-29T09:30:43+01:00",
+     "title": "Notfallvorsorge: Fünf Millionen Euro für verzehrfertige Lebensmittel",
+     "summary": "Meldung von food-monitor.",
+     "time": "2026-11-29T10:39:47+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-11/spanien-parlamentswahl-2023-pp-vox-pedro-sanchez-alberto-nunez-feijoo-gxe"
+       "name": "food-monitor",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFE3bVYxN1lETURyZVdqMlk2R0k5NUF6eWtEX09fUnBCblIyY3VzZFlESnBvbmxuNGpHNU1DWll5c3J4VnVicUpZamJVMXZWTUhmM1BLbXk2bG5zYU1XdFpWQWFJc0pmSElpSHkyNjMtRG9SR04wVjhCR1BYY3NORmRnMDlqT2hUZl95RzFWWFNKaDk1bHdhcjlpbGx4SE8yS1ZaQlp4aU0yZw?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Lukas Sieper: Tanzt ein Mann durchs Parlament",
-     "summary": "Aus einer Bierlaune gründete Lukas Sieper eine Partei, heute hält er im Europaparlament die meisten Reden. Kann man Politik machen, ohne Politiker zu werden?",
-     "time": "2026-11-29T09:26:50+01:00",
+     "title": "\"Absolute Diskretion\": AfD-Chef Chrupalla berichtet von Gesprächen mit Konzernchefs",
+     "summary": "Meldung von T-Online.",
+     "time": "2026-11-29T10:14:13+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/2026-11/lukas-sieper-partei-des-fortschritts-europaparlament-reden"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "News: CDU und SPD kämpfen ums Überleben.",
-     "summary": "CDU und SPD kämpfen ums Überleben. Leider auf die falsche Weise. Das ist die Lage am Sonntag.",
-     "time": "2026-11-29T09:23:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/news-cdu-und-spd-kaempfen-ums-ueberleben-a-87669976-2683-46fa-81d1-6eb8d7411e9a#ref=rss"
+       "name": "T-Online",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdlBsQkVYUkFrY2Z1eml6Z1R5cmQteUxxQ24xRDNkZXRXZ1UtRklBeWY4V2V5VTRKRERIOE9TQ0hHaG9senRnbVc4WUU3bVQtbDhTSkhBcHR0VGFfdV9YU243clFrZ2J4aFRwYTg0cWZWRnItdVdGOEtRWE1DV21saXZuN0o2bExEYWZyaGF4NlEwTFRDRFdOUUpqVUVCcDVJUFJrTEFhZnpFRXFuSUQySlBYVDgydl8xQ1oyWVRtaUpnSk1jNVNtNjQ3WFpSQQ?oc=5"
       }
      ],
      "verified": false,
@@ -1400,26 +1409,23 @@
    "tint": "teal",
    "items": [
     {
-     "title": "Frust statt Fortschritt: Was der Gipfel-Flop der EU bedeutet",
-     "summary": "Berichtet von Saarbrücker Zeitung, WELT.",
-     "time": "2026-11-27T15:05:52+01:00",
-     "importance": "medium",
+     "title": "Mehr als tausend Flüchtlinge vor Kreta aufgegriffen",
+     "summary": "Vor der Insel Kreta haben die griechische Küstenwache und die Grenzschutzagentur Frontex innerhalb von zwei Tagen rund 1.200 Migranten aufgegriffen und gerettet. Die Regierung in Athen macht Libyen Vorwürfe. Von Moritz Pompl",
+     "time": "2026-11-29T11:00:15+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "Saarbrücker Zeitung",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQXpKVmZka3FpeTJfZ2FzTnJoNTUwT1g5SlJZS1RHUGF4eS1CWmlJMzl6eTAtanVvdWZuTWIyaVdDSktnS05HdWNRaE9vLXFQaXVjY1BrNUxwVXlkUlE4Z2xleTNkS05KT1ZrRjdfX1ladmJaeW5aVUhYLVBGeWVfSktqMVpLS0ItZ0FxSC1UZmVTYTlMaHpjWGlUQ1hUT3NFd2Izc05taHhmVmxZMllLaXNMRGszMFk2VnhmZDFOOFpZUTF1NWd0bVkyZm9xNHNnWE1V?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVG9UbmxSTVN5Sml3Tkw0cV9JaVN4TzBpaTZwZkVMbWdVeXp6S3lTV3p3cDItZ3p6eG4yTDNIV1BLUjdadUUxYVVQcmt6RmJFaU12QU9UWl9KM0hXVWlLV1hGNXpTV0JtQVp4VFctdzlQN3VOb0ZZMmFZdWxmZ0R1eEtCVXRYbnpLMm5PS08wdXlQeEViMzBOeUF3SlgtWXNaakJZNmtmRjRiZElBbXZ2c3IzbzA5Q0lTWEtaamI3MlEybHpVbFo1dDRONTF3a3lXVUxobVNESjQ1a2xKZ1RUTnNwSG11SDQ?oc=5"
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/griechenland-kreta-fluechtlinge-migration-100.html"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "„Zeit zum Aufstehen“ – Europas Schicksal hängt unauflöslich an dem der Ukraine",
      "summary": "Meldung von WELT.",
-     "time": "2026-11-29T09:57:09+01:00",
+     "time": "2026-11-29T10:28:57+01:00",
      "importance": "low",
      "sources": [
       {
@@ -1431,14 +1437,70 @@
      "singleSource": true
     },
     {
+     "title": "Israeli leadership rivals begin talks to break election deadlock",
+     "summary": "Caretaker Prime Minister Benjamin Netanyahu and Gadi Eisenkot are meeting after the former proposed a unity government.",
+     "time": "2026-11-29T10:15:55+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c862pnqlx73wo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Zehntausende protestieren in Georgien gegen Annäherung an Russland",
+     "summary": "In Georgien sind Zehntausende gegen die Regierung auf die Straße gegangen. Die Menschen befürchten, dass sich das Land nach der umstrittenen Wahl vor zwei Jahren wieder Russland annähert. Von Stephan Laack.",
+     "time": "2026-11-29T10:14:56+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/georgien-proteste-170.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Saudi-led coalition strikes Houthi targets in Yemen",
+     "summary": "Saudi-led coalition released video showing strikes in Yemen targeting ‘vital resources’ of Houthi missile production.",
+     "time": "2026-11-29T10:05:49+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-strikes-houthi-targets-in-yemen?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Linksgerichteter Regierungschef: Parlamentswahl in Spanien beginnt – Sánchez droht die Abwahl",
      "summary": "Meldung von WELT.",
-     "time": "2026-11-29T09:48:45+01:00",
+     "time": "2026-11-29T09:52:11+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "WELT",
        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUDVHMGxaNzcxQ1ZoMlUzYXNSdDB4bmdJbjZSQnhIdDRHa1JSLWh3Yng2d1VKYkNHckFjTDlWMmhRZGtaMGQxZ3pWRVFZNno0TjBTbmt6bGUxT3lGQ3gyOXlNbllxaXJfTk0wNGlUT2l6M1pfamMtYThUT1NVeTBMMzYtSXZvS0s3ajlrMjA0T01ZaG1mTWhJd2l4M1A0ZGllN19WOF9GRUw1X3BlNVZONUtia0hnU1gxWWFGUXJBMFZiSEpfMmxXWW5heERKaFN4bGhLVWo2VmRnMFBzRmExcE9Vem53TlU5Um5acnI0dGJnenJQWWc?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Mexico and Canada women’s football teams qualify for World Cup, LA Olympics",
+     "summary": "Mexico defeat Haiti 4-2, and Canada thrash Panama 4-0 in their CONCACAF W quarterfinals.",
+     "time": "2026-11-29T09:45:43+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/11/29/mexico-and-canada-womens-football-teams-qualify-for-world-cup-la-olympics?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1453,6 +1515,20 @@
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/ausland/asien/nahost-israel-regierungsbildung-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Zelenskyy says Ukraine respects Libya’s sovereignty after Russian ships hit",
+     "summary": "Speaking to Al Jazeera, Ukraine's president says recent attacks did not target Libya's people or ports.",
+     "time": "2026-11-29T09:30:03+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1495,76 +1571,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/11/29/spain-votes-in-snap-election-dominated-by-housing-and-immigration-issues?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Pakistan A vs Sri Lanka A live: Rising Stars Asia Cup final",
-     "summary": "Follow our live build-up, team news, score, photos and text commentary stream from the final in Doha.",
-     "time": "2026-11-29T08:58:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/liveblog/2026/11/29/pakistan-a-vs-sri-lanka-a-live-rising-stars-asia-cup-final?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Spanien-Wahl 2026: Pedro Sánchez vor möglicher Abwahl – Max Hermes erklärt die Lage in Madrid",
-     "summary": "Meldung von WELT.",
-     "time": "2026-11-29T08:40:04+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRTVDd0JxR3JRaDA1akVNSUdjdzd4TGxOWUFjeV82Q0d2ZHVLdDB4QUtVVGdMcTEyTDFyOE1QX1dkNkxJdDQyWnJ4eFRCak9nQThUQ1BneWdoVURiNXgwbUdKUFRHSHJuWER1MWktMndKN3ZkWFo4SWdMTFQxSU9GRHZtZEdUOEhGMDBnODQ5Mmh2cVlGeldSZGpUUzd3bFVWZ0czbmRydWlBTFpjdEwyN2hIVk1yOUEzMWlPX1V1T2xJdVRvRzg0Z2xucVB4M2dEQU11RVRQeF9sMU14UGgwcUo5UDZkQWpOMjJVOEpZZHlqblBEUUE?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Israeli leadership rivals to hold critical talks to break election deadlock",
-     "summary": "Caretaker Prime Minister Benjamin Netanyahu will meet Gadi Eisenkot, who has a week to form an administration.",
-     "time": "2026-11-29T08:19:21+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Somali American Uber driver attacked in Minneapolis dies from injuries",
-     "summary": "Mohamed Yusuf, 51, had been in a coma since the November 14 attack.",
-     "time": "2026-11-29T08:13:32+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/29/somali-american-uber-driver-attacked-in-minneapolis-dies-from-injuries?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Alaves defeat Real Madrid 2-1 as Jude Bellingham is sent off in La Liga",
-     "summary": "Real Madrid drop to third on 33 points, one behind Atletico Madrid and three adrift of La Liga leaders Barcelona.",
-     "time": "2026-11-29T08:13:27+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/11/29/real-madrid-defeated-by-alaves-2-1-as-jude-bellingham-is-sent-off-in-la?traffic_source=rss"
       }
      ],
      "verified": false,
