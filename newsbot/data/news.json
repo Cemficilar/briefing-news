@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-11-29T20:00:54+01:00",
+ "generatedAt": "2026-11-29T21:00:50+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -39,6 +39,10 @@
       {
        "name": "aktien.news",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPclRYRzRLWmc0bU5jNjFQakUzSURGTlUwaE8zRTZvc3phaWRoUE9CSko4ZkJpN2d5TVdEcG1VSEMtUm5PNGZuRnFDSHpWTnZQMjVGMDNTYlEyNWd5UDRvSHFtYjNROU1rSjdCdEhsNFkybjdjVU9pbmVCdFFGWTN4TUxGRDIxV3JsSDBqMUZmTWRNUTQ?oc=5"
+      },
+      {
+       "name": "Open4business.com.ua.",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMENrTG5iUFlPSkt4XzRhVGQxWHNKZ2g4S3ZGcmxWYjktV1prdm4waU96NUZSRUIxeHV4TlFral9HTXRvSFVreGZwNnhVRTNjS3FicWc1cnVqNlZmd3hHYmJ0Y3JQRmJuSEc5NHhJNVBSZlJndmVna1VDcDJwS0QxTFdXZXNXWFZCMTNFMVpqdmJkLXEwcTh0YjlGdmdJdmZNMDBXU2o1aDFLOU54VXBxTkZIQzk?oc=5"
       }
      ],
      "verified": true
@@ -60,7 +64,7 @@
     {
      "title": "Bitcoin Kurs bei 54.849,00 Euro – 1,79 % gestiegen - tixio",
      "summary": "Berichtet von Traders Union, tixio - Nachrichten.",
-     "time": "2026-11-29T18:41:53+01:00",
+     "time": "2026-11-29T18:44:46+01:00",
      "importance": "medium",
      "sources": [
       {
@@ -70,6 +74,23 @@
       {
        "name": "tixio - Nachrichten",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWGp3Vk53WE5Qb1htcUFiVEJQX200cVJmclR4cWIySi1JLWE3b1FqY1dsdDhnWlU3TEc1Zi1keDBnb1MtRVBuQ1BYb0dZUS0taEFmSGgwVE5ucGc5b1lTMktDNHg0TEJiQ3NkekliMzEtMkdJSHlTNjdYSWlHY2hPSFJocw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bitcoin-ETF IBIT: 31,5 Prozent im Minus seit Jahresbeginn",
+     "summary": "Berichtet von Börse Express, Netz Trends.",
+     "time": "2026-11-29T17:49:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTEU2TFh0b0M1SEU4OHBoSXA3WngwNWpWUDFZbTFqQzdrR2VsN1hnOENoNHNSUlpyRFdQSHdwOE1qcG94QmFvSTd5THVXSHRtdTV3YWZDMHExSWhvS29LNHZZc2d6VW9hQW1BMEx4dU5VaVdtWXJtT1RMUjV3eGtTNWhZcENnWUtvQVB2LUVnWWpkek9JajJ5SmJaVUFaZw?oc=5"
+      },
+      {
+       "name": "Netz Trends",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE50TFdLeXVyTEJUbHd1R1BZUGFwS0UxeE5wdHZsVTlMT1Y5dzVLQ1JLQXJUZnJSTm9mMVdfSWdsMk5YTUV2RV9CNTRlNmNGdjNWR3daUUFicDhOM3pYSVVsNm52Sjl0NElETndmYTFJMTNodw?oc=5"
       }
      ],
      "verified": true
@@ -107,6 +128,20 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Solana (SOL) verzeichnet angesichts der Markterholung eine technische Erholung um 3,06 %",
+     "summary": "Meldung von CoinMarketCap.",
+     "time": "2026-11-29T20:03:33+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NZ1gtamFLUGhtcTZMMmNSWGRYNER1ZmhzWDlEa0FjdGJLSXhZeUJWWk9HdzhOUFhLd0x1OWM4R0UzeThGVUFxOVRtbklVbEUyY0lWRFp5RUhJS3dia0JtRGEyclZWN2s4aU4wbENVMVl3c05s?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Top-Kryptographen bilden Prüffgruppe, während Gerüchte über KI-Durchbrüche in der Verschlüsselung kursieren",
@@ -177,34 +212,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-     "summary": "U.S. spot Bitcoin ETFs have shed about $5.5 billion in November, surpassing June’s record of $4.51 billion, after an eighth straight day of outflows on Friday.",
-     "time": "2026-11-29T18:01:02+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Decrypt",
-       "url": "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Digitalwährungen im Fokus: Bitcoin & Co. Kursbewegungen am Nachmittag",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-11-29T17:23:14+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT3hnTFcyZTZLYjA0ODd3MnJYaUpTbnZNYUkzSnN3d05rYWcwZDJuVlZiN1pXMFBzaDgxRndHU1g4eWc5N3dVTkFZMG1KTTlvREtBNEloajFnV1I3cWFqTnJOT3FVUldrWEhQZUxlZzlRYms0S014ZGVhOW45aGMwcjczMUo3VlF4dG9OckU1aElVYjFRWVdZNG5RdTRuSjNud0hCalg2dmdueFFBQmdUUF80Zkw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -226,17 +233,13 @@
    "items": [
     {
      "title": "iShares MSCI World ETF: Nvidia wiegt 5,25 Prozent im Index",
-     "summary": "Berichtet von Börse Express, Finanzen.net, Börse Global, ad-hoc-news.de.",
+     "summary": "Berichtet von Finanzen.net, Börse Global, ad-hoc-news.de, AktienCheck.de.",
      "time": "2026-11-29T19:51:20+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdWFSYTlzX3EwZW82amwwSlVsZmpQeWpVdjVmdUs2V002bjM3OHlfY21hSW9vOWs0bHhES1Z5THhCdHNGYzlvN0R6RXBvY0NHeGNhVWlUOWFEekx2ZEZUM19Pcmp3LVM4VS0ycm9KZkdxRmNJUUF6YzlYUm9JWDROWTk1T3NCN040bXA5M21IMFdLOFdfTFQtM19YWDM4SkFxYnJGZTZoaVVkd2s?oc=5"
-      },
-      {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5XRmhfaTE2Z0d6MWd5dURpbzhsdm1NN1Y2NVhyYmR3SHJTckZ4NXZWaVBKWXd0RDRLdWlmQTdSV0hkZkR0VkdhdDY0dkQyc1FnN3ZvbFhoYTRYQlAxNmVXU1RESXAzRk1LMmpwMGVR?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yOUM3c21DOEVnRDdQcWpMLUpnN0FueDR1aklMZ2hBZjEzYnlUaEtGaUV2b0hILWRZVC1QbUl2d0ZwRlppRlIybkNKUjM5cXRHQWtqYnhwZmEyZmJ0Ym5LMjhqeG1ZcU1EYXN3SnFwdTBuelprdTZV?oc=5"
       },
       {
        "name": "Börse Global",
@@ -249,6 +252,10 @@
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNRzhWbHNwT3J0VnRYX3pBWENmSVdOREwzN1cyWE01dG9xekhxbHVtR0RWS09QczExVGVsVTVqYVRQc250S1dSRkhDUFI5eE9oa0lTRFdILWxuRkxRdlNSaktSVi1TMHh2cHhQRnNJQWNwNDlPNDhSSEp4cGRlZW1OYXA0WVExVEZ5UFZkcTh1Y0p0SHlRdkZjSEFzbw?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNWktIUk1LN29pNHo1X0tqcDFxYk90TDVhLXVTcUhNS3h6UzRMV0tEaXgzSTkweDU0U0FucWFxNE5zS19KODUtY0M1endFeDgteWlOdDRza3R5Q0NhNzE2R1lEWlpBTXVMRUpnaVNhWEJlTXlaWUVienVTWHVvalJ3MG1HUUdzQ2lCV3BPV2JrMzU3Nkt3T05HcEczNmJ5eXlDWXFMalcxc09PX3VDemdn?oc=5"
       }
      ],
      "verified": true
@@ -265,7 +272,7 @@
       },
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWUtKTEkzLTR2WGEzdnFZNWJZalNDRHdkVld0cUZKMGg5emc5QktmcDNXNVZHWHJscUFyaVZIV0tOb3gxUUd6cUhjYTRfeUkyRlE0Ry0zTEdRX1ExZ2dOMG1JS1kxUTVMZEZhUVIxNVIzMnUxVXdIRGx0UE5LZG85Rnotb2JuRk9wdjdVY0lFRVBfc2M?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNOEtRNTRWMk83cDB5LVBhUWtoYmZCdHdkVFcwd1k0cUdXaFQtWEdCR3BZVTZJbm1lZ3JUbDNETzV2T2FfcmlyT1VkSTdGR3Zub0ZRZkgxQkxYUnNHMktEaW5Tc2NDZWM2bEo1YTNsYzNrMkg2ZGZqQmlOREEzZ0V6bFNn?oc=5"
       },
       {
        "name": "Börse Global",
@@ -347,6 +354,40 @@
      "verified": true
     },
     {
+     "title": "Vanguard Retirement Income ETF Portfolio kündigt monatliche Dividende an, zahlbar am 8. Dezember 2026",
+     "summary": "Berichtet von MarketScreener Deutschland, MarketScreener Schweiz.",
+     "time": "2026-11-28T16:22:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "MarketScreener Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQNlVKdF9LaER6aWh4cnJkTDZNR2c4aXAtMldXTUJNM2ltQm4xOTFqcGVpS2g4eGNxTWQzc3gyUXBQeHZwelhlV2hxQ05vNUhoR3RPNjgtdFljaFh5dFNYbFJYekRLc1JweVdNSkh1QUlOUWhLNklxeS1KNnlKOWZMeGtQd2lzTldTcUZXZHpvNzl3MTF2MnFGMDFacWtZOVVuMzJ5Z012bkpZNlc3ZUVQTmN0aVYxYmdiWkM2bV95TXYxa2l6OFVJWGYxWkVBRl8yaENGSG9qV1AwRFFSOGl0TjhreHhtcU45Ym16d05XLWZMSXpNYmcwLQ?oc=5"
+      },
+      {
+       "name": "MarketScreener Schweiz",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQdWgwcGYwWTlwTkhGclc3MEdlaHk1eHpIdUlUYlZmUC1KRTFlTW5UQlVXYXVWaGpnWHp5WlRLeVJHa3NneEdMTTJvVmNUaFJjREpTdXliMjhhdWZWNy16bE85bDRFV0NlTHhmTVpNZ25UTjUtdG05UFZNRFJBaDFzeGE4QzJhZXVleEdFc1RDNW1yZXg1eUZJcHluOFBLTjVCVjhqMm9ORlVINUdnN0lNTmZVT0VyM1pHUTRoM0VvLXgzY01DcC1xeEMyRUxkUHJBcHBaQ3g4N2pqZEZKYlh5LXIxdHVRM0p5NWtxNzBQOEF6V0Uwbkl5cmRB?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Global X Silver Miners ETF (ARCA:SIL) Kurs, Positionen, Gebühren & Analyse",
+     "summary": "Berichtet von Finanzen.net, Simply Wall St.",
+     "time": "2026-11-28T11:32:18+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8tWWRNN1NNSVFOWlRRRVppZHdMeDlUXy10WnZxWS1tV1ZFcTlmYmFxejExYWxoMjQ3VGkwR0JsS3lHMVBpLTlMelFxUEs2WDRSOXVqeGhCUmEzamxYaFNlaERBZS15RUVra0VaZ1BSdllkRGlNbTlr?oc=5"
+      },
+      {
+       "name": "Simply Wall St",
+       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10T3hhcTRaX0ZFYnM4dURrc3I5bW1ScHJqS3hQbzZ3Mi14VFZsY2E4QldzZTM4Q01QWEhma0FZelRJTkJqa085Z3JKak5fMk0tTFl5MnNB?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Bitcoin Kurs bei 59.600 Dollar: achter ETF-Abflusstag",
      "summary": "Berichtet von AktienCheck.de, CryptoTicker.io.",
      "time": "2026-11-28T09:47:30+01:00",
@@ -372,48 +413,6 @@
       {
        "name": "CoinMarketCap",
        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE12RXJTYThQMnFQTkFhd3pqTzJzX0lXTHROTXJZYnF6R3JYSnRWWGZvZTZ1VENiSTFRdHlBb0NKTlJIQUtHMlRZOTY3Sm5zYk9raVJOeG5yVGthSFdWTm1tcU9tRV9QRGN4dGpFbmw2NDBCbDdX?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Mit halbierten Kosten: DWS lanciert neue ETFs mit Risikoprofilen",
-     "summary": "Meldung von Börse Online.",
-     "time": "2026-11-29T17:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Börse Online",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOODB5NFFvLUtVZDQ2a0ZZTk9ySU9oZDd5VkF3UlNnb0RWVnUtM1piOUdSaS0xSld3RWVubGxPZzlMTVV0RzZzNE8wSERNWUQ4X0p3R21HazVYTWJ5TmREdkpJQTlKMlg3R2xTRm5mam05MmRHTklRWEtOWlpFY1k1T1lmOWxieFd0NFNaMkk0ZWU3cHpTdEJZR3VxTjRSeFdZR0pfNWpFN1BteVdBSzF5STYzTHN4RUpkdENhVTNHei1qZw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Aktueller AIGA.L ETF | AIGA.L Kurs & Chart",
-     "summary": "Meldung von eToro.",
-     "time": "2026-11-29T15:00:46+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "eToro",
-       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ENVZtY2tEdlJxaTVxcThwN0RJV20yVU5ydGNDOVUzQkJJUUhvbUwxWTZjOGZ3cUk0alZ0N0gwRkJjcjlvSUw2Tk1reko1Tmlo?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Rekordflucht aus Bitcoin-ETFs: Blackrocks IBIT verliert 4,83 Milliarden",
-     "summary": "Meldung von Bitcoin News.",
-     "time": "2026-11-29T14:13:06+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Bitcoin News",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVFpkWmhMLTBXdG9DYjhTQkVTNFZOMThBR1BhcjZTa05hU1pEMWZFdUxGRDl3Zm1vUzBLMTB2aTFOSFZwcFEzU3ZSQk1peXp5Q1FORGtKMVNEeXdQTnpjZ3BGbVVYZkJ6WUZuREc3NHlUS2VWRVlkaklFUjR2RWxMcEhoMFZSU1AtVlg4WG5RNEpuRVZIeHdwdU1aRHloSGcya3NUb3JCOA?oc=5"
       }
      ],
      "verified": false,
@@ -723,6 +722,96 @@
    "tint": "red",
    "items": [
     {
+     "title": "T-Online-Mail: Telekom sperrt IMAP und POP3 für Zugriffe aus dem Ausland",
+     "summary": "Berichtet von BornCity, ad-hoc-news.de.",
+     "time": "2026-11-29T03:53:03+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BornCity",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSEU5SlM4UmJFb25SdkYxQzBXaFJ1VHd4WWJEOTNxeGdvR1dzM3Z4NE9OMFE4TUhwaGJpaXRjY3U0NlFRY2s2aDZveUdYTUttUGpVUFI2ODFPYWhNTTFxZGg1dG45cXltS1hWQ1NJX25wV3pIc2ZyU3QtN2hhSWpMaW9YMkVIdkFFN0o3NkZFM09JOUlvMXZlcUROMndpN244?oc=5"
+      },
+      {
+       "name": "ad-hoc-news.de",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJLTkRyQlBzN2JPbjRqSnltM1dMTlphTFREaDJUQWVkZHVHZnZpbl9DcWR4Nkx6SmJrM0dTOFBqLVgwSDQ5UDBOcVZodUN1LWt1UmI4MmwwNTI5Tjg5cG54YVJkYkRmbEYzWDliTEE4Wnotb3RNd2o2dENYRUlmUnRBZFJWLVkyTDljdV9ONVBtN0hFaHFQWDNkRDVBbmpnQThHa3BZYzRhekF2dHlhdVhoekZFX0NtMWNuSWpR?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Microsoft-Ausfall: Warum die Abhängigkeit der deutschen Politik zum Risiko wird",
+     "summary": "Meldung von t3n.",
+     "time": "2026-11-29T20:45:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "t3n",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRzZlUkFiLTdEdmtiZG9PTEFPZmNnemUxWmV6UWcwOGlMTTVkb2p5SmpDa2d0ZW9fQk0zaXFxeWV5czltbHhVdzFYYW9LaHBISUM4SVNuUHN6ZklXWUgzZ2FhbmVJb1hIZ1cxNy1QRWlLVkRNcms0dVEzRDNZU28xNUpOMlI4N3lfOFRTag?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Mythos „Stresspuffer“: Warum Katzen laut einer neuen Studie deinen Stress verschlimmern könnten",
+     "summary": "Meldung von t3n.",
+     "time": "2026-11-29T20:05:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "t3n",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUTJtVWRHWmdBaGdRd0pNeDZYX19fV3dpbk0yaFlDQUhhSjNOclUtSTlka09pTHBhUjB4T3JjZzlYaVhCdW42QU0wVDROMFJHVm5sUkhEak1LV1FYZFRSbndaZm9ZaWRYcTRHWWZFaTBlaGMwS3hZaF9HRVhzUG5BTkFfSWFZWExkMWZBUnN5RFhDeWltbzlYTTRPdnFFY0U2SFZacXpOZ1UyVEl0RGFKaHFxanVIYkd4eGRtNUVsc2tscTJkMVhwdGEwQTgzYklZOERR?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Iran nutzt Starlink für Angriffe auf US-Truppen",
+     "summary": "Meldung von ad-hoc-news.de.",
+     "time": "2026-11-29T18:39:13+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ad-hoc-news.de",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc1A1RHd4MW9Oc0F3WC1GR1pmN0FkTDRnNmM3LTJGLWxOWG11Ti1aeU5vZnNZcXRsUmEtYUpQbEY1RWR1VkFPM3Ayc3pwUHVYak4xT1dfa1puMTJ3Xy1ZVTJpRXhCb25rUlVIa2ptRVlXSFlybnN5V1Vmc2VmcU9DeWZGQ3A4WmZBN3VPaHE4Ty02WF8yMXlN?oc=5"
+      },
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/musk-iran-starlink-102.html"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Neue Filme und Serien auf Netflix und anderen Plattformen",
+     "summary": "Meldung von imTicker.",
+     "time": "2026-11-29T18:06:49+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "imTicker",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTkdxSDFvYUN2MFc0bllpMlFyanRGWGdRTURrbUVhajRrZWVjaXFlUlFaMmFWQlc2VTRKa0thVGxMMTRwVjVvWkQ3RVFxUnozQllRUkUzYXVkaDVVZUpqcWIyanJDVUxHeXppeU9WaTJfMjZVbUdBYUdNLS0zUHN0WnNKOWw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Microsoft 365 fällt 24 Stunden wegen schlecht koordinierter Aktualisierung aus",
+     "summary": "Meldung von Foro3D.",
+     "time": "2026-11-29T17:53:19+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Foro3D",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPXzhLUjlLSEhDV3gxVUdkZTAtYjlzWEdjRmdYNzZIcG1rb09qQTl3RGlGQ0wyMVlMN09JcUprQ0NNcHNDOWx6dlozWGIyeXlvWFhUTFgtOHVSRVNOWHlacWZZMGFwb2lneUs2UjNvb2pHSnJuQTVhWW94Rl9UdEJRMXBaTjhlS0FEWWR3Nl9teFdkbG9SZ2VVR0JUQUNBOXkxczlSN3V2d3A?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Microsoft 365: Gateway-Defekt legte Outlook, Teams und Copilot lahm",
      "summary": "Meldung von ad-hoc-news.de.",
      "time": "2026-11-29T16:34:22+01:00",
@@ -731,6 +820,20 @@
       {
        "name": "ad-hoc-news.de",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQkJqQjN1Y0QtU0hxaUo5UFlSc2MzeTdfRlhuT2llX3JNNDNxQ0g0VHJjeVZGejY3b2xHTFBJa09ybkxtZ3E4OE5VSlhhMjJqcHBKUUlEc2l5Mll1QlRUaDF4SHFjYTdwRUdXcENMVUFSLWI3NGZhMm9EWGVyUnlVMDB6bkJXWEdQTWFnNkl5WmtxQ2wxX0xSQ2NXcmhXU1VhdTdidmtVd3NlR1dCXzI3R0ZBVXU?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "BVB: Kurzfristiger Ausfall vor Topspiel gegen Bayer 04",
+     "summary": "Meldung von fussballdaten.de.",
+     "time": "2026-11-29T15:50:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "fussballdaten.de",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbjZMMXpZUVlzOXY3RkxCOGVXeWJ6X3laZUJRUktxRDdkelU5S2dEajk3RFgydzhlYzFCMkFVWkhwUi1uY1dYM01TOEw0bDlWbjNMNkpldy0xWG1YeGR3TEtYVHd5R3RPZENMQjFxaVVScXNqUkVDYmN0VS1GeGU1enEtX2VBOXNqZFR5TQ?oc=5"
       }
      ],
      "verified": false,
@@ -751,6 +854,20 @@
      "singleSource": true
     },
     {
+     "title": "Wohlwend verliert vorerst die Meisterschaftsführung (Abo)",
+     "summary": "Meldung von Vaterland online.",
+     "time": "2026-11-29T14:39:04+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Vaterland online",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVURkNmY1Nml4OUZMdGxPZ1ZBaF9PT3B4ODN4eGVVUURBaDFucjBBSVhhc2lxcFZaT2VPNFlIRDl6NURDZ0dLdUlCYnhweXM1YWxZSUEyMGl6OEVTalFoUUJ6M0ZxcUxVVFU2djlmNVdKVTZsQVVvVHB3UHVxdXQzM2NzYkxUcVBqaEhqdFJBQ3h3Zl9sdnd3VHptSDZDX0tsX3REZEpxanNJcVJy?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Phishing-Welle nach Microsoft-Ausfall: Angriffszahlen stiegen auf das 468-Fache",
      "summary": "Meldung von Infopoint Security.",
      "time": "2026-11-29T13:42:04+01:00",
@@ -759,118 +876,6 @@
       {
        "name": "Infopoint Security",
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOd2NkekRuVWpuWVhRNEt0V3VEdExYWVFicTk2S0tZTWZBbF9wOUR2NHdwRzQzOFVjU2F5RmlteDNzR3JwRWZJc0VKWEtIZ1h1cXNOVXVUTHNVYnBlWGo5R21HeXNEUk1Rd1hOdmFHMWRQTnlPNmQ4Ny1WODRfUnI5MzJ5ZjlBNzJfcnZKZVJxZGwzUTNNREFEWDVRZU44amJFSmxNYTVhY2pGeUNQU01VWnR2ajNRWGxNYWZZVtIBwAFBVV95cUxQd3BGVW9mSHUyRFN2YnNUMUZBLUFnV3FvZkxyU3lLa005Z2NoUEd2XzFpSDV4dkJ3cUlvdUFUOGt4b0VROU5UTzlwYUQxbV8tblp1ZzF5YVNlb1JCaE0wdGN0TTZMV091ZzViSU1KUGxyRHZnUzdLTGlweVRqR0dIamJHOGIxRUY5UTJPRnVKcEJieHcxRUFrQk41a2Vzc25rQWRnQVVqOHRXeFFqY0ZuT1ZIQk9HWGR3QUh2Ykthbmo?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Microsoft 365: Update auf Build 16.0.20625.20142 erfordert Handarbeit",
-     "summary": "Meldung von BornCity.",
-     "time": "2026-11-29T13:00:13+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BornCity",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQzRGSTZ2M0RNM2xyTUNUemdpQ0lvSHRzUDExLXVFRHI5NWJtVzFNZ29VSHhPVVpTQXdtMjlzQ2NPZ3B3cVdEYnFTZmJMS3BvT1F4WWZBMEhsRHY5OHdTbUtXQWY3TGNRMmRyVncwX3Bfb0taTzJQdU1EcjJnZm5Pc1lpTUtwYUhneXpjZFpWdEo1aWVtM2x1Q1RPVQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "T-Online-Mail: Telekom sperrt IMAP und POP3 für Zugriffe aus dem Ausland",
-     "summary": "Meldung von ad-hoc-news.de.",
-     "time": "2026-11-29T03:53:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ad-hoc-news.de",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRjJLTkRyQlBzN2JPbjRqSnltM1dMTlphTFREaDJUQWVkZHVHZnZpbl9DcWR4Nkx6SmJrM0dTOFBqLVgwSDQ5UDBOcVZodUN1LWt1UmI4MmwwNTI5Tjg5cG54YVJkYkRmbEYzWDliTEE4Wnotb3RNd2o2dENYRUlmUnRBZFJWLVkyTDljdV9ONVBtN0hFaHFQWDNkRDVBbmpnQThHa3BZYzRhekF2dHlhdVhoekZFX0NtMWNuSWpR?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Microsoft-365-Störung: Ursachen und Ausbreitung",
-     "summary": "Meldung von NeoTeo.",
-     "time": "2026-11-29T03:31:18+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYnlPQk9UdjYzcTRJWWw3cTJCVHZfY2twOExnY3h6UkhvcVQtSmdSd0FwUWNsYlNQbVVTYnJMV1h5WlQ2ZTNVRWk1bGVGR3RaaHZ6WUJqRWphcDVVM21fYmpfZWNiNmFQR2lqd1BUd1k3UGlNbXNWSVRpbVNOdTR0WHJGNXNueElQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Handyticket.de: Technische Störung legt Ticket-Apps bundesweit lahm",
-     "summary": "Meldung von BornCity.",
-     "time": "2026-11-29T00:49:04+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BornCity",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeVNMTXVLWDBqX2M5R1BkR0RhSkV1QlEtbExLM0hGc0J0Uy02dnpqTUZBdm15Szc1QVdHUGtNWnlKLVZ3XzRUUnRXekNEcmRrV2EyQ2hjN1dGdmZzZXBwY3JMUUNCX1lMa0V2WUJmTWh3MFlYbGlyM0Jfa0xJWG9ucFdpMUVueTN3NzNpcy0xNGdGRndyZTF2MFln?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Stellwerksstörung bei Weil am Rhein: Zugverkehr zwischen Basel und Freiburg unterbrochen",
-     "summary": "Meldung von SWR.",
-     "time": "2026-11-29T00:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "SWR",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOY2RvY1lpZTZVSzJLZzRKekNsWi10MWo0Qmc2dzA3NzZUV2x3ZExQUDNueWtHVXAxbERkSHBqR3dRTDRoM2duQVg1SHZsdTd3UVZtSVZDeXZnYlFMeVQ4MGgxWXhad1EyaFA2aUtEbFJYc3F3azdvUFNfR3hnNnY3V2RaeG5hRmV1LWRCbkwybVYtaXg1RHR2TkwxNnNFQXNNd1pyNnNob3NxRHNKVkMtME9PdWZyV3dsTWlKTGZ6Y2k4OTJCYjJZWGl2X3pmOFl2eUVYOUNfUQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Code Rot bei Microsoft: 24 Stunden Ausfall und eine Lektion über die Cloud",
-     "summary": "Meldung von Foro3D.",
-     "time": "2026-11-28T21:49:16+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Foro3D",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS3dERWdZX3BraFhkZ3lmUEIxZEpFOHBYbkhGRkdQczZSRmpBUHQtb0xIaVJUMjdZVVVkWEhvMk1BSEd5RmROblRmbkk4WDMyU0ZlXzdPaWJjZXdneGNiVTdQSmpZa0E0NnltakFOQjhoVXBsTGlHTGVfcWt5UkhHeHAweHlraTRPa0l3SjdXLVNsNTdWNkhnNkVmcEZFQkEyTEtla1ZiSG1ybTdOYUZySGRR?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Deutschlandticket-App down: Das hilft bei der Kontrolle",
-     "summary": "Meldung von Macwelt.",
-     "time": "2026-11-28T18:53:36+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Macwelt",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNM2ttNWtGOHhVbDVNR0o1WlVETmRPd0NIY0dqWVNZQmdxNGZuc3NnbFB4SmF2WEdXMFFSdjFrZUtPa2NzX2N4czBtcHcxWUR5T0VUNlMwU1ZiREJ6N2dBcnAzYXJVWjZfRDBGOFBGY25lOVdsUldaeXpxX2pfOUw5ajFLeWF4Q1FlZnQxb0RxMnRzTnIzM0FFSnVySGR0ZUE?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Störung bei handyticket.de: Zahlreiche ÖPNV-Apps betroffen",
-     "summary": "Meldung von Dosya Haber.",
-     "time": "2026-11-28T18:18:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Dosya Haber",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNM2I0OHpldklOZ2gzeUVQaXpMNWZPejFjM3VPalEwb2tGeE9ESWllckJrdzVWVGNnVTA0NlhSS1Uxa2JaLV9hWlNObk5WMkxkblZvbE95andNMVkweVVVTzQ5bHpCelpMeGhSUk5PbklURWJFRXlNZ2c5WFRxeTd5SFotUDZrV2FSdXY0NDJMWlBqWHVoYmt1ZWJTT3E4SHh0dmtLRA?oc=5"
       }
      ],
      "verified": false,
@@ -895,6 +900,23 @@
    "tint": "purple",
    "items": [
     {
+     "title": "Claude-Sabotage? Anthropic widerspricht, räumt aber Fehler ein",
+     "summary": "Berichtet von The Decoder, t3n.",
+     "time": "2026-11-29T20:24:36+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVjBxYkFxWDB2SkRtbnhKNlhBMHoxd1BBaGNxYnFEZ3FDLTJKeUg2R3BMQXdDa1R3UGxNZkVvdmZUOWRlaDMwMEEwNWdpdXY5a0s1QWlhZkFKOWdxNkg3WmZ6Q0U2WmVzMklGS2EtbHNHb1lVTHFFRGZncl92b1NtbzNnbVR3a3pFaDNyT2dVTVFrUmdSZnk1MVVnUDdNcXhHX21wNGkyWWdMZw?oc=5"
+      },
+      {
+       "name": "t3n",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yOFUta1BRMUdoa1hvNDVKUnNMd0lYM3d5UVk3ZGg1YmZtNFE2S3RHVjR4NXFsTDVMclRydHV5VjNFSFNUUEtqMlZ3VmpLbmItdWl1cjl0TVZsdFl3TlR2R09KRllCd2I5RzZKRGdR?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Palantir Aktie: KI-Erholung hob den Kurs am Freitag",
      "summary": "Berichtet von Finanztrends, Börse Global.",
      "time": "2026-11-29T19:35:22+01:00",
@@ -910,6 +932,90 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Google-Suche: KI wertet jetzt Daten aus Wallet, Drive und Gemini aus",
+     "summary": "Meldung von BornCity.",
+     "time": "2026-11-29T20:49:11+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BornCity",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQQTdXWEVadWFNcVhLVF9zZm5ibzBoY3VXY1dTb0h1dlRYakF4UjVpZ0JkZU52NnBFVm9jWC00NHluUkFnaGcyOU4zNHhpdk9HV0lFaXBQNVluVDJLV1NoTDRzWjJlejZnbmZMRU9wXzd4SmF4NkZVMzhMaksxYnB1ZHdhdzVHS3BQSDVCdDNMMVl3bjJhSkxNNA?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Elon Musk stellt Frage: Wer soll den KI-Boom bezahlen?",
+     "summary": "Meldung von Investing.com Deutsch.",
+     "time": "2026-11-29T20:48:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Investing.com Deutsch",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQTGdSUWN3eVB4RUVxVWpfSUdtSjQwNmV1MHlEeEF1THhkY01VeHdDMDItMGt3LVFJWkplNjNfb1RTTHBtTWY3Y01NT3Z4eGt0WXI5ZENqcEhFUTNqbXgyZmE2a2tjREd4bFpUZnpZQ082YnliQWFlNGlsRUhFeENmZF9OUkdiR1Zjc19MVWhCMXU3LTZaMmNJa3hPMA?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "OpenAI: Mehr als 800 Stellen suchen gezielt Talente jenseits des Programmierens",
+     "summary": "Meldung von BornCity.",
+     "time": "2026-11-29T20:28:11+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BornCity",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPN1ZUVkY0Q0lTYm1tZ0tVZUlES2EtZkpka2loVW1RLXVoTkFLZ3J5dXY2UHRzVTNnaFJuQkpGNjMwcm1MNUV1NUVLdF96a3paTmRVS1pKWWdMWE1yTmZOTDNDR2xFeWlqRS1VbzVPWUJZZ3RmUFV0R19KZzY4VE5Bb2xwSzlHd3NoUGZYU3puOHQ0LUxZd29rZ2RsOG9ZUVR1b3VaT3BGUXQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "XPENG WorldGPT: Erstplatzierungen in zwölf Benchmarks für physische KI",
+     "summary": "Meldung von BornCity.",
+     "time": "2026-11-29T20:19:11+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BornCity",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYXYxZmJpM1FnRGs5bUxwUjhiYWZpeGpwZUlZc1MwcWRwQ1RGMTlKQ3Jqa1RsWGhnYVh4czIwOFI2d09Wc0JqUnItdG5RQVFuS09BbTFfZEE4NnA0X0Zna014Q2RvS2xRWDNseUIyOE5UU1paOHZZMmczYzg5bDZJcXZCZTV0VXRMY20welI4bU5rbnowWVExWG93cFdKOVU?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "KI-Agenten: Gefahr der Manipulation mittels scheinbar harmloser Bild-Dateien",
+     "summary": "Meldung von datensicherheit.de.",
+     "time": "2026-11-29T20:15:54+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "datensicherheit.de",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBSblRpYkc1NWdUMXZja0dYLUhlZURVczFFZFd3V3dVUFNkWC1qRDgtQkd2OUkyUG1FNlhDd05UMUp0MEZMcUpsckhXNFlNb29YdS1NNGRhdWlFNEowdHBrdGZCbnFTV2NYajV3T3VMSms3akZ1R2Rj?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "ChatGPT vorinstalliert auf Lenovo-PCs: OpenAI verspricht 100 Dollar für die Nutzung",
+     "summary": "Meldung von PC Games Hardware.",
+     "time": "2026-11-29T20:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "PC Games Hardware",
+       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNb0lVVTlNcHNoQXFtX0gzVWxqSmh3YmNXZ3NjdGsxb3BGMHhvN3UxdFR0Z1VFRG5YVGMxWndjbnBjNXFwTHVDQ0t3QS1acFd4NTJhTUU1RVZaQzQzMzJnSmlXZVdSbDdwRFZfVFBUZ2hRM2VsSFJSREh2a2xvcUlHWTFLdEVlWm5XNTNPcG5lOFE3TjFBbjhQQWNvcnhMNll5NXlYUXBONUxvRlA1SjhjMjdIQWI4VVZKeWtVQUR3WGdhcXVZaFhfZ0NXUW5qQ0J1RVJvNUlVd1BrZTZReExoTFhaNVUyN1o5dHZtSmpGUDlGekpLTDV4N2FKYldDUG8?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "KI erreicht harte Knochenjobs – in der US-Ölindustrie schrumpfen die Bohrturm-Teams",
@@ -952,90 +1058,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Palantir-Chef Karp nennt Deutschland ein Tech-Desaster und verkauft KI an Polen",
-     "summary": "Meldung von Telepolis.",
-     "time": "2026-11-29T19:30:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Telepolis",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcmRDRFgtSVJJU1N5Y3hQSEVUZTU4S2ZFQU9VM2kzeTVVOFBrSS1zMDEzc0lleGF0SHlOVndVQjRFZmNTcjNLOHFGOC04R1dsRHczT2pUUWtXdHk0M1RseHRPaHMtWGtoYTVJcUJVRndnOGdyWGg3UmNxalJRQ1M1OGxVejJhZHRRYUZ2LVhKVW1UX1NKdXN3SWV2bnhXQzVjLUZOOU1FSVIzYnM5RlpWeXR1SkJhclo0Vl9WR25ZVU5yclI1?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Google Messages: Gemini-Schutz prüft SMS, MMS und RCS auf Betrug",
-     "summary": "Meldung von BornCity.",
-     "time": "2026-11-29T19:19:11+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BornCity",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOeDB6SGhzT0ttZmRvVE5OX3dkMlVubHE5MDlXNkZ5eVd5ZU9FNC1ORll2QXJNT0otUzNGTHdlcDZ4YjRUT0k1bUxrcFhfbXgxQ2Z3bjhjWm51X3VMQ2l2OWhDTlo2X0kyZDQ0YkZ3ZWt4UFlTVEo1dXZhd3dnQ0hiWU1LN2lYOWFnUDRaWmMySFFoWG1N?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Apple versus OpenAI: ChatGPT-Anbieter reicht Gegenklage ein",
-     "summary": "Meldung von t3n.",
-     "time": "2026-11-29T19:13:27+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "t3n",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zUEN3U2xfWjNGM1M3cVNRaGJCYVdFODJMS3BTZkRNbk5aQ3pyNWFvd0h2THgwU3MwUGpkNFZZZHliVlk0QlZaRXduSm9GZjVuWWt6bHFsOGtzN1ltWUlHM1RR?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Mercor plant Expansion in Asien angesichts steigender Nachfrage nach Trainingsdaten für KI – The Information",
-     "summary": "Meldung von TradingView.",
-     "time": "2026-11-29T19:05:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAyeVdiYkZBZVRRSVdPUjU5ek9sbV91M01WZ05TUHJqQ0dOTmpVZDhqVlI0Z3dpRHVQVnJxTlNzY0ZDc1dHNVJCSkU3SWk0MHBUVHBGVG0xYnVzcWxiWHhKeXhIS2t6TS0wRkFqXzdXMmVNYTktcGg0?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Fehldiagnosen vom digitalen Doc: Wie Medfluencer und KI Halbwissen verbreiten",
-     "summary": "Meldung von General-Anzeiger Bonn.",
-     "time": "2026-11-29T19:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "General-Anzeiger Bonn",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZktKRklhZVV2NVgzdU9yNXQwN2NZTGhPTERpUG51OVFsS1dfemh3aEhxRjNLdXFxdVVLLXZGUDgycmU1Tld4X2F1cW9IaTVTY2dOZzg0QlVWLVBLV0hKZGYwRzdhcEE4Qll4TW9jSG9TUTZ4TGxWMzNHUjYxUTNMM2pHalBLNU5jYWI0VjhYTW1lQTlCeTB6VEVkbDJSQ21z?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "KI-Boom bringt Norwegens Stromnetz an die Grenze – jetzt drückt das Land auf die Bremse: »Wir wollen nicht jede Art von Rechenzentrum«",
-     "summary": "Meldung von GameStar.",
-     "time": "2026-11-29T19:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "GameStar",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOU53R0ZlYksxeW05OWUzSHZmSFdkNWZwTnVZaVE2WlZtemlvanBudGllUF9LZGFwZjVBV3U5ODFFVnZfRERycldYTW1oMDZEOEMxMDdqa20wR1dMbVZtZlJBZVFzc1doWkVCTGJxZnRVMlVJcmFmYTlWdVFtZ2k0WmhFUTVTc0lRU245eUc1d3M3MGJPd3c?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1055,6 +1077,27 @@
    "icon": "building",
    "tint": "blue",
    "items": [
+    {
+     "title": "Kritik aus der Union an Rentenplänen von Arbeitsminister Schweitzer",
+     "summary": "Der Vorschlag des Arbeitsministers zur Reform der Rente liegt auf dem Tisch - und der Gegenwind aus der Union ist recht rau. Dem Koalitionspartner stößt auf, dass die \"Rente mit 63\" im Kern erhalten bleibt. Doch nicht nur das.",
+     "time": "2026-11-29T19:51:02+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "SWR",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT09vbmMzTXBkanpNbFQwemMyaUdtYUZFMTBUaGNQZ2ExMXpHMkZWWEh1R05FeE1OMldPZGdjdTBwZjFkSy0tYm5qbjJJMnBmNGdfNFlXU2E2M2x2eHR6UEJvNF9nV3Z5NWlfWlFLaHBMTk84VVFXZlVnT3ZqMzl0WEREeWM4ZnVLS0FhTmtFa3FYU0Zidlg5Q3BKTm5EQQ?oc=5"
+      },
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/rentenplaene-reaktionen-102.html"
+      },
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNYjBwMFQ1S2ROOHNuOGRUVWRWd3VMWUU1R25jVHFLN1B6QktMS0JmemJYNDZicXpkOXRMZGtRVER2cjN3d3E5SzRDaG03M0c3NEdZdVFaX0RVNk9aSWNwRFdEa29qQUhIWWk3c3JlLU1ERXBwT2JKeFktRDVYZjE3Wk12Y0p3TWl0NVpkSEVtaVlRZDRSWklxbTdEdmI4SWNaNDJhMUhfQm1TZGNoN29jcFhMaEE3aDBCUmJBOWZvTWtBVkJmTnJCeUR2NEt3X3VtbHhrREJ0R2RsWUhDVWYwV3lTOW0zYlRHZmVFRFpxMHpNYjBOYU1mTG13?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Zentralrat der Juden: Schuster bleibt Präsident",
      "summary": "Seit zwölf Jahren steht Josef Schuster an der Spitze des Dachverbands der jüdischen Gemeinden. Nun hat der Zentralrat den 72-Jährigen für weitere vier Jahre im Amt bestätigt. Die beiden großen Kirchen gratulieren.",
@@ -1077,6 +1120,140 @@
      "verified": true
     },
     {
+     "title": "Bundeshaushalt 2027 beschlossen: Das ändert sich",
+     "summary": "Berichtet von NDR.de, Deutschlandfunk, Kapitalmarktexperten, Merkur.",
+     "time": "2026-11-29T18:13:09+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "NDR.de",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPU3l1aDNTV1BOOVVGT3Nxa2t5b3Y0aTBuVzY0eEszYXdhTTFmR1o2MndmdnhFU2xDbE12VC1EdnRxTm45aGNxaUFxd3V1M3ZJNVQ3U293SjU1Nm02cXZiMmVsX3VQYzNFSG1VU3RENmF2MU1XM3hQUXQxR3ZaT0dCZ0xTMHVLMXNvcUlpZzRIU2pKVHN5R0RIMw?oc=5"
+      },
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbDlNM1lZU25Zb0thTjlVdUtyVHRmTHgwMVJCYkp6by1VWndpNnIwVFBWbTRaWVgyU2wtTkRUSS0wd2NoSi16MzlfR1VIMlI1UV9iS0JIc2pCTlRMNFlCcHROUVlDN3BuMXdQVWw5NHNtVVBlMFB4Rk8wWGRwWDcyZnNlNUNFX1BSQnlyLV90WXpVOGRKc3dERkxJSQ?oc=5"
+      },
+      {
+       "name": "Kapitalmarktexperten",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUWU0UTByNzdmRkVsVExKTU5xaWRFR1A0c3FmNGZaWndSeUNIa3lFVnVPYm5oSU5HbThKNjg0WFN3MFh3b3MzVmNJTEVSbUsxX3RCNVlEMDlUYy1MbmplZjl5UlJNakotX0dVZ3g5cFptbW5ZWUpRR1l3c2Q4TjdxdEp6S1d4eGFVc1JxNzBHaUM3SWhRLWU3X0lWNUl2Zw?oc=5"
+      },
+      {
+       "name": "Merkur",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYm5QcEk4UkZybnZLY2RMV2Z5ekYwbmcxdDVkSU9XQ1Rhb3c4b3NKQjBodU5fckIwOWc3YXZwUld6SF9USENLdUNuaU1zOWpRMUZZR2gtWTM5d3RJa0pYdERZaE5JVFdRTEh1UkdrMGF5RVBqaWl3bTZ3ajlXT2s4UUZVQWI2OXFGSHpWSXQ5N0hIdnQzb0xzWDgySzF4TWptY3Zlejd0NGxuVm80bnFjcjhxbVVFaHd6YkE?oc=5"
+      },
+      {
+       "name": "Frankfurter Rundschau",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGUxTDM5S2lhdmZiUGlsWEVWVjROZzlzOWYyZnNFYnNHa2Q4OGNkeUozUEwtVEVjQktJZEpmVnRjZ1RLSEd1eWM5OERYczdhUlBHbHpLZEI1NEFBLXJybm9SOWRFVlU1OURnQkNLTjJzNV9DTXBRUWNEbm5RamNtanZ2UlplTXBhdUU5aG1RSVByZ3NvcTlwWjI0NzdYY2FLZlB4U0E1YldiSlBj?oc=5"
+      },
+      {
+       "name": "top agrar",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQWTlLQm1OOXpCY2hhY3VFamlJbkxRaGpzZTBhaUowQ3M2al9ZTndYU0RYb3dBQkR4S3hGQXhxS2FZc0p2LVdtY055c3hBQmUxZzByQ0pXZXZFRmxtYmttR0tfNFVnXzNXQ2VrQWowTUdaUzJsQ2g2ckxpUXg2UWJCM2lJWC1qUFRWaTIwWGJCYnJ4eGRMSUJBSzhqNi1iV2tiSmRhLW5mMGNYa2RSUHV4X240bHh4S0VoZWU5NUlaR1lNaUJYQzBadE03eW1EUQ?oc=5"
+      },
+      {
+       "name": "Tuningblog",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQMTJYMVJXcjd4YXJXWl9TUmdmS0ZRY1FKM3NSWDk2SHJ3dVR6dGlGRThseXJadTVPRDAwOXJTMG9fc0JLWmJrQU8tbW95RHpQYUg0QnhyRTVWNmVMejgzVDVkMmczcnZGbjBEX1hWa1VTRDNYaDlRWGZzbC16djU1RFhyTWliV0Z1SUhXdGxrZlhwLVp1SUxwcnZiWElheERzQnJTcTBkYm1wcWZs?oc=5"
+      },
+      {
+       "name": "TAGESKARTE",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQXzRDTnNUaDd5Mm9HMk00dG1ndUxuOHc3Ujg1Vjg5d1NOeVdweEdnVTNtZzhUUHNYQ3BzYTlXUktJUjZfYkZXVDdCaUNldjY0V0prZzhPSTQ1SktkTXh0TnBxT3R4YXhram5PbG9SNGJJbzZWaHk5bWpweTVuSkRuOTlB?oc=5"
+      },
+      {
+       "name": "rechtsanwalt.com",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAyTk1nS1dBVWswRm9tQW1oWWcyUFh6MklvV2ZUR3p1ZkVZOFRfM2xGYTZQY2lkRU5UR1BUZkJnNjQycXlNdmFyR3o1R2xZMGtMc3MxTVJZdWFhTTZHSkVkR21sbUg0TmZGb0w2T182UV85Sk1H?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Rentenreform: Frei kritisiert Verhalten von Schweitzer als »nicht in Ordnung«",
+     "summary": "Der Arbeitsminister sei mit einem Gesetzesentwurf zur Rente »vorgeprescht«, kritisiert Unionsfraktionschef Thorsten Frei. Alexander Schweitzer weist die Kritik zurück.",
+     "time": "2026-11-29T20:34:42+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
+      },
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/deutschland/2026-11/rentenreform-thorsten-frei-alexander-schweitzer"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bundeskanzler reist nach Italien: Friedrich Merz besucht Papst Leo XIV. und Georgia Meloni",
+     "summary": "Berichtet von News.de, RP Online.",
+     "time": "2026-11-29T19:46:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNVG9xbU10V1ctbHpuSmREV2E3U2EyWGRLcUoxbmd2YVBCdVowOXpPM3lLZ192bllKU1AxMVViU2M4ZkRKZHVfT01jbUZNcjVLS05UZFV4X3lBRFYxR1FSTEpYM3VRU2JfT3dVS0VtWTNyakF0N2JFblJ2bzRkQmxsNE94dW5la2YtWmlXeVpoRHkxcEdzUjlMMndDOEQtYUtEaV8xaC1HY1RodGd0NDI3NzVTbDN0blFEdjFkaG9YVkNQUjFOR1FYRllvcGVsalBBY0JaMmdB?oc=5"
+      },
+      {
+       "name": "RP Online",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRmt5RFk5MDlSMTc0REtWa2NIN2szX2htU1I2cmprdXo5TlZhWVhQVXBGSmx4bFJMNmJCSU9BN3lLN25LZmNnSzQ0US1INEU4bWRvWXI0ODUxZDJlQ1U1Vm4tdmg5QUM4MkdIUjZua2RSU0NxQ0xxOXVnWmQ0NTViRFlXZy16QThXdTJXZkJYOUdWSGVGVENQS0g0S1RvS3BzTDZqZmR6cFR0QXRHSUJV?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Schweitzer zu Plänen für Rentenreform: \"Wir können zusammenkommen\"",
+     "summary": "In den tagesthemen hat Bundesarbeitsminister Schweitzer seine Rentenpläne als Grundlage für einen Konsens bezeichnet. Man stabilisiere damit die Beiträge und tue etwas \"für die Fleißigen, die lange gearbeitet haben\".",
+     "time": "2026-11-29T18:55:02+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/schweitzer-interview-100.html"
+      },
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxPRURCY2lmSjdZSDM1RjFtN2hWeUZvTXh1blRYT0xaQjJvdDc5clZ4OTd5UnZ1cnBYMV9TVEdWOG5YUklyRk5zc1prZ3Yyd1NMZ29KMmc0bGEwMVQySUpsN0o5aGY4QWFXd1Y0c2VtVE1laVFIQmlXcElNTS1lUTFLYXBjT20zM01IRzFVTjBFSC1pRlViMzV4MEp5NEVKS2U0SGtTeHJuZ3Z4Yy1XU2JhenNtQ0lhMTZ0dEpSODlkN1Fhc3U3MzFCb0RNbk1XNFRUdjNud0lzaTdqREQtOG1Zb1owa25fTWx4UVdscnh1Y3NyLXhCbTJJVk5EdmN6ODV0dzFEV3JLM3dicF93YjF5SUN4aU01QVpna1NYRQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Friedrich Merz ist, was er immer war, ein überzeugter Etatist",
+     "summary": "Berichtet von Südkurier, Tichys Einblick.",
+     "time": "2026-11-29T15:29:13+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Südkurier",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQV2d5cHJXUmQ0YlFjX3dESFhuWnV5V2N6WVVYMDVINDE1ZGdYZGNDRkZubUVfcUZ5bFpmNmJrSHNFRk1PdEZ3OWJSUERLN0FidUc5alNDVXNSa2lfdDhRUzdYMUQ2NF9SZTRmYTdqUGQ2ZnFSSS1tR1VESkMyWU9ZaGpQOXZqZmpRNjdWNVpxRGswUks4Q1NIdmN1NjJ0UVhOamtUMHV3OF9IRHZIWjdtNk5kYXlDbzNzUDRIS25KQQ?oc=5"
+      },
+      {
+       "name": "Tichys Einblick",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4zVzZUcnFFbmV3cGdNemxHQ2NiOGRyT1hGMkg2RVNURjRHY3QzclZSWEhMWnFYUWRXT0sxZm9MdVFjOGdTNmg3dmFCako2cFJ0TS1va29YMlB2dmVlYlVRalQzUWlkd3ZOTG9icVZFVWRFZ1lZQzRzMA?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Note rutscht ab: Bundesregierung hat laut Wirtschaft versagt",
+     "summary": "Berichtet von STERN.de, aktien.news, Karlsruhe Insider᠋.",
+     "time": "2026-11-29T08:50:57+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "STERN.de",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlhoSzhPcDRqaFlKZE9lWXpGN2d5RXhrR2o0VmhqQlktTEZUMWxYZHBjNk40UEI2d2lqMGhTUDlOdlpHOUc0X1VKRV9LTWc2ZXpzb05fQXVxbWw3UHJqbTNzWVNIeXlLcnpmY0g3dlhOdEtwQW9JVnZaeTRUMUtRVE1TY0ozZU1yQ3M5SjFaaUxaM0hnNzBRWWF6eFV4V18zeU9rbEpZQkt1QUNXdFFJeG91VURwNmVRcWVPZg?oc=5"
+      },
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZTRHb1FJQ0cyTFNTNDlHdGgzTUljYjFJOE9FUk5qN3l3VE5GXzE5LWVqQnhDRWxKTXoxVzU2andJQzFQWkE4Yl85SmRLai1KbEtWajhKN2F0d2FmZHlvdm1tb3FaTUZwbFBuZ2ZTOXptLVhrZUVwT3pmMmtiRzNqb2dlTWR5SGFublpKemdQaw?oc=5"
+      },
+      {
+       "name": "Karlsruhe Insider᠋",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS3I5d1duZENFRlBpMlBZdHlmNHBXR1lSSzlDMzRXWjFwQ3ViamdtWlV2SGtrWnUwNTNZSk5hWEdnRUc0cllMemhjTU45Z0xvUWRLTXd0UEdoa0dqOGVqZ0xOTDh2YUZqZHR0VkNPNHZKbXJ5RHpUMUJIakxKLU1vOHpLZThISElSZlRiNjRnVDBELTRzT0NuYUU2b2pPY2ZKMWdqekt6dw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "BSW und AfD: Fabio De Masi wirbt für sachbezogene Zusammenarbeit",
      "summary": "Die Zusammenarbeit mit der AfD rettet das BSW vor der Bedeutungslosigkeit, so sehen es offenbar viele in der Partei. Ihr Co-Chef De Masi spricht sich deshalb dafür aus, »strategisch klug« vorzugehen.",
      "time": "2026-11-28T13:27:00+01:00",
@@ -1094,140 +1271,45 @@
      "verified": true
     },
     {
-     "title": "Unionsfraktionschef Frei kritisiert Rentenentwurf des Arbeitsministeriums",
-     "summary": "Arbeitsminister Schweitzer ist mit einem Rentenentwurf vorgeprescht - zum Unmut der Union. Um das Konzept gerecht für alle Generationen zu machen, fehlten im SPD-Vorschlag wesentliche Punkte, kritisiert Unionsfraktionschef Frei.",
-     "time": "2026-11-29T19:44:09+01:00",
-     "importance": "low",
+     "title": "Pflege-Entlastung 2027: Bundesregierung lehnt Ansparen beim Sozialraumbudget ab",
+     "summary": "Berichtet von BILD, Gegen Hartz IV.",
+     "time": "2026-11-28T12:09:03+01:00",
+     "importance": "medium",
      "sources": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/frei-rente-100.html"
+       "name": "BILD",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYUtNZnRUbTFvdzhaODBaX1BndHVPZEtPX05YSW0yVUt1NGxqenZrUDdEWGdtLXg1cERPS1FWUUEwRGJDb0RCcnZKZXpzdnExWkRXdnhNN0t1cUVYVTl3T3Z0MDVMSmN4WXNrZDlTbWpjVEJJRlNxS1BNcS1xSG1LWm5QSWZWV09WY2RDOVlra2M3empwaEhZVlRreE5CSS1kR3RoTmRKNjZvaXhOay13eU9rUURrRnlF?oc=5"
+      },
+      {
+       "name": "Gegen Hartz IV",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcDNRVm1YMUdwajUwbDlSLWpWVUlyNWI0aE9mTjVTSzVDZEdQanhHRTZ3TTQ4Vkp3T0Z6amdCbENVbEoyTGZ4ZzdremFEMEpOSUw2MTczYnRteG9rNFJueG5pZGsxeWx5V3BwUmYtamdMc0pSSXVZdXhOSmNqMDlIOVNfeEczcF9uSmdfc3pIMGxwSlRwWVdKN2xyYnhMWXpXbGRPS2xiakFwQjJoQWxN?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     },
     {
-     "title": "Jean-Luc Mélenchon: Links, c'est moi",
-     "summary": "Jean-Luc Mélenchon hat gute Chancen gegen Marine Le Pen. In Berlin hat er gezeigt, aus welchem Holz er ist. Mit Linken wie Elif Eralp hat er nur wenig gemeinsam.",
-     "time": "2026-11-29T19:37:42+01:00",
+     "title": "Spanien: Rechtes Bündnis liegt bei Parlamentswahl in Spanien knapp vorn",
+     "summary": "Die bisherige Opposition kann laut Prognosen mit einer Mehrheit in Spaniens Parlament rechnen. Den Sozialisten von Ministerpräsident Pedro Sánchez droht der Machtverlust.",
+     "time": "2026-11-29T20:48:10+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/2026-11/jean-luc-melenchon-frankreich-la-france-insoumise-deutschland-die-linke"
+       "url": "https://www.zeit.de/politik/ausland/2026-11/parlamentswahl-in-spanien-rechtsbuendnis-laut-prognosen-knapp-vorn"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Todesstrafe: Israel will erstmals Palästinenser zum Tode verurteilen lassen",
-     "summary": "Die Todesstrafe für verurteilte Terroristen ist seit Frühjahr in Israel Gesetz. Nun kündigte das Militär an, erstmals Anklage gegen einen Palästinenser erheben zu wollen.",
-     "time": "2026-11-29T19:27:33+01:00",
+     "title": "„Die Kapitalrente kommt leider mehr als 20 Jahre zu spät“: Renten-Experte erwartet Kraftakt für künftige Regierungen",
+     "summary": "Meldung von Frankfurter Rundschau.",
+     "time": "2026-11-29T20:14:25+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-11/todesstrafe-israel-palaestinenser-westjordanland-gesetz-gxe"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Myanmar: Mindestens 65 Menschen bei Luftangriffen in Myanmar getötet",
-     "summary": "Das Militär in Myanmar hat mehrere zivile Ziele angegriffen. Der Opposition zufolge wurden die Bomben auch nahe eines Flüchtlingslagers und einer Schule abgeworfen.",
-     "time": "2026-11-29T19:13:07+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-11/myanmar-luftangriff-bombardierung-zivilisten"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Anshel Pfeffer über Benjamin Netanjahu: »Er kennt nur eine Lebensweise: Premier sein oder es werden«",
-     "summary": "Wie konnte sich Benjamin Netanjahu so lange an der Macht halten? Und warum gibt er sich auch jetzt nicht geschlagen? Fragen auch an seinen Biografen Anshel Pfeffer",
-     "time": "2026-11-29T18:07:29+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-11/anshel-pfeffer-benjamin-netanjahu-biografie-israel"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Tiertransporte: »Der ist tot«",
-     "summary": "Täglich fahren Tausende Tiertransporte durchs Land. Was Veterinäre erleben, wenn sie bei Stichprobenkontrollen an der Autobahn die Klappen der Laderäume öffnen.",
-     "time": "2026-11-29T18:06:43+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/2026/51/tiertransporte-schweine-autobahn-kontrolle-polizei-veterinaere"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Rente: SPD sieht Kompromiss – Union widerspricht: »nicht akzeptabel«",
-     "summary": "Beim Reizthema Rente kommt die Koalition seit Monaten nicht voran. Die Union zeigt sich unzufrieden mit dem neuen Entwurf des SPD-Arbeitsministers – vor allem über die »Rente mit 63« gibt es Streit.",
-     "time": "2026-11-29T17:57:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/rentenreform-spd-sieht-kompromiss-union-widerspricht-nicht-akzeptabel-a-0f01134d-58ea-416b-b7f6-5a3b81ef4972#ref=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Sachsen-Anhalt: SPD-Bundestagsfraktion will gegen Ulrich Siegmund demonstrieren",
-     "summary": "Die Sozialdemokraten wollen am 8.12. an einer Protestkundgebung in Magdeburg teilnehmen. Die gesamte Bundestagsfraktion soll zur Demonstration gegen die AfD anreisen.",
-     "time": "2026-11-29T17:30:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-11/spd-sachsen-anhalt-magdeburg-ulrich-siegmund"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "SPD in der Krise: In der Partei wächst die Lust auf Disruption",
-     "summary": "Hubertus Heil kandidiert, Manuela Schwesig überlegt – noch ist offen, wer die SPD künftig führen wird. Bei einem Juso-Treffen am Wochenende zeigt sich aber: Die neue Parteispitze steht vor einem Dilemma.",
-     "time": "2026-11-29T17:29:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/spd-in-der-krise-in-der-partei-waechst-die-lust-auf-disruption-a-7b084fd0-5ba9-48e1-a608-55fd30621daa#ref=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Krieg in der Ukraine: »Es fehlt ein positives Bild davon, wo wir hinwollen«",
-     "summary": "Ist eine Mehrheit mittlerweile gegen die deutsche Ukraine-Hilfe? Die Sicherheitsforscherin Sarah Brockmeier-Large warnt davor, entsprechende Umfragen überzubewerten.",
-     "time": "2026-11-29T16:33:23+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/2026-11/krieg-ukraine-unterstuetzung-deutschland-studie-sarah-brockmeier-large"
+       "name": "Frankfurter Rundschau",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQzhPZ0J2WDJBSDhCVkJjWDk1VlNTNnV4WS1jbUlJR3ZUcXNsRzdGTU9ha1E5T2NiY2F1OUFQeDNhekpCNDhNbG9ndU5OV3NwU0k1UHk2cGc3NGU2dnZ2N0tpUFRtOUoxODI1LXhLYXZsSWlqb2pqejNjbGNFRWZBSHNkb0U0d2FYT0dVLWluZGRtakRsQmFiVg?oc=5"
       }
      ],
      "verified": false,
@@ -1252,7 +1334,24 @@
    "tint": "teal",
    "items": [
     {
-     "title": "Spain election results live: Exit polls soon as Sanchez, Feijoo in PM race",
+     "title": "Wahl in Spanien: Rechtsbündnis laut Prognosen vorn – Machtwechsel deutet sich an",
+     "summary": "Berichtet von Förde.news, WELT.",
+     "time": "2026-11-29T20:47:47+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Förde.news",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMzdfR1JRaGtYTmhLc1VaZFJkVlk4amZIaml1YkJFNVNRTHRRNXU5Sl9tQVpIT0gwOTNvYlk3Wndvcy1fb0pkZEs5R2ROaXFHaE1tSWtNcTdUUWhlZGYyeS15MjdWYUJZSUlTZDZibGVYcVlCWVpiRTlkVURIbzY3UVd3ellCZW5hZDJGUDJ0RzlqOEg1M2xCTHBQZno1Z3M?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPbDFneWktV3VmbUdsVnVySTZoVmVFcktCMXAwanBQV0hwUjJDWGdKUmxEVFlLcm1sUG1pRFdra2s4OXQteTZLZzR6V1VxRXpJQUwyUVVUZVF0NVJGaklzb0Jqd2VUTnQ0d1R4NXNYNU1QSEEySlFpRzI5M09wVVVER2ZLU044RnBKWE9IaDRaU2trc2wtZGdHMnpkV0x2UFNFdjBWaTNBRFZBbkgtcldFSXRncGgtdDVEWDVxNW0zOHNrZHcyZzhJbGdUQXN1ZHVxZHlzMDhKeDhyRllEcHl3UDV3MG9IQQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Spain election results live: Exit polls project People’s Party win",
      "summary": "Millions of people have cast ballots in snap general election called by Prime Minister Pedro Sanchez.",
      "time": "2026-11-29T19:27:24+01:00",
      "importance": "medium",
@@ -1286,42 +1385,98 @@
      "verified": true
     },
     {
-     "title": "BSW-Fraktion bei Ministerpräsidentenwahl vollständig",
-     "summary": "Meldung von WELT.",
-     "time": "2026-11-29T19:33:20+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOOUd5OFhlUGtCZWxkV1RIbTNRSWRfR2Q1T2xCb29wcEx2NHExOGhFY0oxSjBlNmdwcENXZldVcFM4bmx3Wmd0V2xIclJ4d1dfZE00TEVRNEJQRDRLbUR6WGt4cmkyRFM0YjBHNmUtVWlfd3VTWlQ2a3RieXBjSHdZTVd6eFgzY19ZVnQwLUVOYXQzZ19uNzUyNnFGU2JNNlNnRnNYMzY2aFdLbDQxWk9UenZRY2dEZDN1QTJyNUhQcnBjMzRSWHB3aHNmb0pJWS1EWTlz?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Schweizer stimmen für Lockerung der Waffenexporte",
-     "summary": "Das Schweizer Recht erlaubte den Export von Rüstungsgütern bislang nur unter engen Vorgaben. Das wird sich jetzt ändern. Die Rüstungsindustrie ist erleichtert über den Ausgang der Volksabstimmung. Die Ukraine wird aber nicht…",
-     "time": "2026-11-29T19:19:36+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/schweiz-waffenexporte-volksabstimmung-102.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "F1 champ Antonelli wins dramatic Qatar GP as debris dashes Russell’s hopes",
-     "summary": "World champ finishes ahead of Mercedes teammate George Russell, who led for most of the race but was unlucky in the end.",
-     "time": "2026-11-29T19:08:22+01:00",
+     "title": "Former colonel arrested for alleged atrocities during Guatemala’s civil war",
+     "summary": "Human rights groups call Noack's arrest a step towards justice for hundreds of Ixil Maya genocide victims.",
+     "time": "2026-11-29T20:34:45+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/11/29/f1-champ-antonelli-wins-dramatic-qatar-gp-as-debris-dashes-russells-hopes?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2026/11/29/former-colonel-arrested-for-alleged-atrocities-during-guatemalas-civil-war?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Rebranded M23 group unleashes new wave of violence in DR Congo",
+     "summary": "What does it mean for the country trying to control its rapidly spreading Ebola outbreak?",
+     "time": "2026-11-29T20:34:45+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/11/29/rebranded-m23-group-unleashes-new-wave-of-violence-in-dr-congo?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Where things stand after Eisenkot-Netanyahu coalition talks",
+     "summary": "Israel’s Prime Minister-designate Gadi Eisenkot is downplaying the prospect of forming a unity government.",
+     "time": "2026-11-29T20:32:45+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/where-things-stand-after-eisenkot-netanyahu-coalition-talks?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "War of words: Israel’s ‘Jewish terrorism’ debate",
+     "summary": "As Gaza fades from headlines, West Bank violence spikes - and Israeli media wrestle with the idea of ‘Jewish terrorism’.",
+     "time": "2026-11-29T20:30:23+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/the-listening-post/2026/11/29/war-of-words-israels-jewish-terrorism-debate?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Over 1,000 migrants rescued off Greek coast",
+     "summary": "More than 1,000 rescued migrants have arrived to the Greek island of Crete in 48 hours.",
+     "time": "2026-11-29T20:25:44+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/over-1000-migrants-rescued-off-greek-coast?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Exit poll puts Spain’s conservatives and far right within reach of majority",
+     "summary": "Socialist Prime Minister Pedro Sanchez's party projected to finish second.",
+     "time": "2026-11-29T20:20:37+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/11/29/exit-poll-puts-spains-conservatives-and-far-right-within-reach-of-majority?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Saudi-led coalition urges Houthis to return to negotiations",
+     "summary": "Saudi-led coalition spokesperson Turki al-Maliki says Yemen’s war could end “tomorrow” if the Houthis return to talks.",
+     "time": "2026-11-29T20:14:13+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/saudi-led-coalition-urges-houthis-to-return-to-negotiations?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1330,96 +1485,12 @@
     {
      "title": "„Sozialisten wie Pedro Sánchez haben unseren Kontinent ruiniert“, sagt Weidel in einem Grußvideo",
      "summary": "Meldung von WELT.",
-     "time": "2026-11-29T18:58:48+01:00",
+     "time": "2026-11-29T20:02:34+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "WELT",
        "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNc0w0RTUtNE9IZGZWbGJRVnQ1QU9heGZrYUFidTZQb19oZEk3ZDVfNWVucmZ5WHZTUkpzLTBySWVUVlBzQzY4TGZVZjdrdEhpNUhLZmllbkE5TU5aQzM4ME9Obnh0RlZEMjV2VzBqVVVKcEZyOS1jTVdUNUZfbmpfY0NCWlF2N095WXg5SGxVT05WSERFUkpaYjFDTzVJTGRTUm16S0lidDFhZTdUd3lfYlhDV0NhVE5IT0FjcmsydDdwMjZjU2NiVU5haFQ2OGkyeVVYT3o4Rm5jY0ZjUm80Vy1EVlAtR0h6VVdjOElFX211dDRKOVA2cDYzSUctZ09rTlhjWUlSWG1JaU5hR2dnSQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Sri Lanka A beat Pakistan A by one wicket to clinch Rising Stars Asia Cup",
-     "summary": "Sri Lanka A claim last-wicket win in a low-scoring final against Pakistan A to secure their third Asian title.",
-     "time": "2026-11-29T18:49:25+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/11/29/pakistan-a-vs-sri-lanka-a-rising-stars-asia-cup-final-match-result?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-     "summary": "The large influx of migrants over the weekend has been the most difficult of the year, Greece's migration minister says.",
-     "time": "2026-11-29T18:36:28+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Rescuers save over 1,000 refugees and migrants off Greece’s Crete",
-     "summary": "Two die in a shipwreck as hundreds shelter outdoors ahead of heavy rain and gale-force winds.",
-     "time": "2026-11-29T18:35:01+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/29/rescuers-save-over-1000-refugees-and-migrants-off-greeces-crete?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Myanmar air raids kill at least 70 civilians, including children",
-     "summary": "The military reportedly struck a wedding venue, residential areas and a school during days of attacks across the country.",
-     "time": "2026-11-29T18:32:53+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/11/29/myanmar-air-raids-kill-at-least-70-civilians-including-children?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Israeli politician vows to build Jewish temple at Al-Aqsa",
-     "summary": "Israeli politician Moshe Feiglin vowed to build a Jewish temple at Al-Aqsa Mosque in occupied East Jerusalem.",
-     "time": "2026-11-29T18:20:51+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/israeli-politician-vows-to-build-jewish-temple-at-al-aqsa?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Jerusalem Daily: Netanyahu offers to rotate Israeli premiership",
-     "summary": "Israeli caretaker Prime Minister Benjamin Netanyahu has proposed a rotating premiership with his rival Gadi Eisenkot.",
-     "time": "2026-11-29T18:10:25+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/11/29/jerusalem-daily-netanyahu-offers-to-rotate-israeli-premiership?traffic_source=rss"
       }
      ],
      "verified": false,
