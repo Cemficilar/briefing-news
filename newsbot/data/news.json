@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-05T15:00:50+01:00",
+ "generatedAt": "2026-12-05T15:13:30+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -11,14 +11,18 @@
    "tint": "orange",
    "items": [
     {
-     "title": "ROUNDUP: Bitcoin-Crash geht weiter - Kurs nähert sich 40.000 Dollar - 05.12.26 - News",
-     "summary": "Berichtet von WirtschaftsWoche, Der Aktionär, Manager Magazin, ORF.",
-     "time": "2026-12-05T14:44:55+01:00",
+     "title": "Bitcoin fällt erstmals seit August 2024 unter 50.000 US-Dollar",
+     "summary": "Berichtet von WirtschaftsWoche, FAZ, Der Aktionär, Manager Magazin.",
+     "time": "2026-12-05T15:02:05+01:00",
      "importance": "high",
      "sources": [
       {
        "name": "WirtschaftsWoche",
        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQ2x0V0F1ZmllV3h5eXNhazRMejE3REhuSDB6MFJ2bkhsQllNcFI3YkZHbUlCT0NieklJWWpfXzdZMkJ0X1F5LVdpNTVTS05UTG1jcTQyNVI0LXdnZHdfLU5UUzZRVURCNWVuLUgwUDluY1VfTTY0UGstRXVPN1V6elNMdWdGc2NWUjBQdUNFSUtDbjBoanRBaUtaai1KUlFjS1hYZEVFeTNYcnoxN3VfVEEtdjZYSWx5eTRxSQ?oc=5"
+      },
+      {
+       "name": "FAZ",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1vQ3BvY3k4YTJlejhybjJCQkZrdUNLNlZuZ3A1UG9ZeGhyY0l5TE5BaXhDVjVtcGM5RWp4cXR3dS1ydlQzUmszNU9SRHNNVk5aaUtKTXpWckhYSGhmbVBfb0N2Mk82UjZzSmtRYnFRS240QXpLWFVZZmRRTU9uZw?oc=5"
       },
       {
        "name": "Der Aktionär",
@@ -69,19 +73,33 @@
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZU5BdG5xUEp2UUZtTkhxcmI3QUpwaVFIRXR2ZHdvc01DVk5kd2NNTlN4bW1xMlBTRHYySjEwUzJHX2tER25uemwtWktCVzEySEFwLUlneW4tc2gyYVUzNldncHpGcndNQ3F5QXQ1Mk5uUjVnRVo3NGRIcnptbEd2NXRZYnFzVWN1NVh5SlQybS1QT0tqNDBybHRYd1NldTY3T0dPOGZacTZoVldON3c?oc=5"
       },
       {
-       "name": "heise online",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNejRud28yNU83MUZrQmlzV0ZKYjhTOGZGTmh0aUNTYXlfeVppRVViSWpSbEFIRi1NekE0TWlmVnhZNWZQRGxMVWlLbUphYWpCYnM0TkltQ0tOaHkyYW9naDZfLTRFVmVFSEVZNjFweTdfRWVxVGlYb1NKR2VDdnZ3dWdOQ0xEWDZsYi1xTEFFWTU1R3M1?oc=5"
-      },
-      {
        "name": "Cash",
        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbUdjT1pCenV1TWZ0WGU0eW0zRU0tTG1QdDZ5Z1llYW1kakkzNTFZNEIwUHJoSzE0OFdvTGhMc3hYRDA1WVJRNkNPQndZdUhZQkd0MWF4Mnl1VVIzWmhCM1E5V0xGMmM4QXpKWFJuMmVFbi0xcFBjeFZJbGIxamR6QVZoVGItOEQ1LUMtZlJLZEgzUnd1NTBqZFYyUnNuOVhnQlB2NlpKOGdXaVFiVlVYRTFDSVh1SGV3aTFRbWRjQ09wNFlMa2UzZEpyMTU?oc=5"
       },
+      {
+       "name": "Denkstrom",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBMVHhRd19GZGtRenV4R1F2ZE1ESXc1b2FaYWxweExsNkdRcC1jLW9yMTNvT2JBZlRPY0l3bVBsSl9YU1hkbERnTHdyZWxSV0ZiRU1mNG9lbEhIT253WjZielN5VVhqYmxSZ19PMWw5OVgwYWhnbHZUWTQyeFBybjA?oc=5"
+      },
+      {
+       "name": "وكالة سبأ",
+       "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5SczRnS0JNTnFqdlQxQ0w0MjBvekN2Y0t1T3pNc2doMGNCTDNvOHFNYk83elNPLVpjc3RScFR1RC1MU1ZfOW52SmZ0cXJsTm8?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "ROUNDUP: Bitcoin-Crash geht weiter - Kurs nähert sich 40.000 Dollar - 05.12.26 - News",
+     "summary": "Meldung von Ariva.",
+     "time": "2026-12-05T14:44:55+01:00",
+     "importance": "high",
+     "sources": [
       {
        "name": "Ariva",
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMjRaMEE1R05ESTRqWUhDMXBlUUVGZEdxMi1FMldPSGp0UTR3NmM5S0owR1BXUTFSTWdqLTFLSkJlSDJxd3lKdDh2SUFMRmFDU09NQzhac1czcWd3YW9JUlRNVzhxNm9VVWVuYnNtTWdsSmJCZ3lOOVdPa3RkSF9IYkUzSWd1dkRmaWlDaXh3Y3BXaWZtTDJGSg?oc=5"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Saylors Strategy liegt mit Bitcoin 29 Milliarden Dollar im Minus",
@@ -108,7 +126,7 @@
      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
      "summary": "The company borrowed $450 million through two loans to help retire its outstanding convertible notes, before the financing faced a reported margin call days later.",
      "time": "2026-12-05T14:41:00+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "Cointelegraph",
@@ -125,10 +143,6 @@
       {
        "name": "Investing.com Deutsch",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUW5BRWdGc3htWXh3a21sYk8tNGFua1RKcXdUNHI3QjFsbFl0NG1PbTRIUmdoZXpOZWgtaFN6NGNXYVhxSjNQLXVkY2xQYUJha05PWTFPSS13bnZuU0d6b29NcGZlREJIaFRRLWxFWVp3QVlwRWU4SlFsMzREaUlMMzdTMjFObjhDN2drVU55Z0VNWmRsSFBBSFJ1Qzd2TmlOc1hPSGoyd09heUpt?oc=5"
-      },
-      {
-       "name": "Pasquale Pillitteri",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTI3ZS12NS1vR3BBUkRSMHR0cnVxa05oZnctUmwyVVVFQzVsQ3Y5Uy16Zy1KbUcwdVhvUUxub3YzUDRaaS1xY3FIR0JqTG1XcHBfVGJHNDR5b1JrMkhXLWpybnNkcXRsVUFMZWVMWldPWDdvX04tNVptcjhqalBkaTBncDVjbHhod3c?oc=5"
       },
       {
        "name": "Newsbit.de",
@@ -273,27 +287,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Bitcoin bricht um 13 % ein: Quantenängste und Massenliquidationen drücken Kurs auf Mehrjahrestief",
-     "summary": "Berichtet von DIE ZEIT, Frankfurter Rundschau, Investing.com Deutsch.",
-     "time": "2026-12-05T07:47:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQb1RQYWNCLXpScV9uWjN3aWxwbC1ibThvN3Y3Ny0zLUJBODc1X201RjRQT1JvXzFyYkUxNFBjSEt4R29fUUhad1JudUJMVlgxR0FsXzdBLXc2ZjhTV1FUclp1aTNDNWhzMzh0UUZtdmQxU3ViVkt0MVFuQ0dIdE8wZXF2eHA?oc=5"
-      },
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc0hlZlM0ajVLWURqRkViOXhmWUVKeUg3Y2prZzhwOUFsU09wYml5ZEhNTEZkekJINjlNQjQ4Z2ZLd0VJRENMX1N6WGNVeTlaZDVxbWM2WHRiZElXNzJ2cFQya1VHd2FkNFMzbk5vUkNOb2c2NFZMQ0V2a2hkWWJEMVFmUmNRTm4wb2FHaDdLNUkwcWh3c0QwUnc1NWlYT2tXRTVyeDFjdVdTRTZONFRfMGNCYV9IUQ?oc=5"
-      },
-      {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQRENPMVAzQnRPUF9FejBSTWowd3pSZzFZOUtVMEJBcldFSUQ2cTBGbGlQeDJqei04QnRlWXA5b2F5T1hhcXVvNDMxbDZ6WXFxQ2xJa1RfbEFScjBhM21tckU5MUc0aml1R1hIYlVveXlWcjljVU96SWpreS1SUDN1eEh5cDcyVUJRNWdYbGpxUGJPMFZxdjU1dkNYdFNzQWhfbG5oem1tXzNrbTNfXzBnQjFuZWVja1NVRWNDaUQ5Wk13c281cHI3SGplOS13UGZMQ1VCVzBGdVp1X3hmaktmY1NMN1ZzY3VlTmN3QWt4Qkk?oc=5"
-      }
-     ],
-     "verified": true
     }
    ],
    "more": [
@@ -385,9 +378,9 @@
      "verified": true
     },
     {
-     "title": "Amundi ETF MSCI Switzerland ETF: Kurs, Chart, News und Analyse",
+     "title": "Vanguard Extended Duration Treasury ETF ETF: Kurs, Chart, News und Analyse",
      "summary": "Berichtet von MarketScreener Deutschland, AktienCheck.de.",
-     "time": "2026-12-05T03:35:40+01:00",
+     "time": "2026-12-05T09:17:25+01:00",
      "importance": "medium",
      "sources": [
       {
@@ -413,7 +406,7 @@
       },
       {
        "name": "boerse.de",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMFFpTC1MTFNiUlJNbWdOVUpiMTFFVFZ6eDJmdEFQXzNla3p6bkdlNHg0VGJlM2NtTjFISm5kNU9pQXRuTUNLTVJFWHpxUF9NUUJ6dmdrTzUwUTNzV041WDZtSWJmTEE4TkJ2QnVBNUlIOVVtSzFPX25GdktHM1dwLVBFNWFGMVk4b0pySFhtQzBCQ1hWcXpNWEJGUQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNXZWT2JZS2R0S0xUa3BabDA4bHhwb213cDA2RkVLWkNFZExJYS1VY2ZrVmdrTERMOE1YZG9CNzNtbDlGdEZ1ZDR2SUpScExvUkpxaWtrbkpMYXJFTWx2S216T2k0UFNsM04zMHlSRkRaUmNmeWQzTEVwcmVZb3hmb24wUnkzQno1SkVXTE1UVE56N3AzYWpyTzlqU0VSaFNwd3BqRkx0aw?oc=5"
       }
      ],
      "verified": true
@@ -551,230 +544,7 @@
    "title": "Große Börsengänge",
    "icon": "bell",
    "tint": "indigo",
-   "items": [
-    {
-     "title": "Aktien: Ging es beim Anthropic-Börsengang fair zu?",
-     "summary": "Berichtet von TradingView, NeoTeo, WirtschaftsWoche.",
-     "time": "2026-12-05T12:55:26+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0Nmo1YTNsRlNEOEdYek1jWnF1OGZ2R3Z0eWpHOGNoaFBwMFV6U2VMRFQ1UmxyYlFsLXFIeGQ1dGFKRVhnWmFPQnd1Q185a2xWMWlyR01hWFdtTXBXVVR0SVBaX3ZHeUVMSXdkVnVJdjNsT1lYZmFDWg?oc=5"
-      },
-      {
-       "name": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMUYydExKSFBMQ2ROQWU1VW9YeFEwVzhqZmhEdjJ2VW5yaXZHV2t4WTFISUNlZ29qdC02cU1BdThnUzc2YVo4dWxoZ0I3R1phaVB1Vld1Mk9ScHVpajZWQ3k1aXRiODNHSThYSEJYQmNlTlVzUEhLeGRvWGljWXpPZ2JGLUx1eXlMSXE0LWxiRnc?oc=5"
-      },
-      {
-       "name": "WirtschaftsWoche",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT0FNOUFxOHhrckNoejFLOGZHcHc3MExKbzRxVXlub2JOMVdmSHpBTEVmSGtXMnFRVjhLUW5RU3h0STh3V2Z6TmJKdWlWcHFaSzhiaExQYkFqWE40X2xBR0FSUXJWRzFmX01GRzhzdXE4V0k3aVhkR3ZtTE93Uk9DRy1VQ0p5NnhZRHZyUV9aLXQyZ1RMS1ZFd2VMLThFaFFTc1k0TmtDd3pKRVU?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "OpenAI richtet Mitarbeiter auf Umsatz vor Börsengang aus",
-     "summary": "Berichtet von Börsen-Zeitung, MarketScreener Schweiz, Unite.AI, aktien.news.",
-     "time": "2026-12-05T09:02:08+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Börsen-Zeitung",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa1JHV0pFYkNvXzZDWnF0eHFaRG9XNndkY0lIREREa04ySkxBWUtFaUgxb24yOF91b0VFbENSczFBWTJpUjRTWEtGRnplaVRxMG11ZXR5TmYyb0xOcXpRTi1wcHhwcDRFSThCQ1BRUHpEWVJUVlBfNFVxQXZ2QWl2VnRrTW1KQWdhQ3FuUnY2NmZRYVRfcHJZ?oc=5"
-      },
-      {
-       "name": "MarketScreener Schweiz",
-       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSFNYZFpXb1BURjRzQ1Ayck5sMFhqTkU5OHp1elRvelFjNnJfN0VYMnI4alktYnlXTW9pb2gtN09YZ2syaURGaUtvMWZ6MHo0WnRSRFYtNU5qUGJPck1SLW5wMzRGN2VJZGVwZEwzdnZKWHpqWTBUOElhcVljY2Fybl9SWHhaV2tTSjVXYTI5TUx6VVBfT01zSVM4bnFvODFMeXRldHh6bGlXc1ZSelFEMWxTTXRCZ010SXYxS2c3RGNwb2hTT1doT1Exb3RCYjBiUUJQbWhfaW4wcFVHeUFoUHowaWQtbXJTUzFWNHJwbFVwN0ZI?oc=5"
-      },
-      {
-       "name": "Unite.AI",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanRQWXdpc2dvUi0xaV9vem5MRjhHWTB5ZzNHdHBLNmU3VXpYSFZveVdxc1pDbzcxOU03THprR0psSTV4MXltVlQ0bmQ3X0JQclR3dmRKUWtGRWRqNUpvbDlkdDZrWFBDWU5UQXZBVGZPVElDUW5kWkFrc0VXU0VKbWRJSDFfeVBEZ2FMUm1TUnNveXhLamhYcA?oc=5"
-      },
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVp4N201djJJYUdGOWpuQlZVRGF1MEVSNk9OVENkU1BZdkhFSmV2cjJzU3JBTUVQYTRfZjNBMkh2RmFmOVNmVnBqczhjZ3Q4X2xuYjZEVDBLcElXRVotSEl0djJtczNHSkxpXzF0SjFYeTBZMHNzVld5c282Uk50VHpkX1pVZVk?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Künstliche Intelligenz und die IPO-Welle haben dazu beigetragen, dass das Vermögen von Milliardären in die Höhe geschnellt ist.",
-     "summary": "Meldung von Vietnam.vn.",
-     "time": "2026-12-05T08:51:50+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Vietnam.vn",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb0lrZnF4S1UwcEpQRVRyRVhXeGZRakNWNlg0WXZPLTNsNXhvT3J3WDZVN3ZicFBQV2x4X1dOSHRZQ0dwVkh1dHVWQS1MdEdsWGJHaDBzSF9nUVdSRWtHS0FVUk4tbklyT3dhRzQwVUd3dVpXbDJaWE01cnQ3ZHNJckxiRjI?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Almonty Aktie: Wolfram-Riese plant Börsengang in Korea – 1,15 Milliarden Dollar Cash und ein neuer Machtfaktor",
-     "summary": "Berichtet von Frankfurter Rundschau, trend.at, Agenzia Nova, Investing.com Deutsch.",
-     "time": "2026-12-04T12:30:40+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQVVPbG8tVUYtMlVIT3JiNFd2T1JSTEk4ODZlQUxUaGdXTEFBdTdtV3prRUVzenE3cUhRb2FMNkJ4bEZYQmRpLUprdzBXUWZSMDQ3YXZuRV9zR1VYYVE2WTJ3b3FISnQ2WEdmQU1GX3dZRGdld3Vjamwxb0dod2pJSnluQ1Ntc3JpalNjVUw3bUtteWxjZnpLMWZsZmJfdmtKZ1pIbUZDV2MzdkE?oc=5"
-      },
-      {
-       "name": "trend.at",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMWFmbUJsYzhxeEZLREpjVVhNTkRmS0lwV0pyaUtsNFFUb09fY1RCNGVVOGxYcEctN3g2RWc4c2FpQm5RMHNEQkhjU2U1emNONE5RR2k1ZGRQYVBySmkwMkYtS1F5S3VDQXN3VDBYMlpIOHZFNENMY213bnpROVREWE9NeVFtZzVwZk5TYw?oc=5"
-      },
-      {
-       "name": "Agenzia Nova",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQktFR1hQcWhCOENrdTdZTk5tVVdKb1UtY0pSUmxZN1BidWF1WGM0T3FrbzU1cnJpQ2hzX3dvMFZ4OWQzbGV4VmxKTl9nRkJsWDM4eU1hQzQ3M1Zzc3NfS1VZVF94aVIyUmItSnBGQkRYYmtzaEdlNWdnWFdUUWZLZ1FBQ25EQ3V1WUlnUmxhUEw5WEZOLXhVMjJheXdJSDQ5Z0gteEhLaFQzSHZjakU1cjdsRy1lYnBuVFZ4NHZNemNtaWRNY01sTm8zVFI4aEdTbkgtc1BfZG5RM0E?oc=5"
-      },
-      {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNRG1MTEZGS3BGTFh3dUpEcmE1aGhzdkhBTzltTWcwN0MyVHpTY0Jxdl81WjVkT3lUWnhNM1FSZmtSSW83U2E2blcycEJsVXVvc3U1anRpVlRRdXR3eWYzblYxWjVDZEFmbFo0NU1PSHAxZ0MwZ0J3Yk1DWkhteU9ZRUFtT3hGN2tLaENjNGdHOFJURUtHeFp4UUFxQVNBTDR1amtLVnVhdXB3RjZpQTN2eS02cFZBZ2JnYVVKUGJ6YXMzNXpnVEJnbjJobVI1YV9jbFNZcHVtT0RsVUN6M3NReWtn?oc=5"
-      },
-      {
-       "name": "Vietnam.vn",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mOTkzd0NOemZPdnJfUUZ2Q0dtUENTVjdwREs4YnE5TFA1cUVjNzVuSmN2bVoxRXFPcmF0M0RpUWtxMXBZVnl4amstb0JIN0tLUExXNmhES2EwNFM2Y3FwbEFSUkpQbmR5WGlOZzQ1Vk1vUQ?oc=5"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOWYtVktCZUttYnNxOVRBa0xKYVV1ajQ3UGhpYjNxQkNhRnJJYjk0MVFTRkNRV0cwakp4Q2RyQ2NnRzdPaHJTcVFwclJFNWRCTHNsczVsWF9HMkJNQ1psUnBMc1BaSExoZ0dYT1hOakhGLWQwd2l6aWxzcElmclpwN1ozOFl3OGdHT3ljeGpSN0RfbFlEcTd5R2h3Z2txdzlkZWpBckQ1YjM5ODA?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "IPO-Absturz vergessen: Anthropic knackt Allzeithoch",
-     "summary": "Meldung von Ariva.",
-     "time": "2026-12-04T11:01:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Ariva",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2tYWk94TThnSElSeFVELW43Vm1nOXE2WVB1RFhWUTRRckRXbHB5UFYtWTdRZElZWEVwZU9paGFlb2xCLWF5OXQ2RGFYcndfaElEYmR3N0JRT3Mtc1lCZVV0OXh1OTgtczBCN201UWEwM19wbjhaZkNXR0NkWWxiNEJNcWFfdVFZYkt3LXhlU01WYk0?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Anthropic steigt wenige Wochen nach Rekord-IPO in den Nasdaq-100 auf",
-     "summary": "Berichtet von heise online, Investing.com Deutsch, aktien.news, Traders Union.",
-     "time": "2026-12-04T10:49:33+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "heise online",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSTU0bk9UbnpFTy0xRWdlT193NVlpMm41aFIzb0hPVy1jWFItRl9tUmNQNUU4ZDFNbFNnelZ0bFlmRXpmcjI1blZ5MTJMSlRlTlZQTTU3TkRQdVlyeU5PQ1ZGRE1OYmV5SF9WSy1OVnZtc3NNWEE1NnNQYVR5RW5qbWMwWWVXeW5XVFlnb25PVDJ2cE9uQUpyNkR5UVJpWGc?oc=5"
-      },
-      {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjZlbzFUMzE4S2hqWF9YdXZXWk83NVZKUGZBQjV1ck5OWkFXSnNObkRpMHl4cnRyLWM3Q2RDdG9ULVpnUmRxai13blhfc1p4a3l0SEhhOVNXdWJ4X0FVNXFIQ28zSVZ1ZlVqa281N0lCM3B1TmJCaFV5NzZoN1plV3FQMWRNVE5qVC1PSkllZTlfZFRTUXBWZl9WaU5hd3ltZk5pYmhHZTJ2RS1YREVVWFlmZTV6Wnl2RVFFUlVhdjU0VVkwb2dkNDdQbTVHdUhqLXc?oc=5"
-      },
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZm1oYlctMG0xemhsRnpubUVvdUhoaTRXeG15QTM4TF96TGlrWHE4SGEtRFdaT05hUDRSX1E0Z1dLM05SY2Y5SkU0bHhoTENLdTNTMnliWFBvNmJfMUlpdEgxQlpCRktBeUJJYkdzdFVLRkhzbWRRZGlfS3R1YWk4YzJ5OFV6RUlPYXZ6S1lsYlc0LWF5Rmc?oc=5"
-      },
-      {
-       "name": "Traders Union",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdGJjbUNyaXRGa0lIR2JXeWNGTy1hLWxrUWZMak5ia3hKQTlGNFNZTzhXRlhUOEpSb2RKUi1Ba05LX21TUUNzTVpiVXBaeFFpSWJOby04MlBVUFFtb0FQM3FNN2VjUFdCWmdmbzJSSzRBNC1QeXFVWTFGWFB4TFhCMTBjbExrODd5ZFZvVVRB?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Nach dem Rekord-Börsengang: Anthropic folgt SpaceX in den Nasdaq-100 - jetzt winken neue Käufer",
-     "summary": "Berichtet von wallstreetONLINE, FinanzNachrichten.de.",
-     "time": "2026-12-04T07:53:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "wallstreetONLINE",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQc2t2ZWVUWU5IdlhZQkU2UG01bFdnX3NRdmdfOGJVc2hVeXNNR2RHR2ktR0JObjdHU1UxZ1ZldE9wNVFPaGxfbDQ2WlNYemFOQUhTeVhrX204c29mN1BIUmFOay1hM1ZXRGxKa2s1dmk4dnpXNUc4blJ1ZGRiNnVncVNIbktqZXFxN3dkU3d1WUl1T3pFQ1BqX1h4T1dFOUxTdFNqSDlITG5VcS1kb1dZbkdtSzVfVmZDaVI0?oc=5"
-      },
-      {
-       "name": "FinanzNachrichten.de",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObnFZUnFVODF3M3Z0WFR6N0dzLWtRbDlxRzR1RU9oWFJ6eHF1UllteEFhSnlHRGZvNmtHdkdWcWZuYllEejY4dW9DdzB6ZVRFN0F4dXpOWjhEbFBWYnU0dDNvODVtRDg3am40WWJMSGxLRWNqQXpFRi1OZkY2RjNwRE1CYmd4c2ZTc3lvLVk1UVJuN3RTNkJ6c2VnNWFkNDRjTWlrV0NVNElIZU92Y1dvRGpqakZGNGItOFZET3ZkcjJqWkp5a1h2ZUNjT1JqZkZWbUpjQzZNbkpvQjM1ZHNMamt1aW9hcTZCOFYzdEQwRmVwZGVhRWlZ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Vietnam hat die Chance, auf der südostasiatischen IPO-Landkarte den Durchbruch zu schaffen.",
-     "summary": "Meldung von Vietnam.vn.",
-     "time": "2026-12-04T05:13:47+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Vietnam.vn",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNSU5MOXhiTllPX2xZUXlSQzZlOWZTTGhRWGRnYnY4Zk9mcWVyT29QTFctN0lqT1JOZzUxUHlLSFF4ejJWTHl5MmxETjcydnZROWxzY1lGcG9McjRuVlc2X0IwbmxCRUF4WDBBRVZKTkR2Q3dicHAtZUp5MFFLT1FNWUFteEdTdXdKV1hUbHNjb2o?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Schwache Performance von OpenAI GPT-6.2 führt zu Umsatzflaute und Finanzdruck – IPO-Pläne für nächstes Jahr in Gefahr",
-     "summary": "Meldung von 재경일보.",
-     "time": "2026-12-04T04:00:25+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "재경일보",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtSkhvQmZUdlc5OXcxa0RVcFc2TGFNMF9qRW1lY2syV2R3cGE2VWVYQm9BOVdDLU1ObHhvaGZfTkl4d1NxUTdIMUZvdFdZb1RGaEVEQTZEOFpxNzNuQVVYeg?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Anthropic einen Monat nach Börsengang in den Nasdaq 100 aufgenommen : Finanzen : JKN",
-     "summary": "Berichtet von TradingView, 재경일보.",
-     "time": "2026-12-04T03:25:55+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE91SDlNc3pmYzJUUnNKSXJmOE5lX3c3OXc3NUFoc2lOR3pVN2FYTFdZdHRYWGhjcUdWZTRsQmIxSUxKT3FKeF9aVEZhUzUyOW1MVEpMeVFFeU52amFCRjR2RDJ4bEZtcjNvNWhJR3ZtcV9KRUFxTnE4dQ?oc=5"
-      },
-      {
-       "name": "재경일보",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB1eFFObEdBV0hLV2xPRnloeDNmOGhtb3NsUU9zU3JuQ01sLVJiRzdHSDlMeWZzeHZ3LVI3OHpwdlJaYUVReW8zUTd3OTJDXzhjMHJHQlRsdmZ6SlZyam4xdw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "SpaceX-Aktie liegt 30 % unter dem Hoch nach dem Börsengang: Wie geht es weiter?",
-     "summary": "Meldung von TradingKey.",
-     "time": "2026-12-04T02:50:57+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "TradingKey",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWldLUjVpQW1ZUEV1SmlCSVNJb3c4OHZjMHg0NEwwVUVPZEQ0ZFFZbV9pX3pSaTdFSGxpTmRMeVlxOXBxaThxNy1ZOVU4aWxKQzRDSUdqOWp6WlhUZzYzRnhnblprS1NpaU1qT0x5T09idDM5Q1ptMzl1SXo5XzNmNnhEM0pzeUxtU3lZVE90bzh4Q0U2M0xFZmR1SUtqWmRUeGE5Q0tMNWZXa3FEVERwOFlaam5fMlpDam9sNHAzSmpWdGt2YzhxYw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Anthropic-Börsengang beschert Kalifornien 1.000 Mrd. USD an Steuereinnahmen",
-     "summary": "Meldung von MarketScreener Schweiz.",
-     "time": "2026-12-04T01:58:16+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "MarketScreener Schweiz",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPUng2QUlTMXdXeC1XY1ptU1ozNEd1dldOYjVXNVJSYjgzMW1mZzlSZmt5VDIyZEYyN1RmeWl2cXFxc3hDeml4d1VCZEJ2b25FcldxU2oxMVQtQ2k5TWRVd0JMeUZyRERoUThlMHV5eU9jb0JLUnQ0ZGJocFhyVGJtU0xiTDA0NkRQY1ItNlM4UE1CU20wN1pPTDlnRDk3dUpmRjA3RmRzYk9CRGs3dU9aRER4Z2xvaDFqc3ZRVnc4VlVQNTNVZ2tJQ2h2NTF4OUJYOV9YUm5vazA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    }
-   ],
+   "items": [],
    "more": [
     {
      "name": "Renaissance Capital IPO Center",
@@ -986,6 +756,20 @@
    "tint": "purple",
    "items": [
     {
+     "title": "Aktien: Ging es beim Anthropic-Börsengang fair zu?",
+     "summary": "Meldung von WirtschaftsWoche.",
+     "time": "2026-12-05T12:55:26+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "WirtschaftsWoche",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOT0FNOUFxOHhrckNoejFLOGZHcHc3MExKbzRxVXlub2JOMVdmSHpBTEVmSGtXMnFRVjhLUW5RU3h0STh3V2Z6TmJKdWlWcHFaSzhiaExQYkFqWE40X2xBR0FSUXJWRzFmX01GRzhzdXE4V0k3aVhkR3ZtTE93Uk9DRy1VQ0p5NnhZRHZyUV9aLXQyZ1RMS1ZFd2VMLThFaFFTc1k0TmtDd3pKRVU?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Oracle-Aktie unter Druck: Warum die OpenAI-Wette zum Risiko für Anleger wird - 05.12.26 - News",
      "summary": "Berichtet von AktienCheck.de, Ariva.",
      "time": "2026-12-05T12:40:45+01:00",
@@ -1054,6 +838,48 @@
      "verified": true
     },
     {
+     "title": "Android Auto: Feature Drop bringt neue Gemini-KI - lässt euch E-Mails aus GMail abrufen und verwalten (Video)",
+     "summary": "Meldung von GoogleWatchBlog.",
+     "time": "2026-12-05T15:00:16+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "GoogleWatchBlog",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQS02X2VHQTJiN1AwX05vX3FMdXBZdlM0VU4xcnk4RXF1WTUwTFM4bjJlc3NYaXJyQmptWW45Qk9nVmNqYkxDYTFmVzd4UlZUekJzNUFid3RpZFRmVnI4NGdVN0RBTWl0aXplYmlQZHdqdEUxRWtYSkJrQ1YwSExqYXJfTWlwRm1kZDJTNFZXZ3ZPQmR0TnBxOXBQUEFRVmJudE5RcUFKeTE2bkI4VlNpaGs1N2F2V3duejNfdXBlQnNvRjdreWxqSWRmX1dmOEw2SFZ1UnZRNFF3SmhWUVHSAeMBQVVfeXFMUGNuMGptcDR4czY4c0xzVk1jYl8zdVdVbnVzMHFtMWJzUDNJeFlvNG1EamR2dXo0NVlZeU1UZDRKWXlRT3EyajN0N04yUFhNMV8yLWY4X25VV1hhZldGX201Z1piLUozX0d2WG4yZEdGYmZ3VzFaSFdfUzBxMVdMTV9yWFNBMlRDMWdwcFptNTI4VmFISkxSb2VHN3k0UzNFd2pQeE11WF9RMUFrZjFIcU5LVERzZWliMkd5eEg0UVJ3bEFKaldtNWR1UEZvQzZRZmhfUDdFMUxGSHVKbnZ3bnJXbjQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "KI-Eklat bei Crusader Kings 3: Ausgerechnet der Chef ist für die umstrittenen Texte verantwortlich",
+     "summary": "Meldung von PC Games (DE).",
+     "time": "2026-12-05T15:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "PC Games (DE)",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVYwbTVBdnVZelU0TVBGbE9SZGJ4M1pZamtFaFhPRHNMMlhkU3hudmdHMXlHbVFGRk5TODZ6WVc2YmttRDczYmM2cldWdjlseGJvNUV5bVVtMHpOc29aNUpqa2V3TDhiYUVEZlRibnJpYXZhYlNvSmxTVGFMX1IxRWgyYkREa3h5TTh4Q20weXI2QmdKTlF5Qm1aRnJubDktQ3Q1QTRMUE1uR0c5aXBmUEdwRjQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Digitalisierung im Rathaus: Künstliche Intelligenz soll künftig Gemeinderatssitzungen protokollieren",
+     "summary": "Meldung von swp.de.",
+     "time": "2026-12-05T15:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "swp.de",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdTg0aU9pMld0R2p1dklKdHpzdzR3TmFheU5OVzMtME5hYUZvaTk4LWtBRkRabENpbklWa25keXZWbF9xelpsdlVqWXp0enMtS1h6SWFrcEZRTHNDQmwwb0pVcGhjb1ktVjd1eURoc2ZwYkJyRTNyU2tTUU1yd05ZRHR6Rm5hMlNwYTJoR3YtZE55YVo3VzhRLS1mdHEyTzZERXFmY29Eb21VSFU3bFhuS2E5aGFzaE0zUWYxbWpxMGxvVEgyazBjUkNtUWhBZzhHV3B4TW1DbmF0SjFTVlJwbkZnemg?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "iFFALCON 32U8B: KI-Prozessor skaliert Spiele im 320-Hz-Modus hoch",
      "summary": "Meldung von BornCity.",
      "time": "2026-12-05T14:59:09+01:00",
@@ -1108,51 +934,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "OpenAI: Bericht über mögliche US-Staatsbeteiligung von fünf Prozent",
-     "summary": "Meldung von NeoTeo.",
-     "time": "2026-12-05T14:27:52+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2tkdGFDdXc3SFo5NEdVbHhDZE90WUhyWEVURGMzTjg0Rl9vLWI0ejJ4cko0XzFYRHk2OEhFZmpXMEN2bjcyb1dnNmswaWI4ZFhzRDI4MWZ4UzBvVmtuTEprWU5EbnpwSkxIQ18xZGtnMEhHMG9DQTJqTjNaR0R5aHp5LUJFbHgyOUpLRFJrUW1CUzlQam5J?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Geheimdienst-Chefin warnt vor „katastrophalen“ KI-Risiken",
-     "summary": "Meldung von Nordkurier.",
-     "time": "2026-12-05T14:08:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Nordkurier",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTngtcEpJMDZQOEU2UlFvRVVuaVVmd2Raa2hQUGpJRS1JNmx0U09vdmExNU9vRE5VYWdkX1BUWHB4dTk5cFpuVlYxczJSUzRTdUNnd3JuaEQ5aDFqMjBXSjY0RGZ4dEJJVHg0YkY0dzVBcXdldWtlVzhSUTUtRGVhSXByTnI0N3FYTDR4UWhIUU9OeFAwT0tfU0JCNjUyYm8?oc=5"
-      },
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/blaise-metreweli-mi6-geheimdienst-kuenstliche-intelligenz-gxe"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "KI kopiert Videos und schummelt Promis rein",
-     "summary": "Meldung von Nau.",
-     "time": "2026-12-05T14:02:15+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Nau",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeTU5UDg3dXZjR0J4ZTBRU2J2YU9MRHc5aVNXMWJqQlVka2tRVG9BV0pkZHk4MjFSTS12em1PRXIzRHdoQWxnNE5GYTZNdWdFWTRnTklhUTM2SHNsdWtfSFFMZFJQdG5iRHNNRnZRN2pyVjJfZGhtcWxTT0Z0dDBIcWpoQlA1NEYzQ3RiSQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1173,9 +954,9 @@
    "tint": "blue",
    "items": [
     {
-     "title": "Sachsen-Anhalt: Sepp Müller ist neuer CDU-Landeschef in Sachsen-Anhalt",
-     "summary": "Beim Landesparteitag der CDU in Sachsen-Anhalt ist Sepp Müller zum neuen Landesvorsitzenden der Partei gewählt worden. Er löst damit Sven Schulze ab.",
-     "time": "2026-12-05T14:50:38+01:00",
+     "title": "Sachsen-Anhalt: Sepp Müller neuer CDU-Landeschef",
+     "summary": "Drei Monate nach der Niederlage bei der Landtagswahl ist Sepp Müller zum Vorsitzenden der CDU Sachsen-Anhalt gewählt worden. Am Dienstag steht der Fraktion im Landtag bei der Ministerpräsidentenwahl eine Bewährungsprobe bevor.",
+     "time": "2026-12-05T15:08:03+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1183,12 +964,12 @@
        "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-sepp-mueller-zum-cdu-landesvorsitzenden-gewaehlt-a-853757f0-9b73-40b9-8fa5-f0c5126fd1b3#ref=rss"
       },
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
-      },
-      {
        "name": "ZEIT ONLINE",
        "url": "https://www.zeit.de/politik/deutschland/2026-12/sepp-mueller-ist-neuer-cdu-landeschef-in-sachsen-anhalt"
+      },
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-sachsen-anhalt-vorsitz-mueller-100.html"
       }
      ],
      "verified": true
@@ -1236,7 +1017,7 @@
     },
     {
      "title": "Kanzler Merz an Hand operiert - gutartiger Tumor entfernt",
-     "summary": "Berichtet von radio wmw, Radio Essen, Handelsblatt, AD HOC NEWS.",
+     "summary": "Berichtet von radio wmw, Radio Essen, AD HOC NEWS, Antenne Bayern.",
      "time": "2026-12-04T20:35:03+01:00",
      "importance": "high",
      "sources": [
@@ -1247,10 +1028,6 @@
       {
        "name": "Radio Essen",
        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWE5iaTQ1WWpoMWM1QkNIZHNJa3J3cW52TEY0QWRJSXozZ2JyNFlfVUhtcmZMclltWEF6MkxJd2l1amwzRjFaZU9TVmhVRmZoSVp0a0RvRXhhamNpR2hpWFVHMkx1bmtuS1N6UUJOanV4NjRfNmJIRkNVOEdlUWpyMW9sRHhFbVFVU09QdzBTVXF6c2ZzLWxmRg?oc=5"
-      },
-      {
-       "name": "Handelsblatt",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQbWRYNGNFblF0RE92M0pPZjZPODBCMkFiWlhWaGc0eW1YbWpBVm9MNTZmUTBPeFJQbkFZYjdMeTRJZFR6ajJDQXNGM0xhRzF4NjI1TVlMNXZidDhicDhRUml5S1lSX3BfcmxLTEpjcC1HU0h4M2tuZG5vd3JGU0JVaDVyQ3YyRjlGemh3OXFWWEJ1OGo0bE1HaDdVbjNIWG4yRnpDWlVwVU81WTBTZXBRcWR1dFNrdnlwOWtZVl9lenphc1kzOHhRQmZ0NUZiQ1RR?oc=5"
       },
       {
        "name": "AD HOC NEWS",
@@ -1299,6 +1076,10 @@
       {
        "name": "Berliner Zeitung",
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNS2lYZUxsNWtIT1ByWnVPS1RMQjZBQ3Fldkh2SzJBQWQtLW1OOU9qX3dMZERIdE83ZXNuOVFIeExxMV90OVhHZjNKNzFsY3lfNmI4Qnc3RG5xcjI3cDFleHZVeUthWTFxUkRvczFkRVRZQTNjZDllNmU2cTVZdjEtT3VFNm44c2pkeVJUeXRBWG95d0l0MkVKdmdsTUN5UHN5ZGcyUXBzaklSQQ?oc=5"
+      },
+      {
+       "name": "Informat.ro",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRklYRTR4c093YXBJYVdCT281Z3ZJQU5tTEcyRWFpWGszXzJBYU1kMU0yc2hOSm1nem9vdXBJcVFHd0hFLTBFeE12UHV3NE92WG9RVjg4WnA0clJUVnpyYlI0NUR6aTktVFQ3X21tOVhON1RpbnNGSzc0WEJaUFlQOWpMWEdWazRYNG1DZTRnRWhMMFA2WkMzY0RNNE5TRXhsOGJWOW5SYVVZOC0zZWc?oc=5"
       },
       {
        "name": "Kreiszeitung Wesermarsch",
@@ -1409,6 +1190,23 @@
      "verified": true
     },
     {
+     "title": "Hape Kerkeling zum „Mann des Jahres 2026“ gewählt",
+     "summary": "Berichtet von STERN.de, RND.de.",
+     "time": "2026-12-04T16:16:08+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "STERN.de",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWldsSjhHal9DOWdMRGpEVW1DcW1BVkoyWk9YSU5IZWhmX2pJYmxGTWZEMmx3QmlYcFBMYXctRUxjM3JYNm9RVFM3b3Q2SFlHblBrS0lXbkxRcDZ5SVBwU0F3NDB3ZVpfZlFrbWNRRTk2YTV3cUNMdXh5cE9MVFA5dkpFZlBIVzFrdTZtejU4Y2RjRHczRFBodW81ZTZLN0MyQzJ5NlJJcjUyZU5xRFZwMlZBZFUtMVlTUzc0?oc=5"
+      },
+      {
+       "name": "RND.de",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOSkxjUVVSd3FyWUFGREdzU2d6aXFRSWhOQ0t5czRGeXVHS1czX0UzUUI2R2R4NmRoWWJCTXl5c0J3SHNhOTlRUlg1NmVfazFGRl9CVUN0YjNKSFd2LW9hVlBFVUgyb1EyVGRsbjdiX3JBc3pmV0poTExQWG1QVHNIWDl3MEVWV29qOExYcXhKQ0wzOXpEU2ZXOGJyVDVsUm1FejRhUDRiTlA0NzlhTTdJb294MW8xWEJjWjgzQ1NTLWpaa0FxLXZCUWJhNllvaUI5WVItaUJVckNScXNjWXV1TS12UkQ2eE5HTW9pUw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Jiddisches Lichterfest: Europas größter Chanukka-Leuchter steht vor dem Brandenburger Tor",
      "summary": "Berichtet von Jüdische Allgemeine, RP Online.",
      "time": "2026-12-04T15:26:00+01:00",
@@ -1426,14 +1224,14 @@
      "verified": true
     },
     {
-     "title": "Ukraine-Kredit: Fünf EU-Staaten bremsen Merz' Plan bis 2034",
-     "summary": "Meldung von Berliner Zeitung.",
-     "time": "2026-12-05T14:41:50+01:00",
+     "title": "Ministerium: Bundesregierung stoppt Lieferungen von Kerosin, Flüssiggas und Brennstoff an die Region Kurdistan",
+     "summary": "Meldung von Kurdistan TV.",
+     "time": "2026-12-05T14:58:01+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Berliner Zeitung",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYzVDdF8tLVJ4ZXN6Z0cwZ1drbDdwXzhwR1ZKTTJyTDdUN1Jhb2xwWmJhdlpyOHJfcnhJdGZXNnNCbDQ0VWxlSEtiNXhQMXJRalRLYWs3NDAzcE1xNDg2djU1MlZMQzdNdGlUaGlsNldKUEhXOTI4TWJ5MXM0N0JmbnhoUWVHMnM3M3JVTGpTMmozVHVOU1NkZFFtWUw5MnZxSnc?oc=5"
+       "name": "Kurdistan TV",
+       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uVXN4dVBxZDJBVUNGQTY1UlpNQjRxeER1TnRTaTJlM2tDVUprVkduZmVOWmVWbnZtbTBabUZYSzN4bnF6Sy0wN0NUODJDQllUU29DYVZLRzJqUVdvR2hPX2JtU0czQQ?oc=5"
       }
      ],
      "verified": false,
@@ -1492,18 +1290,18 @@
      "verified": true
     },
     {
-     "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
-     "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
-     "time": "2026-12-05T11:04:08+01:00",
+     "title": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
+     "summary": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
+     "time": "2026-12-05T12:55:42+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/5/trump-names-un-ambassador-mike-waltz-as-white-house-press-secretary?traffic_source=rss"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss"
       },
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss"
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss"
       }
      ],
      "verified": true
@@ -1543,14 +1341,28 @@
      "verified": true
     },
     {
-     "title": "„Als junger Arzt habe ich jeden Morgen Orangensaft getrunken. Ich hielt ihn für eine gesunde Wahl“",
+     "title": "Masked Manchester United protesters stop team bus, doubt over Coventry game",
+     "summary": "Man United fans have long protested against the ownership of the Premier League club, but have now taken direct action.",
+     "time": "2026-12-05T15:00:29+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/12/5/manchester-united-protestors-stop-team-bus-doubts-over-coventry-epl-game?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "„Normal“ oder „beunruhigend“? So bewerten die Deutschen eine mögliche Wahl von AfD-Mann Siegmund",
      "summary": "Meldung von WELT.",
-     "time": "2026-12-05T14:33:31+01:00",
+     "time": "2026-12-05T14:41:01+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONm1VZzFhdVAzSC1nNTdPWlhRaWlHb3RqZ2xKamR2MHRIdUQ1V3hoWVc1aUFfWDJBcWsycUhoWnBlcUowYjJGeVJ4bm1DUjR0aVVQa1lmS2FNOHBoNDFWUjRzV2dRS0lWcWljTHU3eUdVeFRLdmtWZmlLSlM3N1dFTTQ3U3BYdzBUMGpwdThmUEJrU2E1OU5ZUUR5VTNNd0RfbGJMS2p0RkliMURPM0hMeHpYdnVuVG1jTV81VE15cTU1TWxEODBibjRXSnBnVk1IZEpvT0FmUHBpZk5uemhJeDJBWUJ2a0N0aWVLOW9n?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxNcFBIY2pCV0ZJbnVTLTFYRUp0LWRrbjV3b3JEUkpRX2ltTlhRTkgtMFFtWFJzREVCby1kQlVsYUpPeHNoN1h3NmtCWl9uZWxOcDJtTlBrNW02Z19GazBFanBzQTZ0TkQ2YjVJNnMtU21SWjZ4M2U3dkt3R2M3RERWLVdPWlpBZEtkaGU2TGtxM2lNdWJGR3JsQzBzN3doR05xeEwxYkxaNUVWcnhGLVQxMDV4Nm8xMzFrUHowVVhUZGtqOG80S3VlMEpfNExWdG1ZMlVHT0xiMFFrWENOX2tBVWE3X0pRMUdRZDVydXc4UHEzUG9jVTM1VmItX0JCeTVoS0tZSkpTU2MxaVo0WDBPRVRn?oc=5"
       }
      ],
      "verified": false,
@@ -1607,20 +1419,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/economy/2026/12/5/irans-influenza-outbreak-could-be-deadlier-this-winter-as-us-siege-bites?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Geiselnahme an Kupfermine in Pakistan",
-     "summary": "In Pakistans Unruheregion Belutschistan kommt es immer wieder zu bewaffneten Zwischenfällen. Jetzt haben Angreifer viele Menschen als Geiseln genommen, unter ihnen auch Ausländer. Mindestens fünf Menschen wurden getötet.",
-     "time": "2026-12-05T13:48:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/asien/geiselnahme-pakistan-100.html"
       }
      ],
      "verified": false,
