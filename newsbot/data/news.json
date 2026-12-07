@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T17:52:23+01:00",
+ "generatedAt": "2026-12-07T18:00:56+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -253,7 +253,7 @@
      "sources": [
       {
        "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GeW5kZVFSUWpMWUFoR19LTjVIYTVBdUZkQ1ZVV3BsRUJtUjNPc1VjWFFIcGN5QllYYkRkVWZCaVdxNFdFczR2RzFMNmhQY1lnM0x0TmxtU0ZzcEJJS3lMaFFTbEFLSTFSZ2xrY3BzV0RDTzg?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1lVzMtcFVyU2QxeDB3WTR3cDZKRk9aYWNjdGs5cGhMa0xkOC1talB1NmdpUlktZG1PN3BJTWtCV0gtN2NsUGRWNWdCMU8xRWpYRGk1NHhMZk5Sc0lFUm9UdHhHLTJNQXR3cEF0UkF3WlN0QUE?oc=5"
       },
       {
        "name": "Finanzen.net",
@@ -323,6 +323,23 @@
      "verified": true
     },
     {
+     "title": "iShares Automation & Robotics ETF gibt ab",
+     "summary": "Berichtet von AktienCheck.de, Finanzen.net.",
+     "time": "2026-12-07T16:46:07+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GeW5kZVFSUWpMWUFoR19LTjVIYTVBdUZkQ1ZVV3BsRUJtUjNPc1VjWFFIcGN5QllYYkRkVWZCaVdxNFdFczR2RzFMNmhQY1lnM0x0TmxtU0ZzcEJJS3lMaFFTbEFLSTFSZ2xrY3BzV0RDTzg?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZHQ0bzVmSlZPbHNJTExjNzd1UENZTHMybW1IX0lFRWxJZ1lCY1JXMFdjYTR4c3lMcFJDTmo2SHVyMTJPbnlLSGt2RlRPb1VWNlRUM04zNXExaXR2dUpnTkZucUJpeDJDc2dvb3BRa0pIVGdkdlA5d3hFZ0p3Z0tsNmhFczJBdmx1eHpSV0NET2FtempybTlKR1JB?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Charttechnik | Indikatoren | GDs Xtrackers NASDAQ 100 Swap UCITS ETF 1D",
      "summary": "Berichtet von Yahoo! Finanzen Deutschland, boerse.de.",
      "time": "2026-12-07T14:53:22+01:00",
@@ -341,17 +358,20 @@
     },
     {
      "title": "Nvidia vor 65%-Crash?: Ausgerechnet die beliebtesten Aktien könnten ETF-Anleger 2027 ruinieren",
-     "summary": "Meldung von FinanzNachrichten.de.",
+     "summary": "Berichtet von wallstreetONLINE, FinanzNachrichten.de.",
      "time": "2026-12-06T17:23:00+01:00",
      "importance": "medium",
      "sources": [
+      {
+       "name": "wallstreetONLINE",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYlhpa1JoZUJiOXg5S19tZTNaZlRYUzA3OEdFRWg4MnlLSkcwOWVIUEhnNHZkWV9veFZrN0wwNG44MlRBbVpVTnQ2amRoTnlMdVRLZXg3TjhzTVJNUm9GR2ppalZXT0hRcU1jbHZlazJrLVBaQkFER3QyNkdveTR0VDRYdnRCMXo4MFR2UEIwTXRWa2VENVhqSkM1UTFlcFBLcnJXVkNFam9SbHJGZWEwRGVmX0JuR21oTGxpVGpBS2Ric2RWUEE?oc=5"
+      },
       {
        "name": "FinanzNachrichten.de",
        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTlFnaFBqQ3N6ZE1QdVR2bTc5MDhyVl9ubVQ2WE9OTFVxYlhwOFhnNXRyQXRzX0JvSGtHRDBiSEoyWGt0clMwVzRyZW1QSVJrem9GQUJNdTlYT05mWHJGNm9GMlFzY2hMUGptWnFPRHpDZVFoeXE3ZDEtZk0yZHRVR2tmY1dFU3BoSzJ5N1BFUFpjYUlyWEJGV0djOG9GWDMybHh6M2RvRmZzSTZhSVExOU1kX25QdEtkQUFuT0ZMLWxWcF9ZdzVMQkxLc2hIVW9Xc1N4ZGMzYXdHdWR0RFdJWG9BYk0xZVBoeUlRSi1maGtfNFBL?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     },
     {
      "title": "Vanguard FTSE All-World ETF: Börse meldete Kaufüberhang, Tech drückt nun",
@@ -425,20 +445,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Krypto-ETFs brechen ein: Bitcoin-Schockwellen lösen breiten Kollaps aus",
-     "summary": "Meldung von aktien.news.",
-     "time": "2026-12-07T16:56:16+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOHpiS2I4TG4zVGctOGRrRkkzOUxWMFZseU9Nb2RtckhBalh4SmtVVnRiazBGc1dnX3hVYjFDU1d2NTNwWjFFeXF5LXVpWjBaQ3lXN29lRkNfLUd5VkFvVjBIOXd2eWJHZ0ZLUGVTbFY4Z1IxNHNoUWVhRWZjWThPWjhPcy1Oa3BxanhDV3p5OGxNSEpZSWZTVWhR?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -458,6 +464,31 @@
    "icon": "bell",
    "tint": "indigo",
    "items": [
+    {
+     "title": "OpenAI fordert die Mitarbeiter auf, den Umsatz gegenüber dem Nutzerwachstum vor dem Börsengang zu priorisieren.",
+     "summary": "Berichtet von MarketScreener Schweiz, Unite.AI, aktien.news, de.qz.com.",
+     "time": "2026-12-07T17:55:07+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "MarketScreener Schweiz",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOSFNYZFpXb1BURjRzQ1Ayck5sMFhqTkU5OHp1elRvelFjNnJfN0VYMnI4alktYnlXTW9pb2gtN09YZ2syaURGaUtvMWZ6MHo0WnRSRFYtNU5qUGJPck1SLW5wMzRGN2VJZGVwZEwzdnZKWHpqWTBUOElhcVljY2Fybl9SWHhaV2tTSjVXYTI5TUx6VVBfT01zSVM4bnFvODFMeXRldHh6bGlXc1ZSelFEMWxTTXRCZ010SXYxS2c3RGNwb2hTT1doT1Exb3RCYjBiUUJQbWhfaW4wcFVHeUFoUHowaWQtbXJTUzFWNHJwbFVwN0ZI?oc=5"
+      },
+      {
+       "name": "Unite.AI",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOanRQWXdpc2dvUi0xaV9vem5MRjhHWTB5ZzNHdHBLNmU3VXpYSFZveVdxc1pDbzcxOU03THprR0psSTV4MXltVlQ0bmQ3X0JQclR3dmRKUWtGRWRqNUpvbDlkdDZrWFBDWU5UQXZBVGZPVElDUW5kWkFrc0VXU0VKbWRJSDFfeVBEZ2FMUm1TUnNveXhLamhYcA?oc=5"
+      },
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYVp4N201djJJYUdGOWpuQlZVRGF1MEVSNk9OVENkU1BZdkhFSmV2cjJzU3JBTUVQYTRfZjNBMkh2RmFmOVNmVnBqczhjZ3Q4X2xuYjZEVDBLcElXRVotSEl0djJtczNHSkxpXzF0SjFYeTBZMHNzVld5c282Uk50VHpkX1pVZVk?oc=5"
+      },
+      {
+       "name": "de.qz.com",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBWMU84eWc4U29NNms2djRaM05aRTFVVWQ3dUN2aXgwVUdibDBvM09teVlWR0Z4TzBfVWI1NkpwYmJhMGVNZUM1c2tCcXBZbGlzQkc2MEgwMWFCZWpZZTdXX055UVRyUEp2d1A1eW45YjQ2cHhqQkRwaw?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Reebok-Mutter plant milliardenschweren Börsengang",
      "summary": "Berichtet von AktienCheck.de, aktien.news, www.shoez.biz.",
@@ -509,20 +540,6 @@
      "verified": true
     },
     {
-     "title": "Kioxia-Aktie springt an: Milliarden-Rückkaufprogramm und Pläne für US-Börsengang beflügeln Kurs",
-     "summary": "Meldung von Investing.com Deutsch.",
-     "time": "2026-12-07T04:22:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjB1RHppTTBQbnd0cVFzVTBXS0R6bVVGZ1BXLXNJelRNZmV2T29KUjRqOGlYMENMb3RjbDhKcHFLUUlGb1Z5VFdJWjdmbjgzZ2w1M1J3Zm0yekMxWlVWa1EyaWc3OUFxdFBkclEyX1h2bTlaVVdpX2plcjlrejItdGRLV0dWRUdHR25Eb3JPQlVrNmwzREtKbnBLRjRGWmhRNnBjanpSVDRPdl8tcURQaHRYam1jblM2YnV1QzZrM2M3b3FjMW1kXy00Z2Q0ZDZfNnphWlhDVzdkdm9xN2lzTA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "SpaceX-Aktie schließt mit über 19 Prozent Kursplus – Elon Musk offiziell Billionär",
      "summary": "Berichtet von Kurier, WELT.",
      "time": "2026-12-07T12:44:20+01:00",
@@ -540,14 +557,14 @@
      "verified": true
     },
     {
-     "title": "Airbnb: Details zum IPO - Aktienanalyse",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-07T02:41:28+01:00",
+     "title": "Kioxia-Aktie springt an: Milliarden-Rückkaufprogramm und Pläne für US-Börsengang beflügeln Kurs",
+     "summary": "Meldung von Investing.com Deutsch.",
+     "time": "2026-12-07T04:22:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWDlIUVhIaEJqc1pMV0EwUE1ZUUxWSllZVHlfT21KTW1ocVNnS2JBeWF0TXhudDYyN0NUanFueklaaG1YVmJ2Qm1iQV9sSFV5dU52MTRIZXl1OXI0OENYVEpOMnVBNUdDSjdjaFFjTF9xQ1gwV25lbEVnTlE4ZkVGenNZQVVNU0VveHkwNmpR?oc=5"
+       "name": "Investing.com Deutsch",
+       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPQjB1RHppTTBQbnd0cVFzVTBXS0R6bVVGZ1BXLXNJelRNZmV2T29KUjRqOGlYMENMb3RjbDhKcHFLUUlGb1Z5VFdJWjdmbjgzZ2w1M1J3Zm0yekMxWlVWa1EyaWc3OUFxdFBkclEyX1h2bTlaVVdpX2plcjlrejItdGRLV0dWRUdHR25Eb3JPQlVrNmwzREtKbnBLRjRGWmhRNnBjanpSVDRPdl8tcURQaHRYam1jblM2YnV1QzZrM2M3b3FjMW1kXy00Z2Q0ZDZfNnphWlhDVzdkdm9xN2lzTA?oc=5"
       }
      ],
      "verified": false,
@@ -933,6 +950,20 @@
      "verified": true
     },
     {
+     "title": "Neues Tool: Textverschleierung gegen KI-Scraping",
+     "summary": "Eine Browser-Erweiterung will Texte vor dem Auslesen durch KI schützen: Für Menschen bleibt der Text lesbar, für scrapende KIs wird er unbrauchbar.",
+     "time": "2026-12-07T17:50:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Neues-Tool-Textverschleierung-gegen-KI-Scraping-11551867.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Anthropic-Aktie: Wenig Luft in 2027?",
      "summary": "Meldung von sharedeals.de.",
      "time": "2026-12-07T17:49:08+01:00",
@@ -1045,28 +1076,14 @@
      "singleSource": true
     },
     {
-     "title": "Anthropic-Aktie an der NASDAQ tiefer: Wird aus dem Sicherheitsversprechen eine gefährliche Wachstumsbremse?",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-07T17:03:00+01:00",
+     "title": "Fachinformatiker bei Saint Gobain Glass: Thorben Simon setzt auf Teamwork statt KI-Angst",
+     "summary": "Meldung von Aachener Zeitung.",
+     "time": "2026-12-07T17:00:00+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOdnlZU2VNd0hlbkItVV9tRmZRLTRMVzJuQ2I4YWpqOXZMTWVneVB1MlRUWHR6TVlGWFF4VnR1NjlkVmlUZlU1OXE2R2FjUUdIbzZMbVlFTnljT1poSko0VHNWQS1NeERRLXhDWXZvcU1adXU2alhqdkFfbEZoUF9ESUUtTkQySzNSQjY3ekxOWUxuQWVRYTdBc0IzTE9Vb0thZkFWOEJqVXVKNy13cHZfZE1HRGd5UU93T2V2RWhNZTI0SzUzckQ4d0N1TEZZeDlsTkpobV9hQWk1WXZNckhvdDJxcERGeWNmTzM4Slp3RFRhbzlHMkE?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Anthropic Aktie fällt um mehr als 6 Prozent: Amodei würde eine KI-Pause mittragen – aber nur unter einer Bedingung, die er selbst für unrealistisch hält",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-07T16:59:07+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVE0xNVN4OFctNUhHVkJoN21NeUM0ckx6SEdpT2dseTZUamlTTFlmcUF3YXA2MjJLLXppdHAyQndRYmZub3BqcUljQnZzRDRYV05DS3Nyanc5elZ3enBqNWNjamd5empjZ2lWUGo1QlhhMjFhQjQtZGZnS2NOQ3JMajBkdWZxRHJXc0p5Y0NhaEVuVUQ0bnpN?oc=5"
+       "name": "Aachener Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUVVjQmhyTC0xdFNCMmxpY29Xbl9jZlUzczQwWFVyRFdYNjF4RGxfNzZJbElVZzhmWUthTlRxS3cxdE5IWld6UHM2ODBnSFpUWVV5aG1tTmJjYUYxS2FjWXp6a0dCRXNYSEVYS1hmcEhYUFF3RWZXVmZYZEVkMTEtZzZqcDNVazhIUkJ3WGJhRkdRcTJDTzMyU01JR0ZTbU52OUIzN2tpdzVsWmduZzBZTGdVWmVFSGcwMUp0ZUJ6eUVrRGFacGMzb0UxQmx6cVZOeGo2RnBfZEtkd2h2bEhSRGZYYUJ2SVQ4WHhVWm0xV3VQc3NNeVlkUA?oc=5"
       }
      ],
      "verified": false,
@@ -1093,7 +1110,7 @@
     {
      "title": "Warum Siegmund in Sachsen-Anhalt Ministerpräsident werden könnte",
      "summary": "Drei Stimmen der AfD fehlen dem Kandidaten Siegmund, um Ministerpräsident von Sachsen-Anhalt zu werden. Dass es so weit kommen konnte, liegt auch am verschlafenen Wahlkampf der politischen Konkurrenz. Sie findet keine gemeinsame Linie.…",
-     "time": "2026-12-07T17:40:10+01:00",
+     "time": "2026-12-07T17:53:26+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1122,7 +1139,7 @@
       },
       {
        "name": "RND.de",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbUFTV2JhOUZuT3RaNXhGbW9Hek5lN3NMWFE2SnMzanJzYTZZckNhSVg0S05WRXE3U0xQQzJnYWNkQ0M2SUt4ZHdGdDRvdHFUZnFFcGlGY0hHZDNZUS1LSmpIbU5uaVhrcjJJV3ZESGo0OVU4TGdWS3A5ZXg2cmhiaEU2MGRtcFRwbFB6MUowYmlWSmdNV2VjcnpfM0ltdDc0aDgyQW9wQjhmaGQ2UU9PLXQxN0Ryak1qd3gtcjU0Y1FoMWZtamVnaW5xMURtYjVCLXZiT3hQaWxldWF5elZqOS1ldlc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNdlNSUHFWdTJvT2gwQjJERXVzZXN3QUxNQ0NkbnlfSEx3V2hlZ2RpS2JLLTVlMDVxVU8tc0k5NDFJNUNJR3hINVp0Sk0xQklEUlRqRHR2N05lZDlxaDNkM1htazJsdmVIeGNaU0JwbUtXS0FuemVJMjdSM3otZjg5U1ZYQm9MdC1uWDZ6U0FVZWU2aDcwd0MzSlM0RGpRbDQwdWE2emRtRzQ5RENpdk9PVXhzMnB6akQ1dVRpdFZOczFhd1JlajNkUjAtVFA2Ty1BbURJN3A1d1pBZ3JaNi1DUDNNVnVwQQ?oc=5"
       }
      ],
      "verified": true
@@ -1170,6 +1187,23 @@
      "verified": true
     },
     {
+     "title": "AfD setzt auf CDU-Überläufer: Drei Sachsen-Anhalt-Szenarien können Merz gefährlich werden",
+     "summary": "Berichtet von RND.de, n-tv.de.",
+     "time": "2026-12-07T17:40:10+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "RND.de",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbUFTV2JhOUZuT3RaNXhGbW9Hek5lN3NMWFE2SnMzanJzYTZZckNhSVg0S05WRXE3U0xQQzJnYWNkQ0M2SUt4ZHdGdDRvdHFUZnFFcGlGY0hHZDNZUS1LSmpIbU5uaVhrcjJJV3ZESGo0OVU4TGdWS3A5ZXg2cmhiaEU2MGRtcFRwbFB6MUowYmlWSmdNV2VjcnpfM0ltdDc0aDgyQW9wQjhmaGQ2UU9PLXQxN0Ryak1qd3gtcjU0Y1FoMWZtamVnaW5xMURtYjVCLXZiT3hQaWxldWF5elZqOS1ldlc?oc=5"
+      },
+      {
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQ3NsUl9yOXE2bFljUVdfbkNNWmhFeVhodHd6em1GcXRhR1lwX2xaeTI2R2tLbTZHY0gyMUxIWkwyNUNJQjNwSWJjUUxYU0VCcUJyXy1uU3diRjEyaFJRa0VSMENEU2V2R0d4ZkhoZ3Jsc0RobUUzZzl4MkNBaThGSWJJZUhDU2dnc1dPZ041N2dJRlc0VUs0UVhmUVBobHZoMmx4XzJjZWw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Bundesregierung verschleppt Schutzregel, deshalb müssen Paketboten weiter schwer tragen",
      "summary": "Berichtet von Mindener Tageblatt, Neue Westfälische.",
      "time": "2026-12-07T17:17:00+01:00",
@@ -1199,27 +1233,6 @@
       {
        "name": "MarketScreener Schweiz",
        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnRhQ1k4RnF4NjhMN244TzJEZzRQWDhsU1hVcmpaOWZWXzZYYnE3bXJDQWVQMHU2ZUE3aXNTZnFvMU1TY1pmemRaNktJTER4XzlYRTdxYlBocXBWUjR4Rk4zb3h4MDNwOTFjVHVuUmpwOF94N3FiWjdDTmJFUkVyRHJsdHQxNVpPX2hBcVdMeUNhdm16MHRrZ2s2Vk9oRWNpSU5NLURiUXdvRjNfYm1hTUhzTDVid21JRWQxamFaTTJCN1l6amxsQzRLZGw1Sk03eVRtTQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Vor Merz-Gipfel: Städte schlagen Alarm und warnen vor Finanzkollaps – „Längst schon fünf nach zwölf“",
-     "summary": "Berichtet von Nordkurier, Handelsblatt, TZ.",
-     "time": "2026-12-07T10:55:06+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Nordkurier",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOci04bGdsMU9FWXItTmlMOE9pWU5Tc01YNXliazJxOWlqRTNFTGdoTE16RnlkaDlQTldWSVVaOVlxOGtLZDZmXzdzYjlBNkZrRHM5LWR2dnhCRzJ2SFFuazJMSWZiamlwM3VpUGNzZ3ZKWm9iMEo0akRudnlOQ0cxVzJTVF95aEZjMWFodHlRYm5qeVlvVUVEdm9CZWJhQQ?oc=5"
-      },
-      {
-       "name": "Handelsblatt",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSVNNdi1PSzk5bmw0Q20xNUtrMHBJbmR6b0F0dXNoai1RMFIzWWtKM1JHWk1GeTM2cDRKTEVvc1ZzZkV3bnJzUXZSZUo4aHNEYXhsX19BVHpIVjRCaURrSXhQQVFnMlVTdTVPMkc2QXFFLVA2Z3VwT0xJUmRsY094LXlDVkZCcUUzaDYyTXRCeUhMbXg4MUxydGpPUzNkeF9LZ2NpSTJiWmtUMDJTeWlIckhlUmNxd0w4VnoyX3daNzdQMGd1d2s3REVpZw?oc=5"
-      },
-      {
-       "name": "TZ",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQME5wR3pJekgxOWJlcFVxUTY0UFJ6VnB4OWVKbzJoVTR1akJtQ1BJZHJMWGdJN2RDR0VJNzRTZGVnZUJocjc4dy00TUVnTW1DVl9xYnVrM3dPMTY4bGVkS2x1OTZ1WnhUWjU5T1F6UGpObGtTN3MxN3BBWFlnalAyVUxQczZtSkZmRGl4cmVPclY1QnRKcmNOeTN3RllobVMxdW1wZDhjcw?oc=5"
       }
      ],
      "verified": true
@@ -1271,6 +1284,34 @@
      "verified": true
     },
     {
+     "title": "Ulrich Siegmund: AfD-Neuling ist laut INSA-Umfrage beliebter als Merz und Weidel",
+     "summary": "Meldung von BILD.",
+     "time": "2026-12-07T17:54:47+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BILD",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZHNiMjc4aUtnNkwxcGRyOWNuSnExNGhueGFsdElXUExma1pXR3hIM3VCWUZBaHFNRlgyeEFFVmZXX0ZNNmhaWkV6UmJwTklCQ2V0eWpTdk1neVZHR2dWVkZTalh3ZUk1bjAzS2FSVkJwYVZZWVRQcUx0alJYUzNndFV2dEtNdVpueERYR2JGRVlhcm5lcDdOY3JjbjhvTmIyWURWUmtvTmRDMG9qV3g2aEMyZDZvODY4RWp2YkV5VzhaQUpUOW5jekNNZ0RLVTJUTUVJUDBR?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Auf Eis gelegt: Wo bleibt die Aktienrente für die Jungen, Herr Merz?!",
+     "summary": "Meldung von Berliner Zeitung.",
+     "time": "2026-12-07T17:50:18+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Berliner Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMURpbEMxMHk4RFBMbmsxWnRYaGlGSkMyRVd2UldiQWZuNTVnUlVsOTRfelo5N2VBdG01QUEyNFp1TjlBakVQb285WFEyM0Ntd3Mxbko5ay1KckVBYzNvSEhOY0JzRTdtX2RuSEtMTFl3NU5mMTJpcjdUOUc5Rk1uaE9VZU9BZXFpRG9KYmMzd2xsYzdFa2NSWGJmOVZyamZzR2d4ZnV4QTB1Mk9YcnEzNktwTWt1QQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
      "summary": "Verkehrsunfälle auf glatten Straßen und Stürze von Fußgängern: Der Deutsche Wetterdienst mahnt in einigen Teilen Deutschlands zur Vorsicht, weil Regen und Schnee auf gefrorene Böden fallen kann.",
      "time": "2026-12-07T17:47:55+01:00",
@@ -1293,34 +1334,6 @@
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/inland/innenpolitik/cdu-kandidatin-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "»White Tiger«-Prozess: Bundesbeauftragte fordert mehr Jugendschutz im Internet",
-     "summary": "Das Mordurteil im »White Tiger«-Prozess zeigt, wie gefährlich das Netz für Kinder sein kann. Die Missbrauchsbeauftragte des Bundes verlangt mehr Schutzmechanismen.",
-     "time": "2026-12-07T17:30:37+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/missbrauchsbeauftragte-kerstin-claus-white-tiger-internet-kinder"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "News des Tages: Drei Frauen gegen Ulrich Siegmund, »White Tiger«-Prozess, »Wetten, dass...?«",
-     "summary": "Mehrere Frauen wollen sich, Stand jetzt, gegen AfD-Mann Siegmund zur Wahl stellen. Onlinesadist »White Tiger« wegen Mordes verurteilt. Und Deutschland schwelgt im »Wetten, dass..?«-Glück. Das ist die Lage am Montagabend.",
-     "time": "2026-12-07T17:16:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/news-gadi-eisenkot-will-minderheitsregierung-bilden-cdu-in-sachsen-anhalt-nominiert-tamara-zieschang-urteil-im-prozess-gegen-white-tiger-a-7c9466a9-9026-4f91-b860-816cf7066ded#ref=rss"
       }
      ],
      "verified": false,
@@ -1396,6 +1409,20 @@
      "verified": true
     },
     {
+     "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+     "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
+     "time": "2026-12-07T17:46:39+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Nach Wahl zum Regierungschef: Professorin sieht Siegmund als künftigen Störfaktor im Bundesrat",
      "summary": "Meldung von WELT.",
      "time": "2026-12-07T17:38:10+01:00",
@@ -1418,6 +1445,20 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/sports/2026/12/7/pochettino-blames-premier-league-for-yoro-injury?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "What we know about New York subway killing of chef Liang Jie Cai",
+     "summary": "Two teenagers and a 12-year-old have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
+     "time": "2026-12-07T17:30:23+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
       }
      ],
      "verified": false,
@@ -1466,6 +1507,20 @@
      "singleSource": true
     },
     {
+     "title": "„Wir fordern Russland auf, ernsthaft in Verhandlungen einzutreten“, schreiben Nato und EU",
+     "summary": "Meldung von WELT.",
+     "time": "2026-12-07T16:46:17+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOE5hX1ZhNVlOYnU3TkNzaTJhemxpWlVpalVydWZQZWNTaXFEd293NlR1djZ4aFl4VlUxR3Z1M1V6ZFVERUNFcHFPc1NVbDNzcDJtUnJvQmdjMnNzY0Q0UG4xeW9Va2JkaEl1dVlZMXprbWdobkEybGlUQlN4c19pa2NGTmlraUdUSU80X2RHaXEyNkY0SDh2Yy15MGszWlVSeGR0dFhiMmpQVDQ0cVNMSzVEemZ4RVd6SVhVanV2d0FDc3BEZU1kTkh5YTZlRWRMdzBGWjlOWmNKVzJxelNpV2ZtNXlVYjBsTFFMRzdxWUFrUmVFTG45ZDNrZU5JaUZtYlVHaQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "England chosen to host UEFA Nations League finals",
      "summary": "Manchester United and Everton to host matches, if England qualify for final four in 2027",
      "time": "2026-12-07T16:30:29+01:00",
@@ -1474,48 +1529,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/sports/2026/12/7/england-chosen-to-host-uefa-nations-league-finals?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-     "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-     "time": "2026-12-07T16:21:07+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "English football regulator opens suitability probe into Man City officials",
-     "summary": "IFR to investigate people named in independent commission's verdict ⁠finding City guilty ⁠of financial rule breaches.",
-     "time": "2026-12-07T16:19:54+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/12/7/english-football-regulator-opens-suitability-probe-into-man-city-officials?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Full verdict on Man City financial rule breaches: All you need to know",
-     "summary": "Independent commission releases 958-page full report into Manchester City's breaches of Premier League rules.",
-     "time": "2026-12-07T16:17:09+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/12/7/full-verdict-on-man-city-financial-rule-breaches-all-you-need-to-know?traffic_source=rss"
       }
      ],
      "verified": false,
