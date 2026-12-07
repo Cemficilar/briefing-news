@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-07T00:00:54+01:00",
+ "generatedAt": "2026-12-07T01:00:50+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -10,6 +10,55 @@
    "icon": "bitcoin",
    "tint": "orange",
    "items": [
+    {
+     "title": "Bitcoin steigt um über 8 %, nachdem Anthropic und OpenAI die Risiken von Kryptowährungen beruhigt haben.",
+     "summary": "Berichtet von DIE ZEIT, NZZ, RP Online, WirtschaftsWoche.",
+     "time": "2026-12-07T00:18:34+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXk1bEQ1TE9YWW9DcHMwZlJOYk5VLXE1VUY1eERYMmVuUGEyTjhrTkx2M2N1dnBYLWxfT29oSTBIc09BNGFucF9RSE81NnBsTGw0RDFsU0RlN2hDczhTOGMyTUs0U0RvZFBpdGdtSUVsdDJDeUVSZXBqZ2JtSXI0ckFUUTB0ZFhtVllxN2loNA?oc=5"
+      },
+      {
+       "name": "NZZ",
+       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVhkWWdUQnVtTzc5ZFJVNGhjV0lYU1JFNFBWYklZb19XWmNUTTZjS3RkTTJOLVZXX19GVUNrdEtuLVdPUW9hbW1GVkt2UUpDcHhpSTk2NnIyN0JnZEh2VFQ5dkdOMUdmYzZOSGJfbzBUaU9aVmktWVlKN3A2OG44Tkt4UDA5dnBxV041UVdsVl94SW9RMXlDY3BCdTdONHBkbHlHV1FFbjRkSkN4cE5zcng2OHhxczI2elJ1U0pzWkhWdmVEbm53YjZPeVNfbHdWOTczb3FoYzdrXzg?oc=5"
+      },
+      {
+       "name": "RP Online",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTDBCUzZhREVUUEctWDdCODFpeGtmQlZWNENTZGs4clVTX1cwd0JXckRpODB6RTZmZlUtU0VzYWQ5Tk9YdWQ1LWdfc3dwT3FfQ01fWWEzdDVOWmx4RjBtb2tkc3Z3RlIwU0lSUW1Rc1NGQXRGOUhOQzlIQkluOVZaVnpmOE9aeDFFM2ZjSXJ5anlXZmFqUTNsMl8zUEFBZl9yXzNHak5ieEdWa0l6dzAwVmJR?oc=5"
+      },
+      {
+       "name": "WirtschaftsWoche",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGlKd0tXMVl6N1hPdFh1dnZFUnMxNDVScHppZGJFOFhDdTVFREF1UlFlNXZKUE40SUthMEU2RFc0RWxBVFUxUEh0czhkLVR6ZU9ndEF0dG9lRi1xSGhZcXVRTXJleWVEeExzNm1qT2NVTkp6RFhuanJXZ3d5TkRHWENCV0kzS3pBZGdNbWFZN3luRHZ2cnBFcnA0dDFrZjJPZTA5YXNVVWFmU1FWd1FjNHBVbDczXzBLYVBCM1NTMkkwN0g2UzVtNVJnTm9QbE9rVHdPbw?oc=5"
+      },
+      {
+       "name": "BTC-ECHO",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHU2ZFhMRVNsT1NlSTJ4Mm4zZmk2Vkx2MGgxTUs1NUprcWwybjM4bWs2X1pZWGxpVkRwVDZaV0dObUV0LTBLU1BHeC1qZE1VS2pHbE9ySjdwSkE4X3RtNGttQ2VUNHBnZXhUVTdUdl80YlotWFdBSXNEV3gzVVBTWl9yZWxVU2xUYnpoVFpJeTZmLUswWW42YU5xdHBqOTA?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGM3YlFacnMtaXBsWXpsZ1R2eG9SLW9MdTYyeC1VSHNuaWZBRjV0VmZjRnpvOXRFRjVFMWVKbmViUFBwWkZRV0pRZTZtdU1xeWhVM3FwMjIxOFV6RlByVDFzQmtuQlFuR1M0VkUxc24xQV93QUl0MTNvUEgxeURXLWRYcVViN1AyV0U0TXd4ZWN1M044ZURYSUh1c3NLd1phNEVXdmMyV1g?oc=5"
+      },
+      {
+       "name": "Vietnam.vn",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNREtLRk10SWRWNmFCajUwbDN3MVRDdFZyY3RidkdZb1ZOUlRzcTFvUEs0S21aa2JBVVVlRVpyeFVISng0eF9mcWNnbzRpUzNrUkpzQWxpYjRnOVVNdEJISF9TbzhmOVBrc3hBbHFaX3cxekNqTEhFVzYwTUJuMF9PWmc4Xzd5VkFCcU1jWXZIRFVqYnJzalVINl8tVDZERlJYUzhj?oc=5"
+      },
+      {
+       "name": "Golem.de",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEhnVDdIa2tsZUZramF6Q1pvTE44TzdoQW5JQmlZUmxXb3JHUmxRZGFpTHJVczl4Q3VqZk5HeDNJcFhkc2RNWGNTT2hCRmNrdzJ1QVN3RndueWJHUF8tUm1kUlA4ZWJWWmI4a0hwSzZRTk1CWkVROTh1RnNmVkVVOHU1enVONUp0V3RNLXdzZWltMmlBR0RIY1lyYnpPbEFWeEhLMEFVR0JCZ0gxTU02SQ?oc=5"
+      },
+      {
+       "name": "ComputerBase",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYTQzQnBKUXpVZ3NJNVRpNUlxRFBqVkkzRjhseU5iVFcxNjlqWHcxdm0xMVlWd0NYazVudlBnaUh3dEczYldXbTk5R1l5cVo2YzJabzJsLWRoSEllQ0lyUEladDBwbjRMM2o1RDkyaGJFY3llLXBDMXI1NGM0cWRYMWhGcUJza1Rqa091TEh5SGEtQVhSWThsYnloMHVCVThCR1UzQXhpSE9UZk1XSWFIRXFNdmhTRVhkejQzaGpZSllud1NNY3BwWQ?oc=5"
+      },
+      {
+       "name": "MarketScreener Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQ09XdTJMMkhZN3h1T1pnT3VrMmpwS1IwUldxeTNGVEdBNGNobFg1eWNlNktralVGMzFfTkJFckIyZ3MwTnJZRFNYYWFZMUxfRExlQlBYb0liWVptWVJJUTMzMkRKWTRlMktGT2ZiTEFrekhJZU5yM3lVTmhzczQ0Tk9nd0lCUUFKVHZweGY2NDZzaGJxOEt5WHZlMzV5RGlRbzZFUVJoa0VlVzFJU2pGNURtVGE5M2x1VGlJRVA3Z0l0V3F3RlVreFg5N3ZCaFlwTEVueUdxZkZXWXU0cjBBS3RVck03S0FFNDMwaC1HdnJ3Q0NKQ2ZlbA?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Ethereum 70 Prozent unter Rekordhoch: Ein Chartszenario verspricht trotzdem 10.000 Dollar",
      "summary": "Meldung von AktienCheck.de.",
@@ -25,35 +74,42 @@
      "singleSource": true
     },
     {
-     "title": "Ethereum: Erholungschance nach dem Crash?",
-     "summary": "Berichtet von BTC-ECHO, sharedeals.de.",
-     "time": "2026-12-06T19:54:10+01:00",
+     "title": "Kryptowährungen: Korrektur, aber Bitcoin erholt sich von 40.000 US-Dollar",
+     "summary": "Berichtet von Trending Topics, Ariva, AktienCheck.de.",
+     "time": "2026-12-06T20:39:44+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "BTC-ECHO",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWJjUDJpbFI4YXE0TV9rRVZqOGR4cDBScW00cE9lbkVfOU5ld3oxTXd4TFhPR2VjdkQ0VThiTmZ0Qk94RmRmUXd6Y04tc3dlNVBzdU5iUndTNHVneDFRSUYzaVBMREJLTUwya0pSYmFhaDJpQUQ5cTh5RjZMaTJGcnQzRkJVMjBEVEpydDdsUHYxWko2d0RGQnNJdF9ONWlPVVg1V25DOUdzU0U?oc=5"
+       "name": "Trending Topics",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE43ZWRUUHRvSEx3a3lNTE1zSW5fR0xOTzh3YTM1aDZwYmlZcWdReHEtdURwSUN6WExaUFV0TEtsc29xZk5LOGRIVkx1ZHdEZ2xGZDRCWG9EUjBtZkhxV0lVUUlWdi13T0szdXVIb2RLN2VjQ2k2UmtzeGlTWWh1QQ?oc=5"
       },
       {
-       "name": "sharedeals.de",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1McFlOc2s3ZUpxTGZnQ1NPYUkwWXBHS0tRZlhHV3NoZ016NG10Um1NQUVOZFJOaDJYRFF4UUVWclItQWtXSFE0YlBkeGEyckp5bXNkaHhnYlBCTWVqU3UwWTY0UUVXb1RVeW9hWDJtNHZwckFQ?oc=5"
+       "name": "Ariva",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcmRrbXUybXUzbV9KT1ZTSjVzZ0g0VEpKcV9uSnZHSzRFY2Mzb0d0WnRObmYyWDRiajVCM0lLQmNDak5RZ0F5MFlpR095SWpScjNPTmxSaTdYV1lzQTlaWjFZaldLbEJsMExxdWJPeFNRNWc2Njg0dEtEMl8xTjR6QmVldzNIa2ZETjdGLU05X1B0cFk?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSWtOWDhGQ3AzSFhGVjRfSWRVVXludENmVkNOZ3REXzdWb3NCUDFHMzRsRzd3Nmx2VVNxNmhULTh5Qko2R3lGZnc4TmpFSkpaM09LS1RZMWFpQ3ZubXlXQmhwakFaZXZWMkFVYVBGcE1ONHlCVF9hVXVhM19sWE5pVTcwaER6amVGV2QzanU4bE4wRWxzc0lNVDJnZ2hZVXhQS2c4YVpEaUs2RDdQb2VnUjJ1UmZsRzNwLUpHY2hn?oc=5"
       }
      ],
      "verified": true
     },
     {
-     "title": "Bitcoin-Sentiment fällt unter das Niveau des FTX-Crashs: Ist der Tiefpunkt erreicht?",
-     "summary": "Meldung von BeInCrypto.",
-     "time": "2026-12-06T19:39:00+01:00",
-     "importance": "high",
+     "title": "Robert Kiyosaki verkauft alle Bitcoin: Der Bestsellerautor hatte für 2026 einen Kurs von 250.000 Dollar vorhergesagt",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, AktienCheck.de.",
+     "time": "2026-12-06T23:55:13+01:00",
+     "importance": "medium",
      "sources": [
       {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XR2ZWWFgzS1hQU2pNam4zd0dVV2hEMjFELV9XeUY5YmJZTUlJZUlXQnc5a1ROczYxeklHWlI2TDhVc21OdnlrU3NET01PcmNPUGJDaDl3ejF6cjVWbDk2RkJSZXhPcUhfYXhGTkVn?oc=5"
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRG82SXgySG52UTVxMDItQU42Z2pPTmZaN1BUQzB6TkJ1MWwzT2J1dlM4cW9pS2ZCeHowbUMzbEppSjZsQ3A4WjFaZnl6cHVSZ3Yzdlllb0JBaFB3YWhkNS1yNFdMbWY0S1RPNUoyZUJ4MnFOR3BQcG1MY1J5SWRtakx5ZUdzWDJxb2k4T2xQNS1NQWxzeEJv?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbExhZk95Sm1LRzFpSktrd0dpUlAxY25YcVBMazBzenotOVRvcE1zMU9wdGdja0JRRWxpRF9sdkpnMU96N09pTWlUd3A1SncxdGJKV2JKMTlQZklDNGllSTJiU2o5cG1jVDBrVnpiZi1KUWd5eWxTVS1MZGlHekVnMUZJdk14M3ladk5RYU9oYm5ldGtlLTlBTk5vdUFSQQ?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     },
     {
      "title": "Warum Michael Saylor eine Sperrung von Satoshis Coins ablehnt",
@@ -73,21 +129,35 @@
      "verified": true
     },
     {
-     "title": "Nach Absturz auf Tief seit Januar 2024: Bitcoin findet vorerst Halt – Liquidationen bleiben Risiko",
-     "summary": "Berichtet von Around Prague, finanzen.ch.",
-     "time": "2026-12-06T21:58:00+01:00",
+     "title": "Ethereum: Erholungschance nach dem Crash?",
+     "summary": "Berichtet von BTC-ECHO, sharedeals.de.",
+     "time": "2026-12-06T19:54:10+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Around Prague",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNW8tRGp4bzFTNTY5SURsQjJiSm80WEI5SXhPb0VxTGFLdkI2QTRJXzVNcXVobjhhY0t3cmU1YTNQZ0ViQ0RjMUJVQXY1MzhzVkZMQThVei15RWdsWXM5Z1VmNnc5NHJPcHcydHlwZWRYX2hNQ09xd2dPU1hrRnNYX3FYYjFabV9ySGNUZkV2NDBxUjVQTXd2TFVhTVhhTTc1cnFqcXlqSWJGeVNwdFBR?oc=5"
+       "name": "BTC-ECHO",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRWJjUDJpbFI4YXE0TV9rRVZqOGR4cDBScW00cE9lbkVfOU5ld3oxTXd4TFhPR2VjdkQ0VThiTmZ0Qk94RmRmUXd6Y04tc3dlNVBzdU5iUndTNHVneDFRSUYzaVBMREJLTUwya0pSYmFhaDJpQUQ5cTh5RjZMaTJGcnQzRkJVMjBEVEpydDdsUHYxWko2d0RGQnNJdF9ONWlPVVg1V25DOUdzU0U?oc=5"
       },
       {
-       "name": "finanzen.ch",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVHkzVHh0WWdCMTk3ekFWRXFpM2FfR2lKVThoM3pMMnUybXBhOVUzSDNUcHBkcHhCdVliekk4ZzRfM2tUS3BNcVpaRG94OUhvcjVRR0JQUndtVWM1LXFkX0hiMnAwVnpwcGJwbDhRVW9VeHo2ZTNwRnNTVlRxMHhWeFEyQTZ4WDYzem1YS0hUaC1pc255a2FaRElIemk0ZExtQ0U5Sjl6aWtPaEJ5amRqalJvcC1Qam1STThwNVZHUHNRTVZUNmJVQllpbE50SV81OWNCNUZJWUFmOEkybmJGLWtyRE0?oc=5"
+       "name": "sharedeals.de",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1McFlOc2s3ZUpxTGZnQ1NPYUkwWXBHS0tRZlhHV3NoZ016NG10Um1NQUVOZFJOaDJYRFF4UUVWclItQWtXSFE0YlBkeGEyckp5bXNkaHhnYlBCTWVqU3UwWTY0UUVXb1RVeW9hWDJtNHZwckFQ?oc=5"
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Bitcoin-Sentiment fällt unter das Niveau des FTX-Crashs: Ist der Tiefpunkt erreicht?",
+     "summary": "Meldung von BeInCrypto.",
+     "time": "2026-12-06T19:39:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XR2ZWWFgzS1hQU2pNam4zd0dVV2hEMjFELV9XeUY5YmJZTUlJZUlXQnc5a1ROczYxeklHWlI2TDhVc21OdnlrU3NET01PcmNPUGJDaDl3ejF6cjVWbDk2RkJSZXhPcUhfYXhGTkVn?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Bitcoin-Crash, Metallkorrektur und Uran: Warum der Kernbrennstoff anders tickt",
@@ -139,47 +209,6 @@
      "singleSource": true
     },
     {
-     "title": "Davor warnt dieser Milliardär und Starinvestor Bitcoin-Anleger jetzt",
-     "summary": "Berichtet von Frankfurter Rundschau, DIE ZEIT, NZZ, RP Online.",
-     "time": "2026-12-06T18:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd1g3UHZQZjBHa3BYQkNkZ012aXRYTlRHN1lpQjFkYTFMV1cyVWRiNkNxLVh4dVpYanFtdktJY21wTUtxYXZ4QkE2cTlNNmxFTklacmVvS1U5WVp3Sl9ORi1TbkNnYlViU295STF2TjRQY0N0WnB6XzFVd0VpWUxtWjZWNjZuYWNBQi1xaF9VLXFmbXBsQmVGVGRlQnM2U2ZmU0VUVg?oc=5"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVXk1bEQ1TE9YWW9DcHMwZlJOYk5VLXE1VUY1eERYMmVuUGEyTjhrTkx2M2N1dnBYLWxfT29oSTBIc09BNGFucF9RSE81NnBsTGw0RDFsU0RlN2hDczhTOGMyTUs0U0RvZFBpdGdtSUVsdDJDeUVSZXBqZ2JtSXI0ckFUUTB0ZFhtVllxN2loNA?oc=5"
-      },
-      {
-       "name": "NZZ",
-       "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRVhkWWdUQnVtTzc5ZFJVNGhjV0lYU1JFNFBWYklZb19XWmNUTTZjS3RkTTJOLVZXX19GVUNrdEtuLVdPUW9hbW1GVkt2UUpDcHhpSTk2NnIyN0JnZEh2VFQ5dkdOMUdmYzZOSGJfbzBUaU9aVmktWVlKN3A2OG44Tkt4UDA5dnBxV041UVdsVl94SW9RMXlDY3BCdTdONHBkbHlHV1FFbjRkSkN4cE5zcng2OHhxczI2elJ1U0pzWkhWdmVEbm53YjZPeVNfbHdWOTczb3FoYzdrXzg?oc=5"
-      },
-      {
-       "name": "RP Online",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTDBCUzZhREVUUEctWDdCODFpeGtmQlZWNENTZGs4clVTX1cwd0JXckRpODB6RTZmZlUtU0VzYWQ5Tk9YdWQ1LWdfc3dwT3FfQ01fWWEzdDVOWmx4RjBtb2tkc3Z3RlIwU0lSUW1Rc1NGQXRGOUhOQzlIQkluOVZaVnpmOE9aeDFFM2ZjSXJ5anlXZmFqUTNsMl8zUEFBZl9yXzNHak5ieEdWa0l6dzAwVmJR?oc=5"
-      },
-      {
-       "name": "WirtschaftsWoche",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRGlKd0tXMVl6N1hPdFh1dnZFUnMxNDVScHppZGJFOFhDdTVFREF1UlFlNXZKUE40SUthMEU2RFc0RWxBVFUxUEh0czhkLVR6ZU9ndEF0dG9lRi1xSGhZcXVRTXJleWVEeExzNm1qT2NVTkp6RFhuanJXZ3d5TkRHWENCV0kzS3pBZGdNbWFZN3luRHZ2cnBFcnA0dDFrZjJPZTA5YXNVVWFmU1FWd1FjNHBVbDczXzBLYVBCM1NTMkkwN0g2UzVtNVJnTm9QbE9rVHdPbw?oc=5"
-      },
-      {
-       "name": "BTC-ECHO",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaHU2ZFhMRVNsT1NlSTJ4Mm4zZmk2Vkx2MGgxTUs1NUprcWwybjM4bWs2X1pZWGxpVkRwVDZaV0dObUV0LTBLU1BHeC1qZE1VS2pHbE9ySjdwSkE4X3RtNGttQ2VUNHBnZXhUVTdUdl80YlotWFdBSXNEV3gzVVBTWl9yZWxVU2xUYnpoVFpJeTZmLUswWW42YU5xdHBqOTA?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPRGM3YlFacnMtaXBsWXpsZ1R2eG9SLW9MdTYyeC1VSHNuaWZBRjV0VmZjRnpvOXRFRjVFMWVKbmViUFBwWkZRV0pRZTZtdU1xeWhVM3FwMjIxOFV6RlByVDFzQmtuQlFuR1M0VkUxc24xQV93QUl0MTNvUEgxeURXLWRYcVViN1AyV0U0TXd4ZWN1M044ZURYSUh1c3NLd1phNEVXdmMyV1g?oc=5"
-      },
-      {
-       "name": "Börse Online",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQlRmNDBGajdWUm1BUEM2M0p0QWpFY2lHQzUxNkt4U1VVZ0tPOE1LUWJ0UVgycEZJbWswQ2V4WVB2d3k4ZzZNZjR3cjVqSWtON2owczZVU1l1MWZRN0FCZkU5Rm5jNlE1WVhsV29qMUU4aEpqVTVwUTlLZXUwNmRJRUR0R0YxemlPWWhuQ3RHYkU3WUFQaXRDOHFoaE44X1BLYkhITUpSdzJoMTRSeF9BdzRYa3BVUFFTbXpqM3FsRHRjajZIODRaU0ZnTQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin-Crash: Sollten Anleger jetzt verkaufen oder halten?",
      "summary": "Meldung von WirtschaftsWoche.",
      "time": "2026-12-06T15:45:00+01:00",
@@ -210,23 +239,6 @@
       {
        "name": "Yahoo! Finanzen Deutschland",
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNamVuT2NJU29mbXl5M2xaOU1MdGVLOTBoNXkxdkZWZVB1YUVsckpjaW5lRU5HaHlXT19KWnl6WE5JeGVxcVk0ZllEVXRNanF1dVFPaXdkbGhvUmFfZm1PU1pXYmdocnp3VGdhaWRwSUZRdWdYOTdiT1I1Z3Ftc0pDZ1ZjUjlGOUdXeXY1Q0xzT2F3akFNOGJDc1VWaVZzMExKZ2VaXzZzV0FUdw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Bitcoin verliert die Käufer, die den letzten Bullenmarkt antrieben",
-     "summary": "Berichtet von FinanzNachrichten.de, Ariva.",
-     "time": "2026-12-06T14:01:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "FinanzNachrichten.de",
-       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdlNkMXh0ckpzanJ6dXladEhEVFFwU2UtLXBCWFBMcVFNNjZ0aFF4RDdCY0RuMW9ZUE5ZZEYwQmxNSVRUM2EzZVM2dXJGV25JdTI5T01sS3RXYS1VeHM1akJRb3hiTUJZTTdvaEVpSDdTUkR1WTlsaVdIdzhEOTZ2S05vS09OcjZ3NGFwaWFNM2dwd1FlZzh5a0xmXzN5dHdlSVFkai1aZ1VSS3R0bVgwOWxwYk9TMDhVYkZBUnNNLVlYMU9fSl9oUWtBa0dHeU9SN1E?oc=5"
-      },
-      {
-       "name": "Ariva",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNF9tRW11MjNtbVFDNktkOHdMQ29jZTNzYnY1OGIzTUwwREVXY2I5QTk2SWdpU0cyRkdiQ01fMy10XzRoMTVDelBxMmJfeVBicEUwVXU4SWxJWjR2Y01iajBrdGVUN3RPc2gxQXF5WVpWRkF5N2FOZFdOcnBzSUcxdmo4Qk1uSFI5dVZMZmtmdjFqQ05MMmp1cUZiaw?oc=5"
       }
      ],
      "verified": true
@@ -302,23 +314,6 @@
      "verified": true
     },
     {
-     "title": "Neuer ETF: S&P 500-Index - ETF-News",
-     "summary": "Berichtet von Comdirect, AktienCheck.de.",
-     "time": "2026-12-05T16:14:05+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Comdirect",
-       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5mazk1SDFONVRNOWZ2YXQ5bUo1WmswTU5XdUwxNGN3S0t0MTJ1TDUxcThjWkVZb1dBT090WHh1TkVMS3pZbjlHd1o4SDJ3RW9XbGZDV0ZJUU42OXRPZ3c?oc=5"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRUpydGdjY2M5QkxQRlhLSU40NnNTWFFXN294NDQ4Skl0SE9WbzZjMW1TQW8taVcxeVZHSzgwUmZuZEJIWVM2MTU2SW9OdUVFaEdOZnNLSFhHZVZWcndyal8wdDA5ejFESURHSzlOVTNEenpIVlpyVWhKaHZEUlV5OS02OA?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "L&G Cyber Security UCITS ETF (USPY.DE) Aktienkurs, Nachrichten, Kurs und Verlauf",
      "summary": "Berichtet von Yahoo! Finanzen Deutschland, Yahoo Finanzen Deutschland.",
      "time": "2026-12-05T15:44:13+01:00",
@@ -331,23 +326,6 @@
       {
        "name": "Yahoo Finanzen Deutschland",
        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9HMG9BaGVVNy1FT1pXMjZwdXR6NzlXeG5GMmpNXzVEb3dlSEY2M3ZvNU1SNFZMQ3hfU0dQMDhsMFdWcjlLUnZLRHFqcU9XelFGMzRtVlBB?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Jahreschart | Tageschart iShares $ High Yield Corp Bond ESG SRI UCITS ETF EUR H (Acc)",
-     "summary": "Berichtet von Finanzen.net, boerse.de.",
-     "time": "2026-12-05T12:33:55+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSG1lTGVIOXZiVUJkeTlxUUt4MHB0cWJaNXNpN1dpVEhhblg5cDVZczlnMkxJektvSGlQczMtM2l4Wk5kYjR5S2xYcXlXR25STU5YUFRGb0lsSkV5SWlRcjY1YjUwTkxCRlp0UFBwMjRaTExrR3o3bzVNNkZpQWlVQzgwT0tqQjNBTC1VOGtwRVZHTWow?oc=5"
-      },
-      {
-       "name": "boerse.de",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZWtpWVNpZF9pUnYzbF9OdllHWXhMZU80Z2k0TjRJS1prZzRPQ3BRZW5GVFdDUy1vdmpKejBCRDdXQXRzMGs5NlZLOFBDSEpWRFBuVDVHb2Zhbk04R252VFJwMlVkV3hYTE96akRoT3dVMmFfYmV5X0cwZV9qclIwRmpPMktuVUQzbEFoNWN4clBzOHpmelVCMnVZejQ4VkkycTFaSFlUcnA?oc=5"
       }
      ],
      "verified": true
@@ -438,6 +416,34 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "LEG Immobilien zeigt Stärke im Vormonat - wie geht es im Dezember 2026 weiter?",
+     "summary": "Meldung von wallstreetONLINE.",
+     "time": "2026-12-06T16:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "wallstreetONLINE",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTTJjb0FRc2NLb09OMElmeDE1X2h1SG5aWXpjQTA4MXNVVW50QWtNYmRhZUhRd1ptOWRlQXpPQjM4WGVoUTdLUGFGX2FNZVNKN0V0LVJkVlRPOTJCZTlxVTV5cEhLX05XRE9NV0dueFdfOVhoMWFBWEctNjUtTDR3LVY3R29uRFRqeUdUcnBCLVFVTVRHQVpReXp6R2hGTXRmQmhwalNYLXA1UTB4d1hGMjJWUFlKUnFoMmg5WFpaQQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "14,7 Prozent Plus: Darum kennt die Micron Technology-Aktie gerade kein Halten",
+     "summary": "Meldung von wallstreetONLINE.",
+     "time": "2026-12-06T16:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "wallstreetONLINE",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQbmhHWG9oNHM3bVpHMW1xdnN4aEVUYTBOVl9rWkY2c2UzTUhLbVpMREQwOGJuN0g5SlZOc0phcldaTWt4dGI1dGJHLUNzSF92MU41LVhkSUlUSW4tZWtaMTJ5NWpLTlZfLVNoRDFUVmZlTGk5Nk9FMU9WMjhpcUVrN2RDZEw1MmpWUHRJT2ZfdEwxQ3hCUDdnSzVMZFlrMWNYRGFGOUQwZHhDaFd4RDZSZmkwd1VwR3BaNEkzdzZ5ZGQtcEQ2M0w1LTlFVQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -457,6 +463,20 @@
    "icon": "bell",
    "tint": "indigo",
    "items": [
+    {
+     "title": "GlobalFoundries: IPO unter Dach und Fach",
+     "summary": "Meldung von AktienCheck.de.",
+     "time": "2026-12-06T22:37:34+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNU1JHLTRJUGktYWV4WFdnQ25VQ254M3RCOWgyam1LNm9Gc19PMTd6a2xFNGlTOUEzX1d5c3dyLURDa1puMHNwVkltZF9xYXcyMFhkV2ZoV256d0xfTTA2c0ZKNGhkNm03aDQ5aHBxbE5SUnptWEpSZXJxVWRLZFVaRHZnY3pQdXpZSzJ3elNxOVllZw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
     {
      "title": "SpaceX-Börsengang: Der wahrscheinlich erste Billionär der Geschichte",
      "summary": "Berichtet von Investing.com Deutsch, TradingKey, wallstreetONLINE, FinanzNachrichten.de.",
@@ -491,28 +511,14 @@
      "verified": true
     },
     {
-     "title": "Anthropic-Aktie nach dem Börsengang: Warum ein Analyst noch wartet",
-     "summary": "Meldung von aktien.news.",
-     "time": "2026-12-06T15:54:26+01:00",
+     "title": "Spacex-Hype startet grössten Börsengang der Geschichte – lohnt sich jetzt der Einstieg?",
+     "summary": "Meldung von Tages-Anzeiger.",
+     "time": "2026-12-06T18:04:00+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2lFNE1SaWd3SkFNQW53NnYwWGpwWHlST2huTUhGOUhBNW9XTHg1Z2l3TE9ZcWNlTURUTTU5NnAxS2xnS01tWDNYWGp5RlFMS0kycDlCeHJwb254V1NwMl8xUG5zMUc2TXZNZ0lXbWhNNTNQNkZTS2Fjem5icEp0TjNpdk1vZXBtWDFZTWdCWTAtSTA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Authentic Brands Group plant Börsengang in New York mit Milliardenbewertung",
-     "summary": "Meldung von aktien.news.",
-     "time": "2026-12-06T15:42:28+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNektNeXJJUDk0LUZMY2NkR3B2WnFtWGQtOG92dTM4bUN0WGk5d2F2OHZpeFlsWkpGdlZxRVdaX0tvWEw5aVFLa1JybmlzV1kxUllSSGlnMEY0dk9aOHBsUUZuV214dk81TjVTTzlSUDRqZFVTN2plcEJzZ0pNWGVyVkdQZFdzNDAzMUYxU0JTMmRsY011NjAzVERucXFsQUxJ?oc=5"
+       "name": "Tages-Anzeiger",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaExfOGZKMDVpelNkY2NpWV9tamhta09XTWZzdW1GUFJCRnYtOURCcWRPazVrYXBRUGFIYjMtWjhoVUlzMXpDZlZSZUxpb3BwY3dnd1AyV2JLMXVlN2ZZeDFyYTJZQ1RBNGc0clo5WnJyT1Naa2lDc3E2MDFBTjFYdG50ODNWLUY5WVpvMHl1c1U2a0VJLWFDbjZJSWlBNU0?oc=5"
       }
      ],
      "verified": false,
@@ -551,6 +557,34 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Anthropic-Aktie nach dem Börsengang: Warum ein Analyst noch wartet",
+     "summary": "Meldung von aktien.news.",
+     "time": "2026-12-06T15:54:26+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2lFNE1SaWd3SkFNQW53NnYwWGpwWHlST2huTUhGOUhBNW9XTHg1Z2l3TE9ZcWNlTURUTTU5NnAxS2xnS01tWDNYWGp5RlFMS0kycDlCeHJwb254V1NwMl8xUG5zMUc2TXZNZ0lXbWhNNTNQNkZTS2Fjem5icEp0TjNpdk1vZXBtWDFZTWdCWTAtSTA?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Authentic Brands Group plant Börsengang in New York mit Milliardenbewertung",
+     "summary": "Meldung von aktien.news.",
+     "time": "2026-12-06T15:42:28+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNektNeXJJUDk0LUZMY2NkR3B2WnFtWGQtOG92dTM4bUN0WGk5d2F2OHZpeFlsWkpGdlZxRVdaX0tvWEw5aVFLa1JybmlzV1kxUllSSGlnMEY0dk9aOHBsUUZuV214dk81TjVTTzlSUDRqZFVTN2plcEJzZ0pNWGVyVkdQZFdzNDAzMUYxU0JTMmRsY011NjAzVERucXFsQUxJ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Alibaba Group Holding: Ant-Group-IPO wird der Börsengang des Jahres - Aktienanalyse",
@@ -621,34 +655,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "SpaceX-Börsengang von Elon Musk: Kapitalismus ohne Phantasie funktioniert nicht",
-     "summary": "Meldung von FAZ.",
-     "time": "2026-12-06T01:59:23+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "FAZ",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOa3dQWjFMZnVtZElnVDdqbk1FLXIwRC1oeGlsaktieGx6Z3VwSmZ6TnhBZ1ZlUGFsNVJJSHdBaE9hbjgwNjYzVDJURTdIUG1nSUJTb0FhelVFczlFSGpmNkRqUkxkaFk0ZU43a1lvWTUxVjBaTGczRER5eXBWdmtTVHo4UUFyWFNmZnVuMWU0RWI4WGRNYWJYblB4YXctd3NfR1YwTjdWRE1BTXBaZGlQTFIzUmVjMnN2WFV2T2xJTVRNOWw2UWtDT2I4MklzbzlZcUkzaXFIWGR5TGwxUUFfMQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Aleph Group: Nächster Milliarden-Börsengang? Aktienanalyse",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-06T01:42:34+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaE5MYWU4WHBablphLXZNYTBwejk5ZzFwbGxacGVSM1AyUE0tZ0hvUUJhWWw1bGFqcG9DOUk5bmN1b3ZBNkNBbW00elJ3TWxtVG1GTmNNMnpWZllhVG9JRUFfTkhTTGUxWHJlOHVWWWR6UV9iTEVpUVBfR1pSbi1OYjRnYUgyQWZncTJNa3dvWGtTSzQ0SHBVRzVwcElmNTJOUXZPa2NYWkRWTTg?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -703,21 +709,18 @@
      "verified": true
     },
     {
-     "title": "„Nicht verfügbar“ - Meta: Störung bei Instagram, Facebook und Co.",
-     "summary": "Berichtet von Teltarif, Kronen Zeitung.",
-     "time": "2026-12-06T08:45:06+01:00",
-     "importance": "medium",
+     "title": "OpenDesk startet im Schweizer Channel durch",
+     "summary": "Meldung von Swiss IT Reseller.",
+     "time": "2026-12-07T00:03:32+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "Teltarif",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlJKamdoZW1jS21PUGpSZFdNZWdlRGlYQ0VZS3BUdmVSbkRlVEptTFVTaV9IQ3hESGJBYWNGYzFvVHMwWUFGTWVBMWNMU1NBUmRjTkFYZzJkNk82dHNLVThfS2U3dTh4TGdiTC1sNm5qaEhXd2tyRUY5aXpDS2tyR0VvM2hPQ0hL?oc=5"
-      },
-      {
-       "name": "Kronen Zeitung",
-       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5uY0tYZTZUYm5zdWFCQjVuSU1VT2FOaE85R0xZc3JXTnZzNDA3M0EwTk5jTEdpcFpIcHg4dTNja3RGQQ?oc=5"
+       "name": "Swiss IT Reseller",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWEx6aW5DRU9TeGYwUVNKdFpYOU40MzJfUEFpOHl1ZlJtenJ2SXR1YTJGdnN4dEwwZGxrT2JUV01aR2gta2lQUHNSNUZuY05oVU5fT0pwVk8zMVNaVE9NcWM3UFBmUVNxekVxbE94cklZLWZvSjBuaEduc0JHYlB0YWtBWV8zNldocWVXa0otb2pzMUE?oc=5"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Alphabet: Probleme bei mehreren Google-Diensten - Aktienanalyse",
@@ -742,6 +745,20 @@
       {
        "name": "news.lavx.hu",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTTNYc1QwaGJtbGlSQTFpS1JpR3ppVEpOaVB3UDRuM1FmT0pRSVlId0NoSzRtZVBGUEtXTEFMdGU5OGxKRnMwcHNuTmJvSE92YmJXMXBEcmRoeDlQd1JlVjhJRDMyNmlHam5zNjJvaFdUWlk5RG1ESGhPRFBEZlo5c3BVX21OQVZuNm9Ubzd1U3NOaVZLRDh2eFhNcmF2OTNWLXBGMFVaaXR0OHpCTE9FLTNuRFRjeVc0NUNhY2p3?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Bitcoin fällt unter 41.000 Dollar: Sicherheitsdebatte entbrennt",
+     "summary": "Meldung von Dosya Haber.",
+     "time": "2026-12-06T19:27:51+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Dosya Haber",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcy0wTUZvYzBJTFZqNGZSMnJFdmRrR2VlN2ZwZ0dNeHhINVlqbHhCVm5Ka25YaHJ3b09FUGJVWHVrRkxzQVRnMXdOM1pQNnB2WTFweFFKNzZtSk1LMFQ2Y3NOWGIxSkgwRjIxTUxyN3haa2ZudW5JanBtOHVRbllodU9ONlI4eXVpRWk3TWhZRnJILUc1d1p5NGNHc1I1djJpMkRXMW5rdHlOUQ?oc=5"
       }
      ],
      "verified": false,
@@ -830,20 +847,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "ChatGPT: Sperrmodus gegen Cyberattacken jetzt verfügbar",
-     "summary": "Meldung von Teltarif.",
-     "time": "2026-12-06T13:57:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Teltarif",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOdGRYc0ZRcjE5dTRJZWRmSXBSbHhlR3pldVdDYTJmRzh2TjNfZGZlQzJLcW5GRUVsOE9OWERaV3dra0RxdkhSZTNTY1l6ZGV3VXNJZlR5VDlsblF0NVAyRzM5NWQzV1ZtbGFGME9nTmxzVXl3M09WN1l6T0lFVXFQQQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -865,14 +868,10 @@
    "items": [
     {
      "title": "US-Geheimdienst NSA will KI-Forschung zur Verschlüsselung beschränken – Google, OpenAI und Anthropic haben bereits gestoppt",
-     "summary": "Berichtet von Golem.de, FAZ, Caschys Blog, Radio Siegen.",
+     "summary": "Berichtet von FAZ, Caschys Blog, Radio Siegen, Yahoo! Finanzen Deutschland.",
      "time": "2026-12-06T23:47:52+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "Golem.de",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNUEhnVDdIa2tsZUZramF6Q1pvTE44TzdoQW5JQmlZUmxXb3JHUmxRZGFpTHJVczl4Q3VqZk5HeDNJcFhkc2RNWGNTT2hCRmNrdzJ1QVN3RndueWJHUF8tUm1kUlA4ZWJWWmI4a0hwSzZRTk1CWkVROTh1RnNmVkVVOHU1enVONUp0V3RNLXdzZWltMmlBR0RIY1lyYnpPbEFWeEhLMEFVR0JCZ0gxTU02SQ?oc=5"
-      },
       {
        "name": "FAZ",
        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlBuZVNFT2M5a0t5VVFQY242NTZLaEpMMEVfaDh1amt3RXVORUUzeHpZMjZDNG9CQ1NIemJpODVvX3lkV01ubkhpbXNrV0MwRVF4ajc5N0JNUjdNQzRCY2dsdEdqWF9qaWdKa3RWWTVBbnRVOWEyNVhSNVpzNkdhWHRFZkZ0eUMzcGZTTGY5SU5ScmYtUzk4NW1UX01jZk9iNlphc1UwY2VYTWtYN21QZmwtVzJJVm1yN2tQajlPWE9kcEtCRFhidG45eTFiR2pzcE53cw?oc=5"
@@ -898,20 +897,12 @@
        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV1hGY21URThOZjZheFhpZGY0X09TdGpkQmJpOHJpZ0VvQ3hfMk5oNWpqY2V1NGttRHJqalVnOEVkV3ZGck1WalotcUJpa1FmWmt1bkxZZThPaVpzaUY4NVRKMHpNdnRMUjZWbGFZNGJMY2NUWFo3Ym5hcTJJUHliY0Fqb1NEZTJlWVZJU212c1RfRkgxTTFVTDJQclNTQnZTVlFTS2toTDhWTkJzWlZKVklWVXpzOEd2ajN3OUJxVVZOVFo5c3RaLW0yZ2pWVndlNkpBcnlUdXlQSkxlOEE?oc=5"
       },
       {
-       "name": "ComputerBase",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQYTQzQnBKUXpVZ3NJNVRpNUlxRFBqVkkzRjhseU5iVFcxNjlqWHcxdm0xMVlWd0NYazVudlBnaUh3dEczYldXbTk5R1l5cVo2YzJabzJsLWRoSEllQ0lyUEladDBwbjRMM2o1RDkyaGJFY3llLXBDMXI1NGM0cWRYMWhGcUJza1Rqa091TEh5SGEtQVhSWThsYnloMHVCVThCR1UzQXhpSE9UZk1XSWFIRXFNdmhTRVhkejQzaGpZSllud1NNY3BwWQ?oc=5"
-      },
-      {
        "name": "Netz Trends",
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVWhqNFVVQklvWElhV1FWR2c2VnJ6WEVicDNTcjlBbk9tQnZhMkFjOVVqaWlDWkdFcFV3Z0NqRXJfRkpyQUh2MU5UWDBhU29EV2pNS0dMMVdhbFRPUGtZcUVrTy1LWlh2S2hxWVpWclR6M0l2b0J1cU95cEdxOXlOMzY4Ny1HRWM4UFE?oc=5"
       },
       {
        "name": "Nacionale",
        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbmRrMGJfNk5pcWRBaWdvWXc0WjVuZ1NCaXRjTlN2bGZ2aGdJMmlNUzI0Z1BHbFdMQTZuZ2ozSC0yQkNXMzFMRUJteUh4bTJHTlZzeTRUdkRnMzhZVEhnb0tsNXpwZ0drNUFIZ0hrTDR0NjZJMklDVy1hRGJydjFYcl85b2VqU3JnQnp2WjA2NTBuQXF3RHFaZlhXZkxmV0hUd05VX0o1WE9aNTJQbUJJMDU4eGFacVB0?oc=5"
-      },
-      {
-       "name": "MarketScreener Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPQ09XdTJMMkhZN3h1T1pnT3VrMmpwS1IwUldxeTNGVEdBNGNobFg1eWNlNktralVGMzFfTkJFckIyZ3MwTnJZRFNYYWFZMUxfRExlQlBYb0liWVptWVJJUTMzMkRKWTRlMktGT2ZiTEFrekhJZU5yM3lVTmhzczQ0Tk9nd0lCUUFKVHZweGY2NDZzaGJxOEt5WHZlMzV5RGlRbzZFUVJoa0VlVzFJU2pGNURtVGE5M2x1VGlJRVA3Z0l0V3F3RlVreFg5N3ZCaFlwTEVueUdxZkZXWXU0cjBBS3RVck03S0FFNDMwaC1HdnJ3Q0NKQ2ZlbA?oc=5"
       },
       {
        "name": "AktienCheck.de",
@@ -921,15 +912,11 @@
      "verified": true
     },
     {
-     "title": "Sabotage und kognitive Kriegsführung: MI6-Chefin warnt vor „potenziell katastrophalen Risiken“ durch KI",
-     "summary": "Berichtet von DIE ZEIT, Spiegel, FAZ, Golem.de.",
-     "time": "2026-12-06T19:03:42+01:00",
+     "title": "Künstliche Intelligenz - MI6-Chefin warnt vor \"potenziell katastrophalen Risiken\"",
+     "summary": "Berichtet von Spiegel, FAZ, Golem.de, t3n.",
+     "time": "2026-12-06T21:19:20+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFJBYmptU2xyLTJIR1lJSDRkVHhIcEFKSEZNbXdZOEU4dnhaM29KRjEzamw3d1EwRm5XM2c3czlaSHQzN3VrZGdyMTFLODlyd0plZlFFNGhPYnFwak93dkNtWEpqLVh5ajJWMFNRbDc0UE5yTjBfWHBaTlRxbW1vNDQxanlJWkN5Wnk3aGVFNTc2aTRPS3AxSDhyRVpGM0JoUHpFRDZVYmU?oc=5"
-      },
       {
        "name": "Spiegel",
        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUDIwcWgtaHh4ZUh2THVqOXppQ0hQYzZuTndjUUdXeFQ2cDN0MU5ITkFGbExEQ2VtSUU3Ukk3Tjk4WTVNVUg0RDEwaUstNzhpZUpmZlJZX1ZKR0otSFRIdFhfYWVNV21SS0pmVVBqT1NULXdyQzNCelhmU204aGNUV0o0NlBvemhBMTM5Q19PT0dDWHRMbWZDU3A1Zk9HdEVXV2UyMU5TN2M0Zk1rUnFnMEU5SUliNjh4Tm5CRVppWGR5WHhUQ1l5WlZHWTAzeHRSZlp1WlFlaFNEbUc4elVUMWxyelU?oc=5"
@@ -945,27 +932,10 @@
       {
        "name": "t3n",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPak5IeUEyOFJrUVlQd2h3NjFmQnNrNmE3akk1UzNXeTJNNW9NWWFhYVFYbmVyWkxzbUlWLU1FSEhYVUczTno4ZWdGY29nV1hpMEU3cWZ4TFpvTjF5MU1BQkdoVmJIQ2VhX1JMdDZJMXNydi1pQnhEcVhxNFR1UDJzelgyV1FqV18yT25DZUpzeGxLa3ZoZEgtZnBITkNwdFhxNlVnRFVOUE5rOG53b19JZmpZRlVrYmoxZG1EdV9XZncxTXA3MjRtWUNn?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Grüne wollen bei Wachstum und KI nicht auf der Bremse stehen",
-     "summary": "Berichtet von DIE ZEIT, Tagesspiegel, Vodafone live.",
-     "time": "2026-12-06T15:03:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmpOMmtVTjN5eUpQbEJOWjI5S3VXaEI2Z3dYdldMb09zc0VfNEZWbkJFUTZJbmk1R09LRThOUVRPeXRSQlB4Q2pLUWRUZk9HVTJSblNWSUNmcHMwcHBoU1dLNk1vcDk1MTY1SnYtV2pOdER1MFpxMUlNRW1Fb1RQWVZFdTJVWmtHdHFGTndsQVJnWm1FX2c?oc=5"
       },
       {
-       "name": "Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTWprUG5NQkNmd3lZQ1JQXzVPT0xCVzQ1eW5MNU9ScTFfZkk1OEkxQVI4SGdLd1Nmei1iZEVaMW1pdXMxeEJGbGRIcGxJWktVYm5nSVkwMjNtOWo4MlNZLXY4WVJQTUFIR0R3QTh2UGFFMVVncHQxUDJmd0hxVFg1d09QUGZ1V3h3LWpBelN2TjNHT1p4LXRfbjVwOGFtZlZPUlRkUEUyWkNvaGt2bmFvcFU4eU5FVnc4YXIwRVZKOWk2b2dTcElfWGRDb2xJYjcyVjhqQUtBd2p4OE8yT2c?oc=5"
-      },
-      {
-       "name": "Vodafone live",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaks4RUZjVVZzUzFLTWlPVjJLVVhfdnJFT09ieU1kX0R5UHVRYnR5YllyZXJscDZaLWhocHpESWpaSmVZdWpKMGhmMWdBT3hHRWQ0R1QxSHdQckQtcHpjYTNuNDlWX19XSTVKRXl1S1NING1KVVhWVXNSQ3NtU1VGSkxsNEYxelR2a2xFR0NWR2ZLSThqWW1mYmhQaWF2SFZXMGtXQm1GREZ0OWJEMGFnT0hrMW83MmFoN2Jn?oc=5"
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWjJoNmNtektfeEdCejVib0lBZTVQakhGY214NUNJS3hjTjJDUF9KWUtfY0kyRDJDd2NUUW9rNVdENXZQN3ZjRE5jNFBCMTI5WnExeWdETG4tMGdRaVZLRE9qckF5SVlLc1paZTd6OFhyWmlCcE40SzNvTnFvVnV6MFNfcGRHTHZRNU1KMjhQdUVoNkozQnVYYzZR?oc=5"
       }
      ],
      "verified": true
@@ -1022,87 +992,91 @@
      "verified": true
     },
     {
-     "title": "Panel KI-Strategie: \"Fortschritt für alle oder Macht für Wenige?\"",
-     "summary": "Berichtet von ZDFheute, ZDF.",
-     "time": "2026-12-06T13:42:12+01:00",
+     "title": "Grüne wollen bei Wachstum und KI nicht auf der Bremse stehen",
+     "summary": "Berichtet von DIE ZEIT, Tagesspiegel, Vodafone live.",
+     "time": "2026-12-06T15:03:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "ZDFheute",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPbmN6R1A2cXFtVFBKR3h3a1R1TllMRVNaOTRtQ04xcE9HUnAtbU5ZcXVhRkgzeFc0YjZsZGtuY2tIZElMOTk5cnVWMl9pT2pvLUtJRjRIM3ZsOElPWjBIZGdHZ3lGOFd3amNTYXlHZG1BbnBMTml0YndiWmFTSlFGVzh3THdnQTNrdU5tYklRcFoydWk3LW1oQUdTMjVLc3pQMU5sM1ROemFIVjVKOGFMWWpmc2dvclFtbnltbUZkMFBZOUNq?oc=5"
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcmpOMmtVTjN5eUpQbEJOWjI5S3VXaEI2Z3dYdldMb09zc0VfNEZWbkJFUTZJbmk1R09LRThOUVRPeXRSQlB4Q2pLUWRUZk9HVTJSblNWSUNmcHMwcHBoU1dLNk1vcDk1MTY1SnYtV2pOdER1MFpxMUlNRW1Fb1RQWVZFdTJVWmtHdHFGTndsQVJnWm1FX2c?oc=5"
       },
       {
-       "name": "ZDF",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTXd5azBibHFScUlKNmhjNElma3l0WDB6RVl4U1BSSE1xVGRzdm9uZWpyMlFGRWhIbjl3OTQtYzJnX1hveExJSlZGOEdKTHpyUkc0SDRzeElNc091aTNXWU55REp0OHFVTjBjMWxyRi1qMlgyNHFtbVVBX3lwNUZ5d2wweGw2NFR3eWNFVlk2MjlIcUN6ZGdJNnN4REtVbTRxNHplV0xRMUFUMEJMM1FjZXVUa1ZOdEZ4aEN2TVhWSElfQ0lTZnQ0WmZUQ280OE5xY0JDVXdOMGZodUpkWG1NYXRZQQ?oc=5"
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVVBmeFZzVDlnTzl6bFUxTXlhOU5SZE1VSGpjczlWVjZEcnVWSU5Pc3hfQWw0Xzg3UmVyMnFrQ1Zvd29faVlBWTlOaG9jT19LdXFyMmcwSHE4VVlyNzZ0MFFmRUNLLU45RmpvWjJfNHR2ZWRBOXVZdlNyZGFPWUlyaUlwUFFYTGEwUWcwdGdnTFd0dHpxelZETWpoMWFoQ1BQRDJxYW9GTll4NVRZVmt3ZDJJZFVIWWlCRlF4c3FNMjdTanFJa0xaam0xTnJPWnF2eVBHUTJZNA?oc=5"
+      },
+      {
+       "name": "Vodafone live",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaks4RUZjVVZzUzFLTWlPVjJLVVhfdnJFT09ieU1kX0R5UHVRYnR5YllyZXJscDZaLWhocHpESWpaSmVZdWpKMGhmMWdBT3hHRWQ0R1QxSHdQckQtcHpjYTNuNDlWX19XSTVKRXl1S1NING1KVVhWVXNSQ3NtU1VGSkxsNEYxelR2a2xFR0NWR2ZLSThqWW1mYmhQaWF2SFZXMGtXQm1GREZ0OWJEMGFnT0hrMW83MmFoN2Jn?oc=5"
       }
      ],
      "verified": true
     },
     {
-     "title": "ArtexPot zeigt Sicherheitslücken der ARTEX-KI-Plattform",
-     "summary": "Meldung von KarloBag.eu.",
-     "time": "2026-12-06T23:25:38+01:00",
+     "title": "Taiwan arbeitet mit den USA zusammen, um den Umschlag von KI-Servern nach China zu untersuchen",
+     "summary": "Meldung von TradingView.",
+     "time": "2026-12-07T00:23:37+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjg3VnBHM2xUWUVRZWhzQ1JYVkVkSGxhYWZBYUdfNlFwd3k1QkhSQmNfdEE1YzBfNUVCdGEzanFUX08zd2hWVGdmQjRxNlhpbGRBSnRESzBqNW9mYndKUmVYTzhmU291VENoYVFUbUZiTjNoYXE1YWNNWWQzS2tIOEh6bmxKcUpUVmVkMzJvYWZPSkwzZXlvdkY2MUVoUXdoaThuNjhMbUJzY2lhY1hmMlVhSDBIMTllM3c?oc=5"
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9nSzczOXVZLVNkOTk5Q21MM0lWemVnNFdoOWg1ZVBVTDhSWTJQbzBsSnR2cUpiMjR5S1NlZ3hBSUJHT0FUNVlMV1BDZlhhaHF1am9BR1lmTzFRcmI4b1EwaHVJWGQzelVRX0kyTy1STEplOEozcHdj?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Anything stellt KI-App-Builder ein: Fristen und Migration",
-     "summary": "Meldung von KarloBag.eu.",
-     "time": "2026-12-06T23:23:13+01:00",
+     "title": "Wenn KI einkauft und Stablecoins an der Kasse ankommen",
+     "summary": "Meldung von MoneyToday.",
+     "time": "2026-12-07T00:19:46+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeXJtSE5mQW54ZlVYZHBIZFJkUm5BbDdHMHc2bHoyVVFRQk5vbmlrLVY3UzFzY2tpWk9qMTZzZUtwM3ZUX01NOTlrTVRGVy1IdkNUZkQtVUxEYjBsZ1BHeXd2eGN4a3lZNUJtbUQyQ1picFdYMEtaZXJyWHZJYlVSSmptQWNuaHR3QU9veW5MTGlhd2s5dmRXS3JTY1I2VFdmWC1QQ3dRczQzRVU5MXhGR095QWdhVlhI?oc=5"
+       "name": "MoneyToday",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdEVJT2pwbDFxdkxZMzV5cXFEbTkwTUlRdUlPVldjSE5tb2s2Vk9QT2F5ZGFPdzFCWFpUT1JteVhKcW1kV29XOTBOREZ3WjBrOUYxN2QxdFRsS1d1NzVpNGV3ZGc4bEh2ckc3U3F2eXNfV1Y4RC01MlpTc2lPbzNlMDJxODBhTXFDSDg4MVhB?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "OpenAI-DMCA-Klage: Berufung erlaubt Klageänderung",
-     "summary": "Meldung von NeoTeo.",
-     "time": "2026-12-06T22:46:36+01:00",
+     "title": "Vom Zeitungsjungen zum KI-Unternehmer: 19-Jähriger gründet Firma in Monheim",
+     "summary": "Meldung von LokalKlick.",
+     "time": "2026-12-07T00:03:49+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "NeoTeo",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNV3NISWhURTF1SEZWQTIxeWtzVC1VdWFnM0szSFQ4eTFVNjlDX3ZpRE1iRlFqNWprY0tPSHBFYW5JalZyYWxwckRIZjhiRU4zZWNtdkNaQ2ItTmg3bW9aem1DYXB4cHhGSEh3cVgyLVRZUnZLX1R1Mk9QWDJRSUg0VVRIS2E5Rk1zallpNjdiYkdCZw?oc=5"
+       "name": "LokalKlick",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZTd4a3c4Z2p1b1paQUFNN19HUzJGNVQ4RkVGQXY4RTFqTjFzYWY5RzBlVFZINVFBbHc3clNiUFo0Y3d4RkhJU19ENFhZS2JSWC1KZWFkdFBfUGNPUnhfZDduMU5ETFJtandPaWVSbUxJYThuTzhwZUphVE9FNnR5NmQ5TzhyLWxnbVFFS3ZJc0dUbHdnbmxpbFRBR2FGSTQ?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-     "summary": "Anything is recommending that its app-building customers migrate to rival Replit.",
-     "time": "2026-12-06T22:42:49+01:00",
+     "title": "Nebius Aktie: KI-Rechenzentren sollen sich nach 19 Monaten bezahlt machen – doch der durchschnittliche Vertrag läuft kaum länger als ein Jahr",
+     "summary": "Meldung von AktienCheck.de.",
+     "time": "2026-12-07T00:03:00+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNLVpkWEM1WG81VThqNklLaHRlTExUY3ktTTBWODAxV253ZXVEaEkwQXpORXpvVGh3S3lqYWNYMG4yT05Yemd1VkFQa3JkVkd2ZVJYTXJqZGQ2WXM3RFhHQm9JQmNOR01PUjRUbnU4bHA0Tm5UeTR3Rkd1ZTRTY0RpZEV6UTFNUWVMZG1hRWE5c2V6R3Bab1F4TlMwaTdCYU5BbEE?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "KI: Deepseek könnte offene Modelle einschränken",
-     "summary": "Meldung von Table.Briefings.",
-     "time": "2026-12-06T22:26:02+01:00",
+     "title": "bits&bots: Mit KI mehr Zeit für das, was wirklich zählt",
+     "summary": "Meldung von GrenzEcho.",
+     "time": "2026-12-07T00:00:00+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Table.Briefings",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTFNkR0ZYcDlYTnpMSXN6SmMwRkxnV3Z0eTBhSzJmeUxjZzU5TFFxZ01fMk52dnNjcVZHckFFRS1HUzdrb2FSVWFXV29RbC05WFZQZENvYzdCUTJGYVRocGxPeUtnNEYzT3o1YnF6RXhBV3BkazhFN1ZlTl90bkx0VWZpaTFOZw?oc=5"
+       "name": "GrenzEcho",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNamRIdmp0MGdKay1ETXNiQThJVEhIY3Q4SFA3OWdJdEp0ekZqMy1BZHNWWXFIelFxOUtSTmpmSmU1VnJJSWtZNkVRRWwyRExMNHpzTlFJYnFTUUU1SWVWSnhjYXNYVk16OHhLZ29OZU15RlB4TklKTEJqWThObkpjZ0lhQXVDVVRJSlNzOE4zZDZOMk1RNktlM1ZlY3pOVTF5ZVh5MW92cw?oc=5"
       }
      ],
      "verified": false,
@@ -1126,6 +1100,20 @@
    "icon": "building",
    "tint": "blue",
    "items": [
+    {
+     "title": "Rüstungskonzerne: Umsätze in der Rüstungsindustrie steigen weltweit auf Rekordhoch",
+     "summary": "Weltweit haben Rüstungsfirmen ihre Umsätze 2025 gesteigert. Russische und US-amerikanische Unternehmen verzeichneten nach Angaben von Sipri das stärkste Wachstum.",
+     "time": "2026-12-07T00:01:05+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/2026-12/ruestungskonzerne-sipri-lockheed-martin-rostec-rheinmetall-gxe"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
     {
      "title": "CDU einigt sich auf Tamara Zieschang als Kandidatin in Sachsen-Anhalt",
      "summary": "Kurz vor der Ministerpräsidentenwahl in Sachsen-Anhalt hat sich die CDU offenbar auf eine Kandidatin geeinigt: Die bisherige Innenministerin Zieschang soll nach ARD-Informationen am Dienstag gegen den AfD-Politiker Siegmund antreten.",
@@ -1172,27 +1160,6 @@
       {
        "name": "Deutschlandfunk",
        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYWNibUhmZGU1QnRnaG1xdkMxME5haTVWMWk0QXh4SVdyRUJ2RXdLTW9LN193ejFaUE9UVTlLTUMtNExiZjZ5Q0l0dlhKUFBkbXdweXo2eEFDODBUcUlJcDhTc3FocHF0eTFXRms4OHhmYkdmcEZpNW9ENWZBN1Q1eTNFclFyenhzSHZNVExQN0UwVHdYcUdNcU5RRFJCd3c0NHRQVVphQXlqRXV1ZndTdDBYMENxZG9fTFFfX3VvRE5oSVdoTS1WQy1R?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "„Keine Faschisten zum Ministerpräsidenten wählen“: Grüne warnen CDU vor geheimer Wahl in Sachsen-Anhalt",
-     "summary": "Berichtet von Frankfurter Rundschau, fnp.de, Kreis-Anzeiger.",
-     "time": "2026-12-05T10:58:07+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWpiSjJZeUNZSlQ1WFZyU3ZkYjNiVVdUcDFYbkY4TG5CbWY4OXdEY2JzS1h2TkpSMG03SjZqaVpEbGxnNlFBTWJKejktU3lBb01fSUlZSzVWcXFMZnA1UnFFREdOb1gzYWV2TGRWOXZoSGxsS2w0S3pqeER1bFUteXBvRTBNVERsek42dUh3OHN6THY0bGNIV2xSQktoNUFseHFqNnlCOF8?oc=5"
-      },
-      {
-       "name": "fnp.de",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzBIRVhaX2ZRcG9sR2s1ZVhlR1BLbWktYkNJcWJzUG9tZlRZZnpSTHUtSjdjYkxvc0JzSHZncHpTMWRCNG13SUFxbHNhSHhtQVFMXzg1V3hiZFNaNl9xWW9NTWc3TDl2VWRrb3VNLWRFU2Y0SHVIeTVOZUdWS3NqblZYS21WVm9iYVZWT0dLam9YOXdJMk9PdExsQXhtcHlxUkIxS2g5Q1lFdw?oc=5"
-      },
-      {
-       "name": "Kreis-Anzeiger",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmlTZDRBZUJSWTd1WnVsRTFiclRjSi1ZQTJlS2U3MnhIelk0VGd5enBSLUVRZFd4dUJTXzE1cGxKN1JsaE1WUTBfWWp3NzNZT190QS1WOWNQYmxqbHF0NGkyMmJNMXdRbzBBOGxtQlRfS3dHdXpCaXVyXzhpMXBVdHNzQnZfU2ExZS1sbFU3RGJYdks5WlpmZDZpSTJnMTBvUzRZYnJ0RVJxUVpRRTJSNHFlT0pYdHh4?oc=5"
       }
      ],
      "verified": true
@@ -1300,6 +1267,27 @@
      "verified": true
     },
     {
+     "title": "„Keine Faschisten zum Ministerpräsidenten wählen“: Grüne warnen CDU vor geheimer Wahl in Sachsen-Anhalt",
+     "summary": "Berichtet von Frankfurter Rundschau, fnp.de, Kreis-Anzeiger.",
+     "time": "2026-12-05T10:58:07+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Frankfurter Rundschau",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNWpiSjJZeUNZSlQ1WFZyU3ZkYjNiVVdUcDFYbkY4TG5CbWY4OXdEY2JzS1h2TkpSMG03SjZqaVpEbGxnNlFBTWJKejktU3lBb01fSUlZSzVWcXFMZnA1UnFFREdOb1gzYWV2TGRWOXZoSGxsS2w0S3pqeER1bFUteXBvRTBNVERsek42dUh3OHN6THY0bGNIV2xSQktoNUFseHFqNnlCOF8?oc=5"
+      },
+      {
+       "name": "fnp.de",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdzBIRVhaX2ZRcG9sR2s1ZVhlR1BLbWktYkNJcWJzUG9tZlRZZnpSTHUtSjdjYkxvc0JzSHZncHpTMWRCNG13SUFxbHNhSHhtQVFMXzg1V3hiZFNaNl9xWW9NTWc3TDl2VWRrb3VNLWRFU2Y0SHVIeTVOZUdWS3NqblZYS21WVm9iYVZWT0dLam9YOXdJMk9PdExsQXhtcHlxUkIxS2g5Q1lFdw?oc=5"
+      },
+      {
+       "name": "Kreis-Anzeiger",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQmlTZDRBZUJSWTd1WnVsRTFiclRjSi1ZQTJlS2U3MnhIelk0VGd5enBSLUVRZFd4dUJTXzE1cGxKN1JsaE1WUTBfWWp3NzNZT190QS1WOWNQYmxqbHF0NGkyMmJNMXdRbzBBOGxtQlRfS3dHdXpCaXVyXzhpMXBVdHNzQnZfU2ExZS1sbFU3RGJYdks5WlpmZDZpSTJnMTBvUzRZYnJ0RVJxUVpRRTJSNHFlT0pYdHh4?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Großspender treten nach Annäherung an AfD aus dem BSW aus",
      "summary": "Mehr als acht Millionen Euro haben Lotte Salingré und Thomas Stanger dem BSW gespendet. Nun verlassen sie die Partei. Im Interview mit dem ARD-Magazin Panorama kritisiert das Ehepaar die Annäherung an die AfD.",
      "time": "2026-12-05T10:44:55+01:00",
@@ -1332,20 +1320,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "Kein Geld mehr: Städte attackieren Merz – Krise muss Chefsache werden",
-     "summary": "Meldung von RP Online.",
-     "time": "2026-12-06T21:30:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "RP Online",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdkpZb0Z5RzlVZTZaMDRMUThYU29LVGFPQ19sSnlKSUtOcDhldi1uWFhwdFNiRWpHMjlqQWZqd0xMLUZrb0hRRUUwUjlUX0Ixd1A4SGNXTjZkSnNVMjJ4ZDhpdlU3NmJ4THUwYnhRZjg0VnVlYmNMTE5XYXFXWi1OX3h3azItdkRRTENxa1lLb3c0LTlsQzZhNjlYazl4NWlQVjhreXR4eklwMHdzaUpBLTZVZUpueHFsV2VIekdvZw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1465,6 +1439,62 @@
      "verified": true
     },
     {
+     "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
+     "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
+     "time": "2026-12-07T00:36:49+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
+     "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
+     "time": "2026-12-07T00:28:36+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "„Friendly Fire“ – US-Militär bestätigt Abschuss des eigenen Kampfjets",
+     "summary": "Meldung von WELT.",
+     "time": "2026-12-07T00:16:30+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZk5WZzlsb1c2dk1ibEZJV196eUpEa1g0WTlNejVWTEtaWnFUQkQyV1JwQXlPcEs4OXV4b0ZOTnZWcU9iaDUyQ2FTRVNxSGxFcmVWVWVndVd5NUlYZnlucTc4WTVsX01kcDRmNG1RcWFfWWx1MkRGOTZqZWNqVHpXcUc4eHVIdFN1TGV2UVVfUHl1c1k3RnJjby1veTR1YzA4STNQWUFyUUlPb05lejkxd1NzMU05T3M3d0d1OHdqQXRkMG5iTGJhVTluYmR0Q2tvaTI4ZDA5TV9IQ2MxdS01dTFTZ2FoZw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "SIPRI-Bericht zur Rüstungsindustrie: Die Welt rüstet weiter auf",
+     "summary": "Das Stockholmer Friedensforschungsinstitut SIPRI hat die Umsätze der größten Rüstungskonzerne im Jahr 2025 ausgewertet - und meldet einen neuen Rekordwert. Dabei steigt auch ein russisches Unternehmen im Ranking auf. Von Jana Sinram.",
+     "time": "2026-12-07T00:03:13+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/sipri-bericht-ruestungsausgaben-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Watch: What hurdles remain before a new Israeli government forms?",
      "summary": "Gadi Eisenkot told Israel's President Isaac Herzog he is ready to form a government. The BBC's Jon Donnison explains what hurdles remain.",
      "time": "2026-12-06T23:51:59+01:00",
@@ -1487,62 +1517,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/6/qatar-pm-says-middle-east-security-must-come-from-within-the-region?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Qatar’s PM says ending violence against Palestinians is a priority",
-     "summary": "Qatar’s Prime Minister said that Qatar ‘is going to support’ whoever Palestinians choose to govern them.",
-     "time": "2026-12-06T23:07:48+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-ending-violence-against-palestinians-is-a-priority?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Ministerpräsidenten-Wahl: Drei Frauen gegen Ulrich Siegmund",
-     "summary": "Meldung von WELT.",
-     "time": "2026-12-06T22:45:32+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNWJ4RWRxaXhyaFdDcUFKckk5dGd3Zk1fQzlmN0J5bXR2VHJmcnVTSWxsRkpQamtrLWtvRzZvWTg5Wl9QSzY4MHYwYzlKUmdfeGwyRHVQOUJLR1NNbXFELXozQjZsMFZNV3N2ZlJTeHlfUWNoVi03eWJjbnpvMmp5b2tvbW1iS2NGMzE4ZUMwMzdDelFZcXNETTJmbzBzY0JLbEdKZElXOU1oMFJDXzVfZ3l5V0Nqa1l3SFJNVlVJSUR1MHpKSFJ3MkJXQTF5R0pxZWh6dTd5UVE1T3V0bDBDa25FUDliSGtNcFEzbXh5NWVCUi1ERENSZGZXeTk2UQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Watch: Destruction as tornadoes hit southern US states",
-     "summary": "Multiple tornadoes have been reported in Texas, Arkansas, Louisiana and Mississippi.",
-     "time": "2026-12-06T22:27:27+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Five children killed as landslide buries family home in Ecuador",
-     "summary": "Heavy rains linked to El Nino also caused flooding on Ecuador’s coast, where at least three people died.",
-     "time": "2026-12-06T22:17:08+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/6/five-children-killed-as-landslide-buries-family-home-in-ecuador?traffic_source=rss"
       }
      ],
      "verified": false,
