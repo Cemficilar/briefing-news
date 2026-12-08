@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-08T05:00:55+01:00",
+ "generatedAt": "2026-12-08T06:00:50+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -108,6 +108,23 @@
      "verified": true
     },
     {
+     "title": "Bitcoin: Hebel unter Druck",
+     "summary": "Berichtet von Cryptonews.net, AktienCheck.de.",
+     "time": "2026-12-08T01:52:06+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Cryptonews.net",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtZWMwLW8xTGdrQTFUazg0T1NTb0NSY0gzeXAwTzlXVmg1TEpIS2tvSGFlUmVsVHRQQ2E4WWVNNGxDQ1d4TUczQmhCS052bHl4ZjYySk02ZDJoMHJhOU9Z?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JWEVKTE5lck1kX0NEbUNySV9zczRTMG45WDhrQ084T3RDbUdMRHJES3RJTmdMeXZSQUJhcHBUWVdEQk42STZhRVZDOG1YTHk5amZBT2lVMTloOEY0Ulc5LTFUVFh3RGs?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Binance-Chef: Bitcoin-Quantum-Panik sind unbegründete Gerüchte",
      "summary": "Berichtet von BeInCrypto, Yahoo! Finanzen Deutschland.",
      "time": "2026-12-07T23:56:58+01:00",
@@ -205,20 +222,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "“Bitcoin war schon immer ein Risiko-Asset”: Arthur Hayes über Crash-Gefahr, KI und Hebel",
-     "summary": "Meldung von BTC-ECHO.",
-     "time": "2026-12-07T19:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "BTC-ECHO",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQYWlnMWFJUThsQXQ1Y1VqMklsck4yd1c1ZWN3SEw2VWNOV1dQOWtoLXFEenFRcFdpc25lejdJSGRjdzduemdDM05rZ0lOalJIWW9lQlBOS0lzY2FIVHQxOGVXZ3c4ZjF0NHM0ZkEyVldaWHd3dXNhczBQeUVsRnNKQ2xkNFBlcFU?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -264,9 +267,9 @@
      "verified": true
     },
     {
-     "title": "iShares MSCI World ETF: Anleger stecken kräftig Geld rein",
-     "summary": "Berichtet von Börse Express, SuaraGarut.ID, Börse Global.",
-     "time": "2026-12-07T16:07:07+01:00",
+     "title": "iShares MSCI China A ETF leichter",
+     "summary": "Berichtet von Börse Express, AktienCheck.de, SuaraGarut.ID, Finanzen.net.",
+     "time": "2026-12-07T17:09:03+01:00",
      "importance": "high",
      "sources": [
       {
@@ -274,8 +277,16 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdXctSUJYU1NsMFR0TERwMzAtWVVHdlZnOUYyLVowT2Iyb2hla0xwTEwzUlpaSnhJT0taU3VQMm5BMXlJOGxqdDFmbzlUOVdqSlNnX2tZUkU2Q2NQYXVqb1JMTk4xRDJhZUN1R0pKY2k0RkwyZDhydXBSQjdSaVJoVWwtZEprUEJZOXJpTWNTOUVBU0hJSndkNWkzVnV0Zw?oc=5"
       },
       {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LWFFZSW1OMFVuaHlnYlNLb0lmNHIzNFNiT1Z3c3FrejR3ejljTkUyQUZONWEyRlFtbXo5SEdmcTFEal9Xc2VyV19ZUVFVMDliS1B1cFg3QTA5SmQ3YzFtNzdUdENoZjFKNER1YWNac29pSHM?oc=5"
+      },
+      {
        "name": "SuaraGarut.ID",
        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xUlA3d254ZzFWalNDeHRrazFoMjM3OEh1ellna2syOUh5clhralpTMzdSVU1CeTFjS3k0dkE2b1ZBd05SSVpZQmY0VmgwV05idi1ZcVgySXluUkMwUUloMVFkc2s5Zw?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlpBSVFRZ3Y3cDhhdWU0dHBDZE43NHdqaUtGSDV6UUxPaGNXRmtOQTgzb2xXR1llZG1MY2hEX1NvR1BXYVNpU0tVM0xtczh6cEVBd1oweng3eU1yNkdkUlBtNUY3ZmZuTlFzNXNBTDJLTlhRUXZNb3F6NldHQUJ0M2VGRF9YWUpSWEYzVm83TGk4ak9wQ2JpUQ?oc=5"
       },
       {
        "name": "Börse Global",
@@ -306,7 +317,7 @@
      "sources": [
       {
        "name": "boerse.de",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQTAzV3RhVXVOdVVEQmhhdkFhNDF0NjNTdUwyNDEtLUpHUXA1X3hYTkhsRjhNMUlFd2xweXZPdGdMaE9ldmdyY1l2ZXg2dDY3RDBUU19nZzJSMkw1TEZ3b3ZwbEFTakxyb09IMlpqWkxINnE1WFRPYmtQVktwNU50YTYtWVpCYTZNR0RwRF9R?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPR1JmNXVkb05jcDA4dzk5MnBFRXg0eXVFbEI5OXRBODV2V3BRa3pkMXBoUEtoZDI4QkRFQnlubkhwRTY4cE1ud0EwQ2dyN1VZM3JXSUxrc29mbVJaOTl6c25PbFR5RFNac1JoWUNrWERtMkU1VGtQZE1UUDRWX05ueUFxNk43d3JicXlpUmtqNFdUQ3JD?oc=5"
       },
       {
        "name": "Finanzen.net",
@@ -350,23 +361,6 @@
      "verified": true
     },
     {
-     "title": "Xtrackers MSCI World ETF 1C mit Kursabschlägen",
-     "summary": "Berichtet von Yahoo! Finanzen Deutschland, Finanzen.net.",
-     "time": "2026-12-07T13:39:03+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZ3ptQTFUMzY2R0REc2FNSzlHVmZMdDYtd0ZxSzBINFNvenFDMllvQnpVcFdUdUpHRWJ6cXVVMTBnV0lLMTNXd3J4TExiUnBXZlJuSXQ3OUVSUjROZFljNXZtd0tKc19YZjFfQmo4Q08wbHBrQnZFc1U2UlJreEhWQmE3SnI0SlZtNk42d3AxaFBKQQ?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTVRqUDFMdVVpUGJmaktDclhaV3p6M3Y2R1Nhak1HT3pRc3JtMmh3R2tRWDBlaV9JcGt3a3hOM05BRWpMVjNDMnFiTFY1TFdJMlJaX2w0UHNsXzU5NjB1S29OQ0lRYmp0R043WGROa0Jsbl9wYmZjWl8wQTFIN2wyMVVPVkVjQXFRWTZsQVlNRmt0SW5sNURXN2RvTXJPWUh2?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Vanguard FTSE Developed Europe (VERXA.XD) Performance-Verlauf",
      "summary": "Berichtet von boerse.de, Yahoo! Finanzen Deutschland.",
      "time": "2026-12-07T06:11:52+01:00",
@@ -384,14 +378,14 @@
      "verified": true
     },
     {
-     "title": "Fokus auf: Microsoft, Thyssenkrupp, British American Tobacco, Johnson & Johnson",
-     "summary": "Meldung von wallstreetONLINE.",
-     "time": "2026-12-08T04:30:00+01:00",
+     "title": "Geld vom Staat nicht liegen lassen: 8 Finanz-To-dos bis Silvester",
+     "summary": "Meldung von extraETF.",
+     "time": "2026-12-08T05:31:20+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "wallstreetONLINE",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSW5rSHRqblhiSjBIYkU4aWFvcGJ1cXFDc3pLVGJlQTdJVXB2LTB5ekZsa1ViczJuckxuTTZjZTlxN1NFbG8wQkVaX3FXRFdvWXpMdWJyamt0Ym9YU1ZqV2R5Y2xnS3k5R2g3MzRqMWtYb2NTOF9WcEI0S25COHhuWjhnSUo3VTlIVDVhZy1YYXVZU0dCaWhjZEhGdDRPbFlCOVU4WTFISWIwUFphc2tqRUExMHRyWVo2R1RtMzAzanA0R3VCYWxDdTAtQ1hsY0FQU3hHQlVZUUdfSi1Sb2c?oc=5"
+       "name": "extraETF",
+       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjSDZDcEhubEFHcHI3N0Z1bVFENUFoTkhVQWxjNmhWdUFBU3JBZ1hTZWd6ZlB4MkY5MjhTX3JzRi1VUktZNW04SFNRN0dQbmV6NVRCVVN4OE5ac0s3LTVJN3ViMmxaNEE?oc=5"
       }
      ],
      "verified": false,
@@ -426,6 +420,20 @@
      "singleSource": true
     },
     {
+     "title": "Frankfurter Modern Value ETF (LU2439874319): Rendite, Strategie und Kosten",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-08T03:22:25+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUXhHeUQ4X2hZRGpPQ1hfRjdrRGlnTHdXQnF1T296d05OYWFvd0k3RzJEcmZKS3Vvc3pWdnJfaWQ2amFmcXIyMC04V05FQ1M0bFJmT2REOXJJTGVMMUZJdkswdHRfekFrTnc0QWpfQnRtZXZvbkNjOTVpTklGRTM3MWxuSVY4QzhLZ3Q1dHZVaklSbDZ2X2R0d1AzeDdXcDRhcDI4QnNDZEVTZU9sR0lkRG1WYXkyczk5ZUFSdGR2bUhKaDFhQWxTeG15OXBlYUMx?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Jahreschart | Tageschart Goldman Sachs Alpha Enhanced US Eqty Active UCITS ETF USD A",
      "summary": "Meldung von boerse.de.",
      "time": "2026-12-08T02:36:15+01:00",
@@ -433,7 +441,7 @@
      "sources": [
       {
        "name": "boerse.de",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPekxjTHNWaklMc01JX1pfSUFhM2ZnUjZmS3RUSmZvc3F1N0NGU1RrWl9aZlFhRWJIZlBYNDNGQkNwcENETG9nV3pkcmtFeHdVOUhNN0wxcHpYLXVGcWE5WWpaTVdqSzhfdHh6ei1kN3FZQkhYRkZkMkp6SmJpeXJyZGtReXlvLUdUUGFkRmtRcmtrdURUcDJnOWQzaXo?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcXpEdEMwYS1TUUo1X0k2bXc5elRfemhONDZCNHJreUtSMVZCcGIxS3dYZ2k1OWExX3cwVER4TC1iei0tY21oeXdhOEVBbDNNd3BJOHlGM2ZvNmEyRVRNM0xDTVpVVVRrclpZQ2xtdWltVkpIZWk4UWU3b3RWcklIb1Q5YXZ6SWRGREVNNk5KNS0zVmZxYkxyTHZNQXBDY2pFNDMw?oc=5"
       }
      ],
      "verified": false,
@@ -457,6 +465,20 @@
    "icon": "bell",
    "tint": "indigo",
    "items": [
+    {
+     "title": "Nach KI-Flaute und Anthropics IPO: Wie steht es eigentlich um den Börsengang von Open AI?",
+     "summary": "Meldung von NZZ.",
+     "time": "2026-12-08T05:30:00+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "NZZ",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPN0JjWllrRnBaLVVBR3p2RjAxT3FDM1RVSmx2VjhVYVFpd0packVXZW4zQ3hkVHhxdDVteHp3UExWQ1BURVVITjBhbFBMRkFqMVU5TU1QU0xncWFvNmdMczF4aDcxeTIwRWt5ZWIyY291aENyLXJmOG96M2dFcGZFTXVBQmpoMnhUbW93WS12ZW5rUTBGUXRHZ2g2OWhIdWFmYVJTYXFWOTRuaFRVOXhhTDJOTTF2ZFhoeHU1WExQMVJmaG5RTXJiUFFlTUdWQQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
     {
      "title": "WHI Holdings verschiebt IPO über IDR 11,3 Billionen wegen Datenleck",
      "summary": "Meldung von IDNFinancials.",
@@ -493,10 +515,27 @@
      "verified": true
     },
     {
+     "title": "SpaceX-Aktie schließt mit über 19 Prozent Kursplus – Elon Musk offiziell Billionär",
+     "summary": "Berichtet von Kurier, WELT.",
+     "time": "2026-12-07T12:44:20+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Kurier",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TkYyWmZ6aVRWU04xMDFnWVB4WFpIUTJRaGFTcU9UUFBRZHVvakJwVGI4WE8zZlJjSzdDZk9Pd0cxUXRJemRoODVyWmhZc1NsdGg4RjR6Z2p6bFdGT3NYQ0Z6NVMxdGJuaVhITUNNZFNCZm1H?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOXh1dDA0RXZNQW9VUzF1U3FRc3N1NjUxeG5oX25VWHVnN0h4LTUxYUc0LWkwd1B5Z0JEUzNsZ0diZ0ZxclF0ZXJHUl9RTEpMakROcFEyVHBFbEZDRlljMngyemwzcnFraUZzOFFzUHdDTnl2M2x3S1F0QjBmSjRPOGJ4N1A2NU5RUktsVEJ1bkNmSVBDRWFjM3EzdUdzdlJhckR1SGlRVDUwcWcwbmpaWEZwV0JuLVBkZGhJa3FxY3NZRGhCTW1vWnh4Z0VrV29yNFphWW5HUmZ4UUlkX1YtRjY4TXM4UQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Anthropic: Rekord-IPO trotz Börsenkursrutsch",
      "summary": "Berichtet von TradingView, Investing.com Deutsch, wallstreetONLINE, FinanzNachrichten.de.",
      "time": "2026-12-07T09:12:00+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "TradingView",
@@ -517,23 +556,6 @@
       {
        "name": "trend.at",
        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQ1R2WDdvcjdTbGstcjFOQllxUnlWSmJLM3FnWGJSUU1jNmF0UUE2QmlOWHJzY3pGYnJQUmF5TjFYZ1N2aDFhVFFfWXV3Nmt2aW1DTVdJMmJ0ZHBlTnRwQUdVdlU2cjFyZnM0VkZ1WVVMZUJfekIzTnVZYnBqNmJiNnhiYlN0SlRTYnZ3aHFWaUVTZ0U?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "SpaceX-Aktie schließt mit über 19 Prozent Kursplus – Elon Musk offiziell Billionär",
-     "summary": "Berichtet von Kurier, WELT.",
-     "time": "2026-12-07T12:44:20+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Kurier",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE83TkYyWmZ6aVRWU04xMDFnWVB4WFpIUTJRaGFTcU9UUFBRZHVvakJwVGI4WE8zZlJjSzdDZk9Pd0cxUXRJemRoODVyWmhZc1NsdGg4RjR6Z2p6bFdGT3NYQ0Z6NVMxdGJuaVhITUNNZFNCZm1H?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNOXh1dDA0RXZNQW9VUzF1U3FRc3N1NjUxeG5oX25VWHVnN0h4LTUxYUc0LWkwd1B5Z0JEUzNsZ0diZ0ZxclF0ZXJHUl9RTEpMakROcFEyVHBFbEZDRlljMngyemwzcnFraUZzOFFzUHdDTnl2M2x3S1F0QjBmSjRPOGJ4N1A2NU5RUktsVEJ1bkNmSVBDRWFjM3EzdUdzdlJhckR1SGlRVDUwcWcwbmpaWEZwV0JuLVBkZGhJa3FxY3NZRGhCTW1vWnh4Z0VrV29yNFphWW5HUmZ4UUlkX1YtRjY4TXM4UQ?oc=5"
       }
      ],
      "verified": true
@@ -634,20 +656,6 @@
       {
        "name": "Tages-Anzeiger",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaExfOGZKMDVpelNkY2NpWV9tamhta09XTWZzdW1GUFJCRnYtOURCcWRPazVrYXBRUGFIYjMtWjhoVUlzMXpDZlZSZUxpb3BwY3dnd1AyV2JLMXVlN2ZZeDFyYTJZQ1RBNGc0clo5WnJyT1Naa2lDc3E2MDFBTjFYdG50ODNWLUY5WVpvMHl1c1U2a0VJLWFDbjZJSWlBNU0?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Anthropic-Aktie nach dem Börsengang: Warum ein Analyst noch wartet",
-     "summary": "Meldung von aktien.news.",
-     "time": "2026-12-06T15:54:26+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2lFNE1SaWd3SkFNQW53NnYwWGpwWHlST2huTUhGOUhBNW9XTHg1Z2l3TE9ZcWNlTURUTTU5NnAxS2xnS01tWDNYWGp5RlFMS0kycDlCeHJwb254V1NwMl8xUG5zMUc2TXZNZ0lXbWhNNTNQNkZTS2Fjem5icEp0TjNpdk1vZXBtWDFZTWdCWTAtSTA?oc=5"
       }
      ],
      "verified": false,
@@ -877,6 +885,10 @@
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbWp1bEx6U2t4S0ROSzJ5UmtqaGY0UFlYNnVlT1psWjVtM3M4NGlFUkZKTE9hRGNOamRfakRRR3dRRTR2dWl6ZXpZTy11aXIwVUZnTzFmUlZmdGdyN3plaXRMWEFKRW1wTzF3bFU1UWtlU2NDWTBKOW1nVi1tNE13OHZ4N3FVYXpadXBOYUZKUmd1RWt5ak5ZU1NVLVF0THNZQndvamtnRzQ?oc=5"
       },
       {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPRS1DRjBxV1FwcVdkeVhQTXVuSWk3eDkyT0RDV3pYWW01SHdWcGYyQ0Y0Njd0VUc5RkNDTHZ2MU9RSnR1aG9oZGJTLTRhbEd2OE5IVUQ5NHpJQlg2TDVhNVotX0hjNFpZdEpia1dsUlA3NkROOXBsWUg4WXJmZWZJVm5fOWcxZlFhMnJLYklEcjVmT183Wmg1dlJreFc?oc=5"
+      },
+      {
        "name": "Golem.de",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVzRYWGhJWTJDdVhRS1pBT21nZURSQ3NTclpxdXNqVmVXZWRLenF4VU1jTnhEaXpKejZGSGplV2EyQ05vX255ZVZNRmtOYmF3N3ZwSHlVQWR3RGNwbFdWWmhwSEUycV91eWIzSWFLczZFNjZnc3Vjc0lDNTNmN2haOUZZUXFtNmZxbTN3RDcyYnRGbjdZbHhjUHZUV2VYS2ktYWJBLW8yNjBnU1JvMkRTVFZRVEJRdw?oc=5"
       },
@@ -947,112 +959,98 @@
      "verified": true
     },
     {
-     "title": "KI verändert die Interaktion mit dem Fahrzeug",
-     "summary": "Meldung von Springer Nature Link.",
-     "time": "2026-12-08T04:47:22+01:00",
+     "title": "EU AI Act im Praxistest: Ist Europas KI-Gesetz noch zeitgemäß?",
+     "summary": "Meldung von DWN | Deutsche Wirtschaftsnachrichten.",
+     "time": "2026-12-08T05:50:00+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Springer Nature Link",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1kT1drZS1kSTdZREJkV0pET3ZrMDFuNnpNdVBqamxEY2Z4VFNEcm1qMU5sRFlwYUtLQld5RmQ0Y05JQlJqbE55dTJXN3dRUFpOSGR1M3dSaWVwZ0d6QXctbGEzRjh5ZE10b1ln?oc=5"
+       "name": "DWN | Deutsche Wirtschaftsnachrichten",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPV2xxdklSUHc2dWU5Z1JrSjRHUTN6UUM5bmgwaVA2OHhKMGNFR2N3N0xBdEkwNUpjNWNWUXI2VkVkZVhkb2ZrRHVtVTJhNGszal9vZFJRYzJldkhycmdDQjNUa2hYV0RXN1N4LVR5dEdCUHI5ZnQ3ZjZmZjQ2ZVhUVFktZ3ZZOUV5XzF4Z2dvbWtsVVV4ZlRDNTRsZzZoTnI2ZTYxME1zcUxENU0taXNJY0ZQUQ?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "NVIDIA schließt im breiten Rückgang KI-bezogener Aktien deutlich im Minus",
-     "summary": "Meldung von Unite.AI.",
-     "time": "2026-12-08T03:57:03+01:00",
+     "title": "YouTube-Videos auf KI-Wasserzeichen prüfen",
+     "summary": "Seit August 2026 müssen KI-generierte Inhalte gekennzeichnet werden. Nicht alle halten sich daran. Ein YouTube-Script legt nun Wasserzeichen offen.",
+     "time": "2026-12-08T05:44:00+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Unite.AI",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOOUFQVllCMEM4clBuSldkcHpTVWRkcHQ0bGxPQ0I3XzJxcEd3RnFRMDJXOTJwX3NfX0FkRWhsTDVNTUxTUUNtNFlQLUlLODJ2NERyMVFBSHo3cjYzMzVWRmc3c05ia1c4NEVaSks5TTNjS0Y5NlltTWQzdmd4NzVNOXhOc0Z0NU81R2kyczh3?oc=5"
+       "name": "heise online",
+       "url": "https://www.heise.de/news/YouTube-Videos-auf-KI-Wasserzeichen-pruefen-11552400.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "KI-News aktuell: Anduril und Palantir gehören zu den größten Rüstungskonzernen der Welt",
-     "summary": "Meldung von WirtschaftsWoche.",
-     "time": "2026-12-08T03:54:42+01:00",
+     "title": "Verlagerung von KI-Verlusten auf Kunden: Regulierer nehmen große US-Banken ins Visier",
+     "summary": "Meldung von IDNFinancials.",
+     "time": "2026-12-08T05:40:00+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "WirtschaftsWoche",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZXhFTDFtc1VkNDFLZzJOMWE4Sk1hcnBZeUJPV2lVRUEzdV92QWMwZWFwUFdpOHFYdVExU3V1MTZpaGVqVXd4LVBwNGY2ekhaZTlfMzFpY0VYelVnMXNKeTRmUl9zc01IY3hlZVRwbHZENE9Ya3p0SDBZNkgzUHhJU0d6Q2VvNHdpNTBkMEdrRDJuZHpNQTRZMTJLYmVYekNNT212TzVIQnZaSm5ONGIwSjh3a24xVzI4YmloQVNUWGVDcjlRV1RpVlFXS1FMVU9LZU02R2U1cw?oc=5"
+       "name": "IDNFinancials",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOa2dWMDNidzRXcjhJT0ZlRWRJVTBGVGdiRkNyRFc2UzVmckZpUjliOGhKeGpzRndkb0pDRWg0NGdBLUVnSHpMSmRsc2ZHaWhDLUJQQUdtS2JNWG1jOG1QakYwWmRaOGJiVE8yazRNSzFmQ3BNQXFUdmtwYURKYmNqaFg1LVRKdjQ0akdfYnhpSFJEbHg1a1Y4Y2EwMmxzbXZCbDJyVWMxVDlNak1UYUhER1Y2RDYxeV9YQWxHdFV0MXhMQmlFdm1GNS1VZG1fUQ?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "„Tempo drosseln“, fordert Anthropic-Chef – KI stieß diesen Chip-Riesen nach 227 % Gewinn ab",
-     "summary": "Meldung von Investing.com Deutsch.",
-     "time": "2026-12-08T03:54:00+01:00",
+     "title": "Nebius Aktie: Vertriebspartner sollen die KI-Cloud pushen",
+     "summary": "Meldung von Finanztrends.",
+     "time": "2026-12-08T05:39:42+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcGNxTlFEOGpudEh4Vld1WjJPeWM1cGc5MGRUTzdZMC1IWEFfeHVMTmRsODY0aFhraUlVNGlDQ1RrQjVqMjBqOWVWbGs2blVodkN4MUoxaG42NkU4cUVRNDh3NTc0TmpjY055ME5uOGhrUmJPZ0xGTWszTm5UcFJPSnFvTjM3aTBKTmtUYTNxVXdiSTdtREZ4Zi1hSUZQWEJ2U0hSTDhodS1hUDYyb0ZWVGIwbFhMR3RUR0E2d0hXREI2dENySzFHTVgtdkdSMEdUUkY1U3Z1MA?oc=5"
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSGxMUTF4MjN5Wk9NWkZUOS05TmtpejQ0WC12SlNNcE9iZjAtVnVUNE9CZWZpaERCNnlmdmdyRFpxTHp2WDY2cnBGWXZjQkRMdnQ4MVdQY1kxUXllZm43TkZlbUI1N3BsUDZ3SXNablFMS2w1YjlYWnJQQ1dWNGU1b1pKdWUtQ0tKYWFoaWpjcw?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Strom: Weder KI noch Wärmepumpe – dieser Stromfresser stellt alles in den Schatten",
-     "summary": "Meldung von WELT.",
-     "time": "2026-12-08T03:29:37+01:00",
+     "title": "Anthropic Aktie: Amodei trommelt für eine weltweite KI-Pause",
+     "summary": "Meldung von Finanztrends.",
+     "time": "2026-12-08T05:39:41+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNVZ6NXI3SkdFSk84aFd0Z3R6Z2pMd20xMTFHRFVVajNNRzI3WGcxTTMwT2FidzhHS3hnZHpXNFBHY0JIZWJmbXpVNjZPVlJOUllpeWpidjRnMFAyczd0dExqREtCWHdYMlItbjdReFpaR0NId3l1MDg3SGNCUU9EaDJHa2RFXzZNRkk0UkZVeV81MjhpenlaclYxaFRueDdCN005NnNZb08yMTF4TEpublJ1OG15N2dIYWltaXo4eXdfR0JNdzEtUl92aWhvYkJBdXluZFJmSnpGWlNnNXhzZUF3?oc=5"
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOeS1XbnBZeVFjT19WN1dzdXlrMzJ4V1ZKLXpUSTZ1bVdvOGdmdXZ0bWxnNTRVVllBU3lsVkxyOUhNT3V3eVpQblBNVUFyNURZTFRLdkRpMmF3U1ZScG1ScGZCVURzcW55T2FCRXFyNGxBUFRwZTk1aGhmNmpzMXV4Ti1vYUpzQTA3NExoQUZQSGFKZFk?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Saxos Outrageous Predictions 2027: Inflation gegen null? Was KI-Einkaufsagenten für Aktien bedeuten",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-08T03:29:10+01:00",
+     "title": "Mercedes-Benz öffnet MB.OS: Metas KI-Brille kommt ins Cockpit",
+     "summary": "Meldung von CIO DE.",
+     "time": "2026-12-08T05:32:26+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQalg2VkZjWG5PTnRVaUpkUzZWQThlXzdJMVFSYVRrYnBicUR5SE1wdFQ2WnFHdjJwLU9TYUNXSXFNSHlPbU90TXFtS2hCMk0zMlpGZGlsNjdjdllxby1vUzdLQkhzZ3ZJUE9haE5WZEl4R1Bkdm9YR0JheDFhWkwxWUVPaTlCcmRoNDhQekFRN0FKZlVJYlEyWFEzYXF2SThHelJFMTB6TXAxcnN2SGRzYlNwNkt6eFdYRFRqTWVVTElIbm9ORHc3emYzaXhZcUNVRVg5RHYwUTBjODNyc2pkcjBxTXczX1lySTk3bGUybUlmTHpzMUthbFFiQXloTTBwbWk5eERHeVg?oc=5"
+       "name": "CIO DE",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNczNSZGJTVDhPOGJyQzhnRF9WeFp0aEk1Rm1VdzBaX1JMOWt6SFd5NHllREJKdE8xZGdaTjJRV3hlTzU3Xy1kQUVkSGtDdl9MbzJGTkd2blR0ei0tRjdzVFB5Y2tMekVaRXhVYmVRTzVEbURiRmgtbVdXOEc4cUt3MUJmei03UjhBUzlCT2tTLV9sVzNzU3pQUVMzT0hTM0x4QkZnT1ln?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Gated-End-to-End-trainierte KI-Stacks für sicheres automatisiertes Fahren",
-     "summary": "Meldung von Springer Nature Link.",
-     "time": "2026-12-08T02:48:51+01:00",
+     "title": "Oberlandesgericht - KI kann keinen Anwalt ersetzen",
+     "summary": "Meldung von Deutschlandfunk.",
+     "time": "2026-12-08T05:23:21+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Springer Nature Link",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WT0hFeWFCNXF4Snk4aW9VVEJSSTFwTDlKeWR3a3RBSXRpZEcxa3M1R29YYzl4dmsxcUV5azVyaXItMFhvWEY0bl9PTGNZN3M0OEZqZldXXzd0Z1BrdnFZblduSGhmdU9HdVVv?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Qualcomm und TYM entwickeln KI-gestützte Agrarroboter",
-     "summary": "Meldung von top agrar.",
-     "time": "2026-12-08T02:10:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "top agrar",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeXlYZmZBZzZ4cjZnOF9ubm10bzh5S0JiMGtsNjNJck9YRzZGVnNIMG9ZOTNSUXVleWs4SFEwWVBWWFN6RWYxT3NVYXV0dHZGV3p6clJzR2t1aWVZN3N1M1E4VmNnWjVfYUFiSTlKMkNhbFoxYWM4OUpPdEJKVG1tTExGeGZYX212cTJQZE91ak5BdzNtSXJ6Mk00Q2pwalNFTk5wSFY0V00?oc=5"
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB2dXJuXzBQVUJGVVFnTWZoRGdia3BjOEFOY2V0ZUl1MTB5UU9BWjBxR0dXb01KVE05TDZLdkhLVmRINm05YW5KLWc1QnpBSUNtX0phQ0kyMFVFTWlfM1ExaDFFZFFoTUctaFYzRnhkNm9FeXVyY1NOOGJR?oc=5"
       }
      ],
      "verified": false,
@@ -1077,9 +1075,34 @@
    "tint": "blue",
    "items": [
     {
-     "title": "So läuft die Ministerpräsidentenwahl in Sachsen-Anhalt ab",
-     "summary": "Heute wird im Landtag von Sachsen-Anhalt ein neuer Ministerpräsident gewählt. Wie läuft die Wahl ab? Welche Mehrheiten sind erforderlich? Und was passiert, falls kein Kandidat gewählt wird? Von Kolja Schwartz und Frank Bräutigam.",
-     "time": "2026-12-08T04:00:21+01:00",
+     "title": "Rückschlag für Merz: Geplantes Rentenpaket soll erst nächstes Jahr ins Kabinett",
+     "summary": "Berichtet von ad-hoc-news.de, Abendzeitung München, WEB.DE, Joyn.",
+     "time": "2026-12-08T05:43:17+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "ad-hoc-news.de",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFFhVGpDRktja0U5aENUOFNCQ2lFVFNUdVVvRENJdENaWnJneE5ENzFWendlVWxkTkJJY3cydWduUnd0dzNyak44SjFGOXNDRDVBNTg1aWtXMGpZY256ekNZZGJ5QTNJUXJOMkY2dVhvMFU2RVo3emJEM0RpNUI2Wmc3Q1ZLSkt4Vmg1dno1TDVkX3BfU0VITGg1LUxyQkQ5V3NodE5ocw?oc=5"
+      },
+      {
+       "name": "Abendzeitung München",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejBvUTBidHV3c0JfWXRydldHWWVpbGVwSWh3X3FlZjNONEQwanc5Q1NyV1lHS3ZlYXFVN1ZGdXRMU2VpM0ZzdUNhbF9TOWJ6aXdjUnM2dU1BVGdUekxqTm1BUkJfQ2JMNko3LXVOMEdIUlkwUGVjNXRxdUQ0b2kwbjk3R3dUQkxwNHByX1dNR3NvQWE0Q05ZUVhWR2xkTUd3VTYyTk0wMVlPeWRTQUthZHM5WkNvVUE?oc=5"
+      },
+      {
+       "name": "WEB.DE",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenNnZS1UMmE0c21QYUV1NUxZQ2hiRTF0aXVkRlBIa2VOSWJEY09vLU9ybGZRMnR5azBPemNSYmRrT2VadjJ0aWJLbmJteEVBR1NmaDBXa0Flcl9QZ0RIR2pzVHBqellwMkN5TU1ZbGdqbjdocWoxQWRqc3N3MU8zd25LbXFXdVljdGZZWmxTM1ZmY3R5WXBJQjlUcUt0XzF3ZkE?oc=5"
+      },
+      {
+       "name": "Joyn",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTUV2aGdzcWZ5X1p3SEE4bVJtN3M0X2thaTk4SU9tQlhvU09Sd0ExaTFZNE1xSXRBaUZnSjJWM2FvOUFMX1FISzBkZkVmMWszWHBES1hDeFZUSERHeTFZTDdSQ0pnTEQ4UWU5RVM5dk9nUmQxTkY2RUhJZUUyQnpXYjBvOXN1bllVNzFZZmRuOGlFaVhDNFZ4YQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Ministerpräsidentenwahl in Sachsen-Anhalt: Wie Ulrich Siegmund heute Ministerpräsident werden könnte",
+     "summary": "Im Landtag von Magdeburg könnte der erste AfD-Ministerpräsident gewählt werden. Aber die Mehrheiten sind kompliziert, die Szenarien zahlreich. Darauf kommt es an.",
+     "time": "2026-12-08T05:30:11+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1118,31 +1141,6 @@
      "verified": true
     },
     {
-     "title": "Zeitplan gekippt: Rentenpaket erst nächstes Jahr - Politik - Pforzheimer-Zeitung",
-     "summary": "Berichtet von BILD, ad-hoc-news.de, Hamburger Abendblatt, PZ-news.de.",
-     "time": "2026-12-08T04:00:10+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "BILD",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnhZNlBuWGlud1N1NXhvUEdycENreldKQ25DTUEweURxUF9sdFJ4cGtMWGhwaTJuQVNIYzg5Rk5FcFhISmt5dzg0anZ1bDRwOC1Gd1J5bGVrNGY5dGZlZEVIRXl2ZDB0WGFVVm14dEdVVHRjRWxsNURQRlc0MXcyLTZlRDQ4enZlU3JXNmJGRno0LUpBQk5HWENReVFkTTZMZWM5Z3k5ZlJKc3F6cVpwX1NueDlicC1PenB0VzhUd3lZaVpTSEtJ?oc=5"
-      },
-      {
-       "name": "ad-hoc-news.de",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUFFhVGpDRktja0U5aENUOFNCQ2lFVFNUdVVvRENJdENaWnJneE5ENzFWendlVWxkTkJJY3cydWduUnd0dzNyak44SjFGOXNDRDVBNTg1aWtXMGpZY256ekNZZGJ5QTNJUXJOMkY2dVhvMFU2RVo3emJEM0RpNUI2Wmc3Q1ZLSkt4Vmg1dno1TDVkX3BfU0VITGg1LUxyQkQ5V3NodE5ocw?oc=5"
-      },
-      {
-       "name": "Hamburger Abendblatt",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONVQtbGQ1V0FsZUVCWi1BbTA3dHRZSVdTYW1vc080TzdYX2x2d0tLcWJYeFQtR2NRME1mUHRUMk42djUyQnhzZUd5TGZnTHdGMTRvcm1WMTdmZzRrQzBFUTNoZnlONVZGY00tNDl4LVFIYXpoSW1zWFN3V2dBS1dGSkVDckplNDVWWjhpNjBmN2ZpM2JXMGZEeEtKYm45TlI0RjRubWd3NS1uSUI3TE9ra0JCdDlnakk4OGNVNzNEcjBodG8?oc=5"
-      },
-      {
-       "name": "PZ-news.de",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRzdQcGhOTlh4NFk2VlMtRnpWWFNHcWxDcFVteFVPOGhqX3JDbWlNdlMxaGU3MjNTcndtTzNCLWxORF9XTWEzemFlQlVSWk1Hd3BwQmFBOV8yc3NOeDk4MUp3cy00bERQN1hCd3g4V2czUUpjMVpNeVBnVkEta1NKUWp3VFIyVUhzWTVpZTlNeU1ZQ3UyMHNNTHA4RHMta2NyVHZpWndkMnNuWmM?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Medienberichte: Rentenpaket offenbar verschoben",
      "summary": "Anders als von Kanzler Merz gewünscht, soll der Beschluss zur Reform erst im kommenden Jahr vom Kabinett abgesegnet werden. Regierungskreise haben entsprechende Medienberichte dazu bestätigt.",
      "time": "2026-12-08T03:47:30+01:00",
@@ -1163,6 +1161,23 @@
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Gegen den Wunsch von Kanzler Merz: Regierung verschiebt Rentenreform auf 2027",
+     "summary": "Berichtet von BILD, Tagesspiegel.",
+     "time": "2026-12-08T05:19:15+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BILD",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMnhZNlBuWGlud1N1NXhvUEdycENreldKQ25DTUEweURxUF9sdFJ4cGtMWGhwaTJuQVNIYzg5Rk5FcFhISmt5dzg0anZ1bDRwOC1Gd1J5bGVrNGY5dGZlZEVIRXl2ZDB0WGFVVm14dEdVVHRjRWxsNURQRlc0MXcyLTZlRDQ4enZlU3JXNmJGRno0LUpBQk5HWENReVFkTTZMZWM5Z3k5ZlJKc3F6cVpwX1NueDlicC1PenB0VzhUd3lZaVpTSEtJ?oc=5"
+      },
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMjRHWFhDNEpkal9iQnB5OFMtbkZiU3ZIZDVxTHpSNWJPdEJ3T1l2NThwc3gzcXFCREV0Y1JxZFAzQXRUMVZmSWotOTlfSzFfNzgwUHlsd3JnSi1RcGs1Tm5YOXJCYVVLWm9qVzJkSTNBNDBzemxHaWxpT3pWNDlIdUs3a2VsZW5kbjZrcFRCR1luWUlsSUJOaWswQVZTZE1tOW1sSlpVMWN6RTlVUTN2QWZ3aw?oc=5"
       }
      ],
      "verified": true
@@ -1287,35 +1302,21 @@
      "verified": true
     },
     {
-     "title": "„Freue mich auf den weiteren konstruktiven Austausch“ – Merz gratuliert Brantner und Banaszak",
-     "summary": "Berichtet von Deutschlandfunk, WELT.",
-     "time": "2026-12-07T10:14:46+01:00",
+     "title": "Junge Union blockiert Renten-Kompromiss: \"Kurzfristiger Murks\" – Merz’ Zeitplan wackelt",
+     "summary": "Berichtet von n-tv.de, T-Online.",
+     "time": "2026-12-07T03:43:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNVGkyTjN0cm40cC1iLWtpS2llZnRBdEVuSkNfaGZlMzUxNVp5dUgtTExDekNJUVpuNlFqVTV3Zy1OTnJjTnlpbHpnX1J4anYtT3pmdE53c1NwY3hIUkRZYUFKRXdaSjM5bGkxdVpCaW50S3k5U3JJcFd1NWJSQ0VKS0hOZXdzbDJIQ0RpRGVYZnRCdnVWZ0pUMkc4dEZiS0RvZWVEeEwyUmtiOXRwRWdqSmZnY3NubDg?oc=5"
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1ZMWEUyYUZnQkxxUUNRNUZzSW0tMnNyQ1FvS1BLM3JOLXI0QkdMdHp2SDlOcDI0UThubVBkWVUtV3JGNFBpd09HQTRsYkdaNTF6LXp0WFdCcDR4STVSM3JoQ3hrdmdza2RRbkhNZFhsNVVuMnlZelRRd1JZTEJqNWlRX1ByMlIzTy1HbzBVTmZTQ3ZUdVFuNg?oc=5"
       },
       {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNQ0NZVERPNHJLRS10X2ZTMWtId1pwZ21adzdNWThuQlFyekxMc3VWTUQ5cDVDakY3dTVfNzNTeGxJbVhGUTVRWFFhZDJnUmtpbHFIdk5ZSHlQTlJROWs1bzlucng5emh3TDBySFJOcHhzY21MNTRXUnRUajU2WUFHZ21pWkJZbTkzQmZFRWZzN25XRzhWNEQzbkNyYldtRFFGenZKVVhFeGZNaVJYRVRFdXY0OFNRczN0ejlzSWNTVWY0S2RTOHBIeEl1Wkc2VGlJc0pzT3NUWExvOEExbUtHdUxRdUYtWXdvN3gyWFdpU20zN2Q5MDAySGpkSGVZSG5mbGhHUFUxZGI0NHpZT0l3blNDdVc5SEJiRVpHSGNqZllHbjJs?oc=5"
+       "name": "T-Online",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPczhnRnhEQ0E3V3hLMFJNX3hzSG1wc3haVS1JanhnTjEweW8wTFpHYk13cExCM2VwRjctRWpWb21pWElzWVZmR0ZaaG9Sa0EtRTA1WFFsWGpkUHBYUGNNZkk0SVNLZ1RTYzFRbERUbGlxYnBGSEt6a1h0WWhDUDFIb2VTNDI4NXBzWDJlY3QtalY2YXlEeXR6RVNmSklxMy1DdW5MSlYtZFo5OFNQakhRdVN6MElEdGlnZV9vV2JxSGUtY2V1YllIRGI4QklfbThKLXZ4Uk5iaHlmWFBMajFURThR?oc=5"
       }
      ],
      "verified": true
-    },
-    {
-     "title": "Sachsen-Anhalt: Müller schlägt Expertenregierung unter Zieschang vor",
-     "summary": "CDU-Landeschef Sepp Müller wirbt für eine Expertenregierung unter Tamara Zieschang. SPD und Union warnen vor einer Wahl Ulrich Siegmunds zum Ministerpräsidenten.",
-     "time": "2026-12-08T04:16:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/wahl-sachsen-anhalt-ministerpraesident-afd-ulrich-siegmund-tamara-zieschang"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1418,6 +1419,62 @@
      "verified": true
     },
     {
+     "title": "Nach Wahl zum Regierungschef: Professorin sieht Siegmund als künftigen Störfaktor im Bundesrat",
+     "summary": "Meldung von WELT.",
+     "time": "2026-12-08T05:17:41+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlpjNURjc1h5amFrZl9xME01UVpYaTMwd19YQzN3ZlhiQmY2T2J4bGY3MW1KbkI3Q2lVeXZYalI5am11SXdpUm5LUTlWNUJwd0JzOEhFYURCZ2lFWmVZczZ2WXd4Wk5YVjJRN2FJUlJGNng5RTNHOHJtb2ZvUjVlaFhMaXA5dDBYNHRXTWZqS2tLcDQxMU1RQnhmYTB4YkRrYi1VSERGeDlwQy12QU9yVHhvYVVHV0prOENiMy1zQnBNRTUxUmtILUIzb0dkUnJqTUF4cjFTUE1xbVFQTXdlWUpiYTcyQ0JCZTJZMHU4V3RqUThMNzk5amgyQ3JpODZ0akE?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "New York subway teens face murder over Chinese immigrant death",
+     "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
+     "time": "2026-12-08T05:08:12+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Brazilian scientists discover world’s largest tropical marine forest",
+     "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
+     "time": "2026-12-08T05:00:16+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "„Wir fordern Russland auf, ernsthaft in Verhandlungen einzutreten“, schreiben Nato und EU",
+     "summary": "Meldung von WELT.",
+     "time": "2026-12-08T04:46:17+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQOE5hX1ZhNVlOYnU3TkNzaTJhemxpWlVpalVydWZQZWNTaXFEd293NlR1djZ4aFl4VlUxR3Z1M1V6ZFVERUNFcHFPc1NVbDNzcDJtUnJvQmdjMnNzY0Q0UG4xeW9Va2JkaEl1dVlZMXprbWdobkEybGlUQlN4c19pa2NGTmlraUdUSU80X2RHaXEyNkY0SDh2Yy15MGszWlVSeGR0dFhiMmpQVDQ0cVNMSzVEemZ4RVd6SVhVanV2d0FDc3BEZU1kTkh5YTZlRWRMdzBGWjlOWmNKVzJxelNpV2ZtNXlVYjBsTFFMRzdxWUFrUmVFTG45ZDNrZU5JaUZtYlVHaQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Bei möglichem Shutdown: Trump droht mit Truppenabzug aus Europa",
      "summary": "Ein Abzug von Truppen aus Europa sei möglich - ebenso die Streichung von Geldern für die Ukraine. Sollte bis Freitag Nacht keine Einigung gefunden werden, plant die Trump-Regierung offenbar drastische Maßnahmen.",
      "time": "2026-12-08T04:36:10+01:00",
@@ -1432,20 +1489,6 @@
      "singleSource": true
     },
     {
-     "title": "Nach Wahl zum Regierungschef: Professorin sieht Siegmund als künftigen Störfaktor im Bundesrat",
-     "summary": "Meldung von WELT.",
-     "time": "2026-12-08T04:33:05+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNTlpjNURjc1h5amFrZl9xME01UVpYaTMwd19YQzN3ZlhiQmY2T2J4bGY3MW1KbkI3Q2lVeXZYalI5am11SXdpUm5LUTlWNUJwd0JzOEhFYURCZ2lFWmVZczZ2WXd4Wk5YVjJRN2FJUlJGNng5RTNHOHJtb2ZvUjVlaFhMaXA5dDBYNHRXTWZqS2tLcDQxMU1RQnhmYTB4YkRrYi1VSERGeDlwQy12QU9yVHhvYVVHV0prOENiMy1zQnBNRTUxUmtILUIzb0dkUnJqTUF4cjFTUE1xbVFQTXdlWUpiYTcyQ0JCZTJZMHU4V3RqUThMNzk5amgyQ3JpODZ0akE?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "UK to enforce under-16 social media ban from May 2027",
      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
      "time": "2026-12-08T04:26:32+01:00",
@@ -1454,48 +1497,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "India’s Modi mocked over staged ‘act of devotion’",
-     "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
-     "time": "2026-12-08T03:51:36+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Australian police arrest citizen accused of spying for China",
-     "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
-     "time": "2026-12-08T03:29:42+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Reports of up to 100 killed in southern Somalia",
-     "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
-     "time": "2026-12-08T03:14:29+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss"
       }
      ],
      "verified": false,
