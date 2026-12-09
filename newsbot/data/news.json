@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-09T02:00:52+01:00",
+ "generatedAt": "2026-12-09T03:00:53+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -10,6 +10,20 @@
    "icon": "bitcoin",
    "tint": "orange",
    "items": [
+    {
+     "title": "Anthropic restricts frontier AI models from code-breaking research",
+     "summary": "The restrictions also apply to vetted cybersecurity professionals and come days after Anthropic and OpenAI pledged to strengthen safeguards across their commercial and internal models.",
+     "time": "2026-12-09T02:27:31+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/claudes-frontier-ai-models-now-restricted-from-code-breaking-research?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
     {
      "title": "GameStop stößt Bitcoin-Bestände im Q3 komplett ab – Verkaufserlös von 328,7 Millionen Dollar",
      "summary": "Berichtet von BeInCrypto, Yahoo! Finanzen Deutschland, AktienCheck.de, CoinDesk.",
@@ -65,18 +79,38 @@
      "verified": true
     },
     {
-     "title": "Claude ist der einzige Chatbot, dessen Bitcoin-Crash-Wetten 1 Million Dollar erreichen",
-     "summary": "Meldung von Cryptopolitan.",
-     "time": "2026-12-08T20:20:37+01:00",
-     "importance": "high",
+     "title": "Ethereum Foundation plant Upgrade für Quanten-Sicherheit Anfang 2027",
+     "summary": "Berichtet von CoinMarketCap, MarketScreener Deutschland.",
+     "time": "2026-12-09T02:33:14+01:00",
+     "importance": "medium",
      "sources": [
       {
-       "name": "Cryptopolitan",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMG1WczNKMEE4d1NHamtaaTVERWdTcVEwT2NJNnZ6bGdTUWJpQmQtaWIwZ2tJZU5GbGc5blFOakd6dnpxV21HUnJLUjVOUE05SmJjaUd2bXZQeUY5dXJQNVRwM1llclRPNGNPT00yVzJKd1BOcmkzQnV6TXZDTzU4dw?oc=5"
+       "name": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPaHh3YzRkM2tlZWp1Vjhsb3QtNDRNNm9McGI4WU4yME9iMVZLOUdSQzc1U3VuaEFvT1ZGRnlsLVVOc00zZ1NwRWlhX1lVWVdSdGI2UDNpSXNWZkhpNkJvNTdSR3piZEV5Q19DdjB3dlNRMG1hVXhmU28zNWRQc3Rfb2hVaEx1T1Eyc3prOXlUNkt1b01xZUw0cGJvbVR6dy13ZW1n?oc=5"
+      },
+      {
+       "name": "MarketScreener Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdDZOTUdFczhwSmFkSWJvVVFDVy1zUDhTbmZyMzFPUllnQ3djLUJDd0tzQUxtNzZGd0RfV2ZoVENOdG1HWVppenREWkxTdkZ1NDhwR1dJZHZvQ3NyNDlMS28yMmxfV3NwSmpOcHRaY2dDYnd1M054Rm1FaDNDa0o3WXNDcGFmTjJCWURnaHpWVzhFU2x2UXRNMDFzSVJuR1ZWb1pqczVRcDduRUptVXhKU0d0MkFmeWJrMDQ0Z25uYWJNaWJuaXVHM0JVNXlUVnJ2?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
+    },
+    {
+     "title": "Bitcoin könnte einen breiteren Absturz bei Gold und Aktien auslösen: Bloomberg-Analyst warnt",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
+     "time": "2026-12-09T01:49:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWlVXVmV3ejZwdENsTkpCcmx3OERGV2o0c1RBMGlhWDF1aWoxNE9EbnlNQ1B4Wk14V2hOdUw0Y1l0c1R0Wl8tbjZmM2RMU01xMTI4Z1RjS1ZCclpoN2dMYms5TE5wTVZuQWZpdU9BQUl4RXR5Q2RkUGlPeHhzUF9raEtrY2l5bWhOekJiRFJrbFRjMldzMnhwNWlvMnNNa1U?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE15UGtGNEc1RHJoMUJhbF9DUC1UZDlrY25uSkdnNVYzVWdxOHc2VTJ6WUNiejNieGxmQ0VMemM4eUFHdTRTcTlRb2o0MVNYSjlXMDd6amxSbzFGMmJRWHFvNmY0OEF1M2FWLXRZakJBUHRBNmNk?oc=5"
+      }
+     ],
+     "verified": true
     },
     {
      "title": "Bitcoin in der Panikphase: 62 Prozent unter Rekord und plötzlich fragen alle nach dem Wert",
@@ -147,23 +181,6 @@
      "verified": true
     },
     {
-     "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-     "summary": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack.",
-     "time": "2026-12-08T16:01:02+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Decrypt",
-       "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero"
-      },
-      {
-       "name": "Bitcoin News",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMFRYbElDdVVuUXpWcVh3R0gwRE5SSm9CRngzSXVLa29VSWkwekZOMGhQNDlHcTlNanRjYVBGNXd6V0VlaUpnX0p4Wk9CekU0aGg5MGxOQ3Nqc3AxS1BhMHNUUDJlcnhNSVFHRTlvN3lHY0xONUhBVFRLOUxzTmNRYzBDWG5WQ2xXMzE0V1hCdnRHYmMwWDJFcUpiVVUxdE5fZnc0T0sxQXU?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin & Altcoins: Was steckt hinter dem Crash – und was jetzt?",
      "summary": "Meldung von Der Aktionär.",
      "time": "2026-12-08T15:17:10+01:00",
@@ -204,23 +221,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-     "summary": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
-     "time": "2026-12-08T14:18:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Decrypt",
-       "url": "https://decrypt.co/384739/blackrock-coinbase-galaxy-bitcoin-quantum-defense-plan"
-      },
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      }
-     ],
-     "verified": true
     }
    ],
    "more": [
@@ -645,7 +645,7 @@
     },
     {
      "title": "Anthropic: Rekord-IPO trotz Börsenkursrutsch",
-     "summary": "Berichtet von TradingView, Investing.com Deutsch, wallstreetONLINE, FinanzNachrichten.de.",
+     "summary": "Berichtet von TradingView, Investing.com, wallstreetONLINE, FinanzNachrichten.de.",
      "time": "2026-12-07T09:12:00+01:00",
      "importance": "medium",
      "sources": [
@@ -654,7 +654,7 @@
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9feWphSy1VLWZFY3I1X1AxMEM3aVdtdWhlWEtzekNfaUFsTHRLSWR0dXZXbHAwOHlXeFVGSUIzbjZQcDJXZE1odExGMkZ3Y0Y5RF9jRy13UmZwNGwtQWJsSFFYVnBtamtybjlDRjhzM2F6RTk4VHI4?oc=5"
       },
       {
-       "name": "Investing.com Deutsch",
+       "name": "Investing.com",
        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOTjZlbzFUMzE4S2hqWF9YdXZXWk83NVZKUGZBQjV1ck5OWkFXSnNObkRpMHl4cnRyLWM3Q2RDdG9ULVpnUmRxai13blhfc1p4a3l0SEhhOVNXdWJ4X0FVNXFIQ28zSVZ1ZlVqa281N0lCM3B1TmJCaFV5NzZoN1plV3FQMWRNVE5qVC1PSkllZTlfZFRTUXBWZl9WaU5hd3ltZk5pYmhHZTJ2RS1YREVVWFlmZTV6Wnl2RVFFUlVhdjU0VVkwb2dkNDdQbTVHdUhqLXc?oc=5"
       },
       {
@@ -705,23 +705,6 @@
    "tint": "red",
    "items": [
     {
-     "title": "Schweinfurt: Urteil nach Störung von AKW-Sprengung aufgehoben – wie geht es weiter? - Bayern - SZ.de",
-     "summary": "Berichtet von swp.de, SZ.de.",
-     "time": "2026-12-08T12:58:55+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "swp.de",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdExwaFZsUExidFF2ams3bWc4MWRBd0xrejR0VkZYOGtLNEFVdnRQdmZQdVRMbEF5aTJOZ0hURTlsck1MQ3lJTXBSSFl5YjF0T29lejdiTnZVc193cGdKWVFHdENJd0x0dnhKeWllS3JUOVlUWDB4ZERLUmdvQm03aldvUQ?oc=5"
-      },
-      {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQa3FGN2tLNTk0Y1V5QnVSSHI1X0NnS2dBM3NUNDlNUVlIa014REs0STN4clFWSm91aF9FZ01UdHJJbmY1OTRCT2poVXhlZ2c5Z3JpcDNTTGg0THJLVkp2OVl2eUhnWThEbEhERTczTnd2TWlzcjRGSzZtQ0ktcWoySjV0M295WmtuNGRUdnpLVkprOVVZUks0Sl9XM3U2eFVSa1hoeHAycWJ1V196ZnUyVy1FV3RQQlJ1?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Wasserrohrbruch in Schwerin: Störung behoben",
      "summary": "Meldung von NDR.de.",
      "time": "2026-12-08T21:34:45+01:00",
@@ -744,6 +727,20 @@
       {
        "name": "WDR",
        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTndOeUxTOWt0NzdXbDNFMGdhTTFmWjM5b0FUU3R6TktONXBTQ2Y3VlJLV2pya3BFYng2dlZ2WjFQdGJVcTQ2b0hxWkIxUGlyWlN1WHNyZWZRMks3Y19pTUJiQ0p5eWdlaEIydVZ0Ym5KTzZlY2NTU3Y3cld1NkRsaVF4ZEZycEF1djRkOVI3aFMtRk5CNWhObEhDRWdzYzdpMERJNTg5eUhhUDc0Y0pLd0J5aE5fNXo3YnFhakpxcXlmUF96bzZj0gHHAUFVX3lxTE1Od055TFM5a3Q3N1dsM0UwZ2FNMWZaMzlvQVRTdHpOS041cFNDZjdWUktXanJrcEVieDZ2VnZaMVB0YlVxNDZvSHFaQjFQaXJaU3VYc3JlZlEySzdjX2lNQmJDSnl5Z2VoQjJ1VnRibkpPNmVjY1NTdjdyV3U2RGxpUXhkRnJwQXV2NGQ5UjdoUy1GTkI1aE5sSENFZ3NjN2kwREk1ODl5SGFQNzRjSkt3QnloTl81ejdicWFqSnFxeWZQX3pvNmM?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Gatekeeper-Status: Amazon- und Microsoft-Aktien betroffen von neuer EU-Regulierung",
+     "summary": "Meldung von finanzen.at.",
+     "time": "2026-12-08T20:20:09+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "finanzen.at",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVUtfckZteTRFQnhuckhlLVRuTXhJTTA1ODljYlNRSGQwdU1MSGRyOHFWMllGVUd5dGVrQmJOTTh3SkhadC1fR2M0a3BVN2xNMU1rSjI3Z2RkYlotRmlqR3czNDFTRTB2T0R5Z1FwN1g5UFFHcS1kMzlMMHVtU0tmUDJfQWNnQnhnOEY1aTY4T2NQY3dOWVo2ZVBJZ05UeWI3UzVPbTV4dFdMdEw3cFdJZnlNV0hDZm01ckY0MkdVakdVSTA3X0hNNWhlMENwT1U?oc=5"
       }
      ],
      "verified": false,
@@ -862,14 +859,14 @@
      "singleSource": true
     },
     {
-     "title": "Microsoft Aktie: Smith fordert KI-Gesetze vom Kongress",
-     "summary": "Meldung von ad-hoc-news.de.",
-     "time": "2026-12-08T14:18:48+01:00",
+     "title": "Atomausstieg: Neue Runde im Prozess um Störung von AKW-Sprengung",
+     "summary": "Meldung von STERN.de.",
+     "time": "2026-12-08T14:33:06+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "ad-hoc-news.de",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPclJmRzhBdzY0ZUxWeElCdW9walh1TUhuR0QycHBYdEp6OE5kWEZfTGZraUFGWEVmYmUtcDdqeUNlWWplRG9kbHZBbGc3VklGTzd0UVhFWEk1M1dSU09SUDl3UVlqblBnWi1QUTdZR2FpZ25CWGk5UG1tYzhsczdEZzVGbGRBX2Nzdm9ZVzdDUU5LUThaTFlHTk93V0hBMDI4dVRyb3E4TTBrOFh1dXg5OWNaNmFra1ZrRUxzTnpfb1dOaVk?oc=5"
+       "name": "STERN.de",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPeEdkbnQyN1l1TVkzdGtfeUVUS1ZKZHlnaEw1aXpaZnR1UEJCemk0dWpsSWdkb2s3S1Jzc3VrXzZ6UTFqcS14bDlra3BIMUxteU03YV9UX3hWSklmUmVEMkk2UDFib0xCSW51Mm1DZjVqczdBU2cySzVEbjRLNVZ6c3g3UW1pZ2NDby1YREZ2b09mRnpiaU1KX3UyczYzcDRLdmdZbWJyZTRoWDJiN2N2ZllTeVRNTkFLMFlGYW5yVURsd3E1XzFPYld6N202dV9MR21hS2lRUXc?oc=5"
       }
      ],
      "verified": false,
@@ -893,6 +890,31 @@
    "icon": "sparkles",
    "tint": "purple",
    "items": [
+    {
+     "title": "Beschränkung für Kunden: Anthropic verbietet Knacken von Verschlüsselung mit Claude",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto, Investing.com, n-tv.de.",
+     "time": "2026-12-09T02:24:31+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkg3dTNCQlJESFFrdWl3cmp3ZVV2WjNGRHQ3YWVNUmtYazhpel9XSFYzUS1ENWFRYm56am1hNTljMTl3Q1lFaVY2dVlFM1FxX2Z0cnlIQjI2ZWFDd01sNll2UnFKMWVwLTZpcjRBSUVLT1c5NWM2QWRZbnVwSlFZSUE5RV8wMS03UHRSSGZWd25CVDc5TnZ5X2VHSTQ5TnpyZ2E5RGVmWlhOQ3p1RmJZ?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWW1oeTRsaVY5WDNoa0VDQWc5aV9VeXlucS1qeWxHc0NIQkNPNlAwWngxRllMR3hFQmpSajNxRFp2ZkhSYlF4MXhzYTVqS1RhMUpsVVNtanJqR2FCVE02RnM5b0pBUXN2Qi1aR003d3lCTDFSMG8zT2duME51LUJkMUs2VTY?oc=5"
+      },
+      {
+       "name": "Investing.com",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR05hQlYxbWlLRUNmRVNkVmJqQWZ4SEpaeFJNR0F6VmxLT0EyQ3Z2b2Q0azhoM1c0cWtHTkNVVmJVd01hc2V6dTJRUTBxMk1fZHNBVmxKbmFESUFmZG54QzVkRXlfWjJnUzhSLW5FeU5sNDZ0ZEJHYlZPd2FhdDl3WndNZzFLejJhVC1JVXhEaEVSM1JrdEtRejJQaVpyZlJzYWgwU1JrbnNPWmJGQmZQbmoxbzFNbHppZDh0dzNlRE5jZm9yajRSLThFUXVhOEFwMVpoekgtYVkzY0xN?oc=5"
+      },
+      {
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb19Za0RaZEFUSXBDbzhIWXc0cG1aM0FrVUJ4VlZ4U3l4SXFzc2pnTEZvM21UckZEaTlla3l2VVpUR1ljRUQ4Z2VNdFRTMko3aUhlUlo4RTdDamJnQVZtRkJEY2VVOXpkQ2E5NHpleEc4dFRrRlU4MTlXNXZkcFlIVWpLSmNHR1dTVS1SQU11YkdfenVUTllLVzBfWExUT1NCeU8xNkFwMWo1QQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Urheberrechtsverletzung: New York Times verklagt die KI-Sparte von SpaceX",
      "summary": "Die New York Times wirkft SpaceX „systematische“ Rechtsverletzungen im Zusammenhang mit KI-Training vor und sieht die Nachrichtenbranche insgesamt bedroht.",
@@ -922,27 +944,6 @@
       {
        "name": "heise online",
        "url": "https://www.heise.de/news/Urheberrechtsverletzung-New-York-Times-verklagt-die-KI-Sparte-von-SpaceX-11553919.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Anthropic verbietet Einsatz von KI-Modell Claude zum Knacken von Verschlüsselungsmethoden",
-     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto, Investing.com.",
-     "time": "2026-12-08T19:42:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNkg3dTNCQlJESFFrdWl3cmp3ZVV2WjNGRHQ3YWVNUmtYazhpel9XSFYzUS1ENWFRYm56am1hNTljMTl3Q1lFaVY2dVlFM1FxX2Z0cnlIQjI2ZWFDd01sNll2UnFKMWVwLTZpcjRBSUVLT1c5NWM2QWRZbnVwSlFZSUE5RV8wMS03UHRSSGZWd25CVDc5TnZ5X2VHSTQ5TnpyZ2E5RGVmWlhOQ3p1RmJZ?oc=5"
-      },
-      {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOWW1oeTRsaVY5WDNoa0VDQWc5aV9VeXlucS1qeWxHc0NIQkNPNlAwWngxRllMR3hFQmpSajNxRFp2ZkhSYlF4MXhzYTVqS1RhMUpsVVNtanJqR2FCVE02RnM5b0pBUXN2Qi1aR003d3lCTDFSMG8zT2duME51LUJkMUs2VTY?oc=5"
-      },
-      {
-       "name": "Investing.com",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPR05hQlYxbWlLRUNmRVNkVmJqQWZ4SEpaeFJNR0F6VmxLT0EyQ3Z2b2Q0azhoM1c0cWtHTkNVVmJVd01hc2V6dTJRUTBxMk1fZHNBVmxKbmFESUFmZG54QzVkRXlfWjJnUzhSLW5FeU5sNDZ0ZEJHYlZPd2FhdDl3WndNZzFLejJhVC1JVXhEaEVSM1JrdEtRejJQaVpyZlJzYWgwU1JrbnNPWmJGQmZQbmoxbzFNbHppZDh0dzNlRE5jZm9yajRSLThFUXVhOEFwMVpoekgtYVkzY0xN?oc=5"
       }
      ],
      "verified": true
@@ -1020,6 +1021,48 @@
      "verified": true
     },
     {
+     "title": "KI-Nutzung: Gratis ist nicht umsonst",
+     "summary": "Meldung von IWD.",
+     "time": "2026-12-09T02:53:52+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "IWD",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ISFQ4UDE3YVktM2F5LU4zQllVaW9VVzFGcDlFY29OTjlLbTVoZ0ZlZEdtaEFRc3dpN2M4VG5sblZLWlpNc3dCaVpQRVJua3pSYlo1UGlqQk02Z2FuT2NmNU5fV1Fmb0VodnI0UjFSa1h3Q1RWNENqTXFB?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Star Trek zu teuer für sein Publikum? Aussagen des Paramount-Chefs über KI lassen aufhorchen",
+     "summary": "Meldung von PC Games Hardware.",
+     "time": "2026-12-09T02:30:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "PC Games Hardware",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPenBUODJ6dmtYeTVlcGh1RURTOXExcGRsSjd2QmQtLXQ1VUdfcFdadDl1dzBheWxtMHdIM21ZMkU3cmxsQXZOVEdfYXN3ZTZJUXZueEVDeDFlbWRJamEwaVFaWVVpSmI0dFJaalpHa252WVBtaU9JZ1U4a1Jtb3FIdGNMaWVDYVVPaEZJOWRXbTY5ZGhzcm1VTDFNakRsVFdRYmtJVUxxUUpYUVNvRFk4aWlueW5rSFhLOEtBV1AzUDJuZkU2XzlfUWxWT243ejNIei1RblFZOU11ekdSZUE?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Nvidia-Affäre: KI-Chips im Milliardenwert sollen nach China geschmuggelt worden sein",
+     "summary": "Meldung von Watson.",
+     "time": "2026-12-09T02:19:58+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Watson",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ20zNkp2VXZLMGFERVhRRG9VWEVoUkdGdHZfLXFHaGprZl9jVEtDLVJ6MkRKZXNEdFY0Y3RZZnN3OEJyd0JfRDRwLVpwRGJnRlpQcFM2SVI2ak1tanJsMGtoZWhzT3BOVTQ4SHFNU0FBbGpGX1lMNTBOQ3hRSU5OekN2M2k0SUpibGNrWVljV283V0tnbWlVNC13bVVWQ3lEeVVVVGg0alJUZ0lFTUxoMG5jQXB0WWR1R0lKQUh3?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "MiniMax M4 vs. Gemini 4 Pro: Ein solches Modell gibt es nicht",
      "summary": "Meldung von OrcaRouter.",
      "time": "2026-12-09T01:21:07+01:00",
@@ -1046,48 +1089,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Schusswaffenangriff in Kanada: ChatGPT soll bei Amoklauf an kanadischer Schule geholfen haben",
-     "summary": "Meldung von DIE ZEIT.",
-     "time": "2026-12-09T01:18:44+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0xTNHBJQVItS1dHVDdhS3kwV3UydFIyOGYtU0EzRW4tdjBUOGprOWRrX196bVJRVFYxZmpla2JJQWs3M1dyTXE3WndNenJmOGlIN2ZGNWxOSmJjR0poUVpRbG41NkpRU0RtdkVLQ0xxckNsRmphbDFpUWZiNDAtdENPUktpaTl0dEN5UnNLWlFIVnZlOElB?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Pixel 11 Pro: Nutzer legen für jede App KI-Zusammenfassungen einzeln fest",
-     "summary": "Meldung von BornCity.",
-     "time": "2026-12-09T01:06:07+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BornCity",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcmhodmFCV3FUVkFXUXk5NF9oSS1QRWpmeE8xZWVBU1JoNzlWSkFaY1RXVXFiby1yYlU4T3ZTZlVXdTUwTHlicmF0MVRPWmdTRTZJZG1ZZ2pCODAyaTVXLXNkdTFGem5RZk1NNHNMUk5sUW9naWN1Ul9lQXJMaVBFRUR3eUtSUTNqZTlYem9zV0xlMElVU0RyREVtUUNBajFHRGc?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
-     "summary": "A whole list of reasons killed the merger. Even so, these companies will continue to get closer.",
-     "time": "2026-12-09T00:54:44+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1108,140 +1109,35 @@
    "tint": "blue",
    "items": [
     {
-     "title": "Ulrich Siegmund-Wahl in Sachsen-Anhalt: »Friedrich Merz hat jetzt ein richtiges Problem«",
-     "summary": "Ein AfD-Mann kommt in Sachsen-Anhalt an die Macht und viele fragen sich: Welche Schuld trägt der Kanzler? Marina Kormbaki aus dem SPIEGEL-Hauptstadtbüro über die Folgen dieses Tages für die Bundesregierung.",
-     "time": "2026-12-09T00:47:00+01:00",
-     "importance": "high",
+     "title": "Nach Wahl in Sachsen-Anhalt: Merz setzt auf die Institutionen der Demokratie",
+     "summary": "Kanzler Merz betont auch nach der Wahl von AfD-Politiker Siegmund sein Vertrauen in die demokratischen Institutionen. Er verstehe, dass Menschen sich sorgten, sagte er im ARD-Interview. Der Bundespräsident mahnt Siegmund zur…",
+     "time": "2026-12-08T20:46:52+01:00",
+     "importance": "medium",
      "sources": [
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-afd-ministerpraesident-siegmund-102.html"
       },
       {
-       "name": "RP Online",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMW5tYXRsOUZsWFowQjFYeWVjMHFscjBBMUg5bHpJUTNLYW5pSE4tV1pQekdhbW5tYV8xRlJsclh3NDJ2dVRaS3RiNXlMME51MlR0V05KMGhIejhfd2JyUW5HaVNVMXdoV3dfYXRRUHJ1SEVOMkZuanRsLTkzNmdLb2dwZGh0eFo4djVfMkJqb3BLY0pyNDZmTzNkVXVtT3l5czB2akE3blJ0aG43bWtkU3dGTmpzaWpxZnFQVQ?oc=5"
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-ulrich-siegmund-und-das-ende-eines-deutschen-versprechens-a-429625ed-eae2-48f8-8529-cfacdda30027#ref=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Sachsen-Anhalt: Woher kam der Stimmenzuwachs für Ulrich Siegmund?",
+     "summary": "Nach der Wahl von Ulrich Siegmund ist klar: Mindestens fünf Abgeordnete anderer Fraktionen haben dem Rechtsextremisten ins Ministerpräsidentenamt geholfen. Nur wer? Das sind die Indizien.",
+     "time": "2026-12-08T19:23:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/sachsen-anhalt-siegmund-reaktionen-100.html"
       },
       {
        "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/afd-in-sachsen-anhalt-ulrich-siegmund-und-das-ende-eines-deutschen-versprechens-a-429625ed-eae2-48f8-8529-cfacdda30027#ref=rss"
-      },
-      {
-       "name": "MDR.de",
-       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83QVlRQ0t1WmVSQTBVMzdwN3VBel9ubkhtYUh3dVZRZUREUUNQRjlJQmxxNHA1Sk1FUjRLZnNKTnRHNEw5UF83bmNRdlNzWDZPNElhTmtaZ2RXa2JIUXZMNFkyWlVkVjdnY2tzZGVQTXZ1WGwtUWtMWmdn?oc=5"
-      },
-      {
-       "name": "ZDF Presseportal",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYnN3TmZsODdPTnM5SEVXelBhbDRiMEswNk9VNzVVdVpCWHpFVC1Gb2xrbFUtel9ZTGotYmtDMU9BRmpSTXhjblhCejAyUDUwVlAyUEtBa0JoRWUzRVRkSm8xMzQyVTlscEpPZTNWUkJHTkVTSGJkWHU1NFVnbkE1XzZpMUtpejl6RlhmWUwta0dYQzN0ZWprR1ZQNFhoUHY0VTFySVJfektHQlEyU2RELTlYOXFQTXVaWHdoZXF3?oc=5"
-      },
-      {
-       "name": "tagesschau.de",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SZGJVMWNBNWNhWXBVOXF1RkxoU3NHRzc5NHRFb085VlI1QkNkQmZxMFdKZFNDaHJZb0Q4V0F6TDJaNlN1bkMwUDZkYzRZZzZ0ajhocE9xM0RxcTNNUU4zZ0VFU0FiOWpaMnpnSWZB?oc=5"
-      },
-      {
-       "name": "RND.de",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOVkZhajVoc181S3M2NW1nNnB6OGIycE5lOVo4djlOQmVvZFhQQXpZbnhlYThVelpFZTJqeS1wRnlmeUQxYVpoZ3FIOEwzZUZwTklRQ1FINVRSS1dBWm1rX0hLZmhlRHdKWUd6VHBaUE5jbW9BWDJ2c3g5U0ZzSEtjZWtWNXRRemNVXzNLamxEUFhPU0h4V0diWFptMnZsWlA5WERoeFNVRkRFTFVmbU5GcnZCSkdrdU1nWFRoOWV0NnUwdTJCS3B3OW1VZUs2aTB5eC1tc29sNkZxcHhxZWFqamVDX21seFRZ?oc=5"
-      },
-      {
-       "name": "WEB.DE",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZzRsb0RMNlgxMXVRdHl0WGxHTXRSTGN2S2RKcW91c05UeEc4TEZ4Vk9OMk1kOEZMd0FpUi1JY1dWLWNvTTdmZE9nRjhKZ0hqYklsbUhLc2pReGphelpYM1lCblpmQTR1YU1yUjg0TkR0TlFSMnB6Z2gzM2V1RjlVa3Z4LXNTNGpZU2piMTlGamJBSGo4NFkxMTNvazFJaXE4S250WnRLMDFPYjVkZDFKOU9sREl1UmlTZ3pfMWZ5SHk?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRGQ5Q1dpYkxnUjFRN1YxRHVOSkNXZ2lLNjRtbVNJb2YxMTNTNmxRRDBnUExRdk1NUDN5dnRyWGF0NXpmemVMd3dNeEFPdzU3RzZQdEFKOG5iVnFqRjZsMC1FSHRYVERXNWtxakgxMjI3aTQ0TjZOZG0tb0Nlc1dxdUhvM01uT2hVOFpQT21YaXlQc2dfVFdpWi1ZbXVpSEtSSzljT0FDR1I2OW96SG5qbTNtZG5xYUhUMmFZ?oc=5"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNeGx4dTYyNjN1ODMxbmMxR19JODh0T2d6VVlsZGdFNVI2amlXV2pJZ09lY0kxUHFldFNTelctM0Q4dk9VSFVwSURlRENmbmdqVXRRSTJHbXQwSUJvZjg5N0J1VW40bGRkMWRGTFFVUVVONndRbmh0dHNHcXhISVJQNkxJY2wwZUM1bzlNdEhISUNmYTdyNGs2V2VfZk9sb1F6M3J1Wg?oc=5"
-      },
-      {
-       "name": "BILD",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaXNRNGpUSVRPaDFVNk94am1JVmEwaXAyQmExVEFWanVDSFVsTzhZOFRwNzFoUmhPcmtxS1BnMWEwcDNrMWNLckVPRU5HUnVSeGo2R2ZfWGZnTUUxZ1paLTJmSTRwQTVTMDJ6U2pHSjJWdkp2QmNIRDdBZ2RyZTY1Q0ZZTWhydldLNl9mZkJBeEI2RTBTVk13aWhIZnJsZFR6a2xiZy1uQ2NHbDVLb01PRnBhenFFMHhZdGQ0ZS1kRQ?oc=5"
-      },
-      {
-       "name": "T-Online",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObTN3OV9YMjBqQ1c4LVZwaXNtc3M4cnRfNW1ENnptRlBmTGJQZXJNWld0THpNT3VXRkxIeS1EcXo2NmEwY2dtQW85TUNLZXpWdmpoODR1ajd4WGdNdVBEbFN1c1ZTV3F6dU9wODhNclg1Q0xvV21NX3dTcmxPcDk2Y2xhcDQyUUt5MFdaWk5JaGwxMVgtUXV5TFg4UUdJZWJPcWg3VHhETGVKR3VLMld6VTZ6S3Y4OFJDeXoyaEhCS1NBdw?oc=5"
-      },
-      {
-       "name": "Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ3FxNEhPenhmVERNekJQN2Nia2toLVJHX00xTktsV2dqWWdsN2JjcEhJV0JXTVJfYjRwSlJ4R3k0aGNqYVpNMDRnMUJCUGNDa2VVbXJTTDFmSkw3Z3VqYjZlVlpfY19wcFhwM0V4VW03YnBGZUpMNnJqcVFtcVNNU1lKcE13OEg5dVU3YUJoaGdoN1c1dm5wZ3I5SGhmbWo2RUJhU2lqV3VUZ1lkSEFkQjZhOEZPS0N0YmVDV0ZUQ1RYSU8wMDlTVllXNXF2Vk1ld0hoQlhNOFVSMU9GbTlDVTBYMXdkaXhYSnc?oc=5"
-      },
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQWhZM1ZxVEROYWtxbVlCQWpDcTZUTExCVGRuN1hjUmE5LW5LM05zQlRVTGg0bmhzRmJPa1d2Q05QSW4yenVHNk5uT2FfSFZuV2dQTkpCT2NhZTZ0QTB4NVYzQjVJTlN0aV9qWVRuOFhyb2YzN1FBMlZORFJVc2R1eTZqVEFJUV94eTJyRGxXVkFuTlZsTFotN1VEQWlQZWpkLU9WcTh3?oc=5"
-      },
-      {
-       "name": "ARD Mediathek",
-       "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxOWVVlWV9nXy02X1Nkb3gzNldRYWU4a2ZLVFJjZFhRTFRIcVBtTzJqQkVsOVBKZjFRdFFLNmpaeUhZcnAtZUt5NGE2RUFzWTgzQ3BKTWZGMlplS01yWjFEcUw0dFNPSFlHOUFGMkc5MVBkYXZ6cVBkS3o0QkRGTWUwS1d6MFFTY1VPNVp6OE9Td2t1Y0lEU0VmSmJYdUhoWXZ3Szdia3pMYVhjOWNCZUoyeFpfdlItSmNQY1BVZVVQU1lUeHdxNlNxNEt4WDJBLVV6Z3ppSUZuWUEzNG1QNUFFRjYwZngxN0I0bklEOTBWd2N2R0syRnpzMElSSklaSUJuaEN3Z291ZXZYWjg4SkU5QWpkakdmOEN5SHA4T2IyLWFEbUhHQ0hDcFBpUENuYW8xeXJlYlBpck9YV3dMZjh2Q3JtUWVoZ1Jj?oc=5"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0hkZ0U5aHJkbzY4M0FQdUlFaDdoUllJY0FyWTc4bFBEeWlycGJEQTNZM2ZqWUN5YVhTdVlpbVRvZ3QyT1ZyUFNNWHNRc2Y1SlFxWXplWk5VbGVsOVFWalRDMFE1QVRJVzZDRE5VckpEWWtTSjc0VHFwT1g2WjFCYllsdDE2dnF6OUJyZDBqcw?oc=5"
-      },
-      {
-       "name": "Netzwelt",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYzl5OXNQMmpQS2hvWWZKclRETDk0ZGZJRjNtWHVLS2N6RHlCMWJ0M0p0Q0ZHNHBkclFwaWNUeVVSTDhDZHJnX3pfcVlra2ZHaEVZbmlELTlZOFhVbEh3U1lNV2xiZG82YnMwOHhZRFRla2dEZFlrM0YzcGpQbHE5ZnZCRUgxcDcyRW9YZUU4OVAyY1BXRkV4VENleC1iSjlnY0dVclp0dWQ5M1BSVUhWc2IzaDRjM1hMeG5SdExJaw?oc=5"
-      },
-      {
-       "name": "ZDF",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZWFheXZCUjZuWFJGb3dldm9lTWZ4V090ZTQzaXFIS3k4Szhmd29JS2NaWkxrbWxncXBZc0g0T2swV1huR1piZ1ZWUGhNUHlybUpCVHFxTHJmTzZDWU1PV0t4bVRhNG5GakNTZThBTzVueXNrckx4dWE5R0V6TXJ5aGZ4OE5WdC1ydjlLank3c0hIbGxyTGYyR0p3ZXJray1IYmtUemI1bW9zM2ZSNWRzZXBUbXNzazdxcGpwd2hQd3R6VFVGbjRiT1FYa2c?oc=5"
-      },
-      {
-       "name": "FAZ",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbXMyYTY2aHdLMURveDJXd2tEeGZocTVTZHZqdVJrR0pLZmRVVGdGQjdjQXhsYkVrdHJNR0hrUjNpRGFwZXU2cnl2Z2d0S2F2Q25nWFBCRzZ4dU5sNldGVHlzMjZGREM2SmlEWGRpXzZDeDE4S3FLRzVoN1lWcnBpMTNSOHNoSVllLVI0aElHV3JxSGFYLWNMN2FXSWYzU2hEekt0cloycnByd2hOdTRIeUlNMnpDem95OGR0WFlxNUl1MXV5NjNTOHJyODVCcHc2OEpVckIxNTZPOTVSNVNfNW9Wakd6dHAwQWxj?oc=5"
-      },
-      {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNckJzak5HMjl0N21WdFJpSmVPRUQ1S1BqODh6SThSSk9pal9fakpxRjdTWncxNUJadDVmZkNtRDlNXzdSVldvTWpzN2hLdHhyRUhFdjRPaDl5Vl9Oa3Y3aU5Ob1l2b0pDQUdpWEdhb1cxUmRxUUdMYjVJZ0xYN3RGVUlNWll2dGpEaTluS0NRWThxSTJfRjlqVk5qOFlMUQ?oc=5"
-      },
-      {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZHk4XzVlOWpUZnh6UGNYNVJqV2dwejNNTmlnekdFaDRGbzhzZUU2clVwb0RBd0lqUndOeFJvQUJFNURaUWZMcXIzeXZUN2xROU9oLUE4eXBMcjN2WDFqTFJRWTlZOW5FbzFwalQ2WUJVMzJkUGJOamtEYy03Y1VkNlhSQTl6WW40a0lqRG9tdHFfTFVCR3RNTnRLcS1SMzl6ZzRLZXZ5SlptVFY5d2RnN1VB?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Hape Kerkeling rechnet gnadenlos mit Merz ab",
-     "summary": "Berichtet von T-Online, n-tv.de, STERN.de, Rolling Stone.",
-     "time": "2026-12-08T23:02:41+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "T-Online",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPM1BVbEh0Yi1BeTZpOF93TF9XVV9xcXFBdVlTY2pFaXlHd2hLcWk1Zm1DbHFxMUVYUW9sRmxHTGt4amN1WVI5alg4Wk14MmUxTHJLcURvWnEyUm9aMGtLNmZvR2lURzE2MG5yeXFZRjFrdlB4X0ZVbUhZUWxyZHZfOTBwOXQtOUNPUzFQS0xJbG1RNHd4V0I1VlREcFpyeUpLVmxYdGM2cEtWa0dRaXd2aEprVE14N2doZjVKVGp5ZnM0cG96eEtyb0R3YjV0eGZHNGcxamkybTBHNEhlMmYwemJ0SzVzZk1N?oc=5"
-      },
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkRpX3NJUnlhYUduSGRfS2dkaU5EdG5vVzB3eUExSHFGNGNnWUNoelA1U3FkYUgzcVhhUDRrTjlCZkpqQ0pfbW9UVGJiRXhwMHZkMnlDWjZNamQ0ZDc0MnRmdkJtLWE0Q2ZscGljUHJvZi1qanN5VTc5Z2Y1SFNYNnZ2SFpkODRTaWxzQ0dMZGVjUmVRRl9DM0wyVHBhMFU?oc=5"
-      },
-      {
-       "name": "STERN.de",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTEVDRUNySVg5WENYVGd2N1BYd0pYYlItY1pqeUpHWXJRSkpqZ19PdlVSMHp0WkxBWGtsaWZsYUpBVktHY0E1Ym9JSWEtUTNmZjhIc0Q3T0pzbHVVcDlXUlZiVTFHOHlxamVidm5KalV2NXM4a0FmenRWM0p6dTFJbjhFRk55d3ctQnJGSXpWRWUwZGJWZ3BFM3VBd1VWaEpwMm9aSUtfLXdtQzQ?oc=5"
-      },
-      {
-       "name": "Rolling Stone",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNX2VEUm9WVUVxNGdXY0pxMnE5U1RXOExYRGN5Y3ZqWWNDZjFSVXBEa1dkQnpoU0hiMmxuczNKdUh4cTM5dmUxcTNlNDJXVEgxVWVULU9Wb1JqSkpqc0hRUDFSbVZqcWsyYkFSbjQ0X1VVUEtZWXlqSC1CMHpkNjBnd3Nod3RlY0FURFE?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "AfD-Triumph: Was der Sieg für Merz, Klingbeil, Söder bedeutet",
-     "summary": "Berichtet von ZDFheute, Vodafone live, BILD.",
-     "time": "2026-12-08T22:30:57+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "ZDFheute",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOalplMVBIM3gtX2VaWFkwVnAzV0xKcjZHUld0OEZOQ3RSRVJWWkNzU3ZENFBZWWt1cDkwcDA5OEswRlZQUGtTV3hnWlNGalY0V2N5bjZpNHlJOG1QcUZSbDR4VXU4NzV6NXRsYW9UZm56S09kSUpjaUdSTXZFNWRnclpBYnNRWFUxQ3FjdkRRRzloeGRaWjlzMU5RUGZ4NjVkY0xKaW16X09iZjJuNS1kT1RGeDY?oc=5"
-      },
-      {
-       "name": "Vodafone live",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTEpIR0c1MURFeElqMVFrdmpJYy1pYjYxSWx6Yko5NUJpR0ctSTAzRDY4NDd2NVY5cjc5RmlsSXJnRHFMUHVmS09YaEsxZl9NaV92aHRRZHNfSW9BaXdLYkNZcmFBMEpFYVlYUEQyVk15NUZOdlZnMVpVUGktU284ZXEzQ3k4Qk5fRWZPZzRwNXYxSjhvbkVPcXdVRHpMS0tNekhpRlBGa1UwUQ?oc=5"
-      },
-      {
-       "name": "BILD",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVkt5VmJ3ZndmZ2ViQmNrTmY1VkJ3bGNRN1dFemp4elh6d19Hemp5Ymp3dlNXdHByX3lYUV9kRlhua3AyeWgyeHRxVkwxTm5yRXhBR1pvTE5PV0RtMWwxeG4tY1pFUk9tX0lUYjQ0eXA2QktvS2JPOV8tRFpPbHhreWowa01raGpRd19RNWdIdzF0NExSS09tZVdQWGV4cm9xb0ttZkVxbDhlTEJkdmVHeURqdkxXcTRvajNVVg?oc=5"
+       "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-alte-tabus-sind-gefallen-so-blickt-die-internationale-presse-auf-die-wahl-in-sachsen-anhalt-a-e27d7b6a-0b94-4e5e-b8de-ce96be482da4#ref=rss"
       }
      ],
      "verified": true
@@ -1249,179 +1145,138 @@
     {
      "title": "AfD-Verbotsverfahren: Merz lehnt Bund-Länder-Arbeitsgruppe zum Umgang mit der AfD ab",
      "summary": "Merz kritisiert die Debatte über die Prüfung eines AfD‑Verbotsverfahrens. Erst müsse gerichtlich festgestellt werden, ob die Partei wirklich gesichert rechtsextrem sei.",
-     "time": "2026-12-09T01:10:43+01:00",
-     "importance": "medium",
+     "time": "2026-12-09T02:57:15+01:00",
+     "importance": "low",
      "sources": [
       {
        "name": "ZEIT ONLINE",
        "url": "https://www.zeit.de/politik/deutschland/2026-12/afd-verbot-friedrich-merz-rechtsextrem-bundesrat-parteienfinanzierung"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQlh1ak1vNEswbXZrX2tVWkpqU2pHODVxUEtwZnRieUxZa1ZKazNSRzJQRzFRMDF2UkhYWjVCT3YxYTVxM0VlUFdLdk92UFYzbWFRUEwyTnEyejgtVk1uRTNaZVRVMlhPckRaTXV0UG9uRmVrSEtkMllRVWhPUVFCNko5S1I2bmxFZ0xaOHN3T1ppZW9xWlJ5dk95TTlNc0xMdGQyc280a2xZT202OE1FaFE2WUJxczFT?oc=5"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     },
     {
-     "title": "AfD-Regierung in Magdeburg: Wüst: Bundesregierung muss bessere Antworten geben",
-     "summary": "Berichtet von Finanzen.net, DIE ZEIT.",
-     "time": "2026-12-08T22:45:33+01:00",
-     "importance": "medium",
+     "title": "Irankrieg: Bekanntes Hochhaus in Riad bei Huthi-Angriff beschädigt",
+     "summary": "Ein Huthi-Geschoss hat den berühmten Kingdom Tower in der saudi-arabischen Hauptstadt getroffen. Großbritannien meldet einen Angriff auf einen Öltanker. Mehr im Liveblog",
+     "time": "2026-12-09T02:05:30+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTEJRQVdTV0JGNUJtRHRMLVBhekNmcWd5YWJBc1kzNkUyVmg5bjNzMFZfa0pHSnF0TjlER1c3Nk9HY3lvcGdLbHcxc3FKVmpRdEhYNWUzb01FUVpKRXNGOTFCVU85ZElCMS1zbGtvUWMwREtvYTZzV29hZElucUpBVkRhUG5WT05vWmtJbk1lRjV0R3Ji?oc=5"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUlJQSWR0M1N2NjRvTmRTSHZhZUZFeU42bk9vR1k3OVV0REgwM3VKUTJaZ0JxclpMSzhCXzlGNG9UX0NWMFhFTWMyS0kzTlZlUDMtVVRBUzFBRnpkR3VldXlDR0FmaV9fcTYzbmtyZ0UxNkVWNm5oSW1CSi0zRGR6WU52VjNzck5TcjZac21QNA?oc=5"
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Sachsen-Anhalt: Sie regieren jetzt. Und haben viel zu verlieren",
+     "summary": "Ulrich Siegmund ist der erste rechtsextreme Ministerpräsident der Bundesrepublik. Im Wahlkampf hat die AfD ein Gefühl vermittelt, aber was geschieht jetzt?",
+     "time": "2026-12-09T00:27:14+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/2026-12/sachsen-anhalt-ulrich-siegmund-afd-rechtsextremismus-bruch"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Siegmund nach Wahl im Interview: \"Guter Tag für Demokratie\"",
+     "summary": "Ulrich Siegmund spricht im ARD-Brennpunkt über seine Wahl als Chef in der neuen AfD-Minderheitsregierung. Er sei sehr dankbar und froh. Er wolle ein Ministerpräsident für alle \"rechtschaffenden\" Sachsen-Anhalter sein.",
+     "time": "2026-12-09T00:00:15+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/siegmund-wahlabend-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "AfD-Verbot: Länder wollen Arbeitsgruppe zu möglichem Parteiverbot einsetzen",
+     "summary": "Im Bundesrat will eine Mehrheit der Länder bald eine Bund-Länder-Arbeitsgruppe beschließen, die auch ein mögliches Verbot der AfD untersuchen soll. Doch welche Aussichten hat das Vorhaben überhaupt?",
+     "time": "2026-12-08T23:51:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/afd-verbot-laender-wollen-arbeitsgruppe-zu-moeglichem-parteiverbot-einsetzen-a-50929937-5758-4ce6-8138-13a4938a8aa8#ref=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Wahl in Sachsen-Anhalt: Wir haben nichts für dich, Mike",
+     "summary": "Mike Mohring war ein Hoffnungsträger der CDU im Osten. Jetzt ist er der erste CDU-Politiker, der in eine AfD-Regierung eintritt. Was er selbst dazu sagt.",
+     "time": "2026-12-08T23:46:26+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/deutschland/2026-12/mike-mohring-sachsen-anhalt-ministerpraesidentenwahl"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Rentenreform: Hendrik Wüst kritisiert Aufschub von Rentenreformbeschluss",
+     "summary": "Hendrik Wüst macht die SPD für die Verschiebung des Beschlusses der Rentenreform verantwortlich. Die Bundesregierung müsse sich handlungsfähig zeigen, mahnt er.",
+     "time": "2026-12-08T23:22:35+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/deutschland/2026-12/rentenreform-kapitalrente-abschlagsfreie-fruehrente-hendrik-wuest"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "USA: Trumps Kommunikationsdirektor Steven Cheung verkündet Abschied",
+     "summary": "Steven Cheung, Kommunikationschef von Trump, verlässt seinen Posten. Es ist der dritte hochrangige Wechsel im Umfeld des US-Präsidenten nach den verlorenen Midterms.",
+     "time": "2026-12-08T23:17:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/steven-cheung-donald-trump-kommunikationsdirektor-abgang"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Sachsen-Anhalt: Merz weist Verdacht gegen CDU-Abgeordnete zurück",
+     "summary": "Kanzler Merz weist den Verdacht zurück, dass CDU-Abgeordnete für Ulrich Siegmund gestimmt haben könnten. Dieser glaubt zu wissen, wer ihn gewählt hat. Das Liveblog",
+     "time": "2026-12-08T22:44:11+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/deutschland/2026-12/ministerpraesidentenwahl-sachsen-anhalt-ulrich-siegmund-magdeburg-live"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Mike Mohring: CDU-Vorstand leitet Parteiausschluss von Mike Mohring ein",
      "summary": "Die CDU-Führung beantragt den Parteiausschluss von Mike Mohring. »Wer Mitglied einer AfD-Regierung wird, hat in unserer Partei nichts zu suchen«, urteilt der Kanzler.",
      "time": "2026-12-08T22:27:36+01:00",
-     "importance": "medium",
+     "importance": "low",
      "sources": [
-      {
-       "name": "STERN.de",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalBIUUFlbzRIY2hkNjQycDh1ZzJDLXhGYVg0ZWVLaGhZWTRseXBCdG5xZGJiS254dV9iU2d0VEhERzFxRzFGLW02eFdDTUdtT2UyTk1xZzJNelFYZGJ2VS04OVBhZm9BbS1JYTdVV0t3Wkc1azFHeElkUkxrTjRpODZUTEw5Wkc0NHg2YWJVaWFkNExTZzdla2pkRUVBZw?oc=5"
-      },
-      {
-       "name": "WEB.DE",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPYXFIdTYwT0ZNRzZJNDJ0b1ZzSTdzTWV0eHRxbFBZT1RlaEYzSUxBSDJ3SkZvM1M1WExabU5kTVBocUpFc0Y4QjNfUlByS3E4WlBSN05SakJrSWpDZVM0Y3NGRl9VLWo2S2RWZ2swUTU2Tk5DUWExMmhjeTJsbnNsNUFBWmNkUV9jNTlJOVdRWXlvWG9TbUYyN1NLeVVFV0Q2YXdFTFZldWduWjhtZFgtSUhBbjRnTWxIRmF2ZjhIM0NZQkZqUVlv?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPQzJlS1d4bWxkemF5MGkzOU9QR05ZVnNQdHVfWmlEY0cxUFBjZDFKYktSelFKVGZmOUFXOXJTeDdZLVFYXzV4WUpCSWVwZHUyVzhmMjFqc2ZjQl9vX09WYjJjX3dSVG03ZEdpNmZQX2hjdWl6MENsVEMwVDNrdFhKSklDMHBHb1hoZTdBbGRERXh1cTdYUDJWSnp2TmxUUF95MmcyYnI3ZlBrTXhIaUYyWnd2QWpiM1JEX0FLUFJWWmMwaHUtY2U2NzcyRTIyQXB1M3RmZGhZYjVXTGdidzNEZTc4WE51TzQ0Qm1KR3VMR2RUM2gyZ3N5UVNJQnBXWVhSWklBOTFFVHVrX0tjLWRQZnFRTng?oc=5"
-      },
       {
        "name": "ZEIT ONLINE",
        "url": "https://www.zeit.de/politik/deutschland/2026-12/cdu-vorstand-leitet-parteiausschluss-von-mike-mohring-ein"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Proteste gegen AfD-Ministerpräsidenten: Tausende Menschen protestieren in mehreren Städten gegen Siegmund-Wahl",
-     "summary": "Als Reaktion auf die Wahl des AfD-Politikers Ulrich Siegmund gab es in 250 Städten Demonstrationen. Campact nennt eine Gesamtzahl von 50.000 Teilnehmenden.",
-     "time": "2026-12-08T21:44:07+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX2luU1lkeklScEtNLXNkaWNRUk0tRERNZFNXQTRMSGFFck5sd2x2cG5QaXNRNGtQVUk0ZU5VZEtkZFIwVWk5OGxSZHRUVjF6R0dkQ3BjV3VZaUpRXzBEZ1NSZGttVVAyYThZczNYeHFGNVNZbTMtaFpicTFISDJmYnJuMlZKSGpLRS1rNU9JZ3Q4dF9tQkNZcmRNWnNrakVBVE0wLTFLc1hGVzZTUUk3cUZ4a2ZNUXVOTWV5NDc4TGV3S0VIblJraDctX212S0RWVXA4Rk5Ld18?oc=5"
-      },
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTHpXaEtJd3gzUWUzSU5QU2lmY0dzUFFuY0dlVHYwN2VSM0RfN0trazFIclpqNmx6Nkxzb3JVdnhPN09iTEhuRlo2dlBvYUVDaktWcGNaZkRPUms5U29uUDlfOVBWbWlma3V5VXhTNUIwXy1ST0FpMlBqaDhBem90WlRuelhjaVpJR09GNTNUY1Q4NUMyZExteUpHN0ExbzZUd25NWmZ3?oc=5"
-      },
-      {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/ulrich-siegmund-videoanalyse-zur-wahl-des-ersten-ministerpraesidenten-der-afd-a-844635cf-00c4-48c1-86c1-4cfcbfbffe7f#ref=rss"
-      },
-      {
-       "name": "FAZ",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTzNvcG1JWkdtSm9BajBpV0QyeW9ObVlNZXVsbkFlWldMZ3pVRjk0aVVrV3U1WGJKaTJQZ01lWXNYZl83TjJsZ1hPSDUyaDVZZ1ItV2FrRWNLZ3ZRODIzRXZCS3VWUlBZbEhLY1htcWgyblpkOVd1M3I0MXFadEhoNGRtMlUwMXpXVjQ3SjMwaEs1TWpIVkViLXhRa284dnE4NGs2Z1JuaWJnWnhjUF9sZUxhcVNQWjVCbk9iNg?oc=5"
-      },
-      {
-       "name": "Berliner Morgenpost",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZXQ3bzNvemlxcFVMWWhIdS1WWTE5OUtGQ3RQeGI5WGIycDhnd2hMd1BySW5tRmJMMEh5RkVCUjBjbmR2QU1tMlJmZ3FGd3lmZ2Y0U2ZCaFdpU1p5Z3Vzck9HNkFRblhOQjNBR2VzUW9GV3RyZjgwbWR5bEVYNWx3Y2c3NGVCSk1VY3ltOEF5WUR3ZjYyZDRuZnF5MVJDZ21pTHBoeERKd184OW1YZVhJcnVZZnB6ZmpKZDlHOURhWk1LcHM?oc=5"
-      },
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeGY0R3BaajhaVDBCSWJyNDFheWdzRk10NnhtSmJmNkJPTk1WUTFKYzBpcGRTVkVGVHdxeWpoWXZSandYdXQ3RHB2X3ZNRk1UOVlkSm84WmhZMWNWbG5zSlp3OXM0U2ZkLVpDbnlGV1dVZkd1cHBoMXNicERQMkw1cTIwRktMamhnN2tIV1RNZDFkQklIbGtDQWNwRDRGaUk?oc=5"
-      },
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/proteste-afd-ministerpraesident-ulrich-siegmund-licht-an-hass-aus-berlin"
-      },
-      {
-       "name": "Berliner Zeitung",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNcnJqNlItRmlYb1VMZW16Tm03bXdCSDFlbUd1ZDJuZHlnY1Jra2dtTFMwOFB6OER1Vl9TV1JIal9lRU96MGtSbmpLNWVyY3BZeVZZbUZ0U1JWeEtHcGZKcERybWEzbFN1OG5LZEdZOFpSRU0tQTdwOHRWQTZXOHh1Ry1oWHVxQXA5cEswem0yVlBXb2VtcWlQa3lhbERyb2VsRkt4WUZuZERhcGZOZXFPZkZfYURzdFdGa3QweWFwUDQyNnpDR0lOOEszakw?oc=5"
-      },
-      {
-       "name": "BILD",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNakhKenBFU25rZ2Zub3FFTkNLYTBEUVVtNXdnb25DeWJGRC1LYmdSeTFlYW5fV1FlT2JkWC0yWHI0dVJCYndHeWxCMWJoTUQzbDlDUDNIaHJQMElGUEtVTjdXY18za3N4TF80ZEhSX1F5dGFUREl4X2RUcjJTNlh6dDZvZEFGeDctcEZVdHkzY2txVC11N2dJYklfQnpnZzBST2pENURuZGI3VGd6b2dOYzdQTEtGYUdNQkdJYzdVbFo?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "\"Wie kommen Sie zu dieser Vermutung?\"",
-     "summary": "Berichtet von BILD, T-Online.",
-     "time": "2026-12-08T21:37:56+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "BILD",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNVmtwbUQwZ3BVUjRMdGJvRkgxcXEza0pnRUxCb1NGem1IMk5CVkgxUWFnZjlnOC03UWtUYmhPdERSRXhTUEIzeGhEME00SDR0dkhITkhSaVZxc3lxa0h5cDlZbnh5d0ZkZkdlbC1NOTRnaWw0M0lYYzBlanFwMkJ1bUpubXFrVmIwRWxHTFVfR0trYmk5Q1dtNUMxTVJCUlNZQlgxMThwVEpUcXpCTmdSV2sxV0JKNjlTMW9rdEptVnF4QUZtMVRJZHVLNVpXRTlhVXBvVXl1UnJ3WndTMDd3?oc=5"
-      },
-      {
-       "name": "T-Online",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdFBxaTJoajVQbHRGN2oxQVk5MkhadnNDXzNVTWxxamRweXZoOVRPSzZpVjUxUUJjWE9QZE51eFY3VzBJZlFtc1hDaWQ2U3otUllpV0p6RDBDN1NIcUVaRDliWVJmWm1hakNMWDNYYlUwUDNrbXhjR1lNSzhTU1BqRGFHWm85N1I0cFdSbTBzTGpMd0pHVkhJSXJLcDlWZU04X1NDaVFrR1p2Q2Ric2JLaXUtZ3B2TVpuU0JldjctWGdrd1lkSjRFLThkaXY3ZHFTTldncFhn?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Schwarz-rote Koalition kippt Zeitplan für Rentenpaket",
-     "summary": "Bis Weihnachten sollte das Rentenpaket vom Kabinett auf den Weg gebracht werden - so der Plan von Kanzler Merz. Doch das Ganze verschiebt sich. Eine Einigung gibt es aber: Die Kapitalrente soll ab 2028 kommen.",
-     "time": "2026-12-08T19:28:58+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "FAZ",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNYWo3dUowajJSRm5SR21QSnpzMzZZUXpMa2pjeHlyTDg3WXdBN3pFREViWjdKa3hLWEdzb0FIamprb1ctTDFaY1VDaVR2MUl4TGZwMmd3clhFOE1WYzZsa0UzYUtlN2dQNzRnQm9xUUJfSzZLQVA3SldLRVlFWDJjZGl4S1RkWHduOEl4LUlfMHJCQmVxNjIzUXhGcExuM1hab0VMVW5LRml5VjQ5ZXdVRjFwTC1fczFpTWh6VHN2Qms5TzNnLV9IcTNyY1lYQVM2WFhzVUh5T284TWw1d2JwcElWQQ?oc=5"
-      },
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/rentenpaket-verschoben-102.html"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVVgycjZyVWpBSDZucGdoUVVfMUdwOXN6TFVuNVAtY1BNUWlHUFVNMlRMQ0J6b1BoOGpySGxoeE9wTUx0M1dmaUlFZEp1TndQc2NMOEx5cXYzOWk0WkdTc21SX2picmROQTh0OHRiU1pIeHRSMmI3VVRna3BfY3JfcnN6RnY1cXVQbV9ZTkFoUXpZTUVsWkJnUThNZ1ZMOHdOUUJSUEQ2eVhjZUh0N216enF0OHZLZFEzaGM4ZHBTOFdPTEpiRVhqcmRtRlpnTjlxRTVBSnBjZU80MHVpaXBTeHJGNVNScl96WW1nLVVB?oc=5"
-      },
-      {
-       "name": "Vodafone live",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcjR2QzR1Vk9nUWlPNnlQU3B5UGVYNTNxU2RVR05qUGF6RVVkVmViYnJZdk4xYTNLYkdDTXBMZE5zR2JyNEhubng4S1MtSHZURDJId1F4UUdINnI5RFlBRDB1Vm80YTBocDdtU25CNnlhblZRQVQ1MGNDU3dFWHl5N0YwR3BubXo5ZVExLUpYRnBvT3lUcGw0bFJ2RDBlZlNXYVJvWXBVdlZ3d2xjd0NkaUxreEk?oc=5"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN1BVWlVyU3IyQUtzbGNGTzNhN1Uwd0Fvb3pYcnpwUnIyUG9WcEJvMGtrSTRxMUhnN3FrcEdPZ2oyOEg1aExwa1F0djlBT29zOEJ5RGFsd0VUVFlGdzdaZ0FHNW5QTFRvc25TWXRwOWdRNGZYclNUbFFTYl9ONmFhTjFTNHlES2NEOU9qMmo1SE05R3JPY3p5TWljbw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Versuchte Attacke gegen Merz-Flieger: Richter meldet mögliche Befangenheit – und bleibt im Verfahren",
-     "summary": "Berichtet von DIE ZEIT, Frankfurter Rundschau.",
-     "time": "2026-12-08T17:46:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORUlQdmlFRlNreFVDSTdLNUhEN3RkeEY1cVp6RDB5SHRhRU1tallnMkRLWDF2czNYZ01ORXBkMWMwc2M4SGtjUVFpZ2J0S0sxZFVxRXJQUkJ0cEdGREZGWVlSSUgwdFliSkI0YWNoU3Jvbnp4bHd2RUdxV0NkN2VsODE1ZnVuVHpjMHc5cHpCX21Hdng2T0E?oc=5"
-      },
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGo3aFdSLTU4QXZsREhMU3lyTkZTbkw2bktyeEVUYzRsRS1ZaU1PZjhEQURSNmk3czlQa2hGdElkVmF4VG5jREVhcThSVzQwQUZZaG0zS3lHZVlQOWEzUmZ6VGVoRm9QSzFGNGtTTlN2SEdfaXRUMk1RY3EzcFpWYkg0OFlVazM1ZHRRcGhQNnpIZFlDcEZxeU9COGJUZw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Ministerpräsidentenwahl: Linken-Chef Pantisano fordert Merz zum Rücktritt auf",
-     "summary": "Meldung von DIE ZEIT.",
-     "time": "2026-12-08T13:58:54+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQVhONkZKaXZ4VjZxYmFrZGpPZDc5bi10d2QtSk43bDhLUmVRS2NGTXdZMXNtQUhKc3p1aDJKUHFVcVJsZG9mSDBfQWZQcVFsRnZVNkRtTU5LLWZsU3FXUVc4czNmVUdKRnBkYmNsN2txM1Y3aElEdEJnUlprT04zS3ItWU1oVDVmREdUbnZybFUxMm8?oc=5"
       }
      ],
      "verified": false,
@@ -1446,55 +1301,167 @@
    "tint": "teal",
    "items": [
     {
+     "title": "Batman and Sin City comic book writer Frank Miller dies at 69",
+     "summary": "Miller is known for Sin City, 300 and Batman: The Dark Knight Returns, blending noir and manga.",
+     "time": "2026-12-09T01:54:28+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/batman-and-sin-city-comic-book-writer-frank-miller-dies-at-69?traffic_source=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Who’s the CEO allegedly working to divert Nvidia AI chips to China?",
      "summary": "The indictment alleges that Megaspeed, a company formerly led by Alice Huang, helped divert Nvidia technology to China.",
      "time": "2026-12-08T23:18:21+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
-      },
-      {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/8/whos-the-ceo-allegedly-working-to-divert-nvidia-ai-chips-to-china?traffic_source=rss"
       }
      ],
      "verified": true
     },
     {
-     "title": "Germany’s far-right AfD takes power in a state, a first since WWII",
-     "summary": "For the first time since the fall of Nazi Germany, a far-right party has taken power in a German state.",
-     "time": "2026-12-08T19:21:33+01:00",
+     "title": "Laut NATO 700.000 gefallene russische Soldaten seit Kriegsbeginn",
+     "summary": "Weder Russland noch die Ukraine machen Angaben zu gefallenen Soldaten. NATO-Generalsekretär Rutte geht davon aus, dass bislang 700.000 russische Soldaten starben. Chancen für baldige Friedensverhandlungen sieht er aber nicht.",
+     "time": "2026-12-08T08:17:33+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss"
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOT3FhdFB4bjN2eDBmbEI1ZHdhMVNJa3Q5UHAzUnZEZllNcTliVGdRVW5pU0dFa3d2MTE5U2JqV2hmaktZSXRNN0dzWWxBOU9CWXFsRm1IZ2VmN2hNRXRCa2xnVWZjOVJoTl9GdmpzbHNmc0Etc3c1T2pYTDBDaWpKWklOLWlXTUUxTnFxRElTRzU0MUUzb0UxZmJsd3ZKb3ItN2FvLWZnY3Z6bjdsSkUtN0NVYmdYUXU1dTlFbGxINE12OFV1emJ1RjlXcU12T0FYUGtEUllEaVh6MzlGSVZ5VWt1dVg2dDZCaFMwbTlFazdNdEhMdENtRUhmNXpoSnRrVVBUdURTWERJRmxTb05SazFR?oc=5"
       },
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/germanys-far-right-afd-takes-power-in-a-state-a-first-since-wwii?traffic_source=rss"
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/russland-krieg-verluste-100.html"
       }
      ],
      "verified": true
     },
     {
-     "title": "Convicted murderer escapes Belgian prison dressed as her daughter",
-     "summary": "A manhunt is underway in Belgium for a convicted murderer who escaped prison after swapping places with her daughter.",
-     "time": "2026-12-08T18:41:26+01:00",
-     "importance": "medium",
+     "title": "DDR: Er stößt Weltrekord – Doch ein anderer Kugelstoßer darf zu Olympia",
+     "summary": "Meldung von WELT.",
+     "time": "2026-12-09T02:47:03+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cw23j99l87y8o?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/convicted-murderer-escapes-belgian-prison-dressed-as-her-daughter?traffic_source=rss"
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdGtaY3ZKeVVCNjlZTTN2RzAzQkk1bXM0ZjVVN1I4MmNwdTZMMTBNaG40ZzNtMVF2WUxGY2VUalI3VWNfaFVwWjdTVGtnZmhad2NjemQtd0NRSGlka3VXaG44bFNrNk9UT0dvS0p0a19xWm45VWt1RkpHRnk4SnJVcFQxMHVkWnpaSXlUVXF4V0VQRkYyNWg0WV9pemhTQ3VfYnIyQ2tTQlhsQzR0aW5idmVsXzYtaGRUdGU5VEpMMk9HRFAwaXVEcXNHbm5BaVZNUHhlNzlrSXVvd2tCS05r?oc=5"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "PSG endure one of their ‘worst matches’ says Luis Enrique after Villa draw",
+     "summary": "Holders Paris Saint-Germain rescue last 1-1 draw with Aston Villa in league phase of the UEFA Champions League.",
+     "time": "2026-12-09T02:36:16+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/12/9/psg-endure-one-of-their-worst-matches-says-luis-enrique-after-villa-draw?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Manchester United survive Leipzig onslaught to earn Champions League point",
+     "summary": "Manchester United and RB Leipzig draw 1-1 in league phase of UEFA Champions League at Old Trafford.",
+     "time": "2026-12-09T02:35:44+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/12/9/manchester-united-survive-leipzig-onslaught-to-earn-champions-league-point?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Syria lights night sky with joy two years after Assad overthrow",
+     "summary": "Thousands gathered in Damascus to mark two years since the overthrow of Bashar al-Assad.",
+     "time": "2026-12-09T02:27:39+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/syria-lights-night-sky-with-joy-two-years-after-assad-overthrow?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Rights groups slam US strikes on alleged drug boats as ‘mass murder’",
+     "summary": "Advocates have called for accountability as the death toll from US attacks off Latin America surpasses 250 people.",
+     "time": "2026-12-09T02:23:42+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/rights-groups-slam-us-strikes-on-alleged-drug-boats-as-mass-murder?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Blast rocks Riyadh as Saudi Arabia intercepts Houthi missiles",
+     "summary": "Smoke rose over Riyadh as the Saudi-led coalition said it intercepted two Houthi missiles fired from Yemen.",
+     "time": "2026-12-09T02:16:30+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/9/blast-rocks-riyadh-as-saudi-arabia-intercepts-houthi-missiles?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Nigeria decentralises police in bid to counter armed violence",
+     "summary": "The reform establishes national policing standards and independent state police service commissions.",
+     "time": "2026-12-09T01:51:56+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/9/nigeria-decentralises-police-in-bid-to-counter-armed-violence?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "„Müssen sprechen“ – Selenskyj zu Treffen mit Putin bei G-20-Gipfel in Miami bereit",
+     "summary": "Meldung von WELT.",
+     "time": "2026-12-09T01:13:10+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPc1hreXVFZU9DY3djZUlzNjAzeXpHVWgwOTFCblVCS2pLdGN5VF9WQmE3SzZ5dWM3ZUY5aEZqTUdxTV8yTS1QRVBGYi0zUnlUNGhxdUo0NEtDX0FaU2pJdmdLZmxkNVp3MzR4QmNIQWdiRVc3UHVGeE1yaXVlSU5iMV9hclhiRF9UQWNfMkEzdkU2anJ2TF92VEw1WUZQdVJ0a0VLUW5wLUdGeHNyaWNHNjBKOU5pZndtOW55dER0VUc1ZU5GcDRzNHN5RHQxR0lYVEdvaUtJWmNkdmcxeGxRazNIc0YzMTA3TTVYbW1qT0VtVHdwZUE?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Ports, gold and power: Inside the UAE’s expanding role in Africa",
@@ -1505,118 +1472,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/9/ports-gold-and-power-inside-the-uaes-expanding-role-in-africa?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Iran war live: US tightens sanctions; Houthi missile hits tower in Riyadh",
-     "summary": "US slaps new sanctions on Iran as Houthis fire ballistic and cruise missiles at Saudi Arabia, hitting a tower in Riyadh.",
-     "time": "2026-12-09T01:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/liveblog/2026/12/9/iran-war-live-us-tightens-sanctions-houthi-missile-hits-tower-in-riyadh?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Slavia Prague stun Bayern Munich in 5-3 Champions League win in Germany",
-     "summary": "Slavia inflicted a first league or group stage defeat on the Bavarian giants' home soil since 2013.",
-     "time": "2026-12-09T00:57:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/12/8/slavia-prague-stun-bayern-munich-in-5-3-champions-league-win-in-germany?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "What we know about New York subway killing of chef Liang Jie Cai",
-     "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-     "time": "2026-12-09T00:10:52+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Raphinha hands Barcelona 2-1 Champions League win over Manchester City",
-     "summary": "Barcelona beat Manchester City 2-1 in the league phase of the Champions League as Raphinha nets winner.",
-     "time": "2026-12-08T23:58:28+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/12/8/raphinha-hands-barcelona-champions-league-win-over-man-city?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "National Guard patrols added to NYC subway after Chinese man fatally beaten",
-     "summary": "Two teens face murder charges in killing of Liang Jie Cai as National Guard patrols expand across the transit system.",
-     "time": "2026-12-08T23:38:48+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/national-guard-patrols-added-to-nyc-subway-after-chinese-man-fatally-beaten?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Pro-Palestine activist smashes windows at factory supplying arms to Israel",
-     "summary": "An activist from People Against Genocide used a hammer on a rope to smash the windows of the London factory.",
-     "time": "2026-12-08T23:23:32+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/pro-palestine-activist-smashes-windows-at-factory-supplying-arms-to-israel?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Beijing residents react to NYC subway killing of Chinese immigrant",
-     "summary": "Residents in Beijing expressed concerns about discrimination in the US after a Chinese immigrant was beaten to death.",
-     "time": "2026-12-08T22:27:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/beijing-residents-react-to-nyc-subway-killing-of-chinese-immigrant?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Why France is betting billions on nuclear power amid Europe’s energy crisis",
-     "summary": "Macron wants to reduce France's dependence on fossil fuels, but the first new reactor is more than a decade away.",
-     "time": "2026-12-08T22:09:23+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/8/why-france-is-betting-billions-on-nuclear-power-amid-europes-energy-crisis?traffic_source=rss"
       }
      ],
      "verified": false,
