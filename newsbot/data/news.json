@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-11T22:00:49+01:00",
+ "generatedAt": "2026-12-11T22:53:04+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -61,26 +61,32 @@
      "verified": true
     },
     {
-     "title": "Fed erhöht die Zinsen, Bitcoin rutscht unter 50.000 Dollar",
-     "summary": "Berichtet von AktienCheck.de, CoinDesk, Trending Topics, Bitcoin News.",
-     "time": "2026-12-11T19:50:24+01:00",
+     "title": "Bitcoin-Crash auf null? Warum der Krypto-Space vermutlich überleben würde",
+     "summary": "Meldung von BTC-ECHO.",
+     "time": "2026-12-11T19:00:00+01:00",
      "importance": "high",
      "sources": [
       {
+       "name": "BTC-ECHO",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODVOYnZfT0JmbkRITXBNZ2NWUFlvQVNQWGlXUnRUM3RKWFBMVXM3TlozMEo2ZU8tQXRGMXRKanZBY0tYVUhTdVFOelJ3eDRTTkVHeGNqcC1kVVc4UjVWamEtNE4zWmQ5N0RkYzFLdWhhYmNsbGtibDM4eXMyM1NoQmVCWjdDV1pENXRIQVB1TnV2Zw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Bitcoin: Ledger warnt vor Taproot-Lücke – Galaxy schätzt 1.211 Bitcoin gefährdet, 22 Adressen sind schon leer – was ist über die Lücke bekannt?",
+     "summary": "Berichtet von BTC-ECHO, AktienCheck.de.",
+     "time": "2026-12-11T22:20:40+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BTC-ECHO",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQdmF6MHZCNXljR3dXam45OXVUcDZwNEl3RGZIeHV4MWJhWXpRbWtHRVZWUV9ubVgxWXRnX0h5akpOSFhaRkFoZ19zVW9KUnF2d3pZMHNPMkgzZHdfZzh3clBCazF4eTRJZEs0aWt4RERabl95N2g5bDF4MVJEQzFyTEhtb09oZ3F5a1hRMlN0WGk3NEhZb3BMXw?oc=5"
+      },
+      {
        "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT1VmTDZtWTVXR0ZEU2tBS3dDNE0wZGE2NFRDQl9rTzFmRWtVZ3czY2gxUWlwcDhlNnpuZUctaVhUZHZPZ192OVZRMmM5eUh0Qk9NRnhvVnRJS1hESGVheE42cTFiall2dkVnaG9DMEhNZ3JWY2RYa1BHVjlpSkxNYWdsT216SzV5U25uS1ZybmlTc3A4TkFZaUZ3LXdkcGdkTFpLanB3N3B4RXdyV1duTQ?oc=5"
-      },
-      {
-       "name": "CoinDesk",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlRGMDYtTlZPUDhELTIyNks2d3FYbkFCb3N5cjZZVEJHVU05YTN2THhWZzF1MWpPZXpBQnhMVE5IUWZkRGh4emtqTTN5MXd5ajBUS0xmNzVrODFCS1o1RTRhOXJNUlFDT01WVDVyZWVvZFF1b0ZrcHJMNnpQV0QxdzB4U2pqZVh6YlgtT2hCb0ZJZnR4VDdYU0gtQVFualg0THFuZ1RUNWNKTkdEQlNaODlCUG1fRU5HVGRj?oc=5"
-      },
-      {
-       "name": "Trending Topics",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WakVINTVsYVVJU1NtT1U3dm1HeDE0eEVwNGtadDBGQTVYTHQzb0ZSSjRRLVpZV0dWb1ZKSjIyajRkN2tIU1Yyc3BUeFozRENnWHcyeF8zcjZLTXdieG0ybk1Qc2lOcHpDY0NxT1gwaHBOMWhSeE84?oc=5"
-      },
-      {
-       "name": "Bitcoin News",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZWtKYmlYc2tTUFlYY25RUTcxVW90cnEzc2E1YktyZEZXLVdMNVRuM0VsZHpmSXc4bXFhRzRaQlJXcm45NGplTXk5T1VsQWZlNFAzWHZmeE01ZVowaVlRcjAzRXZ0dVVlMGt2dlNYdWdoWTcyQWUxaktYR1l0R3RuRlRRQ0dPT0p5Xy12ZXVUaUctTUdwQzJWTW16bU0yNzBxT1Fz?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOS2x3X3RscUhmb3BMNy15VF8xdXM5WXRZLXdROExack9tQ1VvR1FNM29wM0JVSzFoa2RuWGVxYngtSW5kS20zY0lXaUIySlc4cHlTX3BoemdqcWtuWExVelkzQVBrWUhhOVZ4YTFNQWxDZ19sbWFVRmI0cld0T1RWdG5DaGpaMHpLM3FxY2x4OUJlRTdGSFhBNGZFeVQyUmNaZFhUUG91Wi10WHNtQnk4?oc=5"
       }
      ],
      "verified": true
@@ -137,20 +143,6 @@
      "verified": true
     },
     {
-     "title": "Bitcoin-Crash auf null? Warum der Krypto-Space vermutlich überleben würde",
-     "summary": "Meldung von BTC-ECHO.",
-     "time": "2026-12-11T19:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "BTC-ECHO",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNODVOYnZfT0JmbkRITXBNZ2NWUFlvQVNQWGlXUnRUM3RKWFBMVXM3TlozMEo2ZU8tQXRGMXRKanZBY0tYVUhTdVFOelJ3eDRTTkVHeGNqcC1kVVc4UjVWamEtNE4zWmQ5N0RkYzFLdWhhYmNsbGtibDM4eXMyM1NoQmVCWjdDV1pENXRIQVB1TnV2Zw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "Bitcoin: Rien ne va plus",
      "summary": "Berichtet von AktienCheck.de, FALTER.",
      "time": "2026-12-11T19:00:00+01:00",
@@ -163,6 +155,23 @@
       {
        "name": "FALTER",
        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBpZ2RIRmhIZ3hRNHFBeFVYQzZkYjVlTHE2d3MzaHlPQzRLR1RrMEdrWkRfTGkyVE9FTjFpVDF3a3Rfc09hdFZEdURCVGVWRl80NnN0ZU1odE5EZmtBT2xLLXhn?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "21 Sekunden reichen: Bitcoin-Schutz könnte schon bald geknackt werden",
+     "summary": "Berichtet von wallstreetONLINE, FinanzNachrichten.de.",
+     "time": "2026-12-11T16:53:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "wallstreetONLINE",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMFFpZG9CbnY5OXdFWU1zZURyX1k2d2tISTZvaTJJYlBDLVFtd01sbnFFVkxMSzFHRm42QnpneHF4dm1ZX0tySVJIMFpiMkp1TGw5VGVyek1wVENvS2VwSF9FZ0dtZWZJcmNoaXRod0g3WjdvZWFMWlh6cHl3aVRyN0NZQnRkYzZjX1Z2ZzZ1LWVhcHdYc3BxUzF4UQ?oc=5"
+      },
+      {
+       "name": "FinanzNachrichten.de",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNd2tnSy12RzlVZXdhRWZKT2U2MmZtdWhXdXlyTWJ4dVRkVnRZa29OYU5rM1FyQ1dSS0JNTDMxSGxsX3RTMHpjSHVRMFlJelZHUHB0WGh3MUhJVUk0Z0JfWWl2cmhnbTluZ3U3OTZHOC1CR0FzYU1SdWRGamZlSy1YY05qLVlPRlk2S2xqLWZsMGNfcHlQU2tlNmhlMjExVHd0eW9yQV9rdjZqb2lnMnkxZGltVkRSdDRWREFOcXlEemdnbk0taWhPSlUydk82dktlblhSNFN3?oc=5"
       }
      ],
      "verified": true
@@ -210,35 +219,21 @@
      "verified": true
     },
     {
-     "title": "Ledger says Bitcoin Taproot flaw was patched in November",
-     "summary": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
-     "time": "2026-12-11T12:52:08+01:00",
+     "title": "Bitcoin rutscht unter 47.000 Dollar, Angstindex fällt auf 4",
+     "summary": "Berichtet von CoinDesk, Trending Topics.",
+     "time": "2026-12-11T13:03:30+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+       "name": "CoinDesk",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlRGMDYtTlZPUDhELTIyNks2d3FYbkFCb3N5cjZZVEJHVU05YTN2THhWZzF1MWpPZXpBQnhMVE5IUWZkRGh4emtqTTN5MXd5ajBUS0xmNzVrODFCS1o1RTRhOXJNUlFDT01WVDVyZWVvZFF1b0ZrcHJMNnpQV0QxdzB4U2pqZVh6YlgtT2hCb0ZJZnR4VDdYU0gtQVFualg0THFuZ1RUNWNKTkdEQlNaODlCUG1fRU5HVGRj?oc=5"
       },
       {
-       "name": "Decrypt",
-       "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+       "name": "Trending Topics",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5WakVINTVsYVVJU1NtT1U3dm1HeDE0eEVwNGtadDBGQTVYTHQzb0ZSSjRRLVpZV0dWb1ZKSjIyajRkN2tIU1Yyc3BUeFozRENnWHcyeF8zcjZLTXdieG0ybk1Qc2lOcHpDY0NxT1gwaHBOMWhSeE84?oc=5"
       }
      ],
      "verified": true
-    },
-    {
-     "title": "Bitcoin heute: Droht ein weiterer 12%-Crash, während die Erholung bröckelt?",
-     "summary": "Meldung von Cryptonews.net.",
-     "time": "2026-12-11T11:03:23+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Cryptonews.net",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHSmp5cy1xazBxVldDa21oMEtFQlpiM0JEa2I2QXZLUnJKTU0yYXNBdjZEdkdBMjM4UHIwVEVHYVVha3EwdGhiVlUxWU1FWi1DMEN4RFZuLXZjOElo?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -260,38 +255,46 @@
    "items": [
     {
      "title": "Vanguard's All-World ETF Sheds 1.2% as Wall Street's Slide Crosses Into Asia",
-     "summary": "Berichtet von Börse Express, Börse Global, ad-hoc-news.de.",
+     "summary": "Berichtet von MarketScreener Deutschland, Börse Global, Börse Express, MarketScreener Schweiz.",
      "time": "2026-12-11T21:12:32+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc2tPQUp1VG9DeUZSRUg2NWItX3lNTDhKRVlzc3pXODc0NGltTUxRdFN2b190SFBPTkxnMVR1UmJZNE5QelVxNmdWMDNId203QWtpSDJNb0xDcDBtQ0dQQk9MUTFNWVN2aTNhLWRZQlZuY1JhNHhaMVRKOEZ0OGx2MW5qSk04dzBUYl9pQkhoV1N4cDFsZTJ1TGZqQWZjMmY0S2RRekJaTXNVZGpSX2ZRYjZqNTBfTFNqYVc5aDZ4MA?oc=5"
+       "name": "MarketScreener Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR2gyU0FHVzM2X0l6M3dmMlFZZXcwTTU5T2tHNzVoM1JBUktxVk9XNmxlbk1VZmY2U0w1VU44c0J2eS03ejJveFpIaHRUQlJxc1I0NWh4ZWUyWWx4TnhPd0JoX0ZJWWpoUHlSQzV2UEhXTHFFY2V2aDdCLWlqQ09XOGxxT1FIWlVVc25vQS1WTVZfTkhURTVBcUlMR0h2MTZDMVk1M0JKa1BzM0t1NmVseE9iWDhRdFJFUVRhcWNMWmpsWjQxQ1FySDAzb0ctUE9jdnQ2enFaUlVpWFFEYm1uVnZfLTR1V2xvVmpzMUd4SnJXb1JFazRj?oc=5"
       },
       {
        "name": "Börse Global",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZGh6T0UzNXlGYnBGQXcxR2l4dmN6dFlTMXVjQjJudW9VaDJDc3drcTg4U2JWYUpDVHhaQ2xlNFZib20tMnMtQ2k0SUhpSkk3cGdtY2VfM21lZzdGR2xwUnBtaVBGdGNGaER6eXM2ZDFITFNkMkk3YmhEb3Q3UzFjdks5QmlzWlB3RWZkU3FoVE1IOEhmRkRqbklvbEZCTE5iSWZjeWZjQ1JEZw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2xfTlFRSVF3WURtdmxTT1l3TFh2UUdfYllxRTM1ZEMtQ3RIOWR2UEJ6eDhZd0hLZjRFVDBmaU9tZklFQ2JCXzJ1bG9JNWQ2QTRpaWUwRXVhY3F4NEFJXzdxV3RPaFVCVWlZcE5EZUlLaUZpdC1rUmxtRkNkaUo5QnhfWmlyOXdWbERRczVSS0pEWGRMLXpHX0FXOEhSLWRjRzY0QTJDdkN5MXM?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDQzQ2JqX19Ia0xDa1pWdUVzRE5rR3RqR0JwOUczVVdoekdzNmo1UkwtWDJMaEZoNWljWmN6OENOcnJNSWVvbXpuNWZ5WG1Hd19xajNOelNNRkNWeHNSbENqbzU0bFRia01Kc3lHTnJZNXRvYlhVTjVZbGUyUzFvNll3eVhYVkl3Q2NUMzhGaWpxUTFnT2cxSlZ2UmtVX2pHTGtIa3gyUHJCWmFmbFFlSzF2clY3U1k?oc=5"
+      },
+      {
+       "name": "MarketScreener Schweiz",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1pvRU1PNnpPZ3FvelJaUVZUelYwN1cxbWkyUkVnUm9UaUprQ1pkXzlpa3dmVUVIcVhZRVFsMU0xNDYycVltWnZjTVRXVC00bUFDUkJDX1VyTWFlX0hmX2lkZDhOWXhGa08xSFJQVkVteVRTTGZjWWRNMzJzYzZKbFpxMkQycGVDQkxqbFhfQ3dQQmtoakRSX0ludw?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHFPMklqMk12WUJkOTFiVFRfRWo3c2Nud21zVjVLTmlpQW90dkIwX3NIUlozakxjU05RWU1SYVpxV0pQQWdHM2l4Q0d1VzVMUXM0cDFIcFhwbGYxSW5LRUdaWlZBN2o3anNiMnlvOXRpMHdEMG1kdzdWSTdlWFJhdmc4S25LSEhkWXNfQVpTM0VJeUdUZ0p1S1hOdjVIY05I?oc=5"
       },
       {
        "name": "ad-hoc-news.de",
-       "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPbjlLbDVVOU1NdzdPekNEYV9veVI3MzdBczdfR2RQcE5ZZmNGSUlZUmJuTGFvc3FQaTI2WXNha0VrWUlRWWt1bzFHZnFJZlpGZHdmaVVkeUVlRm5WNzR6aW1tZHRtZjlQWkhiSWxaUWxVZkVFRHVhY2NqajUxVVlkTWQ5R0N4MW1nQ3c4bmYxLTM1LVJCS09ROWVJRTk2ckx2Q1BjRWRSNHRMMEN3aXBHTTdzdXkxTXZJSEZqX25NYVBZZDNOVTkxM1FLdTFKSkdOWnVHYzdKa2xWLXZucXI4bVVOSjROSVBjeHNZMExKRG8wdmNoOFpQb2F3?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc0dONDZzRXVlem81V0pQTzBmckhrT1loTUo4MTh2TWQtQWc5R0RFYmhlR3NIbkJHZkFFaVdaekUzMmo3aGVYN0xWQ2EzWmJwVHFUNWtFdnN1TVdNMm4xUC1HUmRGTlc5X2ptczJPNDBTQ29XaHJHSGd3NGpxenpwWkQzS1Y4UXRQZFBuZkd0TU9yZXlvakdXdk1PdjRKZno1MXlIcVhzdkdoYmQ3LWt6NEJOSXJsN2Y2RkpJMVV2clYtVkdTTEFkWHNpT19jVFVTczJHS1B2cWlMbHFMdmdvSENFXzFBQk14LXRN?oc=5"
       }
      ],
      "verified": true
     },
     {
      "title": "iShares MSCI World ETF: Milliarden fließen rein und raus",
-     "summary": "Berichtet von extraETF, MarketScreener Deutschland, Finanzen.net, Börse Express.",
+     "summary": "Berichtet von extraETF, Finanzen.net, Börse Express, MarketScreener Deutschland.",
      "time": "2026-12-11T16:45:22+01:00",
      "importance": "high",
      "sources": [
       {
        "name": "extraETF",
        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Wb1JmcS1aMFN3Q3JZVlg4Yl81UW9LV1R6eElvckwzcmdZVzE5X2NGLUJxRmFrblg0aU43OHpETEp3TENDZUZMUkJOSmMyZ2FqMk5iOHphaU1DUnU4?oc=5"
-      },
-      {
-       "name": "MarketScreener Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQR2gyU0FHVzM2X0l6M3dmMlFZZXcwTTU5T2tHNzVoM1JBUktxVk9XNmxlbk1VZmY2U0w1VU44c0J2eS03ejJveFpIaHRUQlJxc1I0NWh4ZWUyWWx4TnhPd0JoX0ZJWWpoUHlSQzV2UEhXTHFFY2V2aDdCLWlqQ09XOGxxT1FIWlVVc25vQS1WTVZfTkhURTVBcUlMR0h2MTZDMVk1M0JKa1BzM0t1NmVseE9iWDhRdFJFUVRhcWNMWmpsWjQxQ1FySDAzb0ctUE9jdnQ2enFaUlVpWFFEYm1uVnZfLTR1V2xvVmpzMUd4SnJXb1JFazRj?oc=5"
       },
       {
        "name": "Finanzen.net",
@@ -302,12 +305,16 @@
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaFRiQi00V0ZQWTdIMFlVWEhidXJ4cTNSUEY4bHVQbjk5dFN4QlhiNlVrRG9jOVlLVVh5NVdFV01ReU5GZGJVOHVXcGE5SEQ3WmpBTVg3WVlQZnFSNkZVRXc2WWFzcWN3aGc4Nm9JNWpHaW4wbjktR0JjU2lHMmcySWRleXBMQjRqbjFzZDhiQklscm4wQ3dlQ2c0V1c0dldiZ2VVZGZCZUZPMlk?oc=5"
       },
       {
+       "name": "MarketScreener Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQaHVDNDZ0ZjcxekFmX3FTMEhNVzdJYWNuMDhWTWJYZVhJU1l0MGZCdmEtY2EyNDNzLTFsdi03bFE0WkRTWnFFcDQxc2JQR21XT2lPVUtvMTlmcTYxdVF2M05YR0MxR3VUb3Nsb2QxU3NOR1Z3cFF2SFFtcW9mUi1Qbkk0a2NpV2lmMVNOMW80dnVzZmpkdEVIU3pYQmJlUkhzUnU3Q3JJRl9IeHZ6cEhnWXRab0twZWFnUXVHb3FmNGxHYVpmZnJaT3RXY25oM2JNbHdKVkpBYmFiSU5DNEljQ0hlVjVNSVM5NlFjcE5Tb0NGSVho?oc=5"
+      },
+      {
        "name": "Börse Global",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS2xfTlFRSVF3WURtdmxTT1l3TFh2UUdfYllxRTM1ZEMtQ3RIOWR2UEJ6eDhZd0hLZjRFVDBmaU9tZklFQ2JCXzJ1bG9JNWQ2QTRpaWUwRXVhY3F4NEFJXzdxV3RPaFVCVWlZcE5EZUlLaUZpdC1rUmxtRkNkaUo5QnhfWmlyOXdWbERRczVSS0pEWGRMLXpHX0FXOEhSLWRjRzY0QTJDdkN5MXM?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNk9CWnM0cUdJYTFKcXEyckZYeVh2SW9CN1ViOVhMZUlGb2oyMTlhY2Q1S2JZN3JCMDc2LU9BSmllUWZPbThfUDFLZjVva0xUbjUxNUoteTBwOWczV2pqeG00M1piakVHVzRjZFRiQjYyMGoxRFVWNDJDTDl3WUVOYVJocWZtbTRTbDF4LWt3MUJQTU83TTRabkV3?oc=5"
       },
       {
        "name": "MarketScreener Schweiz",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1pvRU1PNnpPZ3FvelJaUVZUelYwN1cxbWkyUkVnUm9UaUprQ1pkXzlpa3dmVUVIcVhZRVFsMU0xNDYycVltWnZjTVRXVC00bUFDUkJDX1VyTWFlX0hmX2lkZDhOWXhGa08xSFJQVkVteVRTTGZjWWRNMzJzYzZKbFpxMkQycGVDQkxqbFhfQ3dQQmtoakRSX0ludw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFY2OFR2MTNvRk95NTlMa0FuaGtXZ2VIeVh4MDBvcTZEUElQQ2UwU3ZHeW9lM2dlT1dmU1hXRHVvNjJNeDRVWFowUnJJMnZsYi1EODl4Z0RTZW5wODhQbGJnSmFWenA4cUpTVTZGa3h0c1NpZ0JwaUZfczdZS1ptQ29BQU40d2Rs?oc=5"
       }
      ],
      "verified": true
@@ -347,23 +354,6 @@
      "verified": true
     },
     {
-     "title": "Franklin US Equity Bitcoin DRIP Index ETF (Ondo Tokenized ETF) Kurs Dollar (FBEQON/USD): Chart & News",
-     "summary": "Berichtet von Coingecko, Ariva.",
-     "time": "2026-12-11T20:31:27+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Coingecko",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMEE5UTMtQWRZOXREZHNna3NidTZYelhKeFZtcXF2WDhraEVORGRqUHJyd1pXa2hyN3B3QmNtU3dEWUdENVpfNUZYS1hETWdibEFkNXIwNEdrLTk0N3FyOVE5aTY1R2VsNzlQLUJEcEpjT0tPMnpaLVI3bUxXOTQ4NUt3cDJ6S18tem1yOVR6RVZwR0FtdFFOdll1WQ?oc=5"
-      },
-      {
-       "name": "Ariva",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ISVQzR0I1cTAwdjBlTDhvMTd5VlBSUU1qZUppdjlRODRyT25YTy1lbWx0N243RUhIcXdvb2pWeU42T3VpNF9ZQ21RcWc5LWVDOHppZEZacDZkTFZh?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin ETF: +723 Millionen Dollar von Montag bis Donnerstag, nach 1,8 Milliarden Abfluss in der Vorwoche – kehrt die Wall Street zurück?",
      "summary": "Berichtet von Around Prague, AktienCheck.de.",
      "time": "2026-12-11T18:18:06+01:00",
@@ -382,7 +372,7 @@
     },
     {
      "title": "ETF Analyse der Woche | iShares Core MSCI Europe UCITS ETF EUR (Acc)",
-     "summary": "Berichtet von Finanzen.net, boerse.de, FinanzNachrichten.de.",
+     "summary": "Berichtet von Finanzen.net, FinanzNachrichten.de.",
      "time": "2026-12-11T15:47:00+01:00",
      "importance": "medium",
      "sources": [
@@ -391,12 +381,25 @@
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZlhzYlJMQXphTGZWTmNCQ3JWWl81TFlPVm5qbjVSMnlvWFFWLUZ0Y2FvRkI3SHp4bGRaYjE0WU00cGExOVVtUkJEUWlZelRFdGJHdm1WcEFxZzlmX2UxVGZvRUExYWFKUVlFN05POUEyeTgwdEJicDhxLW9helJhR3M1dXJneUMxQ0hQb3p3dnpfUkl3YzNkOWFrY1d3Q0JtSmc?oc=5"
       },
       {
-       "name": "boerse.de",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ1BiOVpnOG1sZVlrUjQtSUJhak1uRFFUZEJ4YTJ2NXJ4aTdxRkpxdFdMZ1JuUkJxR0NmcG1xQnBUUEVBV3pqQW5JSlpCYlZDWEhxUXRLd3NfTG5Fb1lsQUtvWUtCZ2pXci1OaUdQVzZwLTQtaFRVdW14OER1WlVxSFQ4VEtmUXNLSmFDX1NjSU01NEVlTUxIM2t0U1hFczA?oc=5"
-      },
-      {
        "name": "FinanzNachrichten.de",
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNMVR3Q0VSanp2R3VKVE5qdnlrOWVaOTNLbXBSR0Q5ZkNxVVJkSXd1WXJsOHNhMGo0RkI4WTJVMF9PXzF2VE9PbjJ5Q1Yydnc3UzZRZHZMLWdCLURjSHdWY2VDQTZ1U0RiTVhSZWRZSUVTR0lZYnFhOEhpbnBLM0p4bjhUY05FeEYzdFllMVZqWGNMck1QY2lnX2dVUWYtYjBsTjBJdTFPMGd5TEdnT1VWUmd1NERwd0stU1VHckxkT3lTU2NOZVVITmpJUlJMbHM?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bitcoin ETF Abflüsse: 154 Mio. US-Dollar nach Fed-Entscheidung",
+     "summary": "Berichtet von aktien.news, FinanceFeeds.",
+     "time": "2026-12-11T10:50:18+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUm93dkt4TXpxU2k4bFRRdE9qVDRWcGsxZjNRdVpUZFFmXzBLUUM1eEtFQUlpSHNpeVFleVBCNTBsc2VMV0hISWk1cXFDZE1VZ1FfQy1QQUhRZ1ZqanVYa1p6QkFYRURkUnczZ3JUdzJDRzU3M3JCOE1JRGdyNmd0X2c4TEY2MGxXc29fMzFVS3hES18wWnNxU1lqV0prRU1G?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVFUta2luaVNJeXk2Q056aXdvS0Nab0ozYlc2ZmFPZldzQ0ZDdEdkNXV1SjZreU5mTDF4RVNPang0X3NBZUp1ZmFVUUJNX00xZGs0U2xvb3g0d0c5YVdLNTkyQ1dkLUNqbWRac0h3WW0zZ0FRQ05TY2g2YTRKY1JObUluY3FKcE83T2swM1FWWEF1NFFOM25ON0k3UQ?oc=5"
       }
      ],
      "verified": true
@@ -436,23 +439,6 @@
      "verified": true
     },
     {
-     "title": "Schallmauer beim MSCI World durchbrochen: Jetzt gibt es den Welt-ETF noch günstiger",
-     "summary": "Berichtet von Finanzen.net, Börse Online.",
-     "time": "2026-12-11T06:10:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWUxVVTZYQThXUUM3d2ZvYUFYQUNXRGFJYXBWTlJuLXdIUGk4Mk93T0ZCZTR1d0F3UWtpTW4wVlhMOVBoODZvQlNaeExIVUVHU3RiMTE1UG1OTGNaVnB1eE5MZHMzNm1hMy0wZEk3bU1HYTlueEt3SzAybElMWFpRUzFjNTFCU2NyQ3lsYk9CM09HbUNUekJqNlhmOVVhZU0?oc=5"
-      },
-      {
-       "name": "Börse Online",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPbFd2SllMd05icXF6NTlXdkR1d01UR09YOEN3bFNSM1VSN2gyMFRzUUQ3VS0zdDhYelRWSVhHR0Q1N2paVWp4UC1odEtiQld6NmlfR1ZWLUxNalh2UUoxNkdSV2ViRXZCU2pzWWozUjdjTzNJNnB1eEZWRVZ1c3E4Qy1FUHc2Tkg5ejNCa0JmRnpjbzdZUXFEeHFsZzdkTDFLMWRKVUlKWE9qT3VSQ0w4clByZkJ0ZkhPZmhQWDdQdldvUklIZXRxYk9lT2tMMldfM2NWY2tXZlBvZlhC?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Exklusiv: Robeco bringt aktive ETFs auf deutsche Digitalplattformen",
      "summary": "Berichtet von das investment, e-fundresearch.com.",
      "time": "2026-12-10T21:46:56+01:00",
@@ -465,6 +451,27 @@
       {
        "name": "e-fundresearch.com",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDI1Q25yNDdDdlM3LVZZYmRLRVZmc2NVRWRHLUd1QnpsQXRlWDVKZGxuQzVmSUpjZ0xvMy1LNGJkRnVWU1o3QV9NdHp2VjY5OGtXMUk3Y3ZsTHhneGp6cWdJdmxxQ25WT0VQUGYwT1BCaDJtUF9JVjNqN2pRRzVITmFLVk9QLXliRTBzZjdUNTJzYXA5Qlhza1lWN1o2TTJlU3RIT0lzMGRNcTF0Uk9aRE1vUnNQUQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "VANGUARD ACTIVE USD HIGH YIELD CORPORATE BOND UCITS ETF ACC - USD",
+     "summary": "Berichtet von Finanzen.net, extraETF, MarketScreener Schweiz.",
+     "time": "2026-12-10T17:40:06+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPX2lTV19TRHFaYkF0U3ZRR3BlM2ZXaXJaY3A2cDJFOThqWFFXLTc1ZXVxSzRhQzYtR2xFTU9HY3ZuM0VsS2NvWlhLSW9BVmVLQURMY3dMWW5La0gydVZ1Sk5wSXdUMmJDczN5YXFVOEx5a2JEUGhTbkFPWE16aWZad1dqTlFob1BRRkdMaEN5S1ZXTUluSEdaZFk4VW5ONnhlejFlQ2Nacm00QQ?oc=5"
+      },
+      {
+       "name": "extraETF",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50bEJqSGxTajlWYmtRYU0zak4wRUNpN3hoYnFlSmoyUWJsUmpHbkJlck5OOFhMbTBHLWJXVWVZdWloalVrR2RXeU9tQVdtamJUX0d0YnNLbXJVUmM5?oc=5"
+      },
+      {
+       "name": "MarketScreener Schweiz",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJqY1RtaE1nQk8yVHo5ZFZINDBSRkExdGdTc3lQR3pOWFoxUW4tR0xaVDVEVWRMbHZRaHdoeHRpd0dURXJsaXFHVXhCb0RFTFJXRHh4MVZWZ3liRHdxWThPM2VrMDhEaHFLMnFiWkllalNrX3phUmR3bDVSZU83TlRuc04zZ0otQVM4dkVPa0ZmZGJGVDdNWV9iTQ?oc=5"
       }
      ],
      "verified": true
@@ -774,23 +781,6 @@
      "verified": true
     },
     {
-     "title": "Notfall: Stromausfall legt Bernau lahm - Warnungen kamen nicht an",
-     "summary": "Berichtet von Dosya Haber, STERN.de.",
-     "time": "2026-12-10T11:45:50+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Dosya Haber",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSWkzS1FGSFh2YTdrakZRMkpBTzlWSjJyaHNpbWxlVXJ0QUFKTmkzdThjVEx4emxoa3hKU0xMNGFQVXljNUdhbEdxRnBQaGNFRndEYlJ0dGlFVHNzeWx6ZzI2LTN3dmNtMHFuWjhaQVFqUzlIMDlpTlczYUloOUhhR3Q3Y2l6Ny1HaFpWYW5YLUZFRHJYOC1fSFpITXdWUQ?oc=5"
-      },
-      {
-       "name": "STERN.de",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQQjZGUi1TRENBX25xS3hNUHJWd2FfOHBwaDZ4WEEwYlNxNVpzZndFSmRxTmF0bXpjNUZXZnVlcUdvSk9aNnRnWnRSdHVqSkk5VVQ1TGZSOHRqV0dPZE5kN0RqcFdHdzFTZUc4a0JjNkY4ZXhOaW8tODNQeG44LWRJbVBOOHh0M0tPR0tMbExVRUxHYndhTGs5ZmRJcW9GYkt4Z2pQN00zRGFNRGM2Tm5UTmtxSDQxZDV1X0tWRFcyMGFSOTAxM2tzREhZTGsxakQ3VXdNcVNxMk0?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "OpenDNS-Ausfallrisiko in Belgien: Termin und Folgen",
      "summary": "Meldung von NeoTeo.",
      "time": "2026-12-11T18:29:31+01:00",
@@ -915,6 +905,20 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Bahnverkehr: S-Bahn-Ausfall zwischen Hameln und Hannover - Busse fahren",
+     "summary": "Meldung von STERN.de.",
+     "time": "2026-12-11T08:21:48+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "STERN.de",
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPcmJKUHBPaVlaZVotWUNuVFp0enY0Ymd1Sk5ZcjBDdVIxcU5TTWx4a0ZVYmYtakR5aWx6a0NRYzBwX1M4OGRUdG5KMlVpUE5rSkU3YXVHUEtPRTE3aUoyYnRsb0pvV1lXcE9vR1IzQkxHeEIzRFhCR0RWMmJTOUdxN3JRWlVSNTV3WHZma0tsYk44QjQxMzRmNkIyVjFtUEJQX0Y3TTJ6VEFLbjJDUUZkYXRSNUV2WHMwY1Vfd2oxekhLVDFiYXpmYmIwc1hwb2JQVGlIeXFjQ2dXc2djUFJIcWgySQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -935,6 +939,20 @@
    "tint": "purple",
    "items": [
     {
+     "title": "KI-Angriffe auf US-Versicherungsportal – Maryland ruft Notstand aus",
+     "summary": "Meldung von Watson.",
+     "time": "2026-12-11T22:02:55+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Watson",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEFjTDVUTUxWQmZoQ1VKX0w5eGR5V0VLZHd1OVhnNURuV2ttejViX01ZcXczTXJJZzBJZldBSjZiWVRWcl8yRElFbUo3NFNkaGRmUlcwMjJfb216Yk91eWtvcEVoMXcxSUN3ZmpVTHZTdTA0ZjFoLXM5ZUNaSnNzN1k1cjBUV1B2dmtxVEd0SEtNc05QYlRIR3UtVUFnNjRqSC0xN3B2X2hJeGtFUUNCRVo4SVdtQnM?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
      "summary": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into still images and…",
      "time": "2026-12-11T20:43:02+01:00",
@@ -954,20 +972,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "Google engineer resigns over ‘reckless pace of AI development’",
-     "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
-     "time": "2026-12-10T22:14:59+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     },
     {
      "title": "„Jede Woche wird etwas passieren“: Bill Gates schlägt KI-Alarm",
@@ -1062,7 +1066,7 @@
      "sources": [
       {
        "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/"
+       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/"
       },
       {
        "name": "The Verge",
@@ -1070,6 +1074,34 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Google engineer resigns over ‘reckless pace of AI development’",
+     "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm's break with its stance on building AI weapons and its \"reckless pace of AI development.\"",
+     "time": "2026-12-10T22:14:59+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "US-Märkte im Überblick: Turbulente Woche endet mit KI-Erholung und fallendem Ölpreis",
+     "summary": "Meldung von DWN | Deutsche Wirtschaftsnachrichten.",
+     "time": "2026-12-11T22:11:27+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "DWN | Deutsche Wirtschaftsnachrichten",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOUjVnSHJuTmFfMU9hME8yN3dCR1VCNTRzT09PRm5GSlBHRlNiLWFORVVVWUc4YnRydjV0dUh2YS1jVGowNEpXaWhpYjlHYlBvNlJDOEhTQ3RTLS1ZZ3JueDhDV3c4SVF4RTRzdksycHZOSnJTUHpvVlRjZVRzZ1pZdjU0QS1aQndVekp1M1FNRlp5SWxybGx4ZENRemxrY05JdVJNN2JCLVRLVV81amdXWC1XeGVuSnVZMDdmX0htSUV2UjJKWmxteVpPMWk4M0I2?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
@@ -1080,34 +1112,6 @@
       {
        "name": "TechCrunch",
        "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Anthropic: Entscheidung am Montag",
-     "summary": "Meldung von Der Aktionär.",
-     "time": "2026-12-11T21:49:17+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Der Aktionär",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRDhsS0RzOHl0Z1BhOHRudGNHeHp5MVdSeVVDeU9zY0dnWmg1YTlXVGtGTk5aS2V4Tm5rcWxLTDB2WlFpWlRxbXREanBtSnFoWVg1Sm5Ub2g3V1hYNFBlUE1TWDdhOTBsRzVqelZVQkxCSmJPMnRaNkhzS3VVdHNoek9FaTlIYTBsOVQ2ZG5iSDV3QXlFcXVmaHVPNjlaZGJ4SGd3Vy1oLUM5QQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Blumenthal fordert Behörden auf, Google-Schul-KI-Initiative zu untersuchen",
-     "summary": "Meldung von de.qz.com.",
-     "time": "2026-12-11T21:44:25+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "de.qz.com",
-       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9HQnZVLTVMVUphY196ZFZ5bVgwOWpmNzZxNXV5cVhzYUF5cUN0dW5seFNmQlRkRnFqWmFsbHlNMk5KVkJXaWF1bGRCYUpaR2VTckMzZ0Z3bUZWQ0lqaEl1R09ZbU5FQnlJWXZ1ZnFYWGpxZjUyLUZyamVwRDhWZw?oc=5"
       }
      ],
      "verified": false,
@@ -1134,7 +1138,7 @@
     {
      "title": "Bundestag beschließt schwarz-rote Pflegereform",
      "summary": "Der Bundestag hat die Pflegereform der schwarz-roten Koalition beschlossen. Das Gesetz soll eine Milliardenlücke bei der Pflegeversicherung schließen, um den allgemeinen Pflegebeitrag stabil zu halten.",
-     "time": "2026-12-11T21:10:52+01:00",
+     "time": "2026-12-11T22:41:56+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1178,10 +1182,6 @@
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHlveTdXcWxIbGNpZk1EYkpjcHRMUHB3TmI1U0owRjcyMVpOdElCMzAyYkdfbFBsMGRrdkthYUwyRDdHbGdNay0zdTdWS0RCTmtaVTl6SmlBMXhvNExPVWV5MjRpR0VnajBQbFNHbEdua3NheTFUYUhBaWJvb0l5YTczNlpTOHhqR00xMGdXWHBHakoyUFlad1V3?oc=5"
       },
       {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRENoTzhpSURid2E4a0ZvUUZZTUNpUVZnTUhqb2VHVWFVVm0xbDEzQ3gtajViaHM1UnNvNEFwOWplTUVVaGF6Q3VXZGkzYi1aVjVsd0FXMFViWFJybndOeVpxMnJpT1JfR2NCa3hGeDBFWlYyQzFEakg2aldMZzE1VnRRY3Y3Z1dHbGhpSmhySWQ5NTJBel9LaUJZSGlhOEVaaVExakM2ZkoxQWM1VzNxQzEtZVdsYkRtWElvSUN2N2JVdmlOdjZvQUVBS0NfN25Ia1NoZDFPMEMzNWtl?oc=5"
-      },
-      {
        "name": "kma Online",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPd19OVmkzcFlCcGFqOGZBNFVzNUlCYU5zZF94LWYwWnJRUDV5aERRRnFZWkpnV24zWGZsTGdZYUZrVTRyWWxtS3N1RXlCdklVRVhoMGhpZnNZa2xLUDEwb3gtV21NVzZYU0VjbkM0VjJSY3R4T3pQZnF4WWJ5Vm1UZWg0VGJCTHgyb1JGS0U0MlRMRlVMeWhqOGp1MjQ5Ql9DQjFz?oc=5"
       },
@@ -1192,6 +1192,10 @@
       {
        "name": "BibliomedManager",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40Q0VtRjM0NmIyRFZxRmZZbmZ1OVhHMjNlVWw0N01ITk9meFh6cmdGNDVHNGpWMElvR1Q0VVItZ1B1amRpRS1QOGJTeEpLZVRGX2FlZGNISG1FQ1kweEdXNUp5c2JtbnFsU2NISmIzRmY?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOWW1oSkpER01mbTFWRVlSVms1VUFBZENUdHNfQTRNQ3ItUExrYkZfbmZ6aHdqU1Q5SFNlQVp5UHJWSjhabUdhWXRTeGQ2QnZHbWV5YVZiVUdkNEhCT09naW5OYk5RODZ2cnhpcnZ0a3E1elRqZzhoRlpGY2Z6Nzg4eWNfT3U4dG5QMDFvUm93RDhTWGVCQ1hGMHJiUDQyOVh3MXFzUXIxblNCUlEtdjljbnZzYlY2RURVdzlJb2QwUExXcC1UdWNoUUwyRy1kSGFTYnliY1VqUThnc2RoaGRzLUxidjZhOUY3djJZbTZJWHNySkVLQmc?oc=5"
       },
       {
        "name": "Spiegel",
@@ -1230,29 +1234,84 @@
        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPR1dDdnJOVTZsOXdDbnpnMHFVcnczdEVNT01ILUZSOWhHY21pNkMyaU41b1lOMGRFdWRHVGhvdTVmYm04U2ZuZEtXSEthR28xODVWMGxoakQ4TTRFQjJRdV8zcVp1T0JjRmZzZ1lqZFRyVmVQWGVoUVNQUHIwSzVrYjhYRmY1WnlrbWpSLU1tbVh2WEdTdUpSOGRmSVoxTi1YbElyUTNURUFKNkpJMGJFejh3?oc=5"
       },
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/pflegereform-pflegeneuordnungsgesetz-bundestag-carsten-linnemann-pflegeversicherung-gxe"
-      },
-      {
        "name": "Tagesspiegel",
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOT2p5aWt3MmtwNHdYYVYtbGFIcWZXZ3RwLXlZREhmY3pDeE1xVTVFWXhNcjZVZmVJdU42dlpaWGtYRi1sSGhHNlE5UkprNTRTZXVKT2szdzJ1aU41VXRleXRxbkgxc0xTUzNXTXJKZzd2UXkwT0xmdFFBRGJrMXhWNmNWVWJlYWxIR0JjZ2pqb1JlakhvSHRxOElCYUl1dkd1X2RiSmxVelFLc21QWGdyeUNZWmVseFZWM1ZyV25lYk80NlFfUUdZZkl0YlZjWnM?oc=5"
+      },
+      {
+       "name": "TAGESKARTE",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNa1U0U2pCVXNuRHBmX3k4UHJ6TlY4SGtRNFB5eS12UTJaei1NS3YyRTZkNWp5czlQdENnT1ptZUJ4WGFZVzg0UUVlaUMwUjJCN0ZPeWNYN005S2pORzA3ZXNSNDVjR014SFVLeWVGd3FEeVJzaWFIb3daejd6eTdodldjVTFiWUlQdjZ5YTJHbTcwekFManZRS1Q5ZW9IWFlWUVhOV3dSV1RGQ1dMUVQzNldMZXI?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Vorschau: phoenix runde • Die CDU in der Zerreißprobe - Findet Merz eine Antwort auf die AfD?",
+     "summary": "Berichtet von ZDF, Phoenix, ARD Mediathek.",
+     "time": "2026-12-11T17:38:55+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "ZDF",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTVqNHo1SGd0V2dXZktkSHVhZmZZSEV1WmFFUU55RVNkTjFUQTdxcjJtZ3pseGwzNnZOSVUteGVDZXNlQmpDbkh4b1NaWFlUWXBoa3pJUzI1a29KLW9DV19IUk01VFQxMWVGNWprLWJqQ0tGYzhLNlJiNm85YndNUDBkVlI4Ykstd1RYSmtRRC0zb1JIWVRyMFlMTEtCTXpFcldRNV9GSGFtRllDNGZHWks4MA?oc=5"
+      },
+      {
+       "name": "Phoenix",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS2lOVnJ5R1RSN2p5UFptWDhGNUVoOXFhNkRycm9fbTVMLVp5U2lwc01jc0pqeVhnTDJ5T1pESFFhVUFwbjQwYURaRi1iMEpYSFJmU2wxMjdLUk1YdFUtOXhzdEpKbC05UVpLMFVLRzgyN214QzJybC1HRlFGMVE0b21xVzhoOWpaRC1fODlGMDRyOTJxWXk1eS1iN0tOQQ?oc=5"
+      },
+      {
+       "name": "ARD Mediathek",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83Y1lRTUFhcWRWcFZuN0w1Q2swakR1MnVqbFBQLTFyNFB4UERhZnhybjZmNWpJOTA2SDNfS21SQzV0d18taGN1d2YxRXloLWlvQUU2MFEyYUhDNUhMcnRDY19TWlFBaFFDMUpHMVdtWTlUZw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
+     "summary": "Eigentlich wird das Wohngeld alle zwei Jahre erhöht - Anfang 2027 fällt die Anhebung aber einmalig aus. Der Bundestag bestätigte damit die Pläne der schwarz-roten Regierung. Grund sind Sparmaßnahmen. Auf Kürzungen wird aber verzichtet.",
+     "time": "2026-12-11T17:07:55+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
+      },
+      {
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUElrZEtSRjl5ME1BOHp6UjhQQU9Scm5Wam1WNFIwZERBc3NTZlJDYkJJbm9wQ2JzRHVFR1JqdE9PVTlkRnltcF9BSkhDVFA0T041SFNidGNybjVHMjhORE5MVXVPdUdBX3A0S2VrVFdLMWFCWkFvTjdtMzBLRjlVbDlSTkFkelJ4RjhYMHotWTB6REdVbWhYdm1pTWo4bE8z?oc=5"
+      },
+      {
+       "name": "Audimax.de",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNlRSVEJfVklXazlkdUZ0NVh2SE5ndk1XU2RxZlJqcVVHT0xULVBMUzJpZ0NabTF4ZFVkZ1FKMjZUSnlpMENtZm9YbmlnZmtqMDFjY1BHaHo4VHpQcDdCNTYtb0FsZm0tM3JLM3JXWGVuZVlCVUhwUC1wVnNqR0sySWlR?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Sozialversicherung - Bundestag stimmt für erste Stufe der Pflegereform",
+     "summary": "Berichtet von tagesschau.de, Deutschlandfunk.",
+     "time": "2026-12-11T21:10:52+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5yVXRSaWNzeXY0MmFQa0JOWWVBU3NQRmlQT1RtYVMwNXA1RkVJSV9MZnV4akJFR2x0eWt4NkVraUVmSHpZcDVPZUlwNDZNN09CS2oyVExtdVQ0OHo1ZThj?oc=5"
+      },
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbFg3MlBWemoyc09EcFNfM1Q4OFNSTzdEN2RTVHJEZDlLUXFxNHFwMVEwYWF5N3psdVFvUTVRUDQ5WmNTblhkZnV0QUlMbXNlWXdzX2d1aVhhRk5WRHpHTXkzVWRENGNiRTJ6LWFIV3JSa2RMWTdxZHlQOWtncFVvaFFnM2dORERCaXFOWEh4bF94aUhE?oc=5"
       }
      ],
      "verified": true
     },
     {
      "title": "Merz lädt neuen israelischen Regierungschef Eisenkot nach Deutschland ein",
-     "summary": "Berichtet von Jüdische Allgemeine, swp.de, Berliner Zeitung.",
+     "summary": "Berichtet von Jüdische Allgemeine, Berliner Zeitung.",
      "time": "2026-12-11T20:55:43+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "Jüdische Allgemeine",
        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92SGZCeC1yVUNIU0NlanB2amt0SUw0UVdNQWZheVZMT0toQWNndFU2bXF0YncxOTFXS2trOUIzdG5xQWhPMW1IOGhSb2ttQWJONlI2dWNrdW9wa1hhSkNPMmxnZ25qQk5kdDBKQmxLNUtaLXkxWGpv?oc=5"
-      },
-      {
-       "name": "swp.de",
-       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMVBBVmhLb0c3OUlxX3VickpDYlFMVGNKRTVHOFRRSWpWVXJHMnZ1SmFzay0xdFNiMlB0ZVBDUjFmU0pXRmplTnNDZ2RxSXhBV0RBQzg3UDlseUJpdlBjNkJKak9Ec0FEWUZVY1dDSGVzcUFfLWw1RG9lanRSRHF6dExPS2Vfc2Z6bXE0Ull4ZzZ2UkQtTURaRGpzcDNEdkVocTB1ZDBvZU50Sl85ZXpjTFJyRkluM0I2V0NHRURXcnBOdEplQy10M1BfcWRXV19NT1hUa19VMnhpY2JDVjQ0Nw?oc=5"
       },
       {
        "name": "Berliner Zeitung",
@@ -1379,48 +1438,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "Vorschau: phoenix runde • Die CDU in der Zerreißprobe - Findet Merz eine Antwort auf die AfD?",
-     "summary": "Berichtet von ZDF, Phoenix, ARD Mediathek.",
-     "time": "2026-12-11T17:38:55+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "ZDF",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNTVqNHo1SGd0V2dXZktkSHVhZmZZSEV1WmFFUU55RVNkTjFUQTdxcjJtZ3pseGwzNnZOSVUteGVDZXNlQmpDbkh4b1NaWFlUWXBoa3pJUzI1a29KLW9DV19IUk01VFQxMWVGNWprLWJqQ0tGYzhLNlJiNm85YndNUDBkVlI4Ykstd1RYSmtRRC0zb1JIWVRyMFlMTEtCTXpFcldRNV9GSGFtRllDNGZHWks4MA?oc=5"
-      },
-      {
-       "name": "Phoenix",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS2lOVnJ5R1RSN2p5UFptWDhGNUVoOXFhNkRycm9fbTVMLVp5U2lwc01jc0pqeVhnTDJ5T1pESFFhVUFwbjQwYURaRi1iMEpYSFJmU2wxMjdLUk1YdFUtOXhzdEpKbC05UVpLMFVLRzgyN214QzJybC1HRlFGMVE0b21xVzhoOWpaRC1fODlGMDRyOTJxWXk1eS1iN0tOQQ?oc=5"
-      },
-      {
-       "name": "ARD Mediathek",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83Y1lRTUFhcWRWcFZuN0w1Q2swakR1MnVqbFBQLTFyNFB4UERhZnhybjZmNWpJOTA2SDNfS21SQzV0d18taGN1d2YxRXloLWlvQUU2MFEyYUhDNUhMcnRDY19TWlFBaFFDMUpHMVdtWTlUZw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Bundestag beschließt Reform des Wohngelds - keine Erhöhung 2027",
-     "summary": "Eigentlich wird das Wohngeld alle zwei Jahre erhöht - Anfang 2027 fällt die Anhebung aber einmalig aus. Der Bundestag bestätigte damit die Pläne der schwarz-roten Regierung. Grund sind Sparmaßnahmen. Auf Kürzungen wird aber verzichtet.",
-     "time": "2026-12-11T17:07:55+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/wohngeld-reform-bundestag-100.html"
-      },
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUElrZEtSRjl5ME1BOHp6UjhQQU9Scm5Wam1WNFIwZERBc3NTZlJDYkJJbm9wQ2JzRHVFR1JqdE9PVTlkRnltcF9BSkhDVFA0T041SFNidGNybjVHMjhORE5MVXVPdUdBX3A0S2VrVFdLMWFCWkFvTjdtMzBLRjlVbDlSTkFkelJ4RjhYMHotWTB6REdVbWhYdm1pTWo4bE8z?oc=5"
-      },
-      {
-       "name": "Audimax.de",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNlRSVEJfVklXazlkdUZ0NVh2SE5ndk1XU2RxZlJqcVVHT0xULVBMUzJpZ0NabTF4ZFVkZ1FKMjZUSnlpMENtZm9YbmlnZmtqMDFjY1BHaHo4VHpQcDdCNTYtb0FsZm0tM3JLM3JXWGVuZVlCVUhwUC1wVnNqR0sySWlR?oc=5"
-      }
-     ],
-     "verified": true
     }
    ],
    "more": [
@@ -1469,6 +1486,57 @@
      "singleSource": true
     },
     {
+     "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
+     "summary": "US-Präsident Trump zufolge hat Kremlchef Putin zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Beide hätten ein \"sehr produktives\" Telefonat geführt. Auch Präsident Selenskyj stimmte dem Vorschlag zu.",
+     "time": "2026-12-11T22:31:20+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Badische Neueste Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZUN3WjVlY1pKd2dCT3RsRlN5VEtwY2piRVF1eDNpd010Q21hWGJ6RWJIMURrSy00SzNoLUh4akJzZ2g2WjBXZHZNYUl5bHVzd0pFNGU4ZkpwTWpwQm1nemhXeDBtb1puaXpRdmJwaW5zTXFWbTh3dEJlaHh4OU52QUM3MzNNZWRsWWxHYzFwWVY3blY5blZNVUw0UVdBOUkyem1VYWdCN3gwdw?oc=5"
+      },
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Russian strike on bus kills 20 in Ukraine’s Zaporizhzhia",
+     "summary": "A Russian strike on a municipal bus in Ukraine’s Zaporizhzhia killed 20 people.",
+     "time": "2026-12-11T22:15:44+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/russian-strike-on-bus-kills-20-in-ukraines-zaporizhzhia?traffic_source=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Can Gadi Eisenkot deliver political change in Israel?",
+     "summary": "New Israeli prime minister is leading a politically disparate coalition government.",
+     "time": "2026-12-11T21:31:19+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Punch the monkey dies in Japanese zoo",
      "summary": "Punch, the Japanese macaque who captured hearts worldwide by clinging to a stuffed orangutan toy, has died.",
      "time": "2026-12-11T20:33:26+01:00",
@@ -1503,9 +1571,23 @@
      "verified": true
     },
     {
+     "title": "Iran-Konflikt: Experte warnt vor verheerendem Krieg – „Alle drei Optionen sind schlecht oder extrem schlecht“",
+     "summary": "Meldung von WELT.",
+     "time": "2026-12-11T22:52:09+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPR3VZT1VIekctUmNTRFFBNGFlQnZUWmdSWWZxZDNya0J1dVFqZmhBeHIyYlhJOVR2THdQbEtJLVFDSldRRFRsUVp1NEFWWmhhZ0lBeUNDZjdfbHNrdEFXRWJwYkRGLVlxT1hvSXRhMlZQRzcxcmx3cFdyOWRaNnR1TkJZLVoyRnVsWWFMbHdPNExKa0xHYmctbXR4d3JfOS0tQlRNTnZiNWlVV0Y3RkhpdzFXVjBVMGRkemtMTWc1d0tqQkd5elB1Ykl0cnUzU2NyU3UtM0JncEJkd0pqRVhvUHg3dzRkX2dYc3laaWx2dHN6S09GM1M0RGJfN1NLMG9JY0ZMaA?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Ukraine-Krieg: „Zurückziehen können sie sich nicht mehr“ – Wie die Ukraine Putins Spähtrupps ausschaltet",
      "summary": "Meldung von WELT.",
-     "time": "2026-12-11T21:53:58+01:00",
+     "time": "2026-12-11T22:31:57+01:00",
      "importance": "low",
      "sources": [
       {
@@ -1519,7 +1601,7 @@
     {
      "title": "DDR: Er stößt Weltrekord – wird jedoch vertuscht",
      "summary": "Meldung von WELT.",
-     "time": "2026-12-11T21:46:50+01:00",
+     "time": "2026-12-11T22:31:40+01:00",
      "importance": "low",
      "sources": [
       {
@@ -1531,84 +1613,28 @@
      "singleSource": true
     },
     {
-     "title": "Putin stimmt laut Trump zwei Feuerpausen zu",
-     "summary": "Kremlchef Putin hat nach Angaben von US-Präsident Trump zwei zeitlich begrenzten Feuerpausen im Krieg gegen die Ukraine zugestimmt. Die beiden hätten ein \"sehr produktives\" Telefonat geführt, erklärte Trump.",
-     "time": "2026-12-11T21:28:51+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/trump-putin-feuerpause-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
-     "summary": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club's owners.",
-     "time": "2026-12-11T21:23:05+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Ukraine-Krieg: Nach Putins TV-Marathon zündet Russland die nächste Eskalationsstufe",
+     "title": "Sieg beim HSV: Perfekte erste Hälfte – Schalke schießt sich aus der Krise",
      "summary": "Meldung von WELT.",
-     "time": "2026-12-11T21:17:03+01:00",
+     "time": "2026-12-11T22:30:32+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOVFNMYmxod0RZU3pSdzFwT2luMjdaMHpoUnJBUXNfd0h0bW1JU25QWWdKaXhlUkRqVDZ3TzFHOHhJZzVraTJSQUhyZDdQNGtES3hfaUJ1Yms3N28wVzFGZUR4ZGdfck5nRG5mUUtEbkUzZnU0QmFpaDlaRE55d21OZkJoZXJ5SUcxNEh5Wl85VlQ5eFZyeHdobE9oaDZVRHlGSENhM3BrM1IyWmlJMkt5VHd6M0UtYVY2MGRDUGZobmNjZ241SDkyR1RnSS1ObmtKVXZVckNjYmdpbEZPTElObldRTU9qZEN6bEE?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNN2FiemZrd2Z0d2hzMWlOTnhGdWhERlB6WGo4ZWtpNWlVUFN4S21CdzVLTlJvMDVnV3RKdXEta0NEYjZLMV85NGF1ZFhaOGdmbS16Xy1maTJUQVptMVdNWWFVbXZPdHZvSE5vZkh1RWRTM3JxdWVkTGRIblY5dG9mWWtrYnNXWnNFV21tOHNaZDZCRlE4WUtHWm00NGtGYWNjd3RkQnF0cUVrTHY2aGZsQXJJcS1oLVg5ak4xbGVpX01QV2c0R3Jaa00zYzRvOVdJN1YwakdxQW9XSHNxV01HUXFiV2R2alRYclhZ?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Iran-Konflikt: Experte warnt vor verheerendem Krieg – „Alle drei Optionen sind schlecht oder extrem schlecht“",
-     "summary": "Meldung von WELT.",
-     "time": "2026-12-11T21:11:59+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPR3VZT1VIekctUmNTRFFBNGFlQnZUWmdSWWZxZDNya0J1dVFqZmhBeHIyYlhJOVR2THdQbEtJLVFDSldRRFRsUVp1NEFWWmhhZ0lBeUNDZjdfbHNrdEFXRWJwYkRGLVlxT1hvSXRhMlZQRzcxcmx3cFdyOWRaNnR1TkJZLVoyRnVsWWFMbHdPNExKa0xHYmctbXR4d3JfOS0tQlRNTnZiNWlVV0Y3RkhpdzFXVjBVMGRkemtMTWc1d0tqQkd5elB1Ykl0cnUzU2NyU3UtM0JncEJkd0pqRVhvUHg3dzRkX2dYc3laaWx2dHN6S09GM1M0RGJfN1NLMG9JY0ZMaA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Firefighters battle truck blaze amid high winds in Arkansas",
-     "summary": "Dramatic body camera footage shows firefighters attempting to extinguish a burning semi-truck in Little Rock, Arkansas.",
-     "time": "2026-12-11T21:10:15+01:00",
+     "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
+     "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
+     "time": "2026-12-11T22:26:44+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/11/firefighters-battle-truck-blaze-amid-high-winds-in-arkansas?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
-     "summary": "Qatar coach Julen Lopetegui leaves before postponed Asian Cup with Roberto Martinez set to be hired",
-     "time": "2026-12-11T21:06:26+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss"
       }
      ],
      "verified": false,
