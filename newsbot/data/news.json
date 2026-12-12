@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-12T04:00:49+01:00",
+ "generatedAt": "2026-12-12T05:00:52+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -23,6 +23,10 @@
       {
        "name": "Cointelegraph",
        "url": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPcFc3enBjZU8xUXpuVW9STndwcGRjTDBGS1dodE52d2dPQ2djeF9xQkE2X0JZNUZjcDk5dURBVW4taV9CZFZkVnk5bzBHdWF3aU5jVUpXc3JpZkxvU0Y3bEdzalVTZXVybVd4RVg1bkd1N0djc3dMUkE3NVJteU1YRjFja0RlT01kMVdsMEpxQmZQdTQ4bGc5Sk9HWWRUZ3NwMnVUaEZvZlZucWFBVm9GV1g1VDFzMy0xb01VRGtrQW16QXB0b1ZaOWZmMTlMS3FlX09CMEV3U2NZSkczTy1WYVZBcVB5SVRDZ3VZVkl3?oc=5"
       },
       {
        "name": "CoinMarketCap",
@@ -69,6 +73,23 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Bitcoin, Ethereum & Co. in KW 50: Gewinner und Verlierer am Kryptomarkt",
+     "summary": "Berichtet von www.tmgm.com, Finanzen.net.",
+     "time": "2026-12-12T04:03:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "www.tmgm.com",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0NXWU9JSHRUYlVQbnFUSW5sRDdjeXNFdXpablV1eVNBMWppdHVtVlBuZjNpdVAxc00yZ2Zwang5U1paTkphQjhIbk5mdm50T2FsaTVqblRvSDhxYkdpWEl4aVNHTHFIQjhTVnFQbVlMWFFwOWl0ZWpvZFI5cS02RUN3MlNwVC0yODhkLUZJWjZvUDAtWU1Na01FLXdYZ2xmUkdKMXYtNi1IaUJLUk42SG54QVlYQ21FTzZROHB5Z1ByOVZ6Sk1oV01paU1CYlE?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51di1uc3RQd0ZqcG1vT25na0I4elg3eWN5alJPMGw0M1B3Znd0dUtaeEkyZjVfVWlhV2xoWHhVT1BlZ2tsQnFTZFZ4dy1fYWg0ZkZz?oc=5"
+      }
+     ],
+     "verified": true
     },
     {
      "title": "Bitcoin: Ledger warnt vor Taproot-Lücke – Galaxy schätzt 1.211 Bitcoin gefährdet, 22 Adressen sind schon leer – was ist über die Lücke bekannt?",
@@ -173,23 +194,6 @@
      "verified": true
     },
     {
-     "title": "Bitcoin, Ripple & Co.: Die Kursentwicklungen am Freitagnachmittag",
-     "summary": "Berichtet von www.tmgm.com, Finanzen.net.",
-     "time": "2026-12-11T17:23:14+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "www.tmgm.com",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQV0NXWU9JSHRUYlVQbnFUSW5sRDdjeXNFdXpablV1eVNBMWppdHVtVlBuZjNpdVAxc00yZ2Zwang5U1paTkphQjhIbk5mdm50T2FsaTVqblRvSDhxYkdpWEl4aVNHTHFIQjhTVnFQbVlMWFFwOWl0ZWpvZFI5cS02RUN3MlNwVC0yODhkLUZJWjZvUDAtWU1Na01FLXdYZ2xmUkdKMXYtNi1IaUJLUk42SG54QVlYQ21FTzZROHB5Z1ByOVZ6Sk1oV01paU1CYlE?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQS1LcGpTaXJkMU4zZkRyWDJUMzNmc3l5SW1BeFNELXo4QzlDaVNCN3JlMnVNQ2pBQzBUaHN3NzhlUDlLSVUzZlRqZHRvWHJCVHdRWUU1NzlBSW9oYlpuN0tNR1NsdjBfZk4wdTJOTDhfNG41VFk2QWNfOWpaQ2Faalo2OWtsVG5sTFd6RTVjRDkyM29jc3lUTHg2NTZNVjYtMW1XMC12UG1ZUFJSdmRwS3lYcnJIeUV4WWVDalFVTTB3dEdC?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Google knackt Bitcoin in 21 Sekunden – auf dem Papier",
      "summary": "Berichtet von Golem.de, it-daily.net, Der Aktionär, heise online.",
      "time": "2026-12-11T14:39:00+01:00",
@@ -251,32 +255,32 @@
    "items": [
     {
      "title": "Vanguard FTSE All-World Acc ETF: Anleger pumpen Hunderte Millionen rein",
-     "summary": "Berichtet von Finanzen.net, Börse Express, Börse Global, MarketScreener Schweiz.",
+     "summary": "Berichtet von Börse Global, Börse Express, MarketScreener Schweiz, Finanzen.net.",
      "time": "2026-12-11T20:43:05+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNFhRZjR1cWRRTVRmR01EZFhQWTFpX0RTb0VaaGlnejF4eWtvYTN0d2RBVFZNVWZ6Yno2NWlST0Y3alJJWUlkc0h6aDhFRkFhMzc5MnJYN3kzWDltekQ2Y2c1TXl6azRQUUNIOEdyN1ZNRXJZZmRVYzhIaTJfM2pkT2tVcEw4elFsRFFqYzJLeEhPNmlsZ3dFa1ZMVGhjallvaEhPQzFzOWNYZk1wVTN6RVJwX2dlUm1TVzRr?oc=5"
-      },
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObDQzQ2JqX19Ia0xDa1pWdUVzRE5rR3RqR0JwOUczVVdoekdzNmo1UkwtWDJMaEZoNWljWmN6OENOcnJNSWVvbXpuNWZ5WG1Hd19xajNOelNNRkNWeHNSbENqbzU0bFRia01Kc3lHTnJZNXRvYlhVTjVZbGUyUzFvNll3eVhYVkl3Q2NUMzhGaWpxUTFnT2cxSlZ2UmtVX2pHTGtIa3gyUHJCWmFmbFFlSzF2clY3U1k?oc=5"
-      },
       {
        "name": "Börse Global",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVkRfdWxXZHNnVm1vdWMzM3NYT1RxZ2J4T0FkbXYybkhrUGZwNF9YS3k2VVIwczVvQU5aaUJ4c1hRbW1SVkE3U3paQko1M3F6NmRGU1BscXZLWC10dkg2QXFvYW52a09PQkJaTldxWjhhb0pGTm9ROXJiNjVGY0w2RXVleDRlVDVOUWMzUVVoMmlBaWpEV0JKVXY3X0JkWTlfVVVSaXM1VEJCaVZJ?oc=5"
       },
       {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcmZ0ZjYyU3pOMVFsY3BSQ1dneV9zQnIxcUVkSEdwRnk2U2taWDJvbnZXaFhrZlBRMUNuQkNaVWpQNm9GVXZwYmtENXZKVkloYmJMQ01iLTlnak9teTFhd21naWlJd3U5RE54WVM0SlA5YnRIQ1NTSlptUmExbTktdlAzMXE3Z1UwZGhDZUk0X2Jja0dnN2JPSDBPMm8xc3A5S0Jwcnl3VWF0em9kWnB0RjFnaw?oc=5"
+      },
+      {
        "name": "MarketScreener Schweiz",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNU1pvRU1PNnpPZ3FvelJaUVZUelYwN1cxbWkyUkVnUm9UaUprQ1pkXzlpa3dmVUVIcVhZRVFsMU0xNDYycVltWnZjTVRXVC00bUFDUkJDX1VyTWFlX0hmX2lkZDhOWXhGa08xSFJQVkVteVRTTGZjWWRNMzJzYzZKbFpxMkQycGVDQkxqbFhfQ3dQQmtoakRSX0ludw?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHFPMklqMk12WUJkOTFiVFRfRWo3c2Nud21zVjVLTmlpQW90dkIwX3NIUlozakxjU05RWU1SYVpxV0pQQWdHM2l4Q0d1VzVMUXM0cDFIcFhwbGYxSW5LRUdaWlZBN2o3anNiMnlvOXRpMHdEMG1kdzdWSTdlWFJhdmc4S25LSEhkWXNfQVpTM0VJeUdUZ0p1S1hOdjVIY05I?oc=5"
       }
      ],
      "verified": true
     },
     {
      "title": "iShares MSCI Global Semiconductors ETF: Broadcom +8,8% treibt Erholung",
-     "summary": "Berichtet von Börse Online, Finanzen.net, Börse Express, AktienCheck.de.",
+     "summary": "Berichtet von Börse Online, Finanzen.net, AktienCheck.de.",
      "time": "2026-12-11T20:34:06+01:00",
      "importance": "high",
      "sources": [
@@ -287,10 +291,6 @@
       {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRmd5SWxXZ0p6YTkyZ29XRHVJTUdfYlJTWGdFNE9OY1lvUjcwczVDLTVNdUlZWEx5NlNQRWh1SlZQMWxmT3NFTXhoeV9DWEV1WlNBSE90ODJEUVRBckNaemtiWFFLM0hqWDlGbHB0V1dJeHFLazVqUnhnbWkxMDJFbzZCcmtNR0VBT3YwWHBJbVRXU0xLOXYzeV93?oc=5"
-      },
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTGY1UlFGQV9CWHl5VmJ2eTJMMzdqeXZzeWRZbTk3a3R4M2RuZXdORVhaSGU0TmZFbi11ZjNsT004V0QyaUZiOXB0MDZFOEtPRzc5aGFiR08zM3RvVEY5YUJ2UllGd0RtRjBBZEFHTUE3bnR6YWEtOFB2akJLSXN3WmxPcnJVU0h0Tkg0dVpzZjdhME9EM1g2YllubEFjMVE5blF4Ti11aEp2b3ZqaFNhQUs2TURseUFnT3c?oc=5"
       },
       {
        "name": "AktienCheck.de",
@@ -370,7 +370,7 @@
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNjB4cEk2N2lUSkFQVUdqYVFQbjlNMXJ0LUpYOFQ5NkZyRVlaVnNkVUVfOGRkN3N3QXowcWdCdkRfWWdWX3dGMjB3d2dYTnc3cjNwbjk5Q3VILVA0TmlPQjdncGk3bGVRMHFRVWpnYW5HYWlpU2dWY1hzZ0Q4YUF3VFlrek9TWXdzWHBzaVpfQ3prekg1bzg5UUdtdFc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYlh6ekN4MVR1VUxuV0lLdnB5elBqdmkwcTMzVVV5dGJTTFJCX2k5NGdGLW5jcjJGMG1MRzliYXlQNDlZQko5ZF9jTHU0cURaQnRzOFZIakxxdEFWZUR0a2VoY0lpZ19DR3RyangzUU9hTS1TbnhEVFFrOXZQVmNLVnl4WS1qajZUcGdIZ3ZWLS1lbE91TjUw?oc=5"
       },
       {
        "name": "boerse.de",
@@ -435,6 +435,23 @@
      "verified": true
     },
     {
+     "title": "L&G und Gerd Kommer legen Multi-Asset-ETF auf",
+     "summary": "Berichtet von Citywire, das investment.",
+     "time": "2026-12-11T09:51:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Citywire",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcE9UTXdPcWxIMGtrZm5xMUY2Q2k3MTMybVFfaVh2UVBJRDBob1p0YVkzYzBPSEFmWkFmNmVjVnpnQmFLMkhZUkpvRkVPTmNMNnZBRkktS1NmbmFEX3BycmlxQXFnekVxZVVfR1hoaVNuenpzUXUzdnJINTROSno4RmtqS1lkMFJPVjIxNFFneUlJb0JndjJVajZxSFRIbDZkS25xbER3?oc=5"
+      },
+      {
+       "name": "das investment",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tQUdkd2RDS2F5WG1rRlYxMkpnS1dpSGNNTUpKMmxFZXg5bXMtUWQtMVd4WUNqcWRiNG1Ga0thWVh0Y296em9IYTN6NXZzdDBpbnNtQXNyVU1NWVdDVGJWLWVUWVpISXNPUzFFWS13Zmtsdw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Exklusiv: Robeco bringt aktive ETFs auf deutsche Digitalplattformen",
      "summary": "Berichtet von das investment, e-fundresearch.com.",
      "time": "2026-12-10T21:46:56+01:00",
@@ -447,23 +464,6 @@
       {
        "name": "e-fundresearch.com",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeDI1Q25yNDdDdlM3LVZZYmRLRVZmc2NVRWRHLUd1QnpsQXRlWDVKZGxuQzVmSUpjZ0xvMy1LNGJkRnVWU1o3QV9NdHp2VjY5OGtXMUk3Y3ZsTHhneGp6cWdJdmxxQ25WT0VQUGYwT1BCaDJtUF9JVjNqN2pRRzVITmFLVk9QLXliRTBzZjdUNTJzYXA5Qlhza1lWN1o2TTJlU3RIT0lzMGRNcTF0Uk9aRE1vUnNQUQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "VANGUARD ACTIVE USD HIGH YIELD CORPORATE BOND UCITS ETF ACC - USD",
-     "summary": "Berichtet von extraETF, MarketScreener Schweiz.",
-     "time": "2026-12-10T17:40:06+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "extraETF",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE50bEJqSGxTajlWYmtRYU0zak4wRUNpN3hoYnFlSmoyUWJsUmpHbkJlck5OOFhMbTBHLWJXVWVZdWloalVrR2RXeU9tQVdtamJUX0d0YnNLbXJVUmM5?oc=5"
-      },
-      {
-       "name": "MarketScreener Schweiz",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaXJqY1RtaE1nQk8yVHo5ZFZINDBSRkExdGdTc3lQR3pOWFoxUW4tR0xaVDVEVWRMbHZRaHdoeHRpd0dURXJsaXFHVXhCb0RFTFJXRHh4MVZWZ3liRHdxWThPM2VrMDhEaHFLMnFiWkllalNrX3phUmR3bDVSZU83TlRuc04zZ0otQVM4dkVPa0ZmZGJGVDdNWV9iTQ?oc=5"
       }
      ],
      "verified": true
@@ -487,6 +487,20 @@
    "tint": "indigo",
    "items": [
     {
+     "title": "OpenAI-Börsengang 2027: Bericht nennt internes Ziel",
+     "summary": "Meldung von NeoTeo.",
+     "time": "2026-12-12T03:14:38+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "NeoTeo",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNXzBfaGFybUNlN2JjQldIMDlPN0NUNWF4Z215Q3dvNm1OUm9JUklpOTQ4eG5odS1Ed3pkT21fSVpKVmV0a0VoaHBGWTg3X1h1UmszQ012NXU0YW9McnVtVnBaN0hWX196d2w5WjhVR0hiVFd0MWROVHc4dEZwTHBTaVdNSUVveWJlWk5EYk12bVdzLTA?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "OpenAI peilt nach dem erfolgreichen Börsengang von Anthropic Anfang 2027 einen Börsengang an - Business Insider",
      "summary": "Berichtet von Investing.com, eu.36kr.com, joinmares.com, TradingView.",
      "time": "2026-12-11T23:12:26+01:00",
@@ -506,7 +520,7 @@
       },
       {
        "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9oS2UzYU5aSWxiZ0xIaXNoRzZ5ai1XYW90QXhtNVZjYnBUVEFhN2Q4NDMxNTVFd25VbmxDUnhBUlpTZjhLQnlKYi02R0pJbGQzdnVmSEV1a0E2OGdCRmJJOV9XdVlLODF2OGx3NXVGeDJkYjRSOGZvaA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOZzJBenlwV0tHenRQTXVXcDRnbmFnVUlqdUtuS2ExclJ2VTVpSkJwanQ5bklUeEJNNG5NQ19wbF9OWURoWWJXR2ZvbGVoRGcxbGpveEFIQ0NqcmpKNTFEUWx1dDVJelJTazlHejZCeUQ?oc=5"
       },
       {
        "name": "AktienCheck.de",
@@ -569,7 +583,7 @@
      "title": "DeepSeek plant Börsengang mit 250 Milliarden Dollar Bewertung",
      "summary": "Berichtet von Investing.com, Xpert.Digital - Konrad Wolfenstein, aktien.news, Pasquale Pillitteri.",
      "time": "2026-12-11T16:00:29+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "Investing.com",
@@ -709,20 +723,6 @@
       {
        "name": "NeoTeo",
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQnNIWTQwbk0xOWwwQXpBd25GTG9yMndqMTQxNTkzWkhvaVNCMG5WTGlaNXZGY1AyRldRb2o4U2lzNFZWYXhxVXhfV0NlU1ozYTFUNzVEcWo0cGVoQ3JwemdZQTBlcksydGtVSUQzTWVFdnZONXJEM1Y1ak9ocTRJd2ZOMlNwREtRV3c?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Bitcoin und Krypto: Fließt das Geld zur KI? – Der Anthropic-Börsengang und der Kursrutsch im Vergleich – Kapitalrotation oder Zufall?",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-10T16:23:35+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOeWxqRUpJSGozekI1X2ZkdHR6aHM0em9vc1lzd24wT28teXZPbjBxZTl2YVFlOXRtYWUyLXFWeE5VR194RFo2cGpFMmRNWDVwcW1JaXpTd1dwQ19tUm9hZFBVdk15UUNtWnltM1VrRENteTJXYlZqLS1KQWN5dFpkOWZLWFVlRHhmaHRQTlYzbGdSOGhuVjJlV3VlVHZiLTRrd1FEZg?oc=5"
       }
      ],
      "verified": false,
@@ -939,11 +939,36 @@
    "tint": "purple",
    "items": [
     {
+     "title": "Künstliche Intelligenz: OpenAI: Neues KI-Modell besser bei Video und Programmieren",
+     "summary": "Berichtet von ORF, Saarbrücker Zeitung, Tagesspiegel.",
+     "time": "2026-12-12T04:03:44+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EZjZCM1hYT2lLdWdheEIyRFpWTFItWW1iZkR6Q19tOEpIOXFqQ044TVpNNFN0YjhadWNCcFo0ZngxLWpHV2c?oc=5"
+      },
+      {
+       "name": "Saarbrücker Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObnQ3NV9VdXhSTmlhdTlKcTlKWlg3NXF4MjZlRXpUSHo4VXZQcWNfdWJPcjlVcXRTN3NEb0FwbXhRY01rVDZjX2RzRzllYS1POHYxR2NnWk9rZEE4M3djTkY2Q21NaWc3NkR2MmE0Rng5emFSS3lwQmJyUTlMcnBUbVhNSV9zMk5jYllBNmNYTlhfT05PX2toZk93YnYyYlZxX3VOQkJndERzWEVHZHZLek5va0x5dEhZYzZTWmR6YUZnMzVuMTdycFBn?oc=5"
+      },
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPdGhod2FibGROaEU3aWV5SV9YclRrNHlDbktYMmlJOFNSbldoMl91MzFMZllERllSOTd0ZEptWFcxSG9RMzlaUk4tS1hGRjZVbUVYRVFOR1RnR00xNGY2NXdGODlxQmUyUmR2cFhlRG1kZ2xBX3lzRWNNM3pxUk1rWGxET2NZbFMwUlpmWDcxaV85OU0yV2dGYjNBR1J4R3B2Y1VHMUlYa2pRNDFrXzRZYV9nSzJfNjY3dm9wZHBZckprNUdtdVhiQ0RDTlEyb2E2R3NsRjlTcHdqLTdlMEhJ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "IT-Sicherheit: Maryland ruft nach KI-gestütztem Hackerangriff den Notstand aus",
-     "summary": "Meldung von DIE ZEIT.",
+     "summary": "Berichtet von Watson, DIE ZEIT.",
      "time": "2026-12-12T02:10:59+01:00",
      "importance": "high",
      "sources": [
+      {
+       "name": "Watson",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNEFjTDVUTUxWQmZoQ1VKX0w5eGR5V0VLZHd1OVhnNURuV2ttejViX01ZcXczTXJJZzBJZldBSjZiWVRWcl8yRElFbUo3NFNkaGRmUlcwMjJfb216Yk91eWtvcEVoMXcxSUN3ZmpVTHZTdTA0ZjFoLXM5ZUNaSnNzN1k1cjBUV1B2dmtxVEd0SEtNc05QYlRIR3UtVUFnNjRqSC0xN3B2X2hJeGtFUUNCRVo4SVdtQnM?oc=5"
+      },
       {
        "name": "DIE ZEIT",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ2tJY3c2X3lxQlpIN0djNGxwM3htV3ZpeF9IUkllOWlQc04zZ3BNVnFCdE5IQ1dybFRnUGtJeXdYWlZTRDYxeEdEQWIzbnA3UU9IVi1GWWlLaml1aS1VZWxwLW12ek9seS1USW9zRUhuR0tWMEs1N0EybHZPcjJ4dWdWSUlCdEhBOWJtSXlBZmhKU0R0bVE1clU1bDdXN3luSER2RjRB?oc=5"
@@ -966,7 +991,7 @@
        "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra"
       },
       {
-       "name": "Investing.com",
+       "name": "Investing.com Deutsch",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYTRfcGtVX0NQZnp2clNwbjJMSDhhbmVIdmt3NnYwVkMzV1liQ2kzNWg4R0o0YXpsSXQ4SVFoU3lWZjBfNUZqMC1kWjNQMWZvc1gxTjhraUQtZUtTR0x4S0w0Qkp3NkVSOU1DalBqRkR6NDNEdmZoTTFIS3cwX2dFcHFWMkFpaG5iakJRLU9NeERpR2Yxb1ZVeFBJOVJVdVBYTHJIZXFNVnFqV2tQcTNCX1M5cFpiZ2ZiN0ctVFU3Slg?oc=5"
       },
       {
@@ -981,18 +1006,18 @@
      "verified": true
     },
     {
-     "title": "OpenAI verfehlt Umsatzziele nach Enttäuschung über neues KI-Modell – WSJ",
-     "summary": "Berichtet von ORF, Investing.com Deutsch.",
-     "time": "2026-12-12T01:01:00+01:00",
+     "title": "OpenAI verschiebt Vorstellung des ersten Hardware-Geräts auf 2027 – Fortune",
+     "summary": "Berichtet von TradingView, Investing.com Deutsch.",
+     "time": "2026-12-12T04:01:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "ORF",
-       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1EZjZCM1hYT2lLdWdheEIyRFpWTFItWW1iZkR6Q19tOEpIOXFqQ044TVpNNFN0YjhadWNCcFo0ZngxLWpHV2c?oc=5"
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13NVUwRER4cDg0cnBYRXJXMzlJTl8xVElLbmdsbGxzbjJmVXZTc05ISDNIMkJuUE9HQVR3RWhSdlBQdDBsZko4bWZFaTZiQVRxUURVT1Q5M2pqLWFyLUZ3ZjdLa1FVMTdlbUpPYXVuWEdSemhKbUZj?oc=5"
       },
       {
        "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQR1JIUWlRU1g1dWVSS0t3V0F0YlU4dzBTMVA5dWZVQk1Velo0S2ZOOHJNZjhoMlpWbG02bHF3NU1yMl9LdnFObWlCT0tXd1BEMmhiYVo3eXdqRWUwNUJYVlZfREphTXE5V3Y0MDVBMWF2M3NLZU1TaEw0eTFIVlExbXFCSGk1b2dUTU9MVmFSOTJqQ3AxOTNpZi1aXzZzaVdLaE42NDRoVm9rSkl6U2ZXRVcxd3Znald5VFZSQ2hR?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNS1KMlRON3h6WUZsLUZzM25tQ2JiendjVHFBZDNZWURnYXVObTJpc085a2JYSnAyM2NxX1ZEdWhueGFDaXNWc29VWkhHNkNlVkRnVTktMUxpZnRZLWU4RGZWeHdWQ0xUZjJ6RXBKQ05xV1JmSFpCbVRzN2VfUVV3TDdKM0U5c0hGR0g2RnBacGRiTG1nSldJdEhzUi1Qay1aTm9VbWZwMDk0TXgwOHU3SkI1S3dRVzczbTU3SmF6azlnVlU?oc=5"
       }
      ],
      "verified": true
@@ -1032,23 +1057,6 @@
      "verified": true
     },
     {
-     "title": "Milliardenwette auf Claude: Anthropic: Zwei neue Bullen sehen bis zu 37 % Kurspotenzial",
-     "summary": "Berichtet von Der Aktionär, FinanzNachrichten.de.",
-     "time": "2026-12-11T19:53:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Der Aktionär",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQ2NaanVtQVA4ZWxwaWpmcGNBRDdEVF9mckg0T21OQ1U2eG4zT0w0NW5MeXBsd3JWNE5PaEdRY0RYaXRiQ1RVQjBPOHN5anBETy1sS0NEb1VYSlpOWER0SFRoMjdQNWpidmFucnRtUXp3TFVJeFB3WEZVYVJKTnJ6ekRMU2o2WmZWTzRzRzNuZHl0a1Z6WHNJVmI0V01KS0pkclBhSk13dEdPWENRU200?oc=5"
-      },
-      {
-       "name": "FinanzNachrichten.de",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSlJFRG1QN3QyM2s4cUU3ZVQ4YzJySmRwYkZfRWE0R05pSFdzRkJMcFFrNTduR1p3dXNjaTNFZlg3S3FqSk5RYm9NWndmcV9hWlNRVDBoRVZzbmdyLUtEN0NtU2NJdXdxWWdGRVc4Zko4TV9IQl81SmgyQ01vREtYZGZhbGNBTzR1MWFuSVUwWk1ZSG5Ralo4OVdha0F3XzZIa0VtZEZVNl9DUlVudjRZZHp1NGREbzJua0RFNENGOEh5Q0RXU1hmb1B2VXo4S3dYLV91UFNITlZLbW5vY05IMDREVmdLYThp?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Muse: WhatsApp bekommt neue KI – doch Experten warnen vor Risiken",
      "summary": "Berichtet von DVZ - Deutsche Verkehrs-Zeitung, RTL.de.",
      "time": "2026-12-11T17:37:14+01:00",
@@ -1061,6 +1069,23 @@
       {
        "name": "RTL.de",
        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM0pSamZvcUdZMFlSNzFtdExibndkTXNNSjFpenFNajgwNTN3N0dlcms2Unp6NFlHaGhKQ1hqVUtzQ0VGN1hUQm1NMEw3aDZEM2V2RHg1ZjIzZVlDaFlQVjZORkNVQkhGZVJZX25JZFVmdDM2ZjYtSWpOVTBMdGhRRmZTRVJmOUFQcFFBVE1lWllXSmRKcC1UWFYyN3RlRHdiT19oR2VjdUxiYno3a1dIcnV6dw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Gemini Update: Was Googles KI über euch weiß, neue KI-Agenten, neue KI-Modelle und Genie 4 Weltgenerator",
+     "summary": "Berichtet von GoogleWatchBlog, Sonntagsblatt.",
+     "time": "2026-12-11T17:00:52+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "GoogleWatchBlog",
+       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBqV0VNSlhac1U0WXN4LUpTdTBhUmxwWVZoR0szQWVGbzM5cmd4WHlCS0U5Z2p2YUJvTVR5Ym50ZGotM1I0Z0NyS1dMd2s2b0FmZ0HSAdoBQVVfeXFMT2ktakdZRm1jMXdZWkRlVTgzVEZ0NGF6ZGhERmJPS3dNcHhhQTZ0bEVqQnhFbGQzcEV4MTB0WHN0WHdaN0tBdS1NbTRnSk5nQmtrS1BoSFdXblRhSEtTcGtCbkJybDFwa2NxN1NTMzN6YjFlbE5QbVRqSzl0Mk5DX2UyOVdDTU12X2Q0QXA0NzQzSHh1MlZDRXZMOXBvN2JrUTRXZHVxTk9Cb1Y0UENqLUFQUFZ1Z0cxb3FlZWJ5bG5yN3BPeTZWYkR3c0g3OHRZel9XZzNNX0ZlU0E?oc=5"
+      },
+      {
+       "name": "Sonntagsblatt",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUW9wODFwZUFuOVVJdVFUNm9OQ1BJQ2RBN2FZdVFySXZrMV8yTUhjNm5tR3NqY1Y4bVFURUtWOUk3MDJtM0lEZFpwZlFJZHk5YjRHUFhRUnQ1ZmNpNXJHNlU1T2hZVnZvMEFXemlmSU5naWRnZ21fdU5wNEdjNTVaeDQxZ1o2WHVyMHFfSjFBaExyeVFYLW9HRkhWMnNfYXFsZ1Iw?oc=5"
       }
      ],
      "verified": true
@@ -1081,20 +1106,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "KI-Crash: Achterbahnfahrt bei dieser Hightech-Aktie",
-     "summary": "Meldung von Der Aktionär.",
-     "time": "2026-12-11T15:28:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Der Aktionär",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdHItMzczbWNPTmRkTGlRVWJlVVBGc2ROZXFOTkRJU2dUamtyRWU4WENRbHM5Z19xdVBkbXBVcVFXWjFZRjZIa016VjE0SzROdVhiUFZfZU44eUNnU3JfQVpVU3MydWRlNVFaLTN4WXFYTjNjTGVNTU9mSGtZRjQxNUJQQ096VjR5aklubEVIRzNaVW1VanBWOVZUWHF6OGtpQXpzbVJNdXJvclk?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     },
     {
      "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
@@ -1188,10 +1199,6 @@
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbk1NVGdiY09lUGRVODVwbG9VYXpDWkQ1dTdHSXFvNmtRUV85UUJ0RXhMZFNGTWg5cXNJS1dzb3g5ems0WDhtN1pnNGtVM2VRMTVsNG9qMTcxekFkR3hWaU5Qbm5rWWZlblo4Y0pqUHhYVTJFNWVJQl93alluUzNHX1B4M1EzV1pvT0xlbU9oSlpUTVd1aUNmTUlVS1hhWC1xR2RWNWg1bUtsQQ?oc=5"
       },
       {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOa1RpN2MwTUNOSWRuUV9nbmM0UXlqNEpRM3JxVEtzSEx3TEJSanFnblpMOFNkVUZGQ2hFcm9ZNUFTYW82VXoySXd0bXBTMGNaejVPdnJrbi1jSlFac0REYjZlc0dudXpXb0ZVTjZtZFBtbGx0TjRjR0JkX0p1NENQb1dTWkIyZFdrWUhzMVI1Z0FGLTM1aGdaMjdOajhFLW1oNjBMTUJOMXFIUFhs?oc=5"
-      },
-      {
        "name": "Apotheke Adhoc",
        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaHlveTdXcWxIbGNpZk1EYkpjcHRMUHB3TmI1U0owRjcyMVpOdElCMzAyYkdfbFBsMGRrdkthYUwyRDdHbGdNay0zdTdWS0RCTmtaVTl6SmlBMXhvNExPVWV5MjRpR0VnajBQbFNHbEdua3NheTFUYUhBaWJvb0l5YTczNlpTOHhqR00xMGdXWHBHakoyUFlad1V3?oc=5"
       },
@@ -1202,6 +1209,10 @@
       {
        "name": "FOCUS online",
        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQ3NMM1lYQTJoUE0yNFFjWWdCdUhSZjQtWElTOHZ6dWdyMVAwU2lVV194S0tZTnpsY0p6LXJkUXpfV2JCZHhMMHVVVW9zUVd6alFNbE9sMnExN1JQaVZrNDlKSXg2djM2SFU0cVFMS1BjbEFUc3MxTlJ3VUh3S3g2SjIzMVpsS2JQdlZVMFBNbTA2aWlpWGtDbjI3dUNhdjhZQjFuZnlxRWNBTnMyMXdFRG9KVlg5NVFNTTc4SVgyOWYtMUVQYXFqbWZRUXhqSURiOHZDNXNnXzBfeVg3?oc=5"
+      },
+      {
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcW5FSXpieVpXcVNrRFlIQXNLNW93Wm9FZXpqUktoaFp6UWgwRzQ2NG1fWXh3X19GR1kzcS1OVVBJU3hhRkVra21oOUhFZ1VmbThJLTJZZjBMOWprWUlXQUpjOGhLMzVjb3Nydk9TNENsU1NQZFY2TVk2VFhpdk5HUWR1SGdBNFJnaUFyVXpxNVBEdzdzUkZlbHVKTVRUWkk?oc=5"
       },
       {
        "name": "WELT",
@@ -1267,6 +1278,23 @@
       {
        "name": "ARD Mediathek",
        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83Y1lRTUFhcWRWcFZuN0w1Q2swakR1MnVqbFBQLTFyNFB4UERhZnhybjZmNWpJOTA2SDNfS21SQzV0d18taGN1d2YxRXloLWlvQUU2MFEyYUhDNUhMcnRDY19TWlFBaFFDMUpHMVdtWTlUZw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": ":newstime - Komiker Nuhr rechnet mit Merz ab",
+     "summary": "Berichtet von WEB.DE, Joyn.",
+     "time": "2026-12-12T02:03:48+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "WEB.DE",
+       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpMEJwXzJETXI5allSRk83V1hhZjVKRldPSUc3Ym03VlFzdjMzQUZBNjl1QklPbHF0QWc4RzJzc21kLTJRWmt2VmZiRmw5djJoLTRqRDFWQVhFazgxbzg5Qnd2THB5ckJSZ0QyTzNlQml1V056OTdfdDFib2wzQQ?oc=5"
+      },
+      {
+       "name": "Joyn",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORm1TaWJ3Y2FQTDZ4WWJibXBvR1lJTHM0dU04ckh0REJfdVNmSHIzTUJGREhMLUZMQng2S0xhaFFmSjQtTVhZcXNvb29UNjRLLXNiVlI3V3plZklwQ2FEdUdScmVKSDRfTDlZek5mZFVFa1dJeFlyeFA0ZUxZQVk3c2NySVNXSGpJdmRrdmhMY0lFQQ?oc=5"
       }
      ],
      "verified": true
@@ -1411,27 +1439,6 @@
       {
        "name": "Audimax.de",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNlRSVEJfVklXazlkdUZ0NVh2SE5ndk1XU2RxZlJqcVVHT0xULVBMUzJpZ0NabTF4ZFVkZ1FKMjZUSnlpMENtZm9YbmlnZmtqMDFjY1BHaHo4VHpQcDdCNTYtb0FsZm0tM3JLM3JXWGVuZVlCVUhwUC1wVnNqR0sySWlR?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Gerichtsentscheid - Bundestag darf AfD-Mitarbeiter Hausausweis wegen Russland-Kontakten verweigern",
-     "summary": "Berichtet von DIE ZEIT, Tagesspiegel, Deutschlandfunk.",
-     "time": "2026-12-11T17:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTnI2d0ptR0IwTUpoc00tYi1OTjdMb0JHcFFSMlVjNWhwRkh0MXgtXzV1Zzg5OTZ4UG1QdXB1c0lMV2VXb3lIOHBIVjFfdHVLVzJBa2ppZy1id3NPYmpfODJaMk1BYXd3TG9wV2hLVW9KVV9OdVFMVnRhaGx2VEdwQTl4QmpPWm5yb3VXTzZzbW53VUlGV1I3TXNfTzlabHJ4NklDY0g3Y0JCMDkteEdJa0RaMA?oc=5"
-      },
-      {
-       "name": "Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPMTh3SmtzNmpjX2lZOWItY19mS0R0b3lRNW02Ykw2anM3NzVEMGQ0OXJDMkxURm1LTzNGbVItVjhCWUdNN1ZNUGRFOGEwVlh0VUszQzRjRTBGYTR3UHduOHVkbzg3T2Z2cFBBWmRFV1k3MVZteWtsR0duMnVQeXd6RnlXaThLMzB0dFpMTC1GSWE3c3NBTlk5UFFRQUNKQmJyRWl2aEZYc3J4ZHpzQ2VqamprWURhVXJCbzNwdFJBVXpEZmREMFU2dmk5eWRQZ1FNSXB5LUhEcjdudnd2emFFRWZzMF8wZGEwMkE?oc=5"
-      },
-      {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZGtsWGNodi05YXNmQ2RyNzJlVTdneGZaM01lUnM0NUVHZ1VtbFB3VzNjNjRFUWg4VHBVaTczeERCOTh6ZFYtVHI5UzFHbUd6c0RLcno4QVRLNWM5OVJsTTZTbjlZOE1fU3BGNDJYWGxGdDJGRHhSRE1kY2pGdDVPVENtVXpTMnQ3eEtXaDFhRGNPV2VSdm9reXk0UmNlZTNUUFZvaVdQZFJDRHpwS3UtdTc5YWw4Z0JPREE?oc=5"
       }
      ],
      "verified": true
@@ -1585,14 +1592,28 @@
      "verified": true
     },
     {
-     "title": "Ukraine-Krieg: „Zurückziehen können sie sich nicht mehr“ – Wie die Ukraine Putins Spähtrupps ausschaltet",
-     "summary": "Meldung von WELT.",
-     "time": "2026-12-12T03:54:00+01:00",
+     "title": "Senate passes funding bill to avert US government shutdown",
+     "summary": "The Senate has voted in favour of spending legislation already passed by the House, sending the bill to President Trump.",
+     "time": "2026-12-12T04:54:14+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOenp6YVZKSE12QzFxVWJ6LWdFWlY5RkU5cm9qVFJWUFpyNWwxQzVFZVo1NDBJWFpJQkhIRVN6VU02UUgtV3JXVzNyem1Vek5OTU9JYTlBN0pUcnZtQXNBdzN6ZDdYc1VMR2haRkhvOEVaeFRGYVVnRlhGanUyeldDbmpzeWhLN3VQLWpXQVRWZ1g1SFZ1WDkxWlFUakFIVEFDYzZ4dlJNZExPOVNhVlpJM0FUOUpDeXRnNG9feWpDek5PcDZzOFJIbGFrOEp4SmhTTnY2VHlIVEVzTWw4bTNWc183X0o5V2paMU56TmphLW9mX1Awa1VDb1NoN2VlcEM1ZVE?oc=5"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "US-Kongress verabschiedet Haushaltsgesetz und wendet Shutdown ab",
+     "summary": "Der von Republikanern geführte US-Senat verhinderte einen drohenden Stillstand der Regierungsgeschäfte. In letzter Sekunde wurde ein Haushaltsgesetz verabschiedet. US-Präsident Trump signalisierte, es rasch zu unterzeichnen.",
+     "time": "2026-12-12T04:46:39+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-kein-shutdown-100.html"
       }
      ],
      "verified": false,
@@ -1601,26 +1622,12 @@
     {
      "title": "Iran-Konflikt: Experte warnt vor verheerendem Krieg – „Alle drei Optionen sind schlecht oder extrem schlecht“",
      "summary": "Meldung von WELT.",
-     "time": "2026-12-12T03:35:17+01:00",
+     "time": "2026-12-12T04:42:00+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "WELT",
        "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPR3VZT1VIekctUmNTRFFBNGFlQnZUWmdSWWZxZDNya0J1dVFqZmhBeHIyYlhJOVR2THdQbEtJLVFDSldRRFRsUVp1NEFWWmhhZ0lBeUNDZjdfbHNrdEFXRWJwYkRGLVlxT1hvSXRhMlZQRzcxcmx3cFdyOWRaNnR1TkJZLVoyRnVsWWFMbHdPNExKa0xHYmctbXR4d3JfOS0tQlRNTnZiNWlVV0Y3RkhpdzFXVjBVMGRkemtMTWc1d0tqQkd5elB1Ykl0cnUzU2NyU3UtM0JncEJkd0pqRVhvUHg3dzRkX2dYc3laaWx2dHN6S09GM1M0RGJfN1NLMG9JY0ZMaA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "\"Gezielter Angriff auf Muslime\": Anschlag auf islamisches Zentrum in den USA",
-     "summary": "In Milwaukee im US-Bundesstaat Wisconsin hat ein Bewaffneter mit einer Hakenkreuzweste einen Menschen vor einer Moschee getötet. Eine weitere Person wurde verletzt. Die Polizei spricht von einem gezielten Angriff auf Muslime.",
-     "time": "2026-12-12T03:24:01+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/milwaukee-islamisches-zentrum-schuesse-100.html"
       }
      ],
      "verified": false,
