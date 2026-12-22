@@ -9,6 +9,7 @@ from zoneinfo import ZoneInfo
 TZ = ZoneInfo("Europe/Berlin")
 WINDOW_H = 48
 MAX_ITEMS = 12
+DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "news.json")
 UA = "Mozilla/5.0 (compatible; BriefingBot/1.0)"
 
 def gn(q, days=2):
@@ -175,9 +176,57 @@ def build_item(g):
     if n == 1: d["singleSource"] = True
     return d
 
+def load_old_items():
+    """Meldungen der letzten news.json je Kategorie-ID; leer, wenn die Datei fehlt oder unlesbar ist."""
+    try:
+        with open(DATA_PATH, encoding="utf-8") as f:
+            return {c["id"]: c["items"] for c in json.load(f)["categories"]}
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        print(f"! Bisherige news.json nicht lesbar: {e}", file=sys.stderr)
+        return {}
+
+def keep_old_items(cats, failed):
+    """Kategorien, die wegen eines Ausfalls leer sind, mit den letzten Meldungen füllen. Gibt deren IDs zurück."""
+    empty = [c for c in cats if not c["items"] and c["id"] in failed]
+    if not empty: return []
+    old = load_old_items()
+    kept = []
+    for c in empty:
+        items = old.get(c["id"]) or []
+        shown = [toks(d["title"]) for o in cats for d in o["items"]]
+        # Was schon in einer anderen Kategorie steht, weglassen – außer es bliebe nichts übrig
+        fresh = [d for d in items if not any(similar(toks(d["title"]), s) for s in shown)]
+        c["items"] = fresh or items
+        if c["items"]: kept.append(c["id"])
+    return kept
+
+def report(cats, failed, kept):
+    """Teilausfälle als Warnung am Actions-Lauf und in dessen Zusammenfassung zeigen."""
+    if not failed: return
+    rows = []
+    for c in cats:
+        if c["id"] not in failed: continue
+        total = next(len(k["feeds"]) for k in CATS if k["id"] == c["id"])
+        if c["id"] in kept:
+            newest = max(datetime.fromisoformat(d["time"]) for d in c["items"])
+            state = f"alte Meldungen behalten (neueste vom {newest.astimezone(TZ):%d.%m.%Y %H:%M})"
+        elif c["items"]:
+            state = "neue Meldungen aus den übrigen Quellen"
+        else:
+            state = "LEER, keine alten Meldungen vorhanden"
+        errors = re.sub(r"\s+", " ", "; ".join(failed[c["id"]]))
+        text = f"{len(failed[c['id']])} von {total} Abrufen fehlgeschlagen ({errors}): {state}"
+        print(f"::warning title=Teilausfall {c['title']}::" + text.replace("%", "%25"))
+        rows.append(f"- **{c['title']}**: {text}")
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write("### Teilausfälle beim Abruf\n\n" + "\n".join(rows) + "\n")
+
 def main():
     now = datetime.now(timezone.utc)
     cats, ok, fail = [], 0, 0
+    failed = {}  # Kategorie-ID -> Fehlertexte
     for c in CATS:
         days = c.get("days", 2)
         cutoff = now - timedelta(hours=days * 24)
@@ -189,6 +238,7 @@ def main():
                 ok += 1
             except Exception as e:
                 fail += 1
+                failed.setdefault(c["id"], []).append(f"{name}: {e}")
                 print(f"! {c['id']}: {name} fehlgeschlagen: {e}", file=sys.stderr)
         res = [build_item(g) for g in cluster(items)]
         w = {"high": 0, "medium": 1, "low": 2}
@@ -202,11 +252,12 @@ def main():
     total = sum(len(c["items"]) for c in cats)
     print(f"Feeds ok: {ok}, fehlgeschlagen: {fail}, Meldungen: {total}")
     if total < 5 or ok == 0:
-        print("Zu wenige Daten – bestehende news.json bleibt unverändert.", file=sys.stderr); sys.exit(0)
+        print(f"::warning title=News nicht aktualisiert::Zu wenige Daten ({fail} von {ok + fail} Abrufen fehlgeschlagen) – bestehende news.json bleibt unverändert.")
+        sys.exit(0)
+    report(cats, failed, keep_old_items(cats, failed))
     out = {"schema": 1, "generatedAt": now.astimezone(TZ).isoformat(timespec="seconds"), "windowHours": WINDOW_H,
            "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.", "categories": cats}
-    path = os.path.join(os.path.dirname(__file__), "..", "data", "news.json")
-    with open(path, "w", encoding="utf-8") as f:
+    with open(DATA_PATH, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
