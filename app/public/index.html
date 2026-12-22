@@ -214,10 +214,10 @@ body.d-ticker .item.tk+.item.tk::before{left:66px}
 .fcomp{display:flex;align-items:center;gap:8px;font-weight:600}
 .fcomp i{width:9px;height:9px;border-radius:5px;display:inline-block}
 .fsub{font-size:12px;font-weight:600;color:var(--label2);text-transform:uppercase;letter-spacing:.02em;padding:9px 16px 3px;background:var(--fill)}
-.fm,.ev{display:flex;align-items:center;gap:12px;padding:10px 16px;position:relative}
-.fm+.fm::before,.ev+.ev::before{content:"";position:absolute;top:0;left:16px;right:0;height:.5px;background:var(--sep)}
-.fm .when,.ev .when{width:54px;flex:0 0 auto;text-align:center;font-size:12px;color:var(--label2);line-height:1.25;font-variant-numeric:tabular-nums}
-.fm .when b,.ev .when b{display:block;font-size:15px;color:var(--label);font-weight:600}
+.fm{display:flex;align-items:center;gap:12px;padding:10px 16px;position:relative}
+.fm+.fm::before{content:"";position:absolute;top:0;left:16px;right:0;height:.5px;background:var(--sep)}
+.fm .when{width:54px;flex:0 0 auto;text-align:center;font-size:12px;color:var(--label2);line-height:1.25;font-variant-numeric:tabular-nums}
+.fm .when b{display:block;font-size:15px;color:var(--label);font-weight:600}
 .fm.live .when b{color:var(--red)}
 .fm.live .when{color:var(--red)}
 .livedot{display:inline-block;width:6px;height:6px;border-radius:3px;background:var(--red);margin-right:4px;vertical-align:middle;animation:pulse 1.2s ease-in-out infinite}
@@ -230,21 +230,6 @@ body.d-ticker .item.tk+.item.tk::before{left:66px}
 .fm .tm.lose{color:var(--label2)}
 .fm .tm.lose .sc{font-weight:500}
 .fm.live .tm .sc{color:var(--red)}
-/* Personal */
-.ev .bar{width:4px;align-self:stretch;border-radius:2px;background:var(--blue);flex:0 0 auto;margin:2px 0}
-.ev .evt{flex:1;min-width:0}
-.ev .evn{font-size:16px;font-weight:600;line-height:1.3}
-.ev .evl{font-size:13px;color:var(--label2);margin-top:1px}
-.ev.past{opacity:.5}
-.calchips{display:flex;gap:8px;overflow-x:auto;margin:14px -16px 0;padding:0 16px 2px;scrollbar-width:none}
-.calchips::-webkit-scrollbar{display:none}
-.calchips .chip{display:inline-flex;align-items:center;gap:6px}
-.calchips .chip i{width:9px;height:9px;border-radius:5px;display:inline-block}
-.calchips .chip.off{opacity:.4}
-.calinp{width:100%;height:40px;border:0;border-radius:10px;background:var(--fill);color:var(--label);font:16px -apple-system,system-ui,sans-serif;padding:0 12px;outline:0;-webkit-appearance:none;appearance:none}
-.calbtn{background:var(--blue);color:#fff;font-weight:600;border-radius:10px;padding:10px 18px;font-size:16px}
-.calbtn.sec{background:var(--fill);color:var(--blue)}
-.calbtn:active{opacity:.6}
 .tab{min-width:0}
 
 /* Seitenwechsel & Pull-to-Refresh */
@@ -318,8 +303,7 @@ var TABS = [
   {id:"tech",    label:"Tech",       title:"Tech", cats:["stoerungen","ki"], icon:'<path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>'},
   {id:"de",      label:"Deutschland",title:"Deutschland", cats:["politik-de"], icon:'<path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/>'},
   {id:"world",   label:"Global",     title:"Global", cats:["global"], icon:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>'},
-  {id:"football",label:"Fußball",    title:"Fußball", kind:"football", cats:[], icon:'<circle cx="12" cy="12" r="9"/><path d="M12 8.2l3.4 2.5-1.3 4h-4.2l-1.3-4zM12 8.2V3.2M15.4 10.7l4.6-1.5M14.1 14.7l2.9 3.9M9.9 14.7l-2.9 3.9M8.6 10.7L4 9.2"/>'},
-  {id:"personal",label:"Personal",   title:"Personal", kind:"personal", cats:[], icon:'<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M4 10h16M8 3v4M16 3v4"/>'}
+  {id:"football",label:"Fußball",    title:"Fußball", kind:"football", cats:[], icon:'<circle cx="12" cy="12" r="9"/><path d="M12 8.2l3.4 2.5-1.3 4h-4.2l-1.3-4zM12 8.2V3.2M15.4 10.7l4.6-1.5M14.1 14.7l2.9 3.9M9.9 14.7l-2.9 3.9M8.6 10.7L4 9.2"/>'}
 ];
 function curTab(){ return TABS.filter(function(t){return t.id===state.tab})[0]||TABS[0]; }
 var SHORT = {krypto:"Krypto",etfs:"ETFs",ipos:"IPOs",stoerungen:"Störungen",ki:"KI","politik-de":"Deutschland",global:"Global"};
@@ -460,7 +444,6 @@ function render(anim){
   if(searching){ $("segwrap").innerHTML=""; $("main").innerHTML=searchHTML(state.q); }
   else if(tab.id==="home"){ $("segwrap").innerHTML=""; $("main").innerHTML=homeHTML(); }
   else if(tab.kind==="football"){ fbLoad(false); $("segwrap").innerHTML=fbSegHTML(); $("main").innerHTML=fbHTML(); }
-  else if(tab.kind==="personal"){ calLoad(false); $("segwrap").innerHTML=""; $("main").innerHTML=calHTML(); }
   else{
     var cats=tab.cats.map(catById).filter(Boolean);
     var cur=state.seg[tab.id]||cats[0].id;
@@ -472,7 +455,6 @@ function render(anim){
   }).join("");
   if(anim){ var m=$("main"); m.classList.remove("enter"); void m.offsetWidth; m.classList.add("enter"); }
   if(!searching&&tab.kind==="football"){ $("foot").innerHTML="Spiele: Bundesliga, Champions League, Deutschland, Türkei · Daten von ESPN, aktualisiert sich live.<br>Zeiten in MEZ."; return; }
-  if(!searching&&tab.kind==="personal"){ $("foot").innerHTML="Termine für heute und morgen aus deinem Apple-Kalender (per Kurzbefehl synchronisiert)."; return; }
   $("foot").innerHTML="Meldungen der letzten "+(d.windowHours||48)+" Stunden · aktualisiert sich alle "+AUTO_REFRESH_MIN+" Minuten.<br>Wichtige Themen mit mehreren Quellen geprüft; Widersprüche orange markiert. Zeiten in MEZ.";
 }
 /* Die 5 wichtigsten Punkte: Wichtigkeit > Anzahl Quellen > Aktualität, höchstens 2 pro Kategorie */
@@ -691,100 +673,11 @@ function fbSegHTML(){
   return '<div class="seg">'+FB_SEGS.map(function(s){ return '<button data-fseg="'+s.k+'" class="'+(s.k===FB.seg?'on':'')+'">'+s.l+'</button>'; }).join("")+'</div>';
 }
 setInterval(function(){ if(document.visibilityState==="visible"&&curTab().kind==="football"){ var live=FB.data&&FB.data.some(function(m){return m.state==="in"}); fbLoad(!!live); } },30000);
-setInterval(function(){ if(document.visibilityState==="visible"&&curTab().kind==="personal") calLoad(true); },60000);
-document.addEventListener("visibilitychange",function(){ if(document.visibilityState!=="visible") return; var k=curTab().kind; if(k==="football") fbLoad(true); else if(k==="personal") calLoad(true); });
+document.addEventListener("visibilitychange",function(){ if(document.visibilityState!=="visible") return; var k=curTab().kind; if(k==="football") fbLoad(true); });
 
-/* ---------- Personal: Apple-Kalender (Kurzbefehl legt Termine in Firestore ab) ---------- */
-var CAL = {events:null, ts:0, updated:"", loading:false, err:"", edit:false};
-var FS_PROJECT = "briefing-cem";
-function calCode(){ return store("briefing.calcode")||""; }
-function parseCalDate(v){
-  v=(v||"").trim(); var t=Date.parse(v); if(!isNaN(t)&&/d{4}-d{2}-d{2}T/.test(v)) return t;
-  var m=v.match(/(d{1,2}).s?(d{1,2}).s?(d{2,4})(?:D+(d{1,2}):(d{2}))?/);
-  if(m){ var y=+m[3]; if(y<100) y+=2000; return wallToMs(y,+m[2],+m[1],+(m[4]||0),+(m[5]||0),TZ); }
-  return isNaN(t)?NaN:t;
-}
-function parseCal(txt){
-  var out=[];
-  (txt||"").split("\n").forEach(function(ln){
-    var p=ln.split("¦"); if(p.length<3) return;
-    var s=parseCalDate(p[1]), e=parseCalDate(p[2]); if(isNaN(s)) return; if(isNaN(e)) e=s;
-    var flag=(p[3]||"").trim(), all=flag?/^(ja|yes|true|1)$/i.test(flag):(e>s&&timeStr(s)==="00:00"&&timeStr(e)==="00:00");
-    out.push({title:(p[0]||"").trim()||"(Ohne Titel)", start:s, end:e, allDay:all, loc:(p[4]||"").trim(), cal:(p[5]||"").trim()});
-  });
-  return out;
-}
-var CAL_COL=["blue","green","orange","red","purple","indigo","teal","yellow"];
-function calColor(n){ var all={}; (CAL.events||[]).forEach(function(e){ if(e.cal) all[e.cal]=1; }); var i=Object.keys(all).sort().indexOf(n); return "var(--"+CAL_COL[(i<0?0:i)%CAL_COL.length]+")"; }
-function calHidden(){ try{ return JSON.parse(store("briefing.calhide")||"[]"); }catch(e){ return []; } }
-function calLoad(force){
-  var code=calCode(); if(CAL.loading||!code) return;
-  if(!force&&CAL.events&&Date.now()-CAL.ts<5*60000) return;
-  var key=(window.BRIEFING_FB_KEY||"").trim();
-  CAL.loading=true;
-  fetch("https://firestore.googleapis.com/v1/projects/"+FS_PROJECT+"/databases/(default)/documents/cal/"+encodeURIComponent(code)+"?key="+encodeURIComponent(key),{cache:"no-store"})
-    .then(function(r){ if(r.status===404) throw new Error("empty"); if(!r.ok) throw new Error(r.status); return r.json(); })
-    .then(function(j){ var f=j.fields||{}; CAL.events=parseCal(f.d&&f.d.stringValue||""); var csig=(f.d&&f.d.stringValue||"")+(j.updateTime||""); CAL.chg=csig!==CAL.sig; CAL.sig=csig; CAL.updated=j.updateTime||""; CAL.ts=Date.now(); CAL.err=""; try{ localStorage.setItem("briefing.calcache",JSON.stringify({e:CAL.events,u:CAL.updated})); }catch(x){} })
-    .catch(function(e){
-      if(!CAL.events){ try{ var c=JSON.parse(store("briefing.calcache")||"null"); if(c){ CAL.events=c.e; CAL.updated=c.u; } }catch(x){} }
-      CAL.err=(e&&e.message==="empty")?"Noch keine Termine empfangen. Führe den Kurzbefehl einmal aus.":"Kalender konnte nicht geladen werden"+(CAL.events?" – zeige zuletzt gespeicherten Stand.":".");
-    }).then(function(){ CAL.loading=false; if(curTab().kind==="personal"&&(CAL.chg||CAL.chg===undefined||CAL.err)) render(); });
-}
-function timeStr(ms){ return new Intl.DateTimeFormat("de-DE",{timeZone:TZ,hour:"2-digit",minute:"2-digit"}).format(new Date(ms)); }
-function wallToMs(y,m,d,h,mi,tz){
-  var guess=Date.UTC(y,m-1,d,h,mi,0);
-  function off(ms){ var q={}; new Intl.DateTimeFormat("en-US",{timeZone:tz,hourCycle:"h23",year:"numeric",month:"numeric",day:"numeric",hour:"numeric",minute:"numeric",second:"numeric"}).formatToParts(new Date(ms)).forEach(function(x){q[x.type]=+x.value}); return Date.UTC(q.year,q.month-1,q.day,q.hour,q.minute,q.second)-Math.floor(ms/1000)*1000; }
-  var t=guess-off(guess); return guess-off(t);
-}
-function dayStartMs(d){ var p=ymd(d); return wallToMs(+p.slice(0,4),+p.slice(5,7),+p.slice(8,10),0,0,TZ); }
-function calHTML(){
-  var code=calCode();
-  if(!code||CAL.edit){
-    return '<div class="label" style="margin-top:14px">Apple-Kalender verbinden</div><div class="box" style="padding:14px 16px;margin-bottom:10px">'+
-      '<div style="font-size:15px;line-height:1.45;color:var(--label2);margin-bottom:12px">Füge hier deinen Kalender-Code ein. Ein Kurzbefehl auf dem iPhone schickt deine Termine damit an die App. Der Code bleibt nur auf diesem Gerät gespeichert.</div>'+
-      '<input id="calurl" class="calinp" type="text" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Kalender-Code" value="'+esc(code)+'">'+
-      '<div style="display:flex;gap:10px;margin-top:12px"><button class="calbtn" data-calsave="1">Speichern</button>'+(code?'<button class="calbtn sec" data-calcancel="1">Abbrechen</button>':'')+'</div></div>';
-  }
-  if(!CAL.events) return '<div class="group"><div class="item"><div class="isum">'+(CAL.err?esc(CAL.err):'Lade Termine …')+'</div></div></div>'+calFoot();
-  var fromMs=dayStartMs(new Date()), toMs=fromMs+2*864e5, now=Date.now(), days={}, order=[], html="", hid=calHidden(), names={};
-  CAL.events.forEach(function(it){ if(it.cal&&it.end>=fromMs&&it.start<toMs) names[it.cal]=1; });
-  var nameList=Object.keys(names).sort();
-  if(nameList.length>1) html+='<div class="calchips">'+nameList.map(function(n){ var off=hid.indexOf(n)>-1; return '<button class="chip'+(off?' off':'')+'" data-calf="'+esc(n)+'"><i style="background:'+calColor(n)+'"></i>'+esc(n)+'</button>'; }).join("")+'</div>';
-  CAL.events.forEach(function(it){
-    if(it.cal&&hid.indexOf(it.cal)>-1) return;
-    if(it.start>=toMs||(it.end<fromMs&&it.start<fromMs)) return;
-    var last=it.allDay?it.end-1:it.start, t0=Math.max(it.start,fromMs);
-    for(var t=t0;t<=last&&t<toMs;t+=864e5){ var k=ymd(new Date(t+(it.allDay?12*36e5:0))); if(!days[k]){days[k]=[];order.push(k);} if(days[k].indexOf(it)<0) days[k].push(it); if(!it.allDay) break; }
-  });
-  order.sort();
-  var staleH=CAL.updated?(Date.now()-new Date(CAL.updated))/36e5:0;
-  if(CAL.err) html+='<div class="warn" style="margin-top:14px">'+esc(CAL.err)+'</div>';
-  else if(staleH>26) html+='<div class="warn" style="margin-top:14px">Letzte Synchronisierung '+esc(relTime(CAL.updated))+'. Prüfe die Automation in der Kurzbefehle-App.</div>';
-  if(!order.length) html+='<div class="group" style="margin-top:14px"><div class="item"><div class="isum">Keine Termine für heute und morgen.</div></div></div>';
-  order.forEach(function(k){
-    var arr=days[k].sort(function(a,b){ return (b.allDay-a.allDay)||(a.start-b.start); });
-    var ref=wallToMs(+k.slice(0,4),+k.slice(5,7),+k.slice(8,10),12,0,TZ), dl=dayLabel(ref);
-    html+='<div class="label" style="margin-top:20px">'+esc(dl)+(dl.indexOf(".")<0?' · '+new Intl.DateTimeFormat("de-DE",{timeZone:TZ,day:"2-digit",month:"2-digit"}).format(new Date(ref)):'')+'</div><div class="group">'+
-      arr.map(function(it){
-        var past=!it.allDay&&it.end<now&&k===ymd(new Date());
-        return '<div class="ev'+(past?' past':'')+'"><div class="when"><b>'+(it.allDay?'Ganz-<br>tägig':timeStr(it.start))+'</b>'+(!it.allDay&&it.end>it.start?timeStr(it.end):'')+'</div><div class="bar" style="background:'+(it.cal?calColor(it.cal):'var(--blue)')+'"></div><div class="evt"><div class="evn">'+esc(it.title)+'</div>'+((it.cal||it.loc)?'<div class="evl">'+esc([it.cal,it.loc].filter(Boolean).join(" · "))+'</div>':'')+'</div></div>';
-      }).join("")+'</div>';
-  });
-  return html+calFoot();
-}
-function calFoot(){ return '<div style="text-align:center;margin-top:18px">'+(CAL.updated?'<div class="note" style="margin-bottom:10px">Synchronisiert '+esc(relTime(CAL.updated))+'</div>':'')+'<button class="calbtn sec" style="padding:8px 14px;font-size:15px" data-caledit="1">Kalender-Code ändern</button></div>'; }
 document.addEventListener("click",function(e){
-  var el=e.target.closest("[data-fseg],[data-calsave],[data-calcancel],[data-caledit],[data-calf]"); if(!el) return;
-  if(el.dataset.calf){ var h=calHidden(), i=h.indexOf(el.dataset.calf); if(i>-1) h.splice(i,1); else h.push(el.dataset.calf); store("briefing.calhide",JSON.stringify(h)); render(); return; }
+  var el=e.target.closest("[data-fseg]"); if(!el) return;
   if(el.dataset.fseg){ FB.seg=el.dataset.fseg; render(true); return; }
-  if(el.dataset.caledit){ CAL.edit=true; render(); return; }
-  if(el.dataset.calcancel){ CAL.edit=false; render(); return; }
-  if(el.dataset.calsave){
-    var v=($("calurl").value||"").trim();
-    if(!v){ try{ localStorage.removeItem("briefing.calcode"); localStorage.removeItem("briefing.calcache"); }catch(x){} CAL.events=null; CAL.edit=false; render(); return; }
-    if(!/^[A-Za-z0-9_-]{20,}$/.test(v)){ toast("Der Code sieht nicht richtig aus"); return; }
-    store("briefing.calcode",v); CAL.events=null; CAL.err=""; CAL.ts=0; CAL.edit=false; calLoad(true); render(); return;
-  }
 });
 
 /* ---------- Interaktion ---------- */
@@ -867,7 +760,7 @@ function getJSON(url){
     .then(function(d){ if(!d||!d.categories) throw new Error("format"); return d; });
 }
 function load(fromRefresh){
-  if(fromRefresh){ FB.ts=0; FB.full=0; CAL.ts=0; }
+  if(fromRefresh){ FB.ts=0; FB.full=0; }
   var btn=$("refresh"); btn.classList.add("spin");
   var p = REMOTE_URL ? getJSON(REMOTE_URL).catch(function(){ return getJSON(LOCAL_URL); }) : getJSON(LOCAL_URL);
   return p
@@ -891,6 +784,8 @@ setInterval(function(){ if(document.visibilityState==="visible") load(false); },
 document.addEventListener("visibilitychange",function(){ if(document.visibilityState==="visible" && Date.now()-state.lastLoad>5*60000) load(false); });
 
 var t0=store("briefing.tab"); if(t0&&TABS.some(function(t){return t.id===t0})) state.tab=t0;
+/* Gespeicherte Kalenderdaten des früheren Bereichs „Personal“ vom Gerät löschen */
+["briefing.calcode","briefing.calcache","briefing.calhide"].forEach(function(k){ try{ localStorage.removeItem(k); }catch(e){} });
 var dn0=store("briefing.density"); if(dn0&&DENS.some(function(x){return x.k===dn0})) state.density=dn0;
 applyDensity();
 $("densbtn").onclick=function(){
