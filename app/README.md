@@ -8,3 +8,7 @@ Veröffentlichen, im Ordner `app`:
     npx firebase-tools deploy --only hosting
 
 Ein Merge auf GitHub ändert die veröffentlichte App nicht von selbst.
+
+## Vereine aus Gronau
+Die Spiele von SG Gronau und Turo d'Izlo II kommen über Widgets von FUSSBALL.DE, weil deren Nutzungsbedingungen automatisches Auslesen verbieten.
+Widget anlegen: auf fussball.de anmelden, Profil > Menü "…" > Meine Widgets > Neues Widget erstellen, Website `briefing-cem.web.app`. Die `data-id` aus dem Einbettungscode kommt in `public/index.html` in die Liste `FB_CLUBS`.
