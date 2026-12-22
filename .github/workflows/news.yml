@@ -30,14 +30,13 @@ jobs:
   audio:
     needs: build
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     permissions:
       contents: write
     concurrency:
       group: audio
     env:
-      MODELL: sherpa-onnx-supertonic-3-tts-int8-2026-05-11
-      MODELL_SHA256: 82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427
+      HF_HOME: ${{ github.workspace }}/stimme
     steps:
       - uses: actions/checkout@v4
         with:
@@ -45,19 +44,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
+          cache-dependency-path: newsbot/requirements-audio.txt
       - run: pip install -r newsbot/requirements-audio.txt
-      - name: Stimme aus dem Zwischenspeicher holen
-        id: stimme
-        uses: actions/cache@v4
+      # Das Modell lädt sich beim ersten Lauf selbst herunter (rund 700 MB) und kommt danach aus dem Zwischenspeicher.
+      - uses: actions/cache@v4
         with:
-          path: ${{ env.MODELL }}
-          key: ${{ env.MODELL }}
-      - name: Stimme herunterladen
-        if: steps.stimme.outputs.cache-hit != 'true'
-        run: |
-          curl -fsSL --retry 3 -o stimme.tar.bz2 "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$MODELL.tar.bz2"
-          echo "$MODELL_SHA256  stimme.tar.bz2" | sha256sum -c
-          tar xjf stimme.tar.bz2
+          path: stimme
+          key: stimme-${{ hashFiles('newsbot/requirements-audio.txt') }}
       - name: Bisherige Updates holen
         run: |
           mkdir -p audio
@@ -65,7 +59,7 @@ jobs:
             git fetch --depth 1 origin audio
             git archive FETCH_HEAD | tar x -C audio
           fi
-      - run: python newsbot/scripts/build_audio.py audio "$MODELL"
+      - run: python newsbot/scripts/build_audio.py audio
       - name: Audio speichern
         env:
           GH_TOKEN: ${{ github.token }}

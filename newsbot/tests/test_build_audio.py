@@ -40,8 +40,24 @@ class Zeiten(unittest.TestCase):
 
 class Sprache(unittest.TestCase):
     def test_zeichen_ausschreiben(self):
-        self.assertEqual(ba.speakable("Kurs bei $45K – plus 3 % & „mehr“"), "Kurs bei 45 Tausend Dollar, plus 3 Prozent und mehr")
-        self.assertEqual(ba.speakable("12 Mrd. € für Bahn"), "12 Milliarden Euro für Bahn")
+        self.assertEqual(ba.speakable("Kurs bei $45K – plus 3 % & „mehr“"), "Kurs bei fünfundvierzig Tausend Dollar, plus drei Prozent und mehr")
+        self.assertEqual(ba.speakable("12 Mrd. € für Bahn"), "zwölf Milliarden Euro für Bahn")
+
+    def test_zahlen_ausschreiben(self):
+        for text, want in {
+            "Am 22. Dezember 2026 um 20:15 Uhr": "Am zweiundzwanzigsten Dezember zweitausendsechsundzwanzig um zwanzig Uhr fünfzehn",
+            "unter 45.000 Dollar": "unter fünfundvierzigtausend Dollar",
+            "1 Mio. Euro und 3,5 %": "eine Million Euro und drei Komma fünf Prozent",
+            "KI seit 1998": "Ka-I seit neunzehnhundertachtundneunzig",
+            "G20 und A7": "G20 und A7",
+        }.items():
+            self.assertEqual(ba.speakable(text), want)
+
+    def test_dauer_faellt_auf(self):
+        text = "Der Bundesrat hatte eine Bund-Länder-Gruppe beschlossen."
+        self.assertTrue(ba.plausible(4, text))
+        self.assertFalse(ba.plausible(1, text))
+        self.assertFalse(ba.plausible(15, text))
 
     def test_stichwort_vor_doppelpunkt(self):
         self.assertEqual(ba.flowing("AfD-Verbot: Merz ist gegen Prüfung eines AfD-Verbots"), "Merz ist gegen Prüfung eines AfD-Verbots")

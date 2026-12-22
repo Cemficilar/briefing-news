@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Baut aus data/news.json das gesprochene Update für 8 und 20 Uhr (ein bis zwei Minuten).
 
-Aufruf: build_audio.py <Ausgabeordner> <Modellordner>
+Aufruf: build_audio.py <Ausgabeordner>
 Im Ausgabeordner liegen audio.json und die MP3-Dateien. Jeder Lauf erneuert das jeweils nächste Update.
 So liegt um 8 und 20 Uhr immer eines bereit, auch wenn GitHub einen Lauf verspätet startet.
 """
@@ -11,11 +11,10 @@ from datetime import datetime, timedelta, timezone
 from build_news import GERMAN, TZ, data_path, has_text, similar, toks
 
 HOURS = (8, 20)          # deutsche Zeit, Sommerzeit eingeschlossen
-VOICE = 5                # Stimme 0 bis 9 des Modells Supertonic 3 (5 = Männerstimme)
-SPEED = 1.0              # schneller verschluckt die Stimme Wortenden
-STEPS = 16               # Rechenschritte je Satz: mehr klingt sauberer, dauert länger
-PAUSE = 0.42             # Sekunden zwischen zwei Absätzen
-MAX_WORDS = 145          # mit Begrüßung und Überleitungen knapp zwei Minuten
+MODEL = "german_24l"     # Pocket TTS von Kyutai; "german" ist schneller, spricht aber undeutlicher
+VOICE = "juergen"
+PAUSE = 0.3              # Sekunden zwischen zwei Absätzen
+MAX_WORDS = 145          # mit Begrüßung und Überleitungen rund eineinhalb Minuten
 MIN_WORDS = 110          # darunter dürfen Meldungen aus dem vorigen Update noch einmal vorkommen
 MAX_ITEMS = 10
 MAX_PER_CAT = 2
@@ -58,19 +57,59 @@ def title_ok(it):
     if any(s["name"].lower() in ENGLISH_FEEDS for s in it["sources"][:1]) and not GERMAN.search(it["title"]): return False
     return not NOT_SPOKEN.search(it["title"]) and is_german(it["title"])
 
+ONES = "null eins zwei drei vier fünf sechs sieben acht neun zehn elf zwölf dreizehn vierzehn fünfzehn sechzehn siebzehn achtzehn neunzehn".split()
+TENS = "_ _ zwanzig dreißig vierzig fünfzig sechzig siebzig achtzig neunzig".split()
+
+def words(n):
+    """Ganze Zahl als deutsches Zahlwort."""
+    if n < 20: return ONES[n]
+    if n < 100: return ("" if n % 10 == 0 else ("ein" if n % 10 == 1 else ONES[n % 10]) + "und") + TENS[n // 10]
+    for size, name in ((10**9, " Milliarde"), (10**6, " Million"), (1000, "tausend"), (100, "hundert")):
+        if n >= size:
+            k, rest = divmod(n, size)
+            if size > 1000:
+                head = ("eine" if k == 1 else words(k)) + name + ("" if k == 1 else "n" if name.endswith("e") else "en")
+                return head + (" " + words(rest) if rest else "")
+            head = "ein" if k == 1 else words(k)
+            return (head[:-1] if head.endswith("eins") else head) + name + (words(rest) if rest else "")
+
+def ordinal(n):
+    """22 -> zweiundzwanzigsten (für Datumsangaben)."""
+    w = words(n)
+    return {"eins": "ersten", "drei": "dritten", "sieben": "siebten", "acht": "achten"}.get(w) or w + ("ten" if n < 20 else "sten")
+
+def spell_numbers(s):
+    """Ziffern ausschreiben; die Stimme liest sie sonst falsch vor."""
+    s = re.sub(r"\b(\d{1,2})\. (?=(" + "|".join(MONTHS) + r")\b)", lambda m: ordinal(int(m[1])) + " ", s)
+    s = re.sub(r"\b(\d{1,2})[:.](\d\d) Uhr", lambda m: words(int(m[1])).replace("eins", "ein") + " Uhr" + (" " + words(int(m[2])) if int(m[2]) else ""), s)
+    s = re.sub(r"\b1[1-9]\d\d\b(?![.,]\d)", lambda m: words(int(m[0][:2])) + "hundert" + (words(int(m[0][2:])) if int(m[0][2:]) else ""), s)
+    def number(m):
+        whole, _, dec = m[0].partition(",")
+        w = words(int(whole.replace(".", ""))) if len(whole) < 14 else whole
+        return w + (" Komma " + " ".join(ONES[int(c)] for c in dec) if dec else "")
+    s = re.sub(r"(?<![\w.,])(\d{1,3}(\.\d{3})+|\d+)(,\d+)?(?!\w)", number, s)
+    s = re.sub(r"\beins (?=(Million|Milliarde|Prozent|Dollar|Euro))", "ein ", s)
+    return s.replace("ein Million", "eine Million").replace("ein Milliarde", "eine Milliarde")
+
+# Abkürzungen und Namen, die die Stimme sonst falsch liest
+SAID = {"KI": "Ka-I", "MSCI": "M S C I", "OpenAI": "Open Ey-Ei"}
+
 def speakable(s):
     """Zeichen entfernen oder ausschreiben, über die eine Computerstimme stolpert."""
     s = re.sub(r"[„“”\"«»`´*#]", "", s)
     s = re.sub(r"\s*\+\+\+\s*", " ", s)
     s = re.sub(r"\$\s?(\d+(?:[.,]\d+)*)\s?(K|Mio\.?|Mrd\.?)?(?!\w)", lambda m: m[1] + {"K": " Tausend", "Mi": " Millionen", "Mr": " Milliarden"}.get((m[2] or "")[:2], "") + " Dollar", s)
+    s = re.sub(r"(?<![\d.,])1 (Mio\b\.?|Millionen)", "eine Million", s)
+    s = re.sub(r"(?<![\d.,])1 (Mrd\b\.?|Milliarden)", "eine Milliarde", s)
     s = re.sub(r"(\d)\s?Mio\b\.?", r"\1 Millionen", s)
     s = re.sub(r"(\d)\s?Mrd\b\.?", r"\1 Milliarden", s)
     s = re.sub(r"(\d)\s?%", r"\1 Prozent", s)
     s = re.sub(r"\s?€", " Euro", s)
-    s = s.replace("MSCI", "M S C I").replace("iShares", "Ei-Schärs")
     s = re.sub(r"\s*&\s*", " und ", s)
     s = re.sub(r"\s+[-–—]+\s+", ", ", s)
     s = re.sub(r"\s*\([^)]*\)", "", s)
+    for word, said in SAID.items(): s = re.sub(rf"\b{word}(?=s?\b)", said, s)
+    s = spell_numbers(s)
     return re.sub(r"\s+", " ", s).strip()
 
 def sentence(s):
@@ -132,7 +171,7 @@ def pick(data, slot, already=()):
 def script(chosen, slot):
     """Absätze des Vortrags; zwischen Absätzen macht die Stimme eine Pause."""
     morning = slot.hour < 12
-    date = f"{DAYS[slot.weekday()]}, dem {slot.day}. {MONTHS[slot.month - 1]}"
+    date = f"{DAYS[slot.weekday()]}, dem {ordinal(slot.day)} {MONTHS[slot.month - 1]}"
     out = [f"{'Guten Morgen' if morning else 'Guten Abend'}. Das ist dein Update von {date}."]
     last = None
     for cid, it in chosen:
@@ -141,52 +180,33 @@ def script(chosen, slot):
     out.append("Das war das Wichtigste. " + ("Hab einen guten Tag." if morning else "Hab einen schönen Abend."))
     return out
 
-def smooth(a, rate, np):
-    """Stille am Rand abschneiden und Pausen kürzen. Das Modell setzt vor jeden Absatz rund eine halbe Sekunde
-    Stille und macht auch mitten im Satz kleine Aussetzer; beides klingt abgehackt."""
-    n = rate // 100  # Abschnitte von 10 Millisekunden
-    level = np.sqrt((a[:len(a) // n * n].reshape(-1, n) ** 2).mean(axis=1))
-    loud = np.flatnonzero(level >= level.max() * 0.015)
-    if not len(loud): return a[:0]
-    out, pos = [], max(loud[0] - 5, 0)
-    for x, y in zip(loud, loud[1:]):
-        gap = y - x - 1
-        keep = 10 if 14 <= gap < 22 else min(gap, 32)
-        if keep < gap:
-            left, right = keep // 2, keep - keep // 2
-            out.append(a[pos * n:(x + 1 + left) * n]); pos = y - right
-    out.append(a[pos * n:(loud[-1] + 12) * n])
-    # Schnittstellen 5 Millisekunden überblenden, damit nichts knackt
-    f = rate // 200; ramp = np.linspace(0, 1, f, dtype=np.float32)
-    for i, c in enumerate(out):
-        c = out[i] = c.copy()
-        c[:f] *= ramp; c[-f:] *= ramp[::-1]
-    return np.concatenate(out)
+def plausible(seconds, text):
+    """Das Modell bricht selten zu früh ab oder redet weiter; beides fällt an der Dauer auf."""
+    n = len(text)
+    return n * 0.035 <= seconds <= n * 0.12 + 2
 
-def synthesize(parts, model_dir, path):
+def synthesize(parts, path):
     """Spricht die Absätze, schreibt eine MP3 und gibt die Dauer in Sekunden zurück."""
-    import lameenc, numpy as np, sherpa_onnx as so
-    p = lambda n: os.path.join(model_dir, n)
-    tts = so.OfflineTts(so.OfflineTtsConfig(model=so.OfflineTtsModelConfig(num_threads=os.cpu_count() or 2,
-        supertonic=so.OfflineTtsSupertonicModelConfig(
-            duration_predictor=p("duration_predictor.int8.onnx"), text_encoder=p("text_encoder.int8.onnx"),
-            vector_estimator=p("vector_estimator.int8.onnx"), vocoder=p("vocoder.int8.onnx"),
-            tts_json=p("tts.json"), unicode_indexer=p("unicode_indexer.bin"), voice_style=p("voice.bin")))))
-    cfg = so.GenerationConfig()
-    cfg.sid, cfg.speed, cfg.num_steps, cfg.extra = VOICE, SPEED, STEPS, {"lang": "de"}
-    chunks = []
+    import lameenc, numpy as np
+    from pocket_tts import TTSModel
+    tts = TTSModel.load_model(language=MODEL)
+    voice = tts.get_state_for_audio_prompt(VOICE)
+    rate, chunks = tts.sample_rate, []
     for part in parts:
-        a = np.asarray(tts.generate(part, cfg).samples, dtype=np.float32)
-        if not len(a): raise RuntimeError(f"Kein Ton für: {part}")
-        a = smooth(a, tts.sample_rate, np)
-        chunks += [a, np.zeros(int(tts.sample_rate * PAUSE), dtype=np.float32)]
+        for _ in range(3):
+            a = tts.generate_audio(voice, part).numpy().astype(np.float32)
+            if plausible(len(a) / rate, part): break
+            print(f"Dauer unplausibel ({len(a) / rate:.1f} s), neuer Versuch: {part}")
+        else:
+            raise RuntimeError(f"Kein brauchbarer Ton für: {part}")
+        chunks += [a, np.zeros(int(rate * PAUSE), dtype=np.float32)]
     audio = np.concatenate(chunks)
     audio = audio / max(float(np.abs(audio).max()), 1e-6) * 0.89
     enc = lameenc.Encoder()
-    enc.set_bit_rate(64); enc.set_in_sample_rate(tts.sample_rate); enc.set_channels(1); enc.set_quality(2)
+    enc.set_bit_rate(64); enc.set_in_sample_rate(rate); enc.set_channels(1); enc.set_quality(2)
     mp3 = enc.encode((audio * 32767).astype("<i2").tobytes()) + enc.flush()
     with open(path, "wb") as f: f.write(mp3)
-    return round(len(audio) / tts.sample_rate)
+    return round(len(audio) / rate)
 
 def load_index(out_dir):
     try:
@@ -224,10 +244,10 @@ def build(data, out_dir, now, speak):
         if n.endswith(".mp3") and n not in used: os.remove(os.path.join(out_dir, n))
 
 def main():
-    out_dir, model_dir = sys.argv[1:3]
+    out_dir = sys.argv[1]
     os.makedirs(out_dir, exist_ok=True)
     with open(data_path(), encoding="utf-8") as f: data = json.load(f)
-    build(data, out_dir, datetime.now(timezone.utc), lambda parts, path: synthesize(parts, model_dir, path))
+    build(data, out_dir, datetime.now(timezone.utc), synthesize)
 
 if __name__ == "__main__":
     main()
