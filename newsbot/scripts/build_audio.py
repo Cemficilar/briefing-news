@@ -11,7 +11,10 @@ from datetime import datetime, timedelta, timezone
 from build_news import GERMAN, TZ, data_path, has_text, similar, toks
 
 HOURS = (8, 20)          # deutsche Zeit, Sommerzeit eingeschlossen
-VOICE = 5                # Stimme 0 bis 9 des Modells Supertonic 3
+VOICE = 5                # Stimme 0 bis 9 des Modells Supertonic 3 (5 = Männerstimme)
+SPEED = 1.12             # etwas zügiger als normal, klingt flüssiger
+STEPS = 16               # Rechenschritte je Satz: mehr klingt sauberer, dauert länger
+PAUSE = 0.42             # Sekunden zwischen zwei Absätzen
 MAX_WORDS = 145          # mit Begrüßung und Überleitungen knapp zwei Minuten
 MIN_WORDS = 110          # darunter dürfen Meldungen aus dem vorigen Update noch einmal vorkommen
 MAX_ITEMS = 10
@@ -20,13 +23,13 @@ MAX_AGE_H = 24
 
 # Reihenfolge und Überleitungen im Vortrag
 INTROS = {
-    "politik-de": "Zuerst nach Deutschland.",
-    "global": "Der Blick in die Welt.",
-    "stoerungen": "Aktuelle Störungen.",
-    "ki": "Künstliche Intelligenz.",
-    "krypto": "Zum Kryptomarkt.",
-    "ipos": "Neues von den Börsengängen.",
-    "etfs": "Und zu den ETFs.",
+    "politik-de": "Wir beginnen in Deutschland.",
+    "global": "Und das passiert in der Welt.",
+    "stoerungen": "Bei den Störungen gibt es Folgendes.",
+    "ki": "Weiter geht es mit künstlicher Intelligenz.",
+    "krypto": "Jetzt zum Kryptomarkt.",
+    "ipos": "Bei den Börsengängen gibt es Neues.",
+    "etfs": "Und zum Schluss die ETFs.",
 }
 DAYS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "Sonntag"]
 MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
@@ -83,8 +86,15 @@ def first_sentences(text, limit=32):
         if "?" not in s: out.append(s.strip())
     return " ".join(out)
 
+def flowing(title):
+    """Doppelpunkt nach einem Stichwort ergibt beim Vorlesen eine lange Pause: Stichwort weglassen, wenn es
+    im Satz ohnehin vorkommt, sonst mit Komma anschließen."""
+    head, sep, rest = title.partition(": ")
+    if not sep or len(head.split()) > 3: return title
+    return rest if toks(head) and toks(head) <= toks(rest) else f"{head}, {rest}"
+
 def spoken(it):
-    text = sentence(it["title"])
+    text = sentence(flowing(speakable(it["title"])))
     if has_text(it) and is_german(it["summary"]):
         more = first_sentences(BYLINE.sub("", it["summary"]))
         if more: text += " " + speakable(more)
@@ -126,10 +136,32 @@ def script(chosen, slot):
     out = [f"{'Guten Morgen' if morning else 'Guten Abend'}. Das ist dein Update von {date}."]
     last = None
     for cid, it in chosen:
-        intro = "" if cid == last else (INTROS[cid] if last or cid == "politik-de" else INTROS[cid].replace("Und zu", "Zu")) + " "
+        intro = "" if cid == last else (INTROS[cid] if last or cid == "politik-de" else INTROS[cid].replace("Und das", "Das")) + " "
         out.append(intro + spoken(it)); last = cid
     out.append("Das war das Wichtigste. " + ("Hab einen guten Tag." if morning else "Hab einen schönen Abend."))
     return out
+
+def smooth(a, rate, np):
+    """Stille am Rand abschneiden und Pausen kürzen. Das Modell setzt vor jeden Absatz rund eine halbe Sekunde
+    Stille und macht auch mitten im Satz kleine Aussetzer; beides klingt abgehackt."""
+    n = rate // 100  # Abschnitte von 10 Millisekunden
+    level = np.sqrt((a[:len(a) // n * n].reshape(-1, n) ** 2).mean(axis=1))
+    loud = np.flatnonzero(level >= level.max() * 0.03)
+    if not len(loud): return a[:0]
+    out, pos = [], max(loud[0] - 3, 0)
+    for x, y in zip(loud, loud[1:]):
+        gap = y - x - 1
+        keep = 8 if 12 <= gap < 25 else min(gap, 28)
+        if keep < gap:
+            left, right = keep // 2, keep - keep // 2
+            out.append(a[pos * n:(x + 1 + left) * n]); pos = y - right
+    out.append(a[pos * n:(loud[-1] + 6) * n])
+    # Schnittstellen 5 Millisekunden überblenden, damit nichts knackt
+    f = rate // 200; ramp = np.linspace(0, 1, f, dtype=np.float32)
+    for i, c in enumerate(out):
+        c = out[i] = c.copy()
+        c[:f] *= ramp; c[-f:] *= ramp[::-1]
+    return np.concatenate(out)
 
 def synthesize(parts, model_dir, path):
     """Spricht die Absätze, schreibt eine MP3 und gibt die Dauer in Sekunden zurück."""
@@ -141,12 +173,13 @@ def synthesize(parts, model_dir, path):
             vector_estimator=p("vector_estimator.int8.onnx"), vocoder=p("vocoder.int8.onnx"),
             tts_json=p("tts.json"), unicode_indexer=p("unicode_indexer.bin"), voice_style=p("voice.bin")))))
     cfg = so.GenerationConfig()
-    cfg.sid, cfg.speed, cfg.num_steps, cfg.extra = VOICE, 1.0, 8, {"lang": "de"}
+    cfg.sid, cfg.speed, cfg.num_steps, cfg.extra = VOICE, SPEED, STEPS, {"lang": "de"}
     chunks = []
     for part in parts:
         a = np.asarray(tts.generate(part, cfg).samples, dtype=np.float32)
         if not len(a): raise RuntimeError(f"Kein Ton für: {part}")
-        chunks += [a, np.zeros(int(tts.sample_rate * 0.45), dtype=np.float32)]
+        a = smooth(a, tts.sample_rate, np)
+        chunks += [a, np.zeros(int(tts.sample_rate * PAUSE), dtype=np.float32)]
     audio = np.concatenate(chunks)
     audio = audio / max(float(np.abs(audio).max()), 1e-6) * 0.89
     enc = lameenc.Encoder()

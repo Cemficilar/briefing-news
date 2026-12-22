@@ -43,6 +43,10 @@ class Sprache(unittest.TestCase):
         self.assertEqual(ba.speakable("Kurs bei $45K – plus 3 % & „mehr“"), "Kurs bei 45 Tausend Dollar, plus 3 Prozent und mehr")
         self.assertEqual(ba.speakable("12 Mrd. € für Bahn"), "12 Milliarden Euro für Bahn")
 
+    def test_stichwort_vor_doppelpunkt(self):
+        self.assertEqual(ba.flowing("AfD-Verbot: Merz ist gegen Prüfung eines AfD-Verbots"), "Merz ist gegen Prüfung eines AfD-Verbots")
+        self.assertEqual(ba.flowing("Spanien: Rekord für Tourismus"), "Spanien, Rekord für Tourismus")
+
     def test_abgeschnittener_satz_entfaellt(self):
         self.assertEqual(ba.first_sentences("Am 22. Dezember kam es dazu. Danach wurde es …"), "Am 22. Dezember kam es dazu.")
 
