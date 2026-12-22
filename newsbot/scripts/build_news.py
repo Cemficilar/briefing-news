@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Baut data/news.json aus kostenlosen RSS-Feeds (nur Python-Standardbibliothek)."""
-import json, re, html, sys, os, urllib.request, urllib.parse
+import functools, json, re, html, sys, os, urllib.request, urllib.parse
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -14,9 +14,14 @@ UA = "Mozilla/5.0 (compatible; BriefingBot/1.0)"
 def gn(q, days=2):
     return "https://news.google.com/rss/search?q=" + urllib.parse.quote(q + f" when:{days}d") + "&hl=de&gl=DE&ceid=DE:de"
 
+# Bing erlaubt diese Feeds laut eigenem Hinweis nur für den persönlichen, nicht kommerziellen Gebrauch
+# in einem RSS-Reader. Deshalb aus; nur einschalten, wenn das zur Nutzung der App passt.
+USE_BING = os.environ.get("USE_BING", "0") == "1"
+
 def bing(q):
     return "https://www.bing.com/news/search?q=" + urllib.parse.quote(q) + "&format=rss&setlang=de&cc=DE&qft=" + urllib.parse.quote('sortbydate="1"')
 
+# kind "titel" = Feed eines Mediums, nur Meldungen mit passendem Titel (siehe TITLE_OK)
 # kind "gn"   = Google News (Quelle steckt im Titel/<source>, keine Textvorschau)
 # kind "bing" = Bing News (Quelle in <News:Source>, MIT Textvorschau)
 CATS = [
@@ -31,7 +36,9 @@ CATS = [
            ("Bing News",bing("Ethereum"),"bing")]},
  {"id":"etfs","title":"ETFs","icon":"chart","tint":"green",
   "more":[{"name":"ETF.com","url":"https://www.etf.com/"},{"name":"justETF News","url":"https://www.justetf.com/de/news/"}],
-  "feeds":[("Google News",gn('ETF OR "MSCI World" OR "Spot-ETF" OR Indexfonds'),"gn"),
+  "feeds":[("Cointelegraph","https://cointelegraph.com/rss","titel"),
+           ("BTC-ECHO","https://www.btc-echo.de/feed/","titel"),
+           ("Google News",gn('ETF OR "MSCI World" OR "Spot-ETF" OR Indexfonds'),"gn"),
            ("Google News",gn('ETF inflows OR outflows OR "ETF" Bitcoin OR iShares OR Vanguard'),"gn"),
            ("Bing News",bing("ETF"),"bing"),
            ("Bing News",bing("MSCI World ETF"),"bing"),
@@ -39,12 +46,17 @@ CATS = [
  {"id":"ipos","title":"Große Börsengänge","icon":"bell","tint":"indigo",
   "more":[{"name":"Renaissance Capital IPO Center","url":"https://www.renaissancecapital.com/IPO-Center/News"},{"name":"IPOScoop","url":"https://www.iposcoop.com/category/ipo-buzz/"}],
   "days":7,
-  "feeds":[("Google News",gn("Börsengang OR IPO (Anthropic OR OpenAI OR SpaceX OR Stripe OR Databricks OR Milliarden)",7),"gn"),
+  "feeds":[("Cointelegraph","https://cointelegraph.com/rss","titel"),
+           ("BTC-ECHO","https://www.btc-echo.de/feed/","titel"),
+           ("heise online","https://www.heise.de/rss/heise-atom.xml","titel"),
+           ("TechCrunch","https://techcrunch.com/feed/","titel"),
+           ("Google News",gn("Börsengang OR IPO (Anthropic OR OpenAI OR SpaceX OR Stripe OR Databricks OR Milliarden)",7),"gn"),
            ("Bing News",bing("Börsengang"),"bing"),
            ("Bing News",bing("IPO"),"bing")]},
  {"id":"stoerungen","title":"Störungen","icon":"warning","tint":"red",
   "more":[{"name":"Downdetector Deutschland","url":"https://downdetector.de/"},{"name":"Microsoft 365 Status","url":"https://status.cloud.microsoft/"}],
-  "feeds":[("Google News",gn("(intitle:Störung OR intitle:Ausfall OR intitle:gestört OR intitle:outage) (Microsoft OR AWS OR Google OR Cloudflare OR Amazon OR Apple OR WhatsApp OR Netflix OR Telekom OR Vodafone OR Starlink) -Aktie -Bundesliga"),"gn"),
+  "feeds":[("heise online","https://www.heise.de/rss/heise-atom.xml","titel"),
+           ("Google News",gn("(intitle:Störung OR intitle:Ausfall OR intitle:gestört OR intitle:outage) (Microsoft OR AWS OR Google OR Cloudflare OR Amazon OR Apple OR WhatsApp OR Netflix OR Telekom OR Vodafone OR Starlink) -Aktie -Bundesliga"),"gn"),
            ("Google News",gn("(intitle:Störung OR intitle:Ausfall OR intitle:Stromausfall OR intitle:IT-Störung) (Internet OR Bahn OR Flughafen OR Notruf OR Strom OR App OR Bank) -Aktie -Bundesliga"),"gn"),
            ("Bing News",bing("Störung Ausfall Internet"),"bing"),
            ("Bing News",bing("Microsoft Störung"),"bing"),
@@ -88,20 +100,27 @@ SERVICE_WORDS = re.compile(r"microsoft|azure|office 365|outlook|\bteams\b|onedri
     r"whatsapp|instagram|facebook|\bmeta\b|netflix|spotify|telekom|vodafone|\bo2\b|1&1|congstar|t-online|starlink|openai|chatgpt|"
     r"paypal|banking|sparkasse|\bdkb\b|kartenzahlung|internet|mobilfunk|festnetz|telefon|netzwerk|server|\bdns\b|\bit-|\bapps?\b|online|website|"
     r"notruf|strom|fernwärme|bahn|\bzüge?\b|zugausf|zugverkehr|stellwerk|flughafen|flugausf|flugverkehr|flüge|system|technisch|störungsmeld|\baktuelle probleme", re.I)
-NOT_OUTAGE = re.compile(r"autobahn|\baktien?\b|-aktie|börse|kursziel|anleger|bundesliga|fußball|\bfc\b|trainer|stürmer|verletz|\bvar-|schiedsrichter|"
-    r"entschädigung|lehren|souveränität|\bpreise?\b|time to buy|stocks?\b|shares\b|\bjahr 20\d\d|downdetector 20\d\d|ranking|bereithalten|vorsorge|\bakku\b|\btipps\b", re.I)
+NOT_OUTAGE = re.compile(r"autobahn|im test\b|\btop \d+|\baktien?\b|-aktie|börse|kursziel|anleger|bundesliga|fußball|\bfc\b|trainer|stürmer|verletz|\bvar-|schiedsrichter|"
+    r"entschädigung|lehren|souveränität|\bpreise?\b|time to buy|stocks?\b|shares\b|\bjahr 20\d\d|downdetector 20\d\d|ranking|bereithalten|bei (einem )?stromausfall|trainiert|aktuell prüfen|vorsorge|\bakku\b|\btipps\b", re.I)
 
 def is_outage(title):
     return bool(OUTAGE_WORDS.search(title) and SERVICE_WORDS.search(title) and not NOT_OUTAGE.search(title))
 
+TITLE_OK = {
+    "ki": KI_WORDS.search,
+    "stoerungen": is_outage,
+    "etfs": re.compile(r"\bETFs?\b|\bETPs?\b|indexfonds|msci world", re.I).search,
+    "ipos": re.compile(r"börseng|\bIPOs?\b|an die börse|goes public|going public", re.I).search,
+}
 HIGH_WORDS = re.compile(r"eilmeldung|breaking|rekordhoch|crash|rücktritt|resign|börsengang|\bipo\b|zinserhöhung|notstand|landesweit", re.I)
-NOISE = re.compile(r"aktie prognose|aktienprognose|kursziel|jetzt kaufen|horoskop|gewinnspiel|rabatt|angebot:|\bdeal\b|bester preis|kurs, chart|^börsenplätze|\bIE00\w{8}\b", re.I)
+NOISE = re.compile(r"aktie prognose|aktienprognose|kursziel|jetzt kaufen|horoskop|gewinnspiel|rabatt|angebot:|\bdeal\b|bester preis|kurs, chart|\brealtime\b|^börsenplätze|\bIE00\w{8}\b", re.I)
 # Automatisch erzeugte Kursmeldungen und Texte ohne Inhalt
 AUTO_TEXT = re.compile(r"\b(STU|XETRA|FSE|BMN)-(Sitzung|Handel)|\bQuotrix\b|^So investiert der|^Lesen Sie hier", re.I)
 GERMAN = re.compile(r"\b(der|die|das|und|ist|im|mit|für|den|dem|von|auf|ein|eine|nach|bei|zu)\b", re.I)
 EMPTY_TEXT = re.compile(r"^hier finden sie informationen zu dem thema|^lesen sie jetzt", re.I)
 STOP = set("der die das und für mit von den dem des ein eine einer nach über wird sind ist auf bei aus the and for with that this from after over into will have has says say new about than more".split())
 
+@functools.lru_cache(maxsize=None)  # manche Feeds dienen mehreren Kategorien
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, text/xml, */*"})
     with urllib.request.urlopen(req, timeout=25) as r:
@@ -166,7 +185,7 @@ def parse(xml, feed_name, kind, title_ok=None):
             if len(GERMAN.findall(title + " " + desc)) < 2: continue  # Bing liefert trotz setlang auch andere Sprachen
             if "msn.com" in link and src == "Microsoft": src = "MSN"
         if not title or not link or not t or NOISE.search(title): continue
-        if kind in ("gn", "bing") and title_ok and not title_ok(title): continue
+        if kind in ("gn", "bing", "titel") and title_ok and not title_ok(title): continue
         if kind == "kiflt" and not KI_WORDS.search(title + " " + desc): continue
         out.append({"title": title, "url": link, "time": t, "summary": desc, "source": src})
     return out
@@ -256,15 +275,15 @@ def build_item(g):
 def main():
     now = datetime.now(timezone.utc)
     cats, ok, fail = [], 0, 0
-    title_ok = {"ki": KI_WORDS.search, "stoerungen": is_outage}
     loaded, pool = [], []
     for c in CATS:
         days = c.get("days", 2)
         cutoff = now - timedelta(hours=days * 24)
         items = []
         for name, url, kind in c["feeds"]:
+            if kind == "bing" and not USE_BING: continue
             try:
-                got = parse(fetch(url), name, kind, title_ok.get(c["id"]))
+                got = parse(fetch(url), name, kind, TITLE_OK.get(c["id"]))
                 items += [x for x in got if cutoff <= x["time"] <= now + timedelta(hours=1)]
                 ok += 1
             except Exception as e:
