@@ -50,6 +50,7 @@ class Sprache(unittest.TestCase):
             "1 Mio. Euro und 3,5 %": "eine Million Euro und drei Komma fünf Prozent",
             "KI seit 1998": "Ka-I seit neunzehnhundertachtundneunzig",
             "G20 und A7": "G20 und A7",
+            "Claude Opus 5.6 ist da": "Claude Opus fünf Punkt sechs ist da",
         }.items():
             self.assertEqual(ba.speakable(text), want)
 
@@ -73,6 +74,8 @@ class Sprache(unittest.TestCase):
         self.assertFalse(ok("SpaceX catches Starship booster, part one of double catch", "BBC News"))
         self.assertFalse(ok("Iran fires missiles", "Al Jazeera"))
         self.assertFalse(ok("OpenAI-Börsengang: Wann der Konzern an die Börse geht"))
+        self.assertFalse(ok("tagesschau24: Überblick über die Pläne der Regierung - hier anschauen"))
+        self.assertFalse(ok("Folge 2: Der Stromausfall"))
         self.assertFalse(ok("Was sagt Merz dazu?"))
 
 
