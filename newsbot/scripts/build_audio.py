@@ -12,7 +12,7 @@ from build_news import GERMAN, TZ, data_path, has_text, similar, toks
 
 HOURS = (8, 20)          # deutsche Zeit, Sommerzeit eingeschlossen
 VOICE = 5                # Stimme 0 bis 9 des Modells Supertonic 3
-MAX_WORDS = 165          # rund eineinhalb Minuten
+MAX_WORDS = 145          # mit Begrüßung und Überleitungen knapp zwei Minuten
 MIN_WORDS = 110          # darunter dürfen Meldungen aus dem vorigen Update noch einmal vorkommen
 MAX_ITEMS = 10
 MAX_PER_CAT = 2
