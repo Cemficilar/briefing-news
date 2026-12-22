@@ -7,7 +7,8 @@ from unittest import mock
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "scripts"))
 import build_news as bot
 
-IPO_URL = next(c for c in bot.CATS if c["id"] == "ipos")["feeds"][0][1]
+IPO = next(c for c in bot.CATS if c["id"] == "ipos")
+IPO_URL = next(url for _, url, kind in IPO["feeds"] if kind == "gn")
 
 def feed(url):
     """Je Quelle drei Meldungen mit Titeln, die sich zwischen den Quellen nicht ähneln."""
@@ -56,8 +57,18 @@ class AusfallTest(unittest.TestCase):
     def test_boersengaenge_behalten_alte_meldungen(self):
         data, out = self.run_bot(lambda u: u == IPO_URL)
         self.assertEqual(self.items(data, "ipos"), self.old_items("ipos"))
-        self.assertIn("::warning title=Teilausfall Große Börsengänge::1 von 1", out)
+        self.assertIn(f"::warning title=Teilausfall Große Börsengänge::1 von {len(bot.active_feeds(IPO))}", out)
         with open(self.summary, encoding="utf-8") as f: self.assertIn("alte Meldungen behalten", f.read())
+
+    def test_fast_leere_kategorie_wird_mit_aktuellen_alten_ergaenzt(self):
+        now = datetime(2026, 12, 22, 9, tzinfo=timezone.utc)
+        neu, aktuell = old_item("Stripe Börsengang Milliarden"), old_item("Celonis Aktie Handelsstart")
+        veraltet = {**old_item("Klarna Notierung Neuyork"), "time": "2026-12-01T20:00:00+01:00"}
+        for failed, expected in (({"ipos": ["429"]}, [neu, aktuell]), ({}, [neu])):
+            c = [{"id": "ipos", "items": [neu]}]
+            with mock.patch.object(bot, "load_old_items", lambda: {"ipos": [neu, veraltet, aktuell]}):
+                bot.top_up_old_items(c, failed, now)
+            self.assertEqual(c[0]["items"], expected)
 
     def test_google_news_ganz_weg_keine_kategorie_leer(self):
         data, _ = self.run_bot(lambda u: "news.google.com" in u)

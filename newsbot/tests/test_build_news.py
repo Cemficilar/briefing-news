@@ -111,7 +111,25 @@ class ParseTests(OfflineTestCase):
         xml = rss(entry("Neues Sprachmodell"), entry("Neues Fahrrad", description="Mit KI"), entry("Neuer Zug"))
         self.assertEqual([x["title"] for x in bn.parse(xml, "heise", "kiflt")], ["Neues Sprachmodell", "Neues Fahrrad"])
         # Bei Google News zählt nur der Titel.
-        self.assertEqual([x["title"] for x in bn.parse(xml, "Google News", "gn", bn.KI_WORDS)], ["Neues Sprachmodell"])
+        self.assertEqual([x["title"] for x in bn.parse(xml, "Google News", "gn", bn.KI_WORDS.search)], ["Neues Sprachmodell"])
+
+    def test_title_filter_for_media_feeds(self):
+        xml = rss(entry("Neuer ETF startet"), entry("Neuer Zug", description="ETF"))
+        self.assertEqual([x["title"] for x in bn.parse(xml, "BTC-ECHO", "titel", bn.TITLE_OK["etfs"])], ["Neuer ETF startet"])
+
+    def test_summary_that_only_repeats_title_is_dropped(self):
+        got = bn.parse(rss(entry("Neues Gesetz", description="Neues Gesetz.")), "Quelle", None)
+        self.assertEqual(got[0]["summary"], "")
+
+    def test_outage_filter(self):
+        for title in ("Telekom-Störung: Probleme mit Internet und Mobilfunk", "Azure-Störung in mehreren Regionen behoben",
+                      "Stellwerkstörung: Zugausfälle in Wien"):
+            with self.subTest(title):
+                self.assertTrue(bn.is_outage(title))
+        for title in ("Microsoft Aktie: Netzwerkstörung bremst Wachstum", "Windows 11 Preise und Lizenzen, was Microsoft sagt",
+                      "Fußball-Bundesliga: Nächster Ausfall bei den Bayern", "Starlink-Anlage bei Angriff zerstört"):
+            with self.subTest(title):
+                self.assertFalse(bn.is_outage(title))
 
     def test_broken_xml_raises(self):
         with self.assertRaises(bn.ET.ParseError):
@@ -133,6 +151,13 @@ class GroupingTests(OfflineTestCase):
                              member("Vulkan auf Island ausgebrochen", "B", 5),
                              member("Haushalt: Bundestag beschließt Entwurf", "C", 10)])
         self.assertEqual([[m["source"] for m in g["members"]] for g in groups], [["C", "A"], ["B"]])
+
+    def test_missing_summary_is_taken_from_similar_story_only(self):
+        pool = [(bn.toks(t), member(t, "B", summary=text)) for t, text in
+                (("Bundestag beschließt neuen Haushalt", "Passt"), ("Vulkan auf Island ausgebrochen", "Passt nicht"))]
+        groups = bn.cluster([member("Bundestag beschließt Haushalt endgültig", "A"), member("Zugverkehr in Wien läuft wieder", "C")])
+        bn.fill_summaries(groups, pool)
+        self.assertEqual({bn.build_item(g)["summary"] for g in groups}, {"Passt", "Meldung von C."})
 
     def test_merge_sources_ignores_case(self):
         a, b, c = {"name": "BBC"}, {"name": "bbc"}, {"name": "ZEIT"}
@@ -256,7 +281,7 @@ class ConfigTests(OfflineTestCase):
                 self.assertTrue(all(c[k] for k in ("title", "icon", "tint", "more", "feeds")))
                 for _, url, kind in c["feeds"]:
                     self.assertTrue(re.match(r"https://", url))
-                    self.assertIn(kind, (None, "gn", "kiflt"))
+                    self.assertIn(kind, (None, "gn", "kiflt", "titel", "bing"))
 
 
 if __name__ == "__main__":
