@@ -9,6 +9,7 @@ from zoneinfo import ZoneInfo
 TZ = ZoneInfo("Europe/Berlin")
 WINDOW_H = 48
 MAX_ITEMS = 12
+MIN_ITEMS = 5  # weniger Meldungen nach einem Ausfall: mit alten auffüllen
 UA = "Mozilla/5.0 (compatible; BriefingBot/1.0)"
 
 def gn(q, days=2):
@@ -30,7 +31,6 @@ CATS = [
   "feeds":[("Cointelegraph","https://cointelegraph.com/rss",None),
            ("Decrypt","https://decrypt.co/feed",None),
            ("BTC-ECHO","https://www.btc-echo.de/feed/",None),
-           ("CoinDesk","https://www.coindesk.com/arc/outboundfeeds/rss/",None),
            ("Google News",gn("Bitcoin OR Ethereum OR Krypto"),"gn"),
            ("Bing News",bing("Bitcoin"),"bing"),
            ("Bing News",bing("Ethereum"),"bing")]},
@@ -273,22 +273,89 @@ def build_item(g):
     if n == 1: d["singleSource"] = True
     return d
 
+def data_path():
+    return os.path.join(os.path.dirname(__file__), "..", "data", "news.json")
+
+def load_old_items():
+    """Meldungen der letzten news.json je Kategorie-ID; leer, wenn die Datei fehlt oder unlesbar ist."""
+    try:
+        with open(data_path(), encoding="utf-8") as f:
+            return {c["id"]: c["items"] for c in json.load(f)["categories"]}
+    except (OSError, ValueError, KeyError, TypeError) as e:
+        print(f"! Bisherige news.json nicht lesbar: {e}", file=sys.stderr)
+        return {}
+
+def keep_old_items(cats, failed):
+    """Kategorien, die wegen eines Ausfalls leer sind, mit den letzten Meldungen füllen. Gibt deren IDs zurück."""
+    empty = [c for c in cats if not c["items"] and c["id"] in failed]
+    if not empty: return []
+    old = load_old_items()
+    kept = []
+    for c in empty:
+        items = old.get(c["id"]) or []
+        shown = [toks(d["title"]) for o in cats for d in o["items"]]
+        # Was schon in einer anderen Kategorie steht, weglassen – außer es bliebe nichts übrig
+        fresh = [d for d in items if not any(similar(toks(d["title"]), s) for s in shown)]
+        c["items"] = fresh or items
+        if c["items"]: kept.append(c["id"])
+    return kept
+
+def top_up_old_items(cats, failed, now):
+    """Fast leere Kategorien nach einem Ausfall mit noch aktuellen alten Meldungen ergänzen."""
+    few = [c for c in cats if 0 < len(c["items"]) < MIN_ITEMS and c["id"] in failed]
+    if not few: return
+    old = load_old_items()
+    days = {c["id"]: c.get("days", 2) for c in CATS}
+    for c in few:
+        for d in old.get(c["id"]) or []:
+            if len(c["items"]) >= MAX_ITEMS: break
+            if datetime.fromisoformat(d["time"]) < now - timedelta(days=days[c["id"]]): continue
+            if any(similar(toks(d["title"]), toks(x["title"])) for o in cats for x in o["items"]): continue
+            c["items"].append(d)
+
+def active_feeds(c):
+    return [f for f in c["feeds"] if f[2] != "bing" or USE_BING]
+
+def report(cats, failed, kept):
+    """Teilausfälle als Warnung am Actions-Lauf und in dessen Zusammenfassung zeigen."""
+    if not failed: return
+    rows = []
+    for c in cats:
+        if c["id"] not in failed: continue
+        total = next(len(active_feeds(k)) for k in CATS if k["id"] == c["id"])
+        if c["id"] in kept:
+            newest = max(datetime.fromisoformat(d["time"]) for d in c["items"])
+            state = f"alte Meldungen behalten (neueste vom {newest.astimezone(TZ):%d.%m.%Y %H:%M})"
+        elif c["items"]:
+            state = "neue Meldungen aus den übrigen Quellen"
+        else:
+            state = "LEER, keine alten Meldungen vorhanden"
+        errors = re.sub(r"\s+", " ", "; ".join(failed[c["id"]]))
+        text = f"{len(failed[c['id']])} von {total} Abrufen fehlgeschlagen ({errors}): {state}"
+        print(f"::warning title=Teilausfall {c['title']}::" + text.replace("%", "%25"))
+        rows.append(f"- **{c['title']}**: {text}")
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if path:
+        with open(path, "a", encoding="utf-8") as f:
+            f.write("### Teilausfälle beim Abruf\n\n" + "\n".join(rows) + "\n")
+
 def main():
     now = datetime.now(timezone.utc)
     cats, ok, fail = [], 0, 0
     loaded, pool = [], []
+    failed = {}  # Kategorie-ID -> Fehlertexte
     for c in CATS:
         days = c.get("days", 2)
         cutoff = now - timedelta(hours=days * 24)
         items = []
-        for name, url, kind in c["feeds"]:
-            if kind == "bing" and not USE_BING: continue
+        for name, url, kind in active_feeds(c):
             try:
                 got = parse(fetch(url), name, kind, TITLE_OK.get(c["id"]))
                 items += [x for x in got if cutoff <= x["time"] <= now + timedelta(hours=1)]
                 ok += 1
             except Exception as e:
                 fail += 1
+                failed.setdefault(c["id"], []).append(f"{name}: {e}")
                 print(f"! {c['id']}: {name} fehlgeschlagen: {e}", file=sys.stderr)
         loaded.append((c, items))
         pool += [(toks(x["title"]), x) for x in items if x["summary"]]
@@ -311,11 +378,13 @@ def main():
     total = sum(len(c["items"]) for c in cats)
     print(f"Feeds ok: {ok}, fehlgeschlagen: {fail}, Meldungen: {total}")
     if total < 5 or ok == 0:
-        print("Zu wenige Daten – bestehende news.json bleibt unverändert.", file=sys.stderr); sys.exit(0)
+        print(f"::warning title=News nicht aktualisiert::Zu wenige Daten ({fail} von {ok + fail} Abrufen fehlgeschlagen) – bestehende news.json bleibt unverändert.")
+        sys.exit(0)
+    top_up_old_items(cats, failed, now)
+    report(cats, failed, keep_old_items(cats, failed))
     out = {"schema": 1, "generatedAt": now.astimezone(TZ).isoformat(timespec="seconds"), "windowHours": WINDOW_H,
            "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.", "categories": cats}
-    path = os.path.join(os.path.dirname(__file__), "..", "data", "news.json")
-    with open(path, "w", encoding="utf-8") as f:
+    with open(data_path(), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":
