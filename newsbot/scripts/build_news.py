@@ -144,10 +144,10 @@ def tag(e):  # Namespace entfernen
     return e.tag.split("}")[-1]
 
 def clean_summary(s, title):
-    """Feed-Anhängsel entfernen; Texte ohne Mehrwert (leer, zu kurz, nur der Titel) verwerfen."""
+    """Feed-Anhängsel entfernen; Texte ohne Mehrwert (leer, Floskel, nur der Titel) verwerfen."""
     s = re.sub(r"\s*(The post .{0,300} appeared first on .*|Der Beitrag .{0,300} erschien zuerst auf .*|Continue reading.*|Weiterlesen.*|\[(…|\.\.\.|&#8230;)\])$", "", s).strip()
     n = lambda x: re.sub(r"\W+", "", x.lower())
-    return "" if len(s) < 25 or EMPTY_TEXT.search(s) or n(s) in n(title) else s
+    return "" if not s or EMPTY_TEXT.search(s) or n(s) in n(title) else s
 
 def unwrap_bing(link):
     """Bing verlinkt über eine Weiterleitung; die echte Adresse steht im Parameter url."""
@@ -250,7 +250,8 @@ def fill_summaries(groups, pool):
         if best: g["members"].append({**best, "_t": toks(best["title"])})
 
 def has_text(d):
-    return not re.match(r"(Berichtet|Meldung) von ", d["summary"])
+    s = d.get("summary")
+    return bool(s) and not re.match(r"(Berichtet|Meldung) von ", s)
 
 def build_item(g):
     m = g["members"]
