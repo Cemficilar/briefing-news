@@ -235,6 +235,12 @@ body.d-ticker .item.tk+.item.tk::before{left:66px}
 .group .fussballde_widget iframe{display:block;width:100%;border:0}
 .tab{min-width:0}
 
+/* Kurse */
+.quote{text-transform:none;letter-spacing:0;font-size:14px}
+.quote b{font-size:17px;color:var(--label);margin-right:4px}
+.quotebox{height:200px}
+.quotebox tv-mini-chart{display:block;width:100%;height:100%}
+
 /* Seitenwechsel & Pull-to-Refresh */
 main,.segwrap{animation:none}
 .enter{animation:enter .38s var(--ease)}
@@ -302,7 +308,7 @@ var AUTO_REFRESH_MIN = 30;
 var STALE_HOURS = 14;
 var TABS = [
   {id:"home",    label:"Übersicht",  title:"Briefing", icon:'<rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/>'},
-  {id:"markets", label:"Märkte",     title:"Märkte", cats:["krypto","etfs","ipos"], icon:'<path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/>'},
+  {id:"markets", label:"Märkte",     title:"Märkte", cats:["krypto","etfs","ipos"], quotes:true, icon:'<path d="M4 19l5-6 4 3 7-9"/><path d="M15 7h5v5"/>'},
   {id:"tech",    label:"Tech",       title:"Tech", cats:["stoerungen","ki"], icon:'<path d="M12 3l1.8 4.6L18 9l-4.2 1.4L12 15l-1.8-4.6L6 9l4.2-1.4z"/><path d="M18 15l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/>'},
   {id:"de",      label:"Deutschland",title:"Deutschland", cats:["politik-de"], icon:'<path d="M4 20h16M6 20V10M10 20V10M14 20V10M18 20V10M3 10l9-6 9 6z"/>'},
   {id:"world",   label:"Global",     title:"Global", cats:["global"], icon:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18"/>'},
@@ -439,7 +445,7 @@ function render(anim){
   var d=state.data; if(!d) return;
   updateStand();
   var tab=TABS.filter(function(t){return t.id===state.tab})[0]||TABS[0];
-  var searching=!!state.q;
+  var searching=!!state.q, foot="";
   var ttl=searching?"Suche":tab.title;
   $("bigtitle").textContent=ttl; $("navsmall").textContent=ttl;
   document.body.classList.toggle("hasseg",!searching&&((tab.id!=="home"&&tab.cats.length>1)||tab.kind==="football"));
@@ -450,15 +456,16 @@ function render(anim){
   else{
     var cats=tab.cats.map(catById).filter(Boolean);
     var cur=state.seg[tab.id]||cats[0].id;
-    $("segwrap").innerHTML=cats.length>1?'<div class="seg">'+cats.map(function(c){return '<button data-seg="'+c.id+'" class="'+(c.id===cur?'on':'')+'">'+esc(SHORT[c.id]||c.title)+' <span style="color:var(--label2);font-weight:500">'+(c.items||[]).length+'</span></button>'}).join("")+'</div>':"";
-    $("main").innerHTML=catHTML(catById(cur), cats.length===1);
+    var quotes=!!tab.quotes&&cur==="kurse";
+    $("segwrap").innerHTML=cats.length>1?'<div class="seg">'+cats.map(function(c){return '<button data-seg="'+c.id+'" class="'+(c.id===cur?'on':'')+'">'+esc(SHORT[c.id]||c.title)+' <span style="color:var(--label2);font-weight:500">'+(c.items||[]).length+'</span></button>'}).join("")+(tab.quotes?'<button data-seg="kurse" class="'+(quotes?'on':'')+'">Kurse</button>':'')+'</div>':"";
+    if(quotes){ quotesShow(); foot=QUOTES_FOOT; } else $("main").innerHTML=catHTML(catById(cur), cats.length===1);
   }
   $("tabbar").innerHTML=TABS.map(function(t){
     return '<button class="tab'+(t.id===tab.id?' on':'')+'" data-tab="'+t.id+'" aria-label="'+t.label+'"'+(t.id===tab.id?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+t.icon+'</svg>'+t.label+'</button>';
   }).join("");
   if(anim){ var m=$("main"); m.classList.remove("enter"); void m.offsetWidth; m.classList.add("enter"); }
   if(!searching&&tab.kind==="football"){ $("foot").innerHTML="Spiele: Bundesliga, Champions League, Deutschland, Türkei · Daten von ESPN, aktualisiert sich live. Gronau: FUSSBALL.DE.<br>Zeiten in MEZ."; return; }
-  $("foot").innerHTML="Meldungen der letzten "+(d.windowHours||48)+" Stunden · aktualisiert sich alle "+AUTO_REFRESH_MIN+" Minuten.<br>Wichtige Themen mit mehreren Quellen geprüft; Widersprüche orange markiert. Zeiten in MEZ.";
+  $("foot").innerHTML=foot||"Meldungen der letzten "+(d.windowHours||48)+" Stunden · aktualisiert sich alle "+AUTO_REFRESH_MIN+" Minuten.<br>Wichtige Themen mit mehreren Quellen geprüft; Widersprüche orange markiert. Zeiten in MEZ.";
 }
 /* Die 5 wichtigsten Punkte: Wichtigkeit > Anzahl Quellen > Aktualität, höchstens 2 pro Kategorie */
 function briefPick(){
@@ -526,6 +533,26 @@ function itemHTML(c,it,i,hidden,withCat){
     '<div class="meta">'+(withCat?'<span class="catpill" style="color:'+tint(c.tint)+'"><i style="background:'+tint(c.tint)+'"></i>'+esc(SHORT[c.id]||c.title)+'</span><span>·</span>':(it.importance==="high"?'<span class="imp"></span>':''))+'<span class="src">'+esc(src)+'</span>'+plusHTML(n)+'<span>·</span><span>'+esc(fmtTime(it.time,it.timeUnknown))+'</span></div>'+
     '<div class="ititle">'+esc(it.title)+'</div><div class="isum">'+esc(it.summary)+'</div>'+
     (tags?'<div class="tags">'+tags+'</div>':'')+'</button>';
+}
+
+/* ---------- Kurse (Widgets von TradingView, ohne Schlüssel) ---------- */
+/* Den Index MSCI World gibt es in den Widgets nicht frei, deshalb steht dort ein ETF darauf. */
+var QUOTES = [
+  {n:"Bitcoin",    d:"in Euro",                                symbol:"KRAKEN:BTCEUR"},
+  {n:"Solana",     d:"in Euro",                                symbol:"KRAKEN:SOLEUR"},
+  {n:"MSCI World", d:"ETF iShares Core MSCI World, in Euro",   symbol:"GETTEX:EUNL"},
+  {n:"Gold",       d:"Feinunze, in Euro",                      symbol:"OANDA:XAUEUR"}
+];
+var QUOTES_FOOT="Kurse und Diagramme von TradingView. MSCI World: Kurs eines ETFs auf den Index, nicht der Indexstand.";
+function quotesShow(){
+  if(document.querySelector("#main .quote")) return; // Widgets aktualisieren sich selbst, nicht neu aufbauen
+  $("main").innerHTML=QUOTES.map(function(q){
+    return '<div class="label quote"><b>'+esc(q.n)+'</b> '+esc(q.d)+'</div><div class="group quotebox"><tv-mini-chart symbol="'+esc(q.symbol)+'" transparent><div class="item"><div class="isum">Lade Kurs …</div></div></tv-mini-chart></div>';
+  }).join("");
+  if($("tvwidgets")) return;
+  var s=document.createElement("script"); s.id="tvwidgets"; s.type="module"; s.src="https://www.tradingview-widget.com/w/de/tv-mini-chart.js";
+  s.onerror=function(){ s.remove(); document.querySelectorAll(".quotebox .isum").forEach(function(x){ x.textContent="Kurs konnte nicht geladen werden."; }); };
+  document.body.appendChild(s);
 }
 
 /* ---------- Detail-Sheet ---------- */
