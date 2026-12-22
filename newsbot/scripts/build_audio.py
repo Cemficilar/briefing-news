@@ -34,7 +34,7 @@ DAYS = ["Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag", "S
 MONTHS = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "August", "September", "Oktober", "November", "Dezember"]
 
 # Überschriften, die vorgelesen nichts erzählen: Fragen, Kurslisten, Sendungsseiten, Ratgeber
-NOT_SPOKEN = re.compile(r"[?|]|livestream|liveticker|newsticker|:newstime|\bvideos?\b|podcast|\bUCITS\b|\bETF\b.* (gesucht|gibt nach|zieht an|im plus|im minus|in grün|in rot|mit (ab|auf)schlägen)\b|\bETF \d[A-Z]\b|\bSwap\b|"
+NOT_SPOKEN = re.compile(r"[?|]|(hier|jetzt|live) (anschauen|ansehen)|im stream\b|\b(folge|staffel|episode|teil) \d|\(\d+/\d+\)|\bS\d+E\d+|tagesschau24|im vergleich\b|\d+ (antworten|tipps|fragen)\b|livestream|liveticker|newsticker|:newstime|\bvideos?\b|podcast|\bUCITS\b|\bETF\b.* (gesucht|gibt nach|zieht an|im plus|im minus|in grün|in rot|mit (ab|auf)schlägen)\b|\bETF \d[A-Z]\b|\bSwap\b|"
     r"wissen müssen|jetzt wissen|stecken könnte|dahinter\s?steckt|das (musst|müssen) |\bso (geht|geht's|funktioniert)|& co\b|-aktie\b|\baktie:|am (vormittag|mittag|nachmittag)$|"
     r"(^|[:–-] )(warum|wieso|weshalb|wie|was|wann|wer|wo|wenn|so|welche) |welche \w+ das hat|\bETF\b.* (fällt|steigt)$", re.I)
 ENGLISH = re.compile(r"\b(the|of|to|on|for|with|says?|after|from|its?|by|at|and|is|are|has|have)\b", re.I)
@@ -83,6 +83,8 @@ def spell_numbers(s):
     s = re.sub(r"\b(\d{1,2})\. (?=(" + "|".join(MONTHS) + r")\b)", lambda m: ordinal(int(m[1])) + " ", s)
     s = re.sub(r"\b(\d{1,2})[:.](\d\d) Uhr", lambda m: words(int(m[1])).replace("eins", "ein") + " Uhr" + (" " + words(int(m[2])) if int(m[2]) else ""), s)
     s = re.sub(r"\b1[1-9]\d\d\b(?![.,]\d)", lambda m: words(int(m[0][:2])) + "hundert" + (words(int(m[0][2:])) if int(m[0][2:]) else ""), s)
+    # Versionsnummern wie 5.6
+    s = re.sub(r"(?<![\w.,])(\d{1,2})\.(\d{1,2})(?![\w.,]*\d)", lambda m: f"{words(int(m[1]))} Punkt {words(int(m[2]))}", s)
     def number(m):
         whole, _, dec = m[0].partition(",")
         w = words(int(whole.replace(".", ""))) if len(whole) < 14 else whole
