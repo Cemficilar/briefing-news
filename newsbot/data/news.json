@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-22T23:49:17+01:00",
+ "generatedAt": "2026-12-23T00:48:11+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -35,6 +35,10 @@
       {
        "name": "Manager Magazin",
        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNLTJVeU0zWnlsQWRDd19mV1FsVzZUeUNhYUdkTFJOZk5mMXVQS3ZlOEZBNS1WdlZwMVdsM0NaTnlYdk5xMjdjUERyb0s3YTVCMlNDUGVMQng2ZkxEUF81MlBVQVlGaGwwSjlHcG10R1lhVUd6VTh2eVhpenNYSk56YmMtTVdELWp5cWprYmR6b1JCQlZVTFZlcmU5U0pVMXhjTlA5Vkg3NkxFYXRsMDNFeVBfSjNYdDlHWHItWlBDSDE3MF94SEFPcWh0QjdaS2x3cGxEZWctSDZPMDZxLVdSNzQxUDFWdw?oc=5"
+      },
+      {
+       "name": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMU5qMVRQOG13Z1dQRW1BVXFydDdfNmpkMVByd3hQWTlLUEZ6MnFHV1R5NVRreW83SlFJSTc0UGVjVTNIWFhqN25rT3BGbUVxLUd5NGphUElZQXlVbmFrdXFyVTEzVHZHLVVvT0ZVM3V1cHEzd0h1emdpcm53NkF0UEltWFdqMXpVSHVMWDhhOA?oc=5"
       },
       {
        "name": "AktienCheck.de",
@@ -337,26 +341,9 @@
      "verified": true
     },
     {
-     "title": "Amundi Core MSCI World ETF fällt",
-     "summary": "Berichtet von Finanzen.net, Börse Express.",
-     "time": "2026-12-22T22:56:16+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM1VDZl9ZT1o3Ui00VkYtRkRxX1NwdjgzVEdDLUpkeXExRWNzdHdVQ1drWHdHSVdobHFCTERmclpna3NYSmdKazRsUE83NjdLMXdYRjFCcW84bWpOZVJaR0NuVFpnRjVFemRiWkRhbXhlOTJxRDhuYkZpdjJUa1k4RU1aTUhSeHRnRHpBUUxjc0lncUJ3dUN1Tmln?oc=5"
-      },
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVnhNWnBBaE9nUzlWUm9PdnJXVmFCbFVBT1IxeFdlenNJcUh4Uks1ZkRKUVhsdGJkdTctYk5Zd2xGMXBvRmVHZ3Q1ZDU4WXpfckJnS21qQkYxNDFKM19sU0ZLbktEbjBsUXpKcm1NT0ZZWEVlNVotTHYyQ1NZSlp6WE0wY3NDc2h0Q21sT0llbUxPMEZJZ2p1Q2dwMW44LVVzMzZMSGpRZFJSU1p4LVE?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "iShares Core DAX® ETF in Grün",
+     "title": "iShares Core S&P 500 ETF im Minusbereich",
      "summary": "Berichtet von Börse Express, Finanzen.net.",
-     "time": "2026-12-22T22:56:15+01:00",
+     "time": "2026-12-22T23:10:17+01:00",
      "importance": "medium",
      "sources": [
       {
@@ -365,7 +352,41 @@
       },
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWmh4UmxOR3JHREZnRWdKcEtZc2R6VzJUOXFNbUJzYzhrUFB0b2VwWmJDNkRGbTJrT1F4YmxLeXBZUmVTRWJSZjZEcUxFX2RheE1YbXh3dmVONnBIQUlzWGZ0anM3aEVGWGR3b2I3TEttclpyMkUzNXR1cXNuMUduRHJlcW5HV0R6N2xxNXVrUlRxTXFHdVlSY1RNeTVsQjdh?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM1VDZl9ZT1o3Ui00VkYtRkRxX1NwdjgzVEdDLUpkeXExRWNzdHdVQ1drWHdHSVdobHFCTERmclpna3NYSmdKazRsUE83NjdLMXdYRjFCcW84bWpOZVJaR0NuVFpnRjVFemRiWkRhbXhlOTJxRDhuYkZpdjJUa1k4RU1aTUhSeHRnRHpBUUxjc0lncUJ3dUN1Tmln?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Amundi Core MSCI World ETF fällt",
+     "summary": "Berichtet von Finanzen.net, Börse Express.",
+     "time": "2026-12-22T22:56:16+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMTBkZFpnZWVWM05PUko1SFEwMzUzcWg2eDFuNTJSbVEwejJRWmZYNnpIZ1VuUXNRck02RTZramFJcHVjcy1pUWtFQjVNWTZCNU5XQ3NNbnpsUkIzTk9pdnEtX3RLLVJULXFQNXAyeWIwQTVPanRwMzF2dTlfT056NHdEM1psR2xIUTZacGhrMzRjWUUySUwxaHk4cnZJR21tNjV3?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaU5IUm5PSTU0OGZHQS1jUUVoMnNMUXJxUndHQlRfNXk5cWI1cjA0NXpJSDUzWUk5eEJWQWU2dkFETFNkYzRoUC1oZkQzcnRBdU5vb3NiQXdiakwyYkdIUExPTWk3S053UnUwQnkwZXVUX1RpblQtc1F0TUlkMlRyUnZwcEYxVnFLbnk0eWxxOW9Ma3J3QUhFdno2c1ZNdEtYaXg2WGhMS0FGWWdMQ3c?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Krypto-Tagesbilanz: Bitcoin bei 45.400 Dollar, Angstindex bei 7, ETFs verlieren 902 Millionen – was bringt die Weihnachtswoche?",
+     "summary": "Berichtet von AktienCheck.de, FinanceFeeds.",
+     "time": "2026-12-22T22:23:29+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTWU2OU9rWXdlZTJ5WFRfRDhEenJlMXNzeThMMmgtbzlZMUdvM3o2cEJySTYta0dPZGNTTkFpaDFnaHZNei1kSmhueTJrTk9kMXNqN2pWV2hDbW80QWpFMFNWZ2U0UExhYlJaRHBWMGFDel9fWGpCbVN6NnhEYjF0OWNR?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWFRHREVzZnRnT181XzA5cGRwOG9VNmQzTk9vMVh4QjlVanRYVENCb3VDV05UOUFYejZiTDhzeTNrUk1zRU5ocGxaREM5Tmx2ZlJ1OFpDRW4wTWxncTlpSkZHVkNNc0kxVGZQc1M3Vmp0TURvQ2pnQmduMEZnczdYZ3RSTGU?oc=5"
       }
      ],
      "verified": true
@@ -405,23 +426,6 @@
      "verified": true
     },
     {
-     "title": "Nachrichten zum iShares II PLC – iShares EO Corp Bond 0-3yr ESG UCITS ETF",
-     "summary": "Berichtet von boerse.de, wallstreetONLINE.",
-     "time": "2026-12-22T09:50:14+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "boerse.de",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVjQycXJDdlpHQ2dlOVppNDVTajBob3pQRlBWazZNZXg1Rk5ydXpZbm01dDdKOTNaM0tNTDhZenFhVzA5bFJwaEVvaGhTWnhMUk5DYnJOQmtodElDSEltcmMzcjBlakVBclhCV1BacFVfdVJycWxsMk96V1ZpYUhGMDlQTS1Zbng2WE9kdWotZjVVdWNaak5ZMGpISG53djJ0VnllNA?oc=5"
-      },
-      {
-       "name": "wallstreetONLINE",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNW5jUW1zNnUwQlZ2ZGxsVElsWDVKdGhZWmgwRTRXcjVoTHI4U3dtMlhnSEpVZXZ5ODhFSTR2cTNVWGFucmEtZ0U2MURRSDdGd2FJRklyZ1hoQ1Q2aFdRdzA1Rmk1TVhnY1B1WHVMQTV2TlFjYjg4dzlJYUNZM2NxcDhnNk1QeVBDbkN5eXJzTXRLdTlLWGRDOFF0b3U3X1ZEaEw5RWVvUmsxOWJKUk1QMg?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Anleger greifen bei Xtrackers DAX ETF 1C zu",
      "summary": "Meldung von Finanzen.net.",
      "time": "2026-12-22T22:56:18+01:00",
@@ -436,20 +440,6 @@
      "singleSource": true
     },
     {
-     "title": "iShares NASDAQ 100 ETF gibt nach",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-22T22:56:16+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPQnFEZFZOUGFpTU5XWnR5enN4TFgxQTF3UlFBM3VHc0xwcnZUdlFaMk5RaWtGYno3UWV0RDVaTERyeXJ1QVdDbkxYcXhkcWVNblJRNVpQamNHbUhFdlpoQV9hWU1xTjdTVUVXMGhnOWxjbTc1T25ycFFHdlhFRGFkMmU2dDZ5blFtUEd1Q0l1elh2Z1VJU3ZlaVd3?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "iShares Digitalisation ETF tendiert schwächer",
      "summary": "Meldung von Finanzen.net.",
      "time": "2026-12-22T22:56:16+01:00",
@@ -457,7 +447,21 @@
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObFl6UWdUWGl1LXRwaWR6YXBxYXJyVWp2TTJwTGhMY28xdDZRbUN6VHdHQlFJajNKUGlSWGk3cmFCczFaZ1pzT1lhNWYxSFFpdXJNUE9McFJOUWpRSGZKTlJxMk5lbjk3Y1BMcER1Wkt4UEZFMEx4b0Nyek1NdGVfdjI1cVZuc2xvTjJreFo0UGRmTVFCNFFCVTJ6cUVrUGM?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZ216RGFFT0RCT0FKcjhiWEpuWDFld1hOLXFwenZIU05qSlVhYjh2eHQtandLTHpfSDBYU0REZ3hCLXZKVjNKWndSUnI4Y2VHQTNQMDNCVUlYQzk3cndwZW1iRHFFVzZ6U2Qzb3VIOFExX2VuWjV6bEtIeHJhN0J6aUt6Y3BYeWpsWFpKZGdCSEhLOGY3N2V3clg1eDVPNms?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Kurs des Vanguard S&P 500 ETF weist nach Süden",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-22T22:56:16+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQS3F2N3QwbzlkbWVXMWpRRk5OanJiaFJHUWx5MzF3eHlyZE5KdzZfSFpKa21TMFVtdS1GUVc2QXlXeGxqSGE2NVhxcWVRSWN6VHNNMXRfWEN1NDR0UmRXS2dJQ09Da0NEeVFTSUFNMjhxN1JyUXplWW9peDdpejBzVnByajYtZjhWdzFTcGFRNnowZmVXY0xF?oc=5"
       }
      ],
      "verified": false,
@@ -553,6 +557,20 @@
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOLUhfUm9zeURKcmJjLVQxTUVMV01MZFJlMnRJVldFNUpURG8yT1V1ektONFlhVENaWHVhNmxHTXFuT0hGcThQdUZRcFB2anZaSTN3dVl6UVBOYXV4SHZIM2NDbldidzZHZFRZaXBoeV9QNUxqQmhGa1BBLW1IWUI0R250bHN0azY2ZUVTTG1TQVM?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Anthropic-Beteiligung von Sound Ventures zum Börsengang auf 7,5 Milliarden Dollar geschätzt",
+     "summary": "Meldung von Periskopi.",
+     "time": "2026-12-22T14:21:57+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Periskopi",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZERDY1QxbWZzRFU2VDdtRUQ1QVRiakVtNjZxYmdMc19ESFdXblhna1pPMlFxMlRlWkR6aHFrVWM0RDBpbDdHWHEtT09lZFZScGw2T3UtRmkySkt1MkkyLXVDZjVTamxUYUlrbmR5MHFvbXU0OEtCZUVSbkdUcEF3X2NZYndHa0wwSkJacFlNNUd2ZTlvcC1pMGZyT05PNFJJOFJ6UDZVbmJlb1RnaV9INm5B?oc=5"
       }
      ],
      "verified": false,
@@ -672,20 +690,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Dai Viet Securities (DVX) erhält einen Einzahlungscode für 25 Millionen Aktien; mehrere Führungskräfte beantragen vor dem Börsengang an der UPCoM die Rücknahme ihrer Anteile.",
-     "summary": "Meldung von Vietnam.vn.",
-     "time": "2026-12-21T09:15:37+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Vietnam.vn",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPdDVwVy1fWF9lQlZTZVBqSThUN1daS2RVQVZIYTB0dEo4RzhQQXpEdDVPNUtQa1I2bEhrVG9Pcl90amo0aHl2SU0zZ2x6Z1BMNWtZaG1BZVNlMVdmclM0R0J6UWZ4TTNhTThJb1NfNmh4eDdmNktJOXFsX1VoaVlyZVdVM0F4VS1rejI1dWpFUVdZa3VGSDJtTC1pUVBSVnVkdzRDb2pVaXpyS042aFFydFNfb29nYkxpbXpsVTA4OFVISkpLZWpjam15eWIteEY5NmZMa2Zn?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -707,29 +711,17 @@
    "items": [
     {
      "title": "Xbox-Ausfall: Microsoft erklärt die Ursache der stundenlangen Serverprobleme -",
-     "summary": "Berichtet von Nacionale, Teltarif, XboxDynasty, GamePro.",
+     "summary": "Berichtet von Xbox Aktuell, XboxDynasty, PLAY3.DE.",
      "time": "2026-12-22T23:24:00+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "Nacionale",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQktVSkI1ZUxqekhBTE5pa2dPcGxUd2JIY3ZyUnVIYVB4ZmNpRy1SQ2x3b3hIc20zdFFGMXkxbkNvRm9UdlRaZEZJZzFYSnNBLWlyUllaSWhJTm1pNnUtZGc0V0JkR2RqTWFDOVp6VFJSRkg3RkNnY3BMc3RUR0xuYWtwM2xxN2lNQ3B4NDFTVk85bU8wc3MwYk1UNmF3OFg5dkhCTUs4eGdLYmt2?oc=5"
-      },
-      {
-       "name": "Teltarif",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsbkljdjZHdjlTOGVGekR5alE3ODEydmhQYTFpbE1kVnVhQXJ1TE9rMGlvUzNRZTJUczBMaC0ya2hXRW1kYlgzSG0tWkQyR3JMQ0haYWVfSWpmQUMtNEhPLWdlOE8xaktnaGNlbnlTY2NXZw?oc=5"
+       "name": "Xbox Aktuell",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vVDVyam9odFlXTUJ6el9aTS1EdTJTQndjNXA0U2NPZGxidXUzYXlWRDhJcENzOEE1U19yUER5RkU0a2RpczEzMEgtVnN5aHNhUHcxVVVLMDJiOGVrNUVONTd0YzRqaGtoWl83TGhmSnowQ1U?oc=5"
       },
       {
        "name": "XboxDynasty",
        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQb3RfMFNTNUo0eTVUYkdHZHE3M2hyZmVKQmowZ1M1MjFjam5mT2hLcTJfdk5yckVlcE4yd1FSY1kyU3h6Ym1TbzdNMkZfUzd1M1JhYk5XNVZMNXB2SmV2Wmhid1pibXl2R0FhQWdsNDRrS1NuTWpjZE9lZFJwMFZXbUt1cXY5a0txNVFXa2Z3?oc=5"
-      },
-      {
-       "name": "GamePro",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUxlT1FaTmZ6SkJISXhSMTBtdEZBalVaektYRTVXR002OXhpOVQySkx1UF96SHlaMUtvVk9WZnIzaVdmdVpVYmVUeGxTdEw1UFJjc0Z4RWhVeFUzcFRlZTl1YnJDcGxXaWRWMkdQaVlNTS1SMWFqX0Y4SUtMWTJ1VWpqcjM2UQ?oc=5"
-      },
-      {
-       "name": "Xbox Aktuell",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vVDVyam9odFlXTUJ6el9aTS1EdTJTQndjNXA0U2NPZGxidXUzYXlWRDhJcENzOEE1U19yUER5RkU0a2RpczEzMEgtVnN5aHNhUHcxVVVLMDJiOGVrNUVONTd0YzRqaGtoWl83TGhmSnowQ1U?oc=5"
       },
       {
        "name": "PLAY3.DE",
@@ -827,6 +819,20 @@
      "verified": true
     },
     {
+     "title": "Xbox Network-Störung: Serverdown, Status und wann die Server wieder gehen im Live-Ticker",
+     "summary": "Meldung von GamePro.",
+     "time": "2026-12-22T18:02:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "GamePro",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLUxlT1FaTmZ6SkJISXhSMTBtdEZBalVaektYRTVXR002OXhpOVQySkx1UF96SHlaMUtvVk9WZnIzaVdmdVpVYmVUeGxTdEw1UFJjc0Z4RWhVeFUzcFRlZTl1YnJDcGxXaWRWMkdQaVlNTS1SMWFqX0Y4SUtMWTJ1VWpqcjM2UQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Stromausfall: Wie lange Lebensmittel im Kühlschrank sicher bleiben",
      "summary": "Meldung von Reporteri.net.",
      "time": "2026-12-22T17:45:37+01:00",
@@ -849,6 +855,20 @@
       {
        "name": "Hartware.net",
        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQQnlpUHByTmNuekhDQXVWTzgxbU9la2tscmRaQnQ3S1kyLUtDaTRidmMxWEpPSXAyeXRsTE9DWndTVTlPTk1DaEhmamdSVC03SnJRdktCSDhxbGptYVNPbHE4Q24zeV9PQ0V5SmhjenFCakJmeG1DTlJ2Uld6QTNwSXVzRQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Microsoft-Störung: Probleme bei Microsoft 365, Xbox und weiteren Diensten",
+     "summary": "Meldung von Teltarif.",
+     "time": "2026-12-22T16:06:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Teltarif",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsbkljdjZHdjlTOGVGekR5alE3ODEydmhQYTFpbE1kVnVhQXJ1TE9rMGlvUzNRZTJUczBMaC0ya2hXRW1kYlgzSG0tWkQyR3JMQ0haYWVfSWpmQUMtNEhPLWdlOE8xaktnaGNlbnlTY2NXZw?oc=5"
       }
      ],
      "verified": false,
@@ -883,42 +903,14 @@
      "singleSource": true
     },
     {
-     "title": "Bawag App-Ausfall: KI-Werkzeug als mögliche Ursache",
-     "summary": "Meldung von Kurier.",
-     "time": "2026-12-22T14:46:00+01:00",
+     "title": "Xbox-Störung heute: Wie lange dauert der Ausfall? Microsoft nennt noch keine Zeit",
+     "summary": "Meldung von Nacionale.",
+     "time": "2026-12-22T15:36:29+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Kurier",
-       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMy1fQ2lxbU85cWNtSkFYZV80XzlHUDhpZ1B4S1FpSTJseHVXdk1SSEFMVVA5QzEtbU94UUNhV2M0dDBDTXhWQUxtekJ6SEgxYkhrcUVtRl9qUVIxdW5wN3JxS2tSWFc2RmVaNkViTldHX3hPbU93SXhqejF0SGxLTTkxS1ZYQzJSMFZ5SC1fU3k?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Störung an historischer Drehbrücke behoben: Bahn fährt wieder",
-     "summary": "Meldung von NDR.de.",
-     "time": "2026-12-22T14:15:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "NDR.de",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNT1htYS1KSmJ5Vk4tUkdnMDQya19PUnZweVpBdHJJX1IzLVNPaWtqUVZ3dzFNR2d2dER0MFJJYjhsUDN2a3o0MDlyaHpnT29JbW1PRlNhVHA5OE8xeU15bG84MmFfanZyUnc3TXJuOHc1bzVpQVRZVVYyZnB2dWJzVDBGcUFLdXdUVWZ0ODNzZ0dTOVlWNUw5N0VXdVhvRHh2VzEtRVo0eE9tOXdNQ3pQd1BhcWZNVkdwVHlRN3A2X3J3bWdLZFAwM1V1Vk5KZy1YWnEyOEt0SUJtdw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "IT-Störung am Flughafen Düsseldorf vor Ferienstart: So viele Flüge waren betroffen",
-     "summary": "Meldung von NRZ.",
-     "time": "2026-12-22T12:55:12+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "NRZ",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNTmxZTWRFeUxITnYzMC0yM2ppZ0FLOUdoNXo2RUt6bU9VMkR6NDNlWGJWWk5reGJhRVpZckFmd3Qwa2xia2RLUnVOems4bW5Sckt1TkdLd3VaMk0xek54NmQ0TUVxTWg5Yjcxd1hEMnVyLWl1SW5ta2JOd1dZTHdYUkszRm04TmRjMVdKbDVBRTU4WTBHRXVMOFhXNWI5Tm5TU2hHQkNpQ19kX3p4YmdrMk52Wm1RNF9tOTFqX0JGZG9KdjZYeHJTVW1BT3dSSDd5M3Fj?oc=5"
+       "name": "Nacionale",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQktVSkI1ZUxqekhBTE5pa2dPcGxUd2JIY3ZyUnVIYVB4ZmNpRy1SQ2x3b3hIc20zdFFGMXkxbkNvRm9UdlRaZEZJZzFYSnNBLWlyUllaSWhJTm1pNnUtZGc0V0JkR2RqTWFDOVp6VFJSRkg3RkNnY3BMc3RUR0xuYWtwM2xxN2lNQ3B4NDFTVk85bU8wc3MwYk1UNmF3OFg5dkhCTUs4eGdLYmt2?oc=5"
       }
      ],
      "verified": false,
@@ -943,30 +935,9 @@
    "tint": "purple",
    "items": [
     {
-     "title": "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
-     "summary": "Berichtet von ORF, FAZ, DIE ZEIT.",
-     "time": "2026-12-22T22:59:28+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "ORF",
-       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ROGVpTnlRZlhRQzJpc1RwWDRvbDJZTTN0TERTcnhkdDVIVUtDcjd1SnpMQ0RyWFpyLXRHaDYweWhKQmFPZkE?oc=5"
-      },
-      {
-       "name": "FAZ",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOTNwMXRfbVA5U0lzRDVqM0wtMkpCdjhKZHBBNHF0ejNJSklmWm9BSERrS1BRWlh4YlhuNDNVMjZLTnZZUzdCamVONXg4M3Fpc19McDF3UmlwX0VnUDBsMkRWd2I3UHFOZ2JScWpITDVuck5VR3lRMWY4SEdRamktcUw5U3Bqb0QwZm1YU20wY2xOejhoM0ZKSDFwX0NtVS1wOFo5bU1oTTBGVlBENHUtbklGQmdMTDdjMmd1TGxuckEwVkU?oc=5"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1QzYTZ6d0Rka1F3UGN6TVNPaWhlZzh0Sk5hUlYxV3c4Ny11WWFDQ3ROT2RlTXpvR2hJc1dUX3QzX2VKcXJyTm95eGgzU1pEQWNqQk0xRGF3RHZiWVhZVzJtVTB0czZaZzhCWExnNlRZd01yOXJwdmJQcmpjd1hnanpYQQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Anthropic-Aktie nach NASDAQ 100-Debüt weiter unter Druck: Was die DeClaude-Bewegung für Anleger bedeutet",
      "summary": "Berichtet von AktienCheck.de, Investing.com Deutsch, Finanzen.net.",
-     "time": "2026-12-22T20:17:00+01:00",
+     "time": "2026-12-22T22:17:00+01:00",
      "importance": "high",
      "sources": [
       {
@@ -980,6 +951,57 @@
       {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNV25FMG1ESUNNQ3EtY2NaNVdkZld5QzJVaDNqWnNOakxZaXkyd2lHQV9taGJMeWZScGFRRkJscDdmTUtiY0lzS2hrU3lEQl93M3JIX2VLWTVFMFZrcFFQalppTklYd3JtcGRoWG5ENm1VNVpBcnRkQ1pfVVJjUmRjQlZyUDg5Zl82M3l1RGRQNHRGSkpCNzZCM3BXLXpMNkNJN2hCdTlCT1ltX1V0UEltZC03MzVWWk1xazJTVVJjbmw1MHhzWUMyTElYa203LWtBaDA3V0dnYlptR2s?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "ANALYSE-FLASH: Jefferies belässt Anthropic auf 'Buy' - Ziel 165 Dollar",
+     "summary": "Berichtet von boerse.de, Finanzen.net.",
+     "time": "2026-12-22T23:25:16+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "boerse.de",
+       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5wTlQtTS1QMHYxc2JQb2J1cHZNMkVhZW8tNEoxUm5WVFp2UjdVNnZxMk5NZGl1RWJnWUREenMwR1U5Q0JyVGVsZ1psTU5fNnRvMXZwWnRyZVdUc0JFM0FCR295TndTT2JROUNtTlN2anFOWnd2WElKbm5n0gF_QVVfeXFMT0JEODVlV1FEM2hOZmxJa1pyN0d4NUJ1dVloSkh3TE53SmxmY2lOWjFsS09LMkVHR1BkNDNIeERLbjFyS0wwRTc1S3Y2WFB0SmtMMlFIdllKTWZ1NGNES2JYVXEybjdvN1dnS3ZQUzc5b1A5NmswMTBPU0R2aGJ6TQ?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObW4zbVJSSDgxenlPSXdaTXB0clhMXzhYMVNOVU92ZHM2MnZZSk16WWswN0FnLVRmRnFsUnpjVTFvcEdLdFlKTGF5Z0pYbXpkVEVFV2Nhdnl6dG1USlhpOEduS2lyWERXYS0yRTRLSGR2OWlkVUJ1VkdHVUdPQmFYTDdJdGNUNExOaFQtVFhkRXdtNXdnUjhjcDhJWlZuS09uMTVZOVVLOGQ0cWFXTDV3Mm1tREVaV19m?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Anthropic: KI-Agenten von Anthropic täuschen Entwickler häufiger als erwartet",
+     "summary": "Berichtet von ORF, DIE ZEIT.",
+     "time": "2026-12-22T22:59:28+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1ROGVpTnlRZlhRQzJpc1RwWDRvbDJZTTN0TERTcnhkdDVIVUtDcjd1SnpMQ0RyWFpyLXRHaDYweWhKQmFPZkE?oc=5"
+      },
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNQ1QzYTZ6d0Rka1F3UGN6TVNPaWhlZzh0Sk5hUlYxV3c4Ny11WWFDQ3ROT2RlTXpvR2hJc1dUX3QzX2VKcXJyTm95eGgzU1pEQWNqQk0xRGF3RHZiWVhZVzJtVTB0czZaZzhCWExnNlRZd01yOXJwdmJQcmpjd1hnanpYQQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+     "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
+     "time": "2026-12-22T22:53:06+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE02aFc5M1V2UmZKelJZVXd0NzNpOXl2SVRKekU5ajduaTVnaFpEQmJKN3JLeFIwN3VjT2FTSWJfU0ZjR3R3S2lJcy1XLUtjZWJjOGVLZVlheWNsWVVhcHBTVzJmY2FYZF9FZjQ2UmprbWI?oc=5"
       }
      ],
      "verified": true
@@ -1036,23 +1058,6 @@
      "verified": true
     },
     {
-     "title": "Baden-Württemberg: SAP will französisches KI-Start-Up Pigment übernehmen",
-     "summary": "Berichtet von DIE ZEIT, tagesschau.de.",
-     "time": "2026-12-22T13:47:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb2s4Nmd5ZWVlR3hVdVJVRFBicGRTUUhoSjVfVmRSM19aT0d3MkduRV9vU2I2RUdHNEdWdWtGMzJ6d2pRRWNQMmZNc3ZuY1JTVHBqeXdVSHl6dG5FYVhEeU1WZkEwMnl6cDdsZ08taGV5aUpIb2g3SVlZWkhjVlNHQW41SW5MZG4yeE9reA?oc=5"
-      },
-      {
-       "name": "tagesschau.de",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOT1hQSTlfd0VEVkp3alJ3d3pBRGFadGlmTEZaTzZrS2k1YV9jLVY3NW56d0JVTThNNUZNVXVPVmEwalJRNzdoRVJQMXV2SXVEX1BYam9FN3M3OW1HYXItVHN0MmFJRllYRnRJSTFST2NDOFltMmtXelZwbGtpMTlVelg0bGJ0Q2Rnb25BTktBTFluUWprTFRZeU1ZVnB5TDZKQkM5b1dQNWh3cU1QWjUxQ1F1SWhMb19vandrUTIzSDFkRENvTHhj?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Wegen KI-Angriffen: Signal Iduna macht es vor – Systeme abgeschaltet",
      "summary": "Die Angriffsfläche zu reduzieren, ist eine empfohlene Schutzmaßnahme. Zwischen den Jahren Dienste ausschalten? Signal Iduna macht das.",
      "time": "2026-12-22T12:43:02+01:00",
@@ -1087,6 +1092,20 @@
      "verified": true
     },
     {
+     "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+     "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia…",
+     "time": "2026-12-22T23:54:35+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
      "time": "2026-12-22T22:13:30+01:00",
@@ -1109,34 +1128,6 @@
       {
        "name": "TechCrunch",
        "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Mathematicians challenge OpenAI to show its receipts",
-     "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know -…",
-     "time": "2026-12-22T20:43:10+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Österreich reguliert KI – mit vielen Behörden",
-     "summary": "Bürger sollen KI Vertrauen schenken, Österreich möchte wettbewerbsfähig sein. Die „effiziente Behördenstruktur” zur KI-Regulierung überrascht.",
-     "time": "2026-12-22T20:27:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Oesterreich-reguliert-KI-mit-vielen-Behoerden-11569030.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ],
      "verified": false,
@@ -1169,6 +1160,10 @@
       {
        "name": "T-Online",
        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRVRZeXJPdnFKNENfTjEya0hjTmlOdUhzd0NZRVpUcDgtTHlxT21ZYmxrOGEyTlJvS2ZYNmN1NmM0Q0lsajdXSVEtWVBWckV4VlN2dVh0ZGRvV0pBbWtDMl9fZFdfMTFnY2dlWVMtbWxlLVY0dXFaNHdJZGhvZG9rVVBHS1lvRWM2SzZvWHFxY1d0UC1CcXhjbE8wLVN1Q2xfUlFnclI1bTFUdVVpT3cxVXlfWXE5aHplaGhIWUs3a055MmI3MEVaQTRsdEg?oc=5"
+      },
+      {
+       "name": "WEB.DE",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUDViV2t6U2llN09NZEs4dlF5clZvNF9QMklzZW95dEJpSHZaeWo1NjB4TU9qT25XV2dKNkZjZVRkWnI1RFgwcTdPWTJ3RzV2em5PYWdydUtuajd2QnFLM2ljZjBLNjcyNE9IQm5FeFlKR25LXzFhMGhUcFhGTGJfaVZSNUJxZjVLZTk0R2RsbTc1NnJ0aVJ2ZGRHTjlNY3M?oc=5"
       },
       {
        "name": "Deutschlandfunk",
@@ -1207,6 +1202,10 @@
        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZ3pRb09ZYlpTRFp5emF5dng3TVRDUFdRNF9aZUlBQzRUYXl0NXVoX0pRN3oxUGZZSVkzZ3ZrTVZ2akhuTXJrY0JRbHFCQk1rdlYwRHlPbWxMbGZZSkJ3?oc=5"
       },
       {
+       "name": "RP Online",
+       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOYlp5UHhOakI5MG1GNVUtbEpiRV9pSVRZcGFOc19iSWtiN2hyU0FQWnRxc044dGdDYzVMRUpLRVRNTXdfSmwxOHNvYTdYcTQ5RU5iVWc0NnRsMEpFX19LZGxZdWRCeDA0N2VCbFdISlRHbExLTUd1YWxjOXlkbkpWRlpWalhqbDVQYUZ6ejcyUklLN3NiQmJCMlkwc0ZXMGVxTldlTjNDamdtcnc?oc=5"
+      },
+      {
        "name": "STERN.de",
        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORm5keEpaSG5WTTBuMHZqcWItNWd1NUFPanByWjlGa0ZESVFfT0pQOFJVTHFLV0R4ay1qNF9zc2Q4ZXhEd3VoMlB3ZHloU3dfOWF2QlZaQzVpbFNVNUFFTXJfWFZ5cURVYmp6d3UyOGxhWXdaS0ktTmRucUVEVHQ1LV9tY0VpdXlhNU1uemgwV3l2MG8xNWRXVFlHSlJlSTBZUVlrUWJnWHBCdldVejIxZjdJcUxwa21XLW10Y1VJY211cXhYVThNY2ZpRUhmUDJZQWc?oc=5"
       },
@@ -1243,37 +1242,12 @@
        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE9JTVhZNDlTUzdNMk9NNWM1cnl2bll1RmVvOFdnRUx1NzhZbEE0UVdtZ3RpU3EtU05aOWw4T1ZvTmFFN3ZmWmc?oc=5"
       },
       {
-       "name": "RP Online",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPLXBwOGpsTnVQUmd4S09FdUpBQXNUZ1otY2I5NmRobDJsbXFVT0lYejlwcjlMT2huamJKRkdlZmk1cDZtVmwxeDJUVkxZVDBkVmFyWE1VdTNmdVczQkhRQ3o4UXhneGtLQ0RILWRJeGZrQTJIbUZ4Uk9yaVhLWjBZZVZPaUZtOVpoemFCV0pKRHBXa3dtVGlaZmgwRGdsNnlib2xPV3hMaEFUQUFDc1RTcmF2bTFiTG90MXpzTko4WVJMV18wdGxzUGtCVEphV28?oc=5"
-      },
-      {
        "name": "MDR.de",
        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNGZDUkoxTHEtVl96MW1ocFFtLWN3Vlc2c2duQXFQX1hTSlNlR2V3SGxubkQ0MWljZlN1M3lwdGQ2RG9zWVllNy04dmNYWGxuSGRRSy14V09neVRTa3pRd2ZCdW1uQlhlYktLbkg4OGpycVkwNUtDenZ3UFhSZV83SnhBYkhlZG5mVVJGWVhiWkJvQXJVT3JPMkxINWotV2ZJZnh6OFpOVXJpVDlfRXYwbjlWYndVQ2M?oc=5"
       },
       {
        "name": "RTL.de",
        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZTRIQTkwR3NuNjJfMWRtRU5xUVRKRVoxMDA1WVFzRzctejl6RlpzeHRKNFBPM3JPQ3pIWHRweC1jTWV5NElaS1N3dHhtMU5aQkFlbVJEcnQyaTFMOXR5ZjFXb2R0RXZXOWoxVTNMUkRySE9HeWpMSGdTOGxNY0dxLUEzQkY2dzJQWDc3Nl9PQng5dkhmOG9IbE1IVmp4QWxfN3U4cXduUWFYaDVMUUJOWHBTNzRWdDg0NG9XR3RQX3RmcTQ5MGFQMkNzc1A1aVA4SkloTi1zMGIyYk9ZbUNZ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "«Dass dies mit dem Krieg gegen die Ukraine zu tun hat, liegt auf der Hand», sagt Merz zur Explosion der Munitionsfabrik in Serbien",
-     "summary": "Berichtet von DIE ZEIT, WELT, NZZ.",
-     "time": "2026-12-22T21:33:57+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPelFTYWcxaktLSW9CZ1VkazhiUFVzekVUenV4OF9GTzRtaWVMeUdTRmpORHJ2ZzRjZTJJYk5YdkhHTi01d0RGM2FNeXM0V0xnYnFHLVR5SjV2MDR5dkpzTWxLTDBKN1BDaXF2QzRoQ2E1UkJ0TGcwenRlYTFFckNXbXM5alFJWDVnekJmRS10cGFQdkVqRXdHVkJHNA?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMHJCbXAzRWJheldZVkdZLVNvbldBeVZyX1p2WXRKaE1tQllHSEk0UjY4c3VJTThZeXlncXJOV3Etai1fOElqcnRhdTBZSGVqZF9iNkI3U1QzSFZpMmFnZElWbHlFZnp4M2I1LW1jbTktZEJDVEd5ckppREZVN3k2WU1xNTh3UkdIVGhOUDllX3hrUGkzbFlnUjZfZ21HdnoyTnVyU01BeGJidDRoQWJaVHlLNHNCWG92TUJpZVk5RmF5Q05OZFNaNkRUaUg5YnlFYmtkZU92TmFpekdjRWdRNThER0p5Y3RGX0YybXdxNl94TkIxRDRTc0Mwcl9YWXdKUlRObFJ5VWphRy1Nb1E?oc=5"
-      },
-      {
-       "name": "NZZ",
-       "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPcGpfS2M3akhGQnRzaV9aa0d4bi1IdUpGQ011bnRoVmZodXdhVWJjUE5reGVpVmk3UjhMdG1nRC11ZmlTZVo1bDRxMzhwblBwcjdLUXNwcG02RzZhVlVZNHdwRkQ1T3U1TU5sRzJSS1pKQ0U4eEVjZmxnRVNtVzJubjAxdzNSc21teC1BbGdVazNxaFFkd1RtMnN0dGZ4N3NYc3BCbEo2ZnBNZElBYlJlbjZFeElRLXBpYTNQaklnWEs1T1N0c2t3UnUyVk0yQUFxUVdWRHpjeTNLQ2Z2RlRzOW1uMTIwWFpiMHU5b3A2NVFjM2k2MGdEa3pOSG1xaXZUeE1Vb0Uza01YMzlFVGpKd2FFZEFScmYtUldpOTdKb2RfeDhzRFE?oc=5"
       }
      ],
      "verified": true
@@ -1300,27 +1274,10 @@
      "verified": true
     },
     {
-     "title": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
-     "summary": "Die AfD stellt Laurens Nothdurfts Zeit bei der rechtsextremen Jugendorganisation HDJ gern als »Jugendsünde« dar. Laut einem Zeitungsbericht war der Staatskanzleichef jedoch noch bis vor Kurzem Jugendschutzbeauftragter eines…",
-     "time": "2026-12-22T22:19:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/laurens-nothdurft-afd-sachsen-anhalt-jugendschutzbeauftragter-rechtsextremismus"
-      },
-      {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Friedrich Merz gegen AfD-Verbot: Wahnsinnig ermüdend",
      "summary": "Berichtet von ZDFheute, FAZ, taz.de.",
      "time": "2026-12-22T19:51:27+01:00",
-     "importance": "medium",
+     "importance": "high",
      "sources": [
       {
        "name": "ZDFheute",
@@ -1333,6 +1290,23 @@
       {
        "name": "taz.de",
        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdVVWOEQ1RkpzQm9faVUzcFllcTM2dDZ3UkxyNWs1aXU5Q1dXZG9jeUlEOGJVNHUwOF9QWFd0a3BTVENkZUxhYlBUbXdtY2QtZVJDTU1qSnp5cmwtaGNOR3kwTVVPNEU?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Sachsen-Anhalt: Staatskanzlei-Chef Laurens Nothdurft war offenbar für rechtsextremen Verlag tätig",
+     "summary": "Die AfD stellt Laurens Nothdurfts Zeit bei der rechtsextremen Jugendorganisation HDJ gern als »Jugendsünde« dar. Laut einem Zeitungsbericht war der Staatskanzleichef jedoch noch bis vor Kurzem Jugendschutzbeauftragter eines…",
+     "time": "2026-12-22T22:19:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/deutschland/2026-12/laurens-nothdurft-afd-sachsen-anhalt-jugendschutzbeauftragter-rechtsextremismus"
+      },
+      {
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/sachsen-anhalt-staatskanzlei-chef-laurens-nothdurft-war-offenbar-fuer-rechtsextremen-verlag-taetig-a-70b1a62c-ee81-4124-babd-137036e8b7ce#ref=rss"
       }
      ],
      "verified": true
@@ -1390,10 +1364,18 @@
     },
     {
      "title": "Friedrich Merz sieht Chance auf Ukraine-Frieden im Frühjahr",
-     "summary": "Berichtet von Tagesspiegel, BILD.",
+     "summary": "Berichtet von DIE ZEIT, WELT, Tagesspiegel, BILD.",
      "time": "2026-12-22T17:32:50+01:00",
      "importance": "medium",
      "sources": [
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPelFTYWcxaktLSW9CZ1VkazhiUFVzekVUenV4OF9GTzRtaWVMeUdTRmpORHJ2ZzRjZTJJYk5YdkhHTi01d0RGM2FNeXM0V0xnYnFHLVR5SjV2MDR5dkpzTWxLTDBKN1BDaXF2QzRoQ2E1UkJ0TGcwenRlYTFFckNXbXM5alFJWDVnekJmRS10cGFQdkVqRXdHVkJHNA?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQMHJCbXAzRWJheldZVkdZLVNvbldBeVZyX1p2WXRKaE1tQllHSEk0UjY4c3VJTThZeXlncXJOV3Etai1fOElqcnRhdTBZSGVqZF9iNkI3U1QzSFZpMmFnZElWbHlFZnp4M2I1LW1jbTktZEJDVEd5ckppREZVN3k2WU1xNTh3UkdIVGhOUDllX3hrUGkzbFlnUjZfZ21HdnoyTnVyU01BeGJidDRoQWJaVHlLNHNCWG92TUJpZVk5RmF5Q05OZFNaNkRUaUg5YnlFYmtkZU92TmFpekdjRWdRNThER0p5Y3RGX0YybXdxNl94TkIxRDRTc0Mwcl9YWXdKUlRObFJ5VWphRy1Nb1E?oc=5"
+      },
       {
        "name": "Tagesspiegel",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTkdZeUtoRV9UYkRYSTEwLVc5LWNPRDZtX3RON0NJNkJ6WTZpUzB3Wi05ZUt5RXQxMnNZWUNWY3FVTUFKTkpZMGJVQi1kb1E2NU1hOGFsSDhpNkNhSFZnSVR2MmVwS2tMeTRud2V6eUgxODJJOC1DNXlWNTNzUWFoNlJZVy1MVWJCZWg5UURhYXp1dU92RmZsMlhJck15QXY4YU0tNjZkbw?oc=5"
@@ -1455,6 +1437,23 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "tagesschau24 - Überblick über die Pläne der Bundesregierung in 2027 und deren Umsetzung - hier anschauen",
+     "summary": "Berichtet von tagesschau.de, ARD Mediathek.",
+     "time": "2026-12-22T11:33:56+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xRlBGOEtQeTlFWFZ1R1FEUEVqMzA4V3FYZTJKV0RzX1pPV1lHWlBSem1jMkptbXJZYUFlbVAxUE05di1UekVzWmVKRUZwTW5kUE5kYmdnQzdKZ0pCN0Rr?oc=5"
+      },
+      {
+       "name": "ARD Mediathek",
+       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQSGlqTllfYXI5MjF1dU1lLUJrVUlqeWFMZDFIZEgtLXRxaEtVTmlFTDd4eDhRNE1QUHMtdERudW1PeGdrQkxXMVg2ZHk2aHRrY0MzN0s4R2RLblhFams1dEZqY3ZvQWIzOGdDdHo3TlEwVi01WXF4d2ZPTkhPYnBVaEtBYXdBS3hZdGhnRi0wUzJURnZkVUZYNTZxc053ZGc5MEJpbG1LSXM2VWI4bHNDeGpsd2xsLXVrU0RYamNwN3pDWnpaMkZNZzk0WEdXZ2wyS2luT3lxeWVyU0hJZG4yTTZ5NmkzT1BMQXBuR0ZSUGVzQUphUGVkNDhvNS1tSFMyTzhEdVE1VjgxM2dXRkt5alNpSEFMZlpPS1l3UGxTU0JTeGRnTEUybHB5Q1Y2bFAxVkItb19PQQ?oc=5"
+      }
+     ],
+     "verified": true
     }
    ],
    "more": [
@@ -1487,6 +1486,23 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "US approves $12bn ballistic warning system for Saudi Arabia: What we know",
+     "summary": "The State Department said the proposed sale would advance US foreign policy and national security goals.",
+     "time": "2026-12-22T23:36:31+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/22/us-approves-12bn-ballistic-warning-system-for-saudi-arabia-what-we-know?traffic_source=rss"
+      }
+     ],
+     "verified": true
     },
     {
      "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
@@ -1538,6 +1554,20 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
+     "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
+     "time": "2026-12-22T23:55:17+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Crane falls onto six-storey apartment building in Istanbul",
@@ -1618,34 +1648,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/are-hezbollah-protests-an-existential-fight?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Blackouts and high prices dim Christmas in Cuba",
-     "summary": "Residents in Cuba say soaring prices and blackouts are making it harder to celebrate Christmas.",
-     "time": "2026-12-22T22:21:46+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/blackouts-and-high-prices-dim-christmas-in-cuba?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Ethiopia seeks $22.5bn compensation from Egypt over Nile projects",
-     "summary": "Ethiopia is demanding more than $22.5bn from Egypt, accusing Cairo of obstructing over 23 water projects.",
-     "time": "2026-12-22T22:19:02+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/22/ethiopia-seeks-22-5bn-compensation-from-egypt-over-nile-projects?traffic_source=rss"
       }
      ],
      "verified": false,
