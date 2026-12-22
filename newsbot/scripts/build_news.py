@@ -9,7 +9,6 @@ from zoneinfo import ZoneInfo
 TZ = ZoneInfo("Europe/Berlin")
 WINDOW_H = 48
 MAX_ITEMS = 12
-DATA_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "news.json")
 UA = "Mozilla/5.0 (compatible; BriefingBot/1.0)"
 
 def gn(q, days=2):
@@ -176,10 +175,13 @@ def build_item(g):
     if n == 1: d["singleSource"] = True
     return d
 
+def data_path():
+    return os.path.join(os.path.dirname(__file__), "..", "data", "news.json")
+
 def load_old_items():
     """Meldungen der letzten news.json je Kategorie-ID; leer, wenn die Datei fehlt oder unlesbar ist."""
     try:
-        with open(DATA_PATH, encoding="utf-8") as f:
+        with open(data_path(), encoding="utf-8") as f:
             return {c["id"]: c["items"] for c in json.load(f)["categories"]}
     except (OSError, ValueError, KeyError, TypeError) as e:
         print(f"! Bisherige news.json nicht lesbar: {e}", file=sys.stderr)
@@ -257,7 +259,7 @@ def main():
     report(cats, failed, keep_old_items(cats, failed))
     out = {"schema": 1, "generatedAt": now.astimezone(TZ).isoformat(timespec="seconds"), "windowHours": WINDOW_H,
            "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.", "categories": cats}
-    with open(DATA_PATH, "w", encoding="utf-8") as f:
+    with open(data_path(), "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
 
 if __name__ == "__main__":

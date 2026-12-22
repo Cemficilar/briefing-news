@@ -39,7 +39,7 @@ class AusfallTest(unittest.TestCase):
             if broken(url): raise urllib.error.HTTPError(url, 429, "Too Many Requests", {}, None)
             return feed(url)
         out = io.StringIO()
-        with mock.patch.object(bot, "fetch", fetch), mock.patch.object(bot, "DATA_PATH", self.data), \
+        with mock.patch.object(bot, "fetch", fetch), mock.patch.object(bot, "data_path", lambda: self.data), \
              mock.patch.dict(os.environ, {"GITHUB_STEP_SUMMARY": self.summary}), \
              contextlib.redirect_stdout(out), contextlib.redirect_stderr(io.StringIO()):
             try: bot.main()
