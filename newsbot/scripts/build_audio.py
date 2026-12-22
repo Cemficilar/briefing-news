@@ -12,7 +12,7 @@ from build_news import GERMAN, TZ, data_path, has_text, similar, toks
 
 HOURS = (8, 20)          # deutsche Zeit, Sommerzeit eingeschlossen
 VOICE = 5                # Stimme 0 bis 9 des Modells Supertonic 3 (5 = Männerstimme)
-SPEED = 1.12             # etwas zügiger als normal, klingt flüssiger
+SPEED = 1.0              # schneller verschluckt die Stimme Wortenden
 STEPS = 16               # Rechenschritte je Satz: mehr klingt sauberer, dauert länger
 PAUSE = 0.42             # Sekunden zwischen zwei Absätzen
 MAX_WORDS = 145          # mit Begrüßung und Überleitungen knapp zwei Minuten
@@ -146,16 +146,16 @@ def smooth(a, rate, np):
     Stille und macht auch mitten im Satz kleine Aussetzer; beides klingt abgehackt."""
     n = rate // 100  # Abschnitte von 10 Millisekunden
     level = np.sqrt((a[:len(a) // n * n].reshape(-1, n) ** 2).mean(axis=1))
-    loud = np.flatnonzero(level >= level.max() * 0.03)
+    loud = np.flatnonzero(level >= level.max() * 0.015)
     if not len(loud): return a[:0]
-    out, pos = [], max(loud[0] - 3, 0)
+    out, pos = [], max(loud[0] - 5, 0)
     for x, y in zip(loud, loud[1:]):
         gap = y - x - 1
-        keep = 8 if 12 <= gap < 25 else min(gap, 28)
+        keep = 10 if 14 <= gap < 22 else min(gap, 32)
         if keep < gap:
             left, right = keep // 2, keep - keep // 2
             out.append(a[pos * n:(x + 1 + left) * n]); pos = y - right
-    out.append(a[pos * n:(loud[-1] + 6) * n])
+    out.append(a[pos * n:(loud[-1] + 12) * n])
     # Schnittstellen 5 Millisekunden überblenden, damit nichts knackt
     f = rate // 200; ramp = np.linspace(0, 1, f, dtype=np.float32)
     for i, c in enumerate(out):
