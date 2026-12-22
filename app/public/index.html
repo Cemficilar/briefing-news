@@ -540,7 +540,7 @@ function itemHTML(c,it,i,hidden,withCat){
 var QUOTES = [
   {n:"Bitcoin",    d:"in Euro",                                symbol:"KRAKEN:BTCEUR"},
   {n:"Solana",     d:"in Euro",                                symbol:"KRAKEN:SOLEUR"},
-  {n:"MSCI World", d:"ETF iShares Core MSCI World, in Euro",   symbol:"GETTEX:EUNL"},
+  {n:"MSCI World", d:"iShares-ETF, in Euro",                  symbol:"GETTEX:EUNL"},
   {n:"Gold",       d:"Feinunze, in Euro",                      symbol:"OANDA:XAUEUR"}
 ];
 var QUOTES_FOOT="Kurse und Diagramme von TradingView. MSCI World: Kurs eines ETFs auf den Index, nicht der Indexstand.";
@@ -550,7 +550,7 @@ function quotesShow(){
     return '<div class="label quote"><b>'+esc(q.n)+'</b> '+esc(q.d)+'</div><div class="group quotebox"><tv-mini-chart symbol="'+esc(q.symbol)+'" transparent><div class="item"><div class="isum">Lade Kurs …</div></div></tv-mini-chart></div>';
   }).join("");
   if($("tvwidgets")) return;
-  var s=document.createElement("script"); s.id="tvwidgets"; s.type="module"; s.src="https://www.tradingview-widget.com/w/de/tv-mini-chart.js";
+  var s=document.createElement("script"); s.id="tvwidgets"; s.type="module"; s.src="https://widgets.tradingview-widget.com/w/de_DE/tv-mini-chart.js";
   s.onerror=function(){ s.remove(); document.querySelectorAll(".quotebox .isum").forEach(function(x){ x.textContent="Kurs konnte nicht geladen werden."; }); };
   document.body.appendChild(s);
 }
