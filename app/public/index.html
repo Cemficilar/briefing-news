@@ -230,6 +230,9 @@ body.d-ticker .item.tk+.item.tk::before{left:66px}
 .fm .tm.lose{color:var(--label2)}
 .fm .tm.lose .sc{font-weight:500}
 .fm.live .tm .sc{color:var(--red)}
+.flink{display:block;width:100%;padding:12px 16px;font-size:16px;text-align:left;color:var(--blue);text-decoration:none}
+.group .fussballde_widget{min-height:120px}
+.group .fussballde_widget iframe{display:block;width:100%;border:0}
 .tab{min-width:0}
 
 /* Seitenwechsel & Pull-to-Refresh */
@@ -443,7 +446,7 @@ function render(anim){
 
   if(searching){ $("segwrap").innerHTML=""; $("main").innerHTML=searchHTML(state.q); }
   else if(tab.id==="home"){ $("segwrap").innerHTML=""; $("main").innerHTML=homeHTML(); }
-  else if(tab.kind==="football"){ fbLoad(false); $("segwrap").innerHTML=fbSegHTML(); $("main").innerHTML=fbHTML(); }
+  else if(tab.kind==="football"){ fbLoad(false); $("segwrap").innerHTML=fbSegHTML(); $("main").innerHTML=fbHTML(); fbClubsLoad(); }
   else{
     var cats=tab.cats.map(catById).filter(Boolean);
     var cur=state.seg[tab.id]||cats[0].id;
@@ -454,7 +457,7 @@ function render(anim){
     return '<button class="tab'+(t.id===tab.id?' on':'')+'" data-tab="'+t.id+'" aria-label="'+t.label+'"'+(t.id===tab.id?' aria-current="page"':'')+'><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">'+t.icon+'</svg>'+t.label+'</button>';
   }).join("");
   if(anim){ var m=$("main"); m.classList.remove("enter"); void m.offsetWidth; m.classList.add("enter"); }
-  if(!searching&&tab.kind==="football"){ $("foot").innerHTML="Spiele: Bundesliga, Champions League, Deutschland, Türkei · Daten von ESPN, aktualisiert sich live.<br>Zeiten in MEZ."; return; }
+  if(!searching&&tab.kind==="football"){ $("foot").innerHTML="Spiele: Bundesliga, Champions League, Deutschland, Türkei · Daten von ESPN, aktualisiert sich live. Gronau: FUSSBALL.DE.<br>Zeiten in MEZ."; return; }
   $("foot").innerHTML="Meldungen der letzten "+(d.windowHours||48)+" Stunden · aktualisiert sich alle "+AUTO_REFRESH_MIN+" Minuten.<br>Wichtige Themen mit mehreren Quellen geprüft; Widersprüche orange markiert. Zeiten in MEZ.";
 }
 /* Die 5 wichtigsten Punkte: Wichtigkeit > Anzahl Quellen > Aktualität, höchstens 2 pro Kategorie */
@@ -563,7 +566,13 @@ var FB_TEAMS = [
   {k:"de", name:"Deutschland", id:481, color:"#111111"},
   {k:"tr", name:"Türkei",      id:465, color:"#e30a17"}
 ];
-var FB_SEGS = [{k:"all",l:"Alle"},{k:"bl",l:"Bundesliga"},{k:"cl",l:"CL"},{k:"de",l:"DE"},{k:"tr",l:"TR"}];
+var FB_SEGS = [{k:"all",l:"Alle"},{k:"bl",l:"Bundesliga"},{k:"cl",l:"CL"},{k:"de",l:"DE"},{k:"tr",l:"TR"},{k:"gro",l:"Gronau"}];
+/* Vereine aus Gronau: offizielle Widgets von FUSSBALL.DE, denn automatisches Auslesen verbieten die Nutzungsbedingungen (dfb.de/nutzungsbedingungen).
+   widget = data-id aus dem Einbettungscode, erstellt für briefing-cem.web.app. Ohne widget erscheint nur der Link. */
+var FB_CLUBS = [
+  {n:"SG Gronau", widget:"4a6c850c-d633-4dad-b784-45e1cdc29bd2", url:"https://www.fussball.de/mannschaft/sg-gronau-sg-gronau-westfalen/-/saison/2627/team-id/011MIDAAVC000000VTVG0001VTR8C1K7"},
+  {n:"Turo d'Izlo II", widget:"5dd5f5d5-22db-4c11-9588-9c09e2aaad94", url:"https://www.fussball.de/mannschaft/fc-turo-d%27izlo-aramaeer-gronau-ii-turo-d%27izlo--aramaeischer-kv-westfalen/-/saison/2627/team-id/027N4GLTIG000000VS5489B2VSOPA3SJ"}
+];
 function ymd(d){ return new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d); }
 function fbScore(c){ var s=c.score; if(s&&typeof s==="object") s=s.displayValue!=null?s.displayValue:s.value; return (s===undefined||s===null||s==="")?null:String(s); }
 function fbLogo(t){ var u=t.logo||(t.logos&&t.logos[0]&&t.logos[0].href)||""; return /^https:\/\//.test(u)?u:""; }
@@ -614,7 +623,7 @@ function fbLoad(force){
     res.forEach(function(arr,i){ (arr||[]).forEach(function(m){ if(!m) return; var id=m.key+"|"+m.id, isSched=full&&i>=jobs.length-FB_TEAMS.length; if(isSched&&(FB_MAP[id]||fresh[id])) return; FB_MAP[id]=m; fresh[id]=1; }); });
     if(ok){ FB.data=Object.keys(FB_MAP).map(function(k){return FB_MAP[k];}); FB.ts=Date.now(); if(full) FB.full=Date.now(); FB.err=false; } else FB.err=true;
     var sig=JSON.stringify(FB.data||[])+FB.err; FB.chg=sig!==FB.sig; FB.sig=sig;
-  }).catch(function(){ FB.err=true; }).then(function(){ FB.loading=false; if(curTab().kind==="football"&&(FB.chg||FB.chg===undefined)) render(); });
+  }).catch(function(){ FB.err=true; }).then(function(){ FB.loading=false; if(curTab().kind==="football"&&FB.seg!=="gro"&&(FB.chg||FB.chg===undefined)) render(); });
 }
 function dayLabel(t){
   var k=ymd(new Date(t)), today=ymd(new Date());
@@ -636,7 +645,19 @@ function fbRow(m){
   function team(s,lose,score){ return '<div class="tm'+(lose?' lose':'')+'">'+(s.logo?'<img src="'+esc(s.logo)+'" alt="" loading="lazy">':'<i class="nologo"></i>')+'<span class="nm">'+esc(s.name)+'</span><span class="sc">'+(m.state==="pre"?"":esc(score==null?"":score))+'</span></div>'; }
   return '<div class="fm'+(live?' live':'')+'"><div class="when"><b>'+(live?'<i class="livedot"></i>':'')+esc(fbStatus(m))+'</b>'+(m.state==="pre"&&m.name!=="STATUS_POSTPONED"||done?esc(dayLabel(m.t)):'')+(live?'Live':'')+'</div><div class="teams">'+team(m.home,hl,hs)+team(m.away,al,as)+'</div></div>';
 }
+function fbClubsHTML(){
+  return FB_CLUBS.map(function(c){
+    return '<div class="label fcomp" style="margin-top:20px"><i style="background:#1a7f37"></i>'+esc(c.n)+' · Kreisliga C</div><div class="group">'+(c.widget?'<div class="fussballde_widget" data-id="'+esc(c.widget)+'" data-type="team-matches"></div>':'')
+      +'<a class="flink" href="'+esc(c.url)+'" target="_blank" rel="noopener">Spielplan und Ergebnisse auf FUSSBALL.DE</a></div>';
+  }).join("");
+}
+function fbClubsLoad(){ // Das Skript von FUSSBALL.DE füllt die Widgets beim Start, deshalb nach jedem Neuzeichnen neu laden
+  if(!document.querySelector("#main .fussballde_widget")) return;
+  var old=$("fbwidgets"); if(old) old.remove();
+  var s=document.createElement("script"); s.id="fbwidgets"; s.src="https://www.fussball.de/widgets.js"; document.body.appendChild(s);
+}
 function fbHTML(){
+  if(FB.seg==="gro") return fbClubsHTML();
   if(!FB.data) return '<div class="group"><div class="item"><div class="isum">'+(FB.err?'Fußballdaten konnten nicht geladen werden. Zum Wiederholen nach unten ziehen.':'Lade Spiele …')+'</div></div></div>';
   var now=Date.now(), seg=FB.seg, html="";
   function win(m){
@@ -667,6 +688,7 @@ function fbHTML(){
     html+='<div class="label fcomp" style="margin-top:20px"><i style="background:'+g.c+'"></i>'+esc(title)+'</div><div class="group">'+sub("Spielplan",upc)+sub("Ergebnisse",res)+'</div>';
   });
   if(!html) html='<div class="group"><div class="item"><div class="isum">Keine Spiele in diesem Zeitraum.</div></div></div>';
+  if(seg==="all") html+='<div class="label fcomp" style="margin-top:20px"><i style="background:#1a7f37"></i>Gronau</div><div class="group"><button class="flink" data-fseg="gro">Spiele von '+FB_CLUBS.map(function(c){return esc(c.n)}).join(" und ")+'</button></div>';
   return html;
 }
 function fbSegHTML(){
