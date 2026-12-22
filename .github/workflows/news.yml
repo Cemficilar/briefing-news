@@ -26,6 +26,59 @@ jobs:
           git add newsbot/data/news.json
           git diff --cached --quiet || (git commit -m "News aktualisiert" && git push)
 
+  # Spricht das Update für 8 und 20 Uhr und legt es im Branch "audio" ab. Jeder Lauf erneuert das nächste Update.
+  audio:
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    concurrency:
+      group: audio
+    env:
+      MODELL: sherpa-onnx-supertonic-3-tts-int8-2026-05-11
+      MODELL_SHA256: 82fa96f91c4ef8abaae3a14a3f4153facf88bed821d1f7331cec2700f432c427
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r newsbot/requirements-audio.txt
+      - name: Stimme aus dem Zwischenspeicher holen
+        id: stimme
+        uses: actions/cache@v4
+        with:
+          path: ${{ env.MODELL }}
+          key: ${{ env.MODELL }}
+      - name: Stimme herunterladen
+        if: steps.stimme.outputs.cache-hit != 'true'
+        run: |
+          curl -fsSL --retry 3 -o stimme.tar.bz2 "https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/$MODELL.tar.bz2"
+          echo "$MODELL_SHA256  stimme.tar.bz2" | sha256sum -c
+          tar xjf stimme.tar.bz2
+      - name: Bisherige Updates holen
+        run: |
+          mkdir -p audio
+          if git ls-remote --exit-code origin refs/heads/audio; then
+            git fetch --depth 1 origin audio
+            git archive FETCH_HEAD | tar x -C audio
+          fi
+      - run: python newsbot/scripts/build_audio.py audio "$MODELL"
+      - name: Audio speichern
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # Der Branch "audio" hat immer nur einen Commit, damit das Repository nicht mit jeder Aufnahme wächst.
+          cd audio
+          git init -q -b audio
+          git config user.name "briefing-bot"
+          git config user.email "briefing-bot@users.noreply.github.com"
+          git add -A
+          git commit -qm "Audio-Update aktualisiert"
+          git push -qf "https://x-access-token:$GH_TOKEN@github.com/$GITHUB_REPOSITORY.git" audio
+
   # Startet nach der Wartezeit den nächsten Lauf. Braucht keinen persönlichen Zugangsschlüssel.
   # Die Wartezeit (58 Minuten) steht in den Einstellungen: Settings > Environments > stundentakt.
   naechster-lauf:

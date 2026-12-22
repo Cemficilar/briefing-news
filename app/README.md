@@ -1,5 +1,5 @@
 # Briefing App
-Die App besteht aus `public/index.html` (Oberfläche und Logik), `public/config.js` (Adresse der Nachrichten) und `public/data/news.json` (Ersatzdaten, falls die Nachrichten nicht erreichbar sind).
+Die App besteht aus `public/index.html` (Oberfläche und Logik), `public/config.js` (Adressen der Nachrichten und des Audio-Updates) und `public/data/news.json` (Ersatzdaten, falls die Nachrichten nicht erreichbar sind).
 Sie läuft auf Firebase Hosting im Projekt `briefing-cem`: https://briefing-cem.web.app
 
 Veröffentlichen, im Ordner `app`:
