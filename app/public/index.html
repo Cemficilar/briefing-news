@@ -571,7 +571,7 @@ var FB_SEGS = [{k:"all",l:"Alle"},{k:"bl",l:"Bundesliga"},{k:"cl",l:"CL"},{k:"de
    widget = data-id aus dem Einbettungscode, erstellt für briefing-cem.web.app. Ohne widget erscheint nur der Link. */
 var FB_CLUBS = [
   {n:"SG Gronau", widget:"", url:"https://www.fussball.de/mannschaft/sg-gronau-sg-gronau-westfalen/-/saison/2627/team-id/011MIDAAVC000000VTVG0001VTR8C1K7"},
-  {n:"Turo d'Izlo II", widget:"", url:"https://www.fussball.de/mannschaft/fc-turo-d%27izlo-aramaeer-gronau-ii-turo-d%27izlo--aramaeischer-kv-westfalen/-/saison/2627/team-id/027N4GLTIG000000VS5489B2VSOPA3SJ"}
+  {n:"Turo d'Izlo II", widget:"5dd5f5d5-22db-4c11-9588-9c09e2aaad94", url:"https://www.fussball.de/mannschaft/fc-turo-d%27izlo-aramaeer-gronau-ii-turo-d%27izlo--aramaeischer-kv-westfalen/-/saison/2627/team-id/027N4GLTIG000000VS5489B2VSOPA3SJ"}
 ];
 function ymd(d){ return new Intl.DateTimeFormat("en-CA",{timeZone:TZ,year:"numeric",month:"2-digit",day:"2-digit"}).format(d); }
 function fbScore(c){ var s=c.score; if(s&&typeof s==="object") s=s.displayValue!=null?s.displayValue:s.value; return (s===undefined||s===null||s==="")?null:String(s); }
