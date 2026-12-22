@@ -136,6 +136,15 @@ main{padding:4px 16px 16px}
 .flag{width:7px;height:7px;border-radius:4px;background:var(--orange);display:inline-block;margin-left:4px}
 
 /* 60-Sekunden-Karte */
+.audio{display:flex;align-items:center;gap:14px;background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);margin-top:14px;padding:14px 16px}
+.audio .play{flex:none;width:52px;height:52px;border-radius:26px;display:grid;place-items:center;background:var(--blue);color:#fff;transition:transform .35s var(--spring),opacity .2s}
+.audio .play:active{transform:scale(.92)}
+.audio .play[disabled]{opacity:.45}
+.audio .play svg{width:26px;height:26px}
+.audio .ab{flex:1;min-width:0}
+.audio .at{font-size:17px;font-weight:600}
+.audio .as{font-size:13px;color:var(--label2);font-variant-numeric:tabular-nums;margin-top:1px}
+.audio input{display:block;width:100%;height:24px;margin:2px 0 -6px;accent-color:var(--blue)}
 .brief{background:var(--card);border-radius:var(--r);box-shadow:var(--shadow);overflow:hidden;margin-top:14px}
 .briefhead{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:14px 16px 6px}
 .briefhead .bt{font-size:20px;font-weight:700;letter-spacing:.004em}
@@ -486,7 +495,7 @@ function briefPick(){
 function homeHTML(){
   var d=state.data, pick=briefPick(), top=pick.top, rest=pick.rest, open=!!state.open._home;
   rest.sort(function(a,b){return new Date(b.it.time)-new Date(a.it.time)});
-  var h='<section class="brief" aria-label="Das Wichtigste in 60 Sekunden"><div class="briefhead"><span class="bt">In 60 Sekunden</span><span class="bs">'+top.length+' Punkte · '+esc(hhmm(d.generatedAt))+' Uhr</span></div><ol>'+
+  var h=audioHTML()+'<section class="brief" aria-label="Das Wichtigste in 60 Sekunden"><div class="briefhead"><span class="bt">In 60 Sekunden</span><span class="bs">'+top.length+' Punkte · '+esc(hhmm(d.generatedAt))+' Uhr</span></div><ol>'+
     top.map(function(x,i){
       var n=(x.it.sources||[]).length;
       return '<li><button class="bi" data-cat="'+x.c.id+'" data-i="'+x.c.items.indexOf(x.it)+'"><span class="bn" style="background:'+tint(x.c.tint)+'">'+(i+1)+'</span>'+
@@ -765,7 +774,7 @@ function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("show"
     if(sheetOpen()||e.touches.length!==1||busy) return;
     dx=e.touches[0].clientX-x0; dy=e.touches[0].clientY-y0;
     if(!mode){
-      if(Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.6 && !e.target.closest(".chips,.seg")) mode="swipe";
+      if(Math.abs(dx)>12&&Math.abs(dx)>Math.abs(dy)*1.6 && !e.target.closest(".chips,.seg,input")) mode="swipe";
       else if(dy>8&&window.scrollY<=0&&Math.abs(dy)>Math.abs(dx)) mode="pull";
       else if(Math.abs(dy)>12) mode="scroll";
     }
@@ -790,6 +799,75 @@ function toast(msg){ var t=$("toast"); t.textContent=msg; t.classList.add("show"
   },{passive:true});
 })();
 
+/* ---------- Audio-Update (8 und 20 Uhr) ---------- */
+/* Der Player lebt außerhalb der Seite, damit er beim Neuzeichnen und beim Tabwechsel weiterläuft. */
+var AU={url:(window.BRIEFING_AUDIO_URL||"").trim(), list:[], cur:null, blob:null, busy:"", failed:false, pausedAt:0, el:new Audio()};
+var PLAY_I='<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.2v13.6a.8.8 0 0 0 1.2.7l10.6-6.8a.8.8 0 0 0 0-1.4L9.2 4.5A.8.8 0 0 0 8 5.2z"/></svg>';
+var PAUSE_I='<svg viewBox="0 0 24 24" fill="currentColor"><rect x="6.5" y="5" width="4" height="14" rx="1.2"/><rect x="13.5" y="5" width="4" height="14" rx="1.2"/></svg>';
+function mmss(s){ s=Math.max(0,Math.round(s||0)); return Math.floor(s/60)+":"+("0"+s%60).slice(-2); }
+function auHour(u){ return +new Intl.DateTimeFormat("de-DE",{timeZone:TZ,hour:"numeric",hourCycle:"h23"}).formatToParts(new Date(u.slot)).filter(function(p){return p.type==="hour"})[0].value; }
+function auTitle(u){ return auHour(u)<12?"Dein Morgen-Update":"Dein Abend-Update"; }
+function auDay(u){
+  var d=ymd(new Date(u.slot)), t=ymd(new Date());
+  if(d===t) return "Heute";
+  if(d===ymd(new Date(Date.now()-864e5))) return "Gestern";
+  return new Intl.DateTimeFormat("de-DE",{timeZone:TZ,day:"numeric",month:"long"}).format(new Date(u.slot));
+}
+function auSub(u){
+  var e=AU.el;
+  if(AU.failed) return "Nicht geladen, zum Wiederholen tippen";
+  if(!e.paused||e.currentTime>0) return mmss(e.currentTime)+" von "+mmss(e.duration||u.seconds);
+  return auDay(u)+", "+auHour(u)+" Uhr · "+mmss(u.seconds)+" Min.";
+}
+function audioHTML(){
+  var u=AU.cur, e=AU.el; if(!u) return "";
+  var on=!e.paused, started=on||e.currentTime>0;
+  return '<section class="audio" id="audio" aria-label="'+auTitle(u)+'"><button class="play" id="auplay" aria-label="'+(on?"Pause":"Abspielen")+'"'+(AU.blob||AU.failed?'':' disabled')+'>'+(on?PAUSE_I:PLAY_I)+'</button>'+
+    '<div class="ab"><div class="at">'+auTitle(u)+'</div><div class="as" id="ausub">'+esc(auSub(u))+'</div>'+
+    (started?'<input type="range" id="auseek" aria-label="Position" min="0" max="'+Math.round(e.duration||u.seconds)+'" value="'+Math.round(e.currentTime)+'">':'')+'</div></section>';
+}
+function auDraw(){ var x=$("audio"); if(x) x.outerHTML=audioHTML(); else if(AU.cur&&state.data&&state.tab==="home"&&!state.q) render(); }
+/* Neuestes Update, dessen Uhrzeit erreicht ist. Ein laufendes oder eben erst angehaltenes wird nicht ersetzt. */
+function auPick(){
+  var now=Date.now(), u=AU.list.filter(function(x){return new Date(x.slot)<=now}).sort(function(a,b){return new Date(b.slot)-new Date(a.slot)})[0];
+  if(!u||!AU.el.paused||(AU.el.currentTime>0&&now-AU.pausedAt<10*60000)) return;
+  if(AU.cur&&AU.cur.file===u.file&&(AU.blob||AU.busy===u.file)) return;
+  if(AU.cur&&AU.cur.slot===u.slot&&AU.blob) return;
+  AU.cur=u; AU.failed=false; AU.busy=u.file;
+  if(AU.blob){ URL.revokeObjectURL(AU.blob); AU.blob=null; }
+  auDraw();
+  /* Vorab laden: Das iPhone spielt nur ab, wenn der Ton beim Tippen schon da ist. */
+  fetch(AU.url+u.file).then(function(r){ if(!r.ok) throw new Error(r.status); return r.arrayBuffer(); }).then(function(b){
+    if(AU.busy!==u.file) return;
+    AU.blob=URL.createObjectURL(new Blob([b],{type:"audio/mpeg"})); AU.el.src=AU.blob; AU.busy=""; auDraw();
+  }).catch(function(){ if(AU.busy===u.file){ AU.busy=""; AU.failed=true; auDraw(); } });
+}
+function auLoad(){
+  if(!AU.url) return;
+  fetch(AU.url+"audio.json?t="+Date.now(),{cache:"no-store"}).then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function(d){ AU.list=(d&&d.updates)||[]; auPick(); }).catch(function(){ if(AU.cur&&!AU.blob&&!AU.busy){ AU.failed=true; auDraw(); } });
+}
+function auToggle(){
+  if(AU.failed){ AU.failed=false; auDraw(); auLoad(); return; }
+  if(!AU.blob) return;
+  if(!AU.el.paused){ AU.el.pause(); return; }
+  if("mediaSession" in navigator&&window.MediaMetadata) navigator.mediaSession.metadata=new MediaMetadata({title:auTitle(AU.cur),artist:"Briefing",artwork:[{src:"icon-180.png",sizes:"180x180",type:"image/png"}]});
+  AU.el.play().catch(function(){ toast("Abspielen fehlgeschlagen"); });
+}
+AU.el.preload="auto";
+["play","pause"].forEach(function(n){ AU.el.addEventListener(n,auDraw); });
+AU.el.addEventListener("pause",function(){ AU.pausedAt=Date.now(); });
+AU.el.addEventListener("ended",function(){ AU.el.currentTime=0; auDraw(); });
+AU.el.addEventListener("seeked",function(){ if(AU.el.paused) auDraw(); });
+AU.el.addEventListener("timeupdate",function(){
+  var s=$("ausub"), r=$("auseek"); if(!s||!AU.cur) return;
+  s.textContent=auSub(AU.cur); if(r&&!AU.drag) r.value=Math.round(AU.el.currentTime);
+});
+$("main").addEventListener("click",function(ev){ if(ev.target.closest("#auplay")) auToggle(); });
+$("main").addEventListener("input",function(ev){ if(ev.target.id==="auseek"){ AU.drag=true; $("ausub").textContent=mmss(ev.target.value)+" von "+mmss(AU.el.duration); } });
+$("main").addEventListener("change",function(ev){ if(ev.target.id==="auseek"){ AU.drag=false; AU.el.currentTime=+ev.target.value; } });
+setInterval(auPick,20000);
+
 /* ---------- Daten laden ---------- */
 function seed(){ try{ return JSON.parse($("seed").textContent); }catch(e){ return null; } }
 function newHighItems(){
@@ -811,6 +889,7 @@ function getJSON(url){
 function load(fromRefresh){
   if(fromRefresh){ FB.ts=0; FB.full=0; }
   var btn=$("refresh"); btn.classList.add("spin");
+  auLoad();
   var p = REMOTE_URL ? getJSON(REMOTE_URL).catch(function(){ return getJSON(LOCAL_URL); }) : getJSON(LOCAL_URL);
   return p
     .then(function(d){ state.lastLoad=Date.now(); state.lastCheck=state.lastLoad; setData(d,fromRefresh); })
