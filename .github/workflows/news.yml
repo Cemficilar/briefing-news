@@ -1,16 +1,18 @@
 name: News aktualisieren
 on:
   schedule:
-    - cron: "7 5-22 * * *"   # stündlich (UTC) – deckt 6–23 Uhr MEZ ab
+    # Nur Absicherung: GitHub lässt viele dieser Starts aus. Den Stundentakt hält der Job "naechster-lauf".
+    - cron: "7 5-22 * * *"
   workflow_dispatch: {}
-permissions:
-  contents: write
-concurrency:
-  group: news
-  cancel-in-progress: true
+permissions: {}
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: news
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -23,3 +25,33 @@ jobs:
           git config user.email "briefing-bot@users.noreply.github.com"
           git add newsbot/data/news.json
           git diff --cached --quiet || (git commit -m "News aktualisiert" && git push)
+
+  # Startet nach der Wartezeit den nächsten Lauf. Braucht keinen persönlichen Zugangsschlüssel.
+  # Die Wartezeit (58 Minuten) steht in den Einstellungen: Settings > Environments > stundentakt.
+  naechster-lauf:
+    needs: build
+    if: always() && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: stundentakt
+    permissions:
+      actions: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Nächsten Lauf starten
+        run: |
+          # Nur der neueste Lauf macht weiter, sonst entstünden mehrere Ketten nebeneinander.
+          neueste=$(gh api "repos/$GH_REPO/actions/workflows/news.yml/runs?branch=main&per_page=1" --jq '.workflow_runs[0].run_number')
+          if [ "$neueste" -gt "$GITHUB_RUN_NUMBER" ]; then
+            echo "Lauf $neueste ist neuer und hält den Takt. Hier ist nichts zu tun."
+            exit 0
+          fi
+          # Ohne Wartezeit würden sich die Läufe pausenlos gegenseitig starten.
+          start=$(gh api "repos/$GH_REPO/actions/runs/$GITHUB_RUN_ID" --jq '.run_started_at')
+          minuten=$(( ($(date +%s) - $(date -d "$start" +%s)) / 60 ))
+          if [ "$minuten" -lt 45 ]; then
+            echo "::warning::Die Wartezeit fehlt. Bitte unter Settings > Environments > stundentakt einen Wait timer von 58 Minuten eintragen."
+            exit 0
+          fi
+          gh workflow run news.yml --ref main
