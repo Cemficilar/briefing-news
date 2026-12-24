@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T00:27:36+01:00",
+ "generatedAt": "2026-12-24T01:11:54+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -43,7 +43,7 @@
       },
       {
        "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8wbUE4NzdwMU1BVEFXLXFVcTJ5S2REOWJ6LXo0aG1wU2R3RkxUMUlzTnFRUFpBWTYweUJsaVl3cTdJSGVRVU5yY2hTemE2N3h2bFIyaHF6VU9hV3JMZ2NMelNuVUplY09CSXV1X1ctOA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdlRvVkdDMXNpMnVJRUJ1cTBpWE1pUWliU2lMQldxLXFyZ2tJV0hVRjY5MDBZMFF5RDQ2eWctN3I3R2hXUDROR294eFpYcFlpb2s0ODhsX3dPaUZaQ08zUmRFVmpGLWtGRTQwYjFJZG9qSUE0ckhoQ203YkRZbHA0OXFCbm9IVXJm?oc=5"
       },
       {
        "name": "CoinMarketCap",
@@ -238,22 +238,43 @@
    "tint": "green",
    "items": [
     {
-     "title": "iShares Core DAX® ETF legt zu",
-     "summary": "Berichtet von Finanzen.net, Börse Express, aktien.news.",
-     "time": "2026-12-24T00:25:32+01:00",
+     "title": "Kurs des iShares S&P 500 Information Technology Sector ETF verteuert sich",
+     "summary": "Berichtet von Finanzen.net, ECOreporter.de, Börse Express.",
+     "time": "2026-12-24T00:27:32+01:00",
      "importance": "high",
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWRqa3BTZDF5OFpmZTA4VGtUNkFENEFJOUduX1dmdGtaaGprLUp0dHBWU3E3dlpTZ042YjNsRE1RNEp2N3R4TXFFemhOaWxoZGlXMlcwMGRyZThpZXpFa25hM1ZSYkdjN2Zid3k0dkxFemVENDQ2alBlLWlzRGxaZGp2WkFFZ3ZnODBDXzZfMWxlalI1MHpmc2JucExUbjQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdHVxcUgzLXBueGd1Z1ZqSUJ0T3ViRVB0MG1ZaGxxamN6WEtFN0txT2VaakRMMjlXWjJvb3c0RUY5ZzFWWGRxYVU2Qkhpc0ZSN3AzS255XzNrSXc4cVFUdWJQRTZFQlAzWjV0X2RST2xhaktUZGMtNF82MTkyR2pZSUhySlh3ZVdzZV9pZWRFelk0SEFoWFdZeXhheTdHaXhl?oc=5"
+      },
+      {
+       "name": "ECOreporter.de",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1h6dFJSelg1bDBWcjNFWHR2ZDRocTVqcWxWWm9iOEZxVVppejNrdHhpV056WmtFdkVjMFFFZWZQOUJVc3NPdVo0aVJ0bk9CRzY2VnVINjVNVGdDN3RkajctdERkdXd4TW4zUlloNlNQN3g3S255SDlqTjA1aGYtZmFiYmpIZ3l1VnY1Uzk5b0lGUW5sQjBz?oc=5"
       },
       {
        "name": "Börse Express",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaU5IUm5PSTU0OGZHQS1jUUVoMnNMUXJxUndHQlRfNXk5cWI1cjA0NXpJSDUzWUk5eEJWQWU2dkFETFNkYzRoUC1oZkQzcnRBdU5vb3NiQXdiakwyYkdIUExPTWk3S053UnUwQnkwZXVUX1RpblQtc1F0TUlkMlRyUnZwcEYxVnFLbnk0eWxxOW9Ma3J3QUhFdno2c1ZNdEtYaXg2WGhMS0FGWWdMQ3c?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Vanguard FTSE All-World Acc ETF: 0,7% Plus nach Chip-Ausverkauf",
+     "summary": "Berichtet von Börse Express, Finanzen.net, Kapitalmarktexperten.",
+     "time": "2026-12-24T00:25:45+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEtHSmc1MnNMSlFXNEQ3QXJ4amczbFpSbUp4YkIzQUxNR0Jpa0FtMHZnZTFCck5PS1dHQ1NrSkg4YVprWFdzcktVRUdmY2F6ZzhHc05TbS1aVmxLeHJBWFJRdm5vN192THNTOTdkZFdickl5Tm01Qk5raXJYYWE1UlA1dE5feDI4aFhxQzNGajV4U2FPOWlCLUZodVFzMXhKbmlzRjhPRk8xVld5TVR6eDFGaGQ1cGxzbV84WQ?oc=5"
       },
       {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEZTbXR3WWdPVi01a3JSTUhZZGZjQjZvRU5sMy1hQmcxaklpeWl5NTNiR0k4X2Q1aVJEUmUzMi1hTTgxMkJ1MnVoRHVNcFpJQi1pWkVHdWE3aVFpMmMtSUpOdjUtV0YwNnRXUzlKWS1hTng2OWhjVmxYT3VDWlNxVnQ3TkhPN00wNFRSSjlPbllneW55MHM3S3FB?oc=5"
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdy1sSEhmY1p0c3lfQUh1NnAwdVc5RjZUNi0wVmRheldxSTNydmlsRTEyUllKeHQ3UWZyRElYVVBoWnowcEVFT3BfSFoxdXFBUWJuT3FNVWhhdzlKRmdTRTM4XzNoNUZPNFJ2b2ZmRjFhOE5QcHN2cVd2ZHg1RFhVTktHbTk2RU5OU3JabXE2QVJ5UUxjSGRlM1djbzUwN3lY?oc=5"
+      },
+      {
+       "name": "Kapitalmarktexperten",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamg4RlZIZng4MF96anFPcW04Rk9xT3UwbTJNOU9LamtpQlFiVTBtOGpaajlTNHVhUGhsSnVfM0JBZWFyNEJyX25hMHlacHFXbFh1TmhPbXM0RTRGZ2tMWTZZSkdNRW81UzlROVZzOXZuSTN0QUFkNFYwa3JvSjMtRTM5bUZxa0FLZ0FnaU5acGdNQktzRFhnaFpmRlQxdw?oc=5"
       }
      ],
      "verified": true
@@ -280,35 +301,18 @@
      "verified": true
     },
     {
-     "title": "iShares MSCI World Small ETF in Grün",
-     "summary": "Berichtet von ECOreporter.de, Finanzen.net.",
+     "title": "iShares Core DAX® ETF legt zu",
+     "summary": "Berichtet von Finanzen.net, aktien.news.",
      "time": "2026-12-24T00:25:32+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "ECOreporter.de",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN1h6dFJSelg1bDBWcjNFWHR2ZDRocTVqcWxWWm9iOEZxVVppejNrdHhpV056WmtFdkVjMFFFZWZQOUJVc3NPdVo0aVJ0bk9CRzY2VnVINjVNVGdDN3RkajctdERkdXd4TW4zUlloNlNQN3g3S255SDlqTjA1aGYtZmFiYmpIZ3l1VnY1Uzk5b0lGUW5sQjBz?oc=5"
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRzJfN0Z0WTUyODdvUF9JYUdMSDZuU0VmdG1hVjdwVUQ4ZlYxOUtrOV9wcTFKREl5eDh6UU9GU3pXYVFOYUZhdmRTV2gzbkV4V0h6cWRqZC1tdFZQOUphN3F2RG0yZE50MGZVVlRPN0V1eHlEbE1nRmd0WThGTWRLM2tqUERYNlhDX0pyb244TF9lbHlZNlVmWnV2cU8?oc=5"
       },
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYk9YNjZEXzdIUzZ2UGFMdVJjN3U0TmpOeFBSU3IzejZQOWtDSkFQcjVZb1BlWjRnaTAtQnJiZ1lRYWphVHhuNlRhTHk3LXVwWjBqenFGRzNTa19fRGlWLTJSOGowTGhxSjZNbGxCZ2lQa2RYemRKd2RyUERqZGFKMVJwM2piSDhQY1NLdElrQWVGSFNYWDUyZXNYUHA4UjVDV2pYcjQ0NA?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Vanguard FTSE All-World Acc ETF: Weltaktien bügeln den Rücksetzer aus",
-     "summary": "Berichtet von Börse Express, Finanzen.net.",
-     "time": "2026-12-23T21:19:05+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxObEtHSmc1MnNMSlFXNEQ3QXJ4amczbFpSbUp4YkIzQUxNR0Jpa0FtMHZnZTFCck5PS1dHQ1NrSkg4YVprWFdzcktVRUdmY2F6ZzhHc05TbS1aVmxLeHJBWFJRdm5vN192THNTOTdkZFdickl5Tm01Qk5raXJYYWE1UlA1dE5feDI4aFhxQzNGajV4U2FPOWlCLUZodVFzMXhKbmlzRjhPRk8xVld5TVR6eDFGaGQ1cGxzbV84WQ?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdy1sSEhmY1p0c3lfQUh1NnAwdVc5RjZUNi0wVmRheldxSTNydmlsRTEyUllKeHQ3UWZyRElYVVBoWnowcEVFT3BfSFoxdXFBUWJuT3FNVWhhdzlKRmdTRTM4XzNoNUZPNFJ2b2ZmRjFhOE5QcHN2cVd2ZHg1RFhVTktHbTk2RU5OU3JabXE2QVJ5UUxjSGRlM1djbzUwN3lY?oc=5"
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTEZTbXR3WWdPVi01a3JSTUhZZGZjQjZvRU5sMy1hQmcxaklpeWl5NTNiR0k4X2Q1aVJEUmUzMi1hTTgxMkJ1MnVoRHVNcFpJQi1pWkVHdWE3aVFpMmMtSUpOdjUtV0YwNnRXUzlKWS1hTng2OWhjVmxYT3VDWlNxVnQ3TkhPN00wNFRSSjlPbllneW55MHM3S3FB?oc=5"
       }
      ],
      "verified": true
@@ -881,6 +885,23 @@
      "verified": true
     },
     {
+     "title": "OpenAI-Chef will US-Behörde zur KI-Regulierung",
+     "summary": "Berichtet von Der Tagesspiegel, Der Patriot.",
+     "time": "2026-12-24T01:06:51+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Der Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRzNhRzA2QmtWMEVEZlhFcEh6Szg5cndFQVZwT3kzTi02ZkVZYldnZDVhOWFiM0NSN0o5eVh3QldhUjlrdF9GaGJWenVMVGxQb0tCcHRoalFlQ21rWV9CSGV2QlZoYzlieTJDMF9pR3ozb3hjdmdxaTRpNGRvMFliRENKV2ZOdmF4QVpVYVk4V05UYmNMUXFiblFxTXgwSG9fTF9mUDVrTFRZMjlRLTVFXzlvY25yaWpndnlEbzBvNWR2MFpQVE5ITEJUT2dyZEk3?oc=5"
+      },
+      {
+       "name": "Der Patriot",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSF90RFV3c09jYWF4NGZsbExKNm9YM1kxM3YwbE9KY1MyWllPVU9rakt2eFRTQW5neUplTUJ1UVo4clQ1VW05N0dZODhacjJvSWtfUDZiT19kLVZ2elZNdVZZYVZXLXR1aEFiMjNySmxrUkluNGI1dE13X3NObWM3eXY1VDh5dk45V2Fpd1ZB?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Friend’s AI pendant is now $999 per month",
      "summary": "AI wearables and their subscription services are rarely cheap given their niche appeal, but Friend - the startup that famously plastered 11,000 ads all over the NYC subway to market its AI companionship pendant - is setting a new bar…",
      "time": "2026-12-23T15:03:21+01:00",
@@ -1022,20 +1043,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Autonomes Fahren: Robotaxis rollen bald durch Berlin",
-     "summary": "Das Start-up Verne bereitet zusammen mit Pony.ai und Uber Tests fahrerloser Taxis in Berlin vor. Bis Ende 2027 soll ein kommerzieller Dienst folgen.",
-     "time": "2026-12-23T12:43:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Fahrerlose-Taxis-Verne-und-Uber-planen-Tests-in-Berlin-11570689.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1062,16 +1069,16 @@
      "importance": "high",
      "sources": [
       {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-spd-ministerpraesidenten-werfen-kanzler-beim-afd-umgang-blockade-vor-a-abd0d9d2-9528-46ec-885d-8c96d27fa8b2#ref=rss"
-      },
-      {
        "name": "FAZ",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1A1VDZqUTdzWG1rMng5X3R0YUV4WDIwVUkxdm9hQTN1eVdTWTJPY0VmQ2NldFBQSkxJN3BxVzlIZ1JsTFFfaVRUWWtRT0N2SzhQTEhyMy13RVhHR25qREd2V1pHU1NfZFdyX3FRdjlfeFA2RVRNTG9adjFqa3NJRkk4X1k4V2ZfQmhMV1F4UHRqUWlNYnhTRTdTTXYyczc5U3hpRU5EY3FTVWRTenhCSGgzUVhseHhr?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPTFlueEhmWWI3eXVxM1JOeDJueWxPaC00M1FJcnFnWkE4S1lFMDN5bS1tMkhBQVh1OWYtbHRCUVFKdWxiUVhvQ2dOclV4WGYxRVB4NkNOd01MNVAwX2VjbENOWXRfenp5RndFNmVpWGk0aUZ0YWZneHd5OEV5cmZmd0lrX0l6ZHVfNGc2ZEFLNEVibXpEMWZjTzdjSEJ2NVVJeGRvRHlHM0Voakg5bUdYal9wUm9mTkM5Y2dRTmZUZWZHNEJHUUlDbi1xNWstSW9UenYzVkNZV2gyUE5IXzJIVEE1NkF6bUdDTTl6Q3Y1c2FRdw?oc=5"
       },
       {
        "name": "WELT",
        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQY083djMtaFFQRHEyWlhqUFNPS2ZnV1BaVUVmX2M4R2poUWdkZDJoNzYtWkwxTDY3VmFtVzd5ZUdYZ0diY3U5VEJFOGFQaVlwUW9CdFJhTjMtYVpiWHZQMlhNQy0zeDdKUFUwUHM3VXV2Vko1MUpVWC05T0RwVFBfeXFTa3djNVdfNjZLZ0t3R2NfZVNVN2pFckxMTjA3eFlRTnNYLXpucGUxeE1pVWQ1MEoya2JDNjNpdjRvZ3J5WmZ2dV82cEE1dTZYaFAwcU5Cd0xzMmplUnliMG81NlBIWXdncEtfUDBLOFgyM2liWHBJT0hRSlg1MTNwSXNJQWFLZ2U0WGNRd1BUTDE5bTUwNDM4a0FrQQ?oc=5"
+      },
+      {
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/joachim-gauck-frueherer-bundespraesident-stellt-fuehrungsfaehigkeit-von-friedrich-merz-infrage-a-9d83da7e-5098-48bd-a0c4-791fb809096f#ref=rss"
       },
       {
        "name": "Berliner Morgenpost",
@@ -1203,6 +1210,23 @@
      "verified": true
     },
     {
+     "title": "Seehofer enttäuscht von Merz: Vorwurf der Wortbrüche und leeren Ankündigungen",
+     "summary": "Berichtet von WELT, upday News.",
+     "time": "2026-12-24T00:32:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTmlNeExHVUVFdG5BN0ZTYzBZeUJlWTJVTUw5TXIxM3gzNUhudm9WVnZsZjZuamRDdnBaX3MyS0hYazJZamZvZWZKRkdvM1dKWE5UdEdiRUxKYUxFSXRRSXB5YlRINkc2LXFRaUhyck11NUZ0ZkZqRmFfdU53UC01VUFsN2xnQVN2U3FBNWkzS0N0NTJ4UzF1S0xRN1J0RUIyR252cEpDZmlja0pXZzFEc0hqS0t3eUFUbGpDcUV3ODJ5VmtKWmtFMWxidHF0aGhHMzlyQ3dPaFF4Y1JQQmM5R3VB?oc=5"
+      },
+      {
+       "name": "upday News",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOERvZFpHLVBSdGNQR3hRaHdubGV0TmdMN2Nvak5mRjVnTEtwUWxmODQzV214ZUtUa0J2YV9zTExIWXcyN1N0aGZvclNkS3c2aW1aaVdURXpOY25tVmZnbU9rYkVieTlkU2VObHB3dExBRWxhV0tSUDFBcUYxNHYwaUZuMndydFR4VDhWQk9SeDMyVzJvNVNjOWdXeDQ2cHB2bEUyNGpjV0g3aTJLS1BXTkllcXc?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Politischer Jahresrückblick: 2026 – Das politische Jahr in Tops und Flops",
      "summary": "Was bleibt von diesem Jahr? Kurz vor den Feiertagen erinnern sich die Hosts an die Höhen und Tiefen der letzten Monate – und an ihre bewegendsten Momente im Politikteil.",
      "time": "2026-12-23T19:25:42+01:00",
@@ -1300,18 +1324,18 @@
      "verified": true
     },
     {
-     "title": "Merz: Zeit nach Waffenruhen über Feiertage \"wird die eigentlich kritische\"",
-     "summary": "Berichtet von 1&1, WEB.DE.",
-     "time": "2026-12-23T11:27:46+01:00",
+     "title": "Friedrich Merz: SPD-Ministerpräsidenten werfen Kanzler beim AfD-Umgang Blockade vor",
+     "summary": "Die Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD, doch der Kanzler stellt sich quer. Die Empörung in den Landeshauptstädten ist groß, über Parteigrenzen hinweg.",
+     "time": "2026-12-22T19:22:17+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "1&1",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVGNXcTFtaElzZlMwb2ZUUmJMOVNYZ2gxeHoyZ05XdTJRQUtkY2t2ek84QVViY2dETnZVRXBjY1ZvZ1dDbS1DQTBBWXdlRHNOS0pFWmdfc2s4aGxSVl9sd1JwT25kc012bEtjSWVYS1N6aTZqQnkwdjhpUl9ySmNFY3o1d01WYzdoczlFclFzOHFXZEhYa0NyWFhNSGo1bFB4eTcwYVhlY1FQYXhHdzlVZ3ZB?oc=5"
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-spd-ministerpraesidenten-werfen-kanzler-beim-afd-umgang-blockade-vor-a-abd0d9d2-9528-46ec-885d-8c96d27fa8b2#ref=rss"
       },
       {
-       "name": "WEB.DE",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeFVoUE1LWTJ1ejhDSTVKaklrLVFYMTZ3LUFxOWlPQTVnMGI0c1lXRndPcllOUGJPZjVkNEkzakF4NDJrbGhWclBRbm5MbzQxRDAtZjBkaGx6RWJTOGwtNFl0Nk5QaHhmODEzZ0g1VDRkdkl4UVFVS21pMnZSZUw3WmhFYzAydkx0Ylktb1ZaQm9RbFdENXRpTHVVYnI0WXpCUGFDT0hGU28?oc=5"
+       "name": "FAZ",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZ1A1VDZqUTdzWG1rMng5X3R0YUV4WDIwVUkxdm9hQTN1eVdTWTJPY0VmQ2NldFBQSkxJN3BxVzlIZ1JsTFFfaVRUWWtRT0N2SzhQTEhyMy13RVhHR25qREd2V1pHU1NfZFdyX3FRdjlfeFA2RVRNTG9adjFqa3NJRkk4X1k4V2ZfQmhMV1F4UHRqUWlNYnhTRTdTTXYyczc5U3hpRU5EY3FTVWRTenhCSGgzUVhseHhr?oc=5"
       }
      ],
      "verified": true
@@ -1338,28 +1362,14 @@
      "verified": true
     },
     {
-     "title": "US-Migrationspolitik: US-Gericht stoppt Abschiebungen somalischer Flüchtlinge vorerst",
-     "summary": "Ein US-Richter hat die für Freitag geplante Abschiebung tausender Somalier bis zum 8. Januar ausgesetzt. Zuvor hatten mehrere Organisationen Klage eingereicht.",
-     "time": "2026-12-24T00:21:58+01:00",
+     "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+     "summary": "US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.",
+     "time": "2026-12-24T00:44:14+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/abschiebung-somalische-fluechtlinge-usa-stopp-donald-trump-marco-rubio"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Krieg gegen die Ukraine: Russland greift Rote-Kreuz-Büros in Kyjiw an",
-     "summary": "In Kyjiw wurden Büros des Roten Kreuzes durch russische Angriffe beschädigt. Papst Leo versichert der Ukraine seine Solidarität. Das Liveblog",
-     "time": "2026-12-24T00:17:34+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+       "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
       }
      ],
      "verified": false,
@@ -1398,9 +1408,9 @@
      "singleSource": true
     },
     {
-     "title": "Russia refuses to compromise ahead of Ukraine Christmas ceasefire",
-     "summary": "Russia launched a series of ballistic missiles into Ukraine ahead of the 48-hour Christmas ceasefire",
-     "time": "2026-12-23T21:45:07+01:00",
+     "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
+     "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
+     "time": "2026-12-24T00:23:27+01:00",
      "importance": "medium",
      "sources": [
       {
@@ -1466,84 +1476,70 @@
      "verified": true
     },
     {
-     "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
-     "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
-     "time": "2026-12-24T00:08:24+01:00",
+     "title": "Malaysia’s Anwar survives Barisan Nasional exit, but tough tests lie ahead",
+     "summary": "Anwar Ibrahim clings on to power after Barisan Nasional quits, but faces turbulent months and a tough election by 2028.",
+     "time": "2026-12-24T01:01:20+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2026/12/24/malaysias-anwar-survives-barisan-nasional-exit-but-tough-tests-lie-ahead?traffic_source=rss"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Fried chicken, strawberry cake and a date: Christmas, Japanese style",
-     "summary": "Japan has its version of Christmas - with lights, cake and, often, a date",
-     "time": "2026-12-24T00:00:52+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c5zjrr4vj3gno?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
-     "summary": "What to know about Sheikh Hasina's promised return to Bangladesh, where she faces the death sentence.",
-     "time": "2026-12-24T00:00:48+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cx622r8r0mqqo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "The doctor taking on India's healthcare giants to save children",
-     "summary": "An Indian paediatrician has become a public figure by taking on powerful pharmaceutical companies.",
-     "time": "2026-12-23T23:54:43+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Kiew und Moskau warnen sich gegenseitig vor Bruch der Waffenruhe",
-     "summary": "Die erste von drei zweitägigen Waffenruhen zwischen Russland und der Ukraine ist in Kraft. Beide Seiten warnten sich gegenseitig davor, die Vereinbarung zu brechen. Zuvor hatte es massive russische Angriffe auf ukrainische Städte gegeben.",
-     "time": "2026-12-23T23:45:50+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/russland-ukraine-waffenruhe-114.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Chile shuts down major copper mine amid environmental contamination crisis",
-     "summary": "Anglo American executives face legal scrutiny over the country's 'greatest environmental tragedy'.",
-     "time": "2026-12-23T23:32:54+01:00",
+     "title": "Iran war live: Houthi drones target Riyadh; 4 tankers ablaze in Hormuz",
+     "summary": "Saudi-led coalition downs four Houthi drones launched at Riyadh as Iran says four oil tankers hit sea mines in Hormuz.",
+     "time": "2026-12-24T01:00:00+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/12/23/chile-shuts-down-major-copper-mine-amid-environmental-contamination-crisis?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+     "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+     "time": "2026-12-24T00:54:02+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Myanmar to pause offensives over Christmas as air strikes continue",
+     "summary": "President Min Aung Hlaing says offensives will stop from December 24 to 26. The opposition calls the move untrustworthy.",
+     "time": "2026-12-24T00:37:15+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Catherine Pollard sworn in as interim UN chief amid leadership deadlock",
+     "summary": "General Assembly unanimously approves Pollard as caretaker UN chief while Security Council remains split on successor.",
+     "time": "2026-12-24T00:36:16+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/23/catherine-pollard-sworn-in-as-interim-un-chief-amid-leadership-deadlock?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1552,12 +1548,26 @@
     {
      "title": "Severe weather sweeps across US on busiest travel day before Christmas",
      "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-     "time": "2026-12-23T23:16:20+01:00",
+     "time": "2026-12-24T00:35:36+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Baby Jesus painted in a keffiyeh on Bethlehem separation wall",
+     "summary": "American artist Maggie Eileen painted a mural of baby Jesus in a Palestinian keffiyeh on Bethlehem's separation wall.",
+     "time": "2026-12-24T00:08:24+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_baby-jesus-mural-in-bethlehem-231226?traffic_source=rss"
       }
      ],
      "verified": false,
