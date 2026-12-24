@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-24T06:05:14+01:00",
+ "generatedAt": "2026-12-24T07:04:03+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -150,23 +150,6 @@
      "verified": true
     },
     {
-     "title": "Krypto-News heute: Zcash-Kurs steigt um 38 %, BitGo erstreitet 100 Millionen US-Dollar",
-     "summary": "Berichtet von Around Prague, CoinMarketCap.",
-     "time": "2026-12-23T17:30:29+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Around Prague",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNElpeEExdlFLSXhBNVA4S2ZaRlc4RVNEWlF4QnprOHhBZ2swM0tqVTNQcVVuQ2M2T1A2TUJLUC00VGZTOVYtUnlCYjRjV0FzQUFudEdxVzktNDFxOXhQNXFJalR2OHQ5c3VLN3BtNEppTUhwdWgyb0kwbnhFUFZQZkVVN0Mwdy1rX0FzeW9DbkRxWWRWWkhycw?oc=5"
-      },
-      {
-       "name": "CoinMarketCap",
-       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XZ1VvRlZ3R3ZtS0NmVm1TVDJwV21CV0pRbHRfWDkzTFYtanNQRkYtby1aSkstUUJQTnVWQ3M1MG9LTUg2cXliX3FveG9KcWtkdFR0RmVTdm40Z0JqbC05ZXJrNzFNR0w0ZkMtUDZHV19hdHV1Zk8yZHdldWVpSGM?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin mit Gegenwind: Droht Anlegern jetzt die nächste Zinserhöhung?",
      "summary": "Meldung von BTC-ECHO.",
      "time": "2026-12-23T16:01:34+01:00",
@@ -221,6 +204,20 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+     "summary": "Tether froze more than $3.7 billion in illicit assets this year.",
+     "time": "2026-12-24T03:53:07+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -271,7 +268,7 @@
     },
     {
      "title": "iShares $ Treasury Bond 20+yr ETF gewinnt an Boden",
-     "summary": "Berichtet von wallstreetONLINE, MarketScreener Deutschland, Finanzen.net.",
+     "summary": "Berichtet von wallstreetONLINE, MarketScreener Schweiz, Finanzen.net.",
      "time": "2026-12-24T00:25:31+01:00",
      "importance": "high",
      "sources": [
@@ -280,8 +277,8 @@
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQOHlhbzdJSjR0c0ZCWmJsQ3dNSU1uMC14akNzWXZQdGxoRmRMVkJlanMyT1lha20tQUtWQjlPdDhfMG5GYUM0TFBrdExRMEZLSGFWRFBja3JrQzBZRV9SVmFuOEJFd1QtVThzZ3ZIQXk2elNBS2tnblBCQ2dBZnM3Z19LUU8teUFOOXR6N3JPYVlubUZDeWlHSWR4eUF5VDkxdEJBbw?oc=5"
       },
       {
-       "name": "MarketScreener Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNRFhiU0lWR0VsNDB2ekZJRXN1cUZQYUFPVFAtUlMyek1YM2FPMW1HbXBmSktHN2h1Znl1U3RWU3pLazQzNjZXM0M2cm5rb2o3NFZpTWNId1d4UjM1bDBrVE93Z3gyd2VtaF9NeWV4WTllUEc0eGpLLUNhMFVxMk85cG9tWFExSnAzVDZ3MVA5d2pfenJxZnlOTFJHN21ka0gxX0x0czZHdG9KTWR3WDZKeDRfZ1IwTjBORm5QQVdrSVItSW5iYjk3b2lVWUpUNUZPUU5jeGZXSTI3c0dqcThMU0pLZkcwXzh1bDFiRGI1dVBaeXpRNXc?oc=5"
+       "name": "MarketScreener Schweiz",
+       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVkFDOXhDNUtmdlNTQ0dGVS02NjlBOWxfN2d2RER1emZjM3FwUkhKb0s0SkRKOG1BMkhuUEIza1NMaUNTYXpwNlp1ZVBTRTBkYmdudmhOZUZEaFh2bHBzbmFyQWlYTVZwZnlEdzJBRHF0MWdoaTRiZVBtb1cyUFZiTkRsby14blN5N2F5QTRrcVZzRTZXMGl5YW5YOFBLSUpBTnY5OGtERm11WGpiSmtDNzVVU3RGRHNUcDYyZDhqN1E3bTZLRHJlVnlRdXplcTRTRE5PTkFHMk5Zbk5PM0xVYlZxckp2cXBWSXpFVkV5bThyc2ZROFE?oc=5"
       },
       {
        "name": "Finanzen.net",
@@ -303,6 +300,40 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "iShares MSCI Global Semiconductors ETF: USA und China geben sich mehr Zeit",
+     "summary": "Berichtet von Finanzen.net, Börse Express.",
+     "time": "2026-12-24T06:26:05+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNWjhBNGRXM1QwSGp1d0xlc05Mc0VjYkZaYlBiR2FzQjd2Vk5jTFdpX1lNUGphM0ZmRWtJMlpfR2RMT2kwVG1waGJ0YjFvanFHUFRuZHkxOHRTNXhKYmVPNm52Mm9QdXQ2N25rcHZhak5ZTTViR2VxT2M2dDVQSHFWU2FSMVV2MHF0ald3cWxlWjJfcGhCdjUxLXpGSnE?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWnUteXBqS1hiWlozRFlkWmJ2clpyck50cWNxakdZYTRSbzlKZ3JHWHNBczBEUE9Wa3pCTHRHUXNNYjhOLVRyOUp1c3otNlJSTlljQ2xUbnpoWEFieVptSDNSUUpqb3IzMy1Fb1dvWXNhVFkweE1TRndMSDhtbWxuT3puRFlxZlY1d2Y5MFRra2lCcmtWWjFsWWx0bFozZjU2M2xJMnJoTGlNX00xaFZDR1o0VkNYa1Yzd3ozeGVuNlNpams?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Vanguard FTSE All-World Acc ETF: 0,7% Plus nach Chip-Ausverkauf",
+     "summary": "Berichtet von Finanzen.net, Kapitalmarktexperten.",
+     "time": "2026-12-24T05:54:55+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPc3JqM1M3MVJ1czJ0a3Rwb2QtZUNVdVZWQmwxOVBqS0gxdlM0WWJmZGNOemhrTHZnVlBGcUxTdWRtbEoxT2pSYU91Y1RBelViN1E0WllFb0dnbkc2bUU2dTJTSFhSdERWZ3M2NU02ckVUQWxsVm96cXBPLURzOHlEOENUOTVsUlkzX3pxd1JONHlYM0RUMEJCQVlKb1ZVbHl2?oc=5"
+      },
+      {
+       "name": "Kapitalmarktexperten",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamg4RlZIZng4MF96anFPcW04Rk9xT3UwbTJNOU9LamtpQlFiVTBtOGpaajlTNHVhUGhsSnVfM0JBZWFyNEJyX25hMHlacHFXbFh1TmhPbXM0RTRGZ2tMWTZZSkdNRW81UzlROVZzOXZuSTN0QUFkNFYwa3JvSjMtRTM5bUZxa0FLZ0FnaU5acGdNQktzRFhnaFpmRlQxdw?oc=5"
+      }
+     ],
+     "verified": true
     },
     {
      "title": "Bei Hyperliquid-ETFs: So viele aufeinanderfolgende Käufe gab es seit der Einführungsphase nicht",
@@ -400,34 +431,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "Kurs des iShares S&P 500 Information Technology Sector ETF verteuert sich",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-24T00:27:32+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSnJLWXlGWGZVWXVZVTBCVWw2ZVlnMmVBTEpOVkVoNUZRTXJEMDA5blQwalBTYjA0NVpieWk3OHVNdENjWWpyLTFmWVZ6WkdOYmVuWGZ3ZV9TSWs0ZTEyOVBiWEhVRVJmalNGSC1ZMHdEenVUZFdUVmVBNGoxaUxxNEVMNk1QUEg3QjRyUVJoRGRyM2U1b2RyNEh5SHZ3SEk?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Vanguard FTSE All-World Acc ETF: 0,7% Plus nach Chip-Ausverkauf",
-     "summary": "Meldung von Kapitalmarktexperten.",
-     "time": "2026-12-24T00:25:45+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Kapitalmarktexperten",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamg4RlZIZng4MF96anFPcW04Rk9xT3UwbTJNOU9LamtpQlFiVTBtOGpaajlTNHVhUGhsSnVfM0JBZWFyNEJyX25hMHlacHFXbFh1TmhPbXM0RTRGZ2tMWTZZSkdNRW81UzlROVZzOXZuSTN0QUFkNFYwa3JvSjMtRTM5bUZxa0FLZ0FnaU5acGdNQktzRFhnaFpmRlQxdw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -728,20 +731,6 @@
      "singleSource": true
     },
     {
-     "title": "Sechs Gemeinden von großflächigem Stromausfall betroffen; 21,000 Haushalte stundenlang ohne Strom",
-     "summary": "Meldung von Portugal Resident.",
-     "time": "2026-12-23T15:23:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Portugal Resident",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNemI5R1A0VVJXUUxHMHhTRkVOekd2bUNZeXFlWWFjR2NKVFd6RnlydWJzS21MblVEQmItLWlRQjd2c1BsdGgxUDRiMDhINnJoTnBJSlZMY2hNeG1zMUdDemV1RUl1SDJHd2VPMEN1WTREVkpXSGJyLTFrLTNSR1Q0aVNsSlpHVFpfa0N4cmtnamlWX1BxUlNPQWJDRDVnclYyU19LSXBvdV91WV9LVjBWbThSVGR2WHhxUEthdzAwc0FQd19ibDhYaERCQnE1LTNNWFQ2M0UtZzdId0tkZ1hfellIejNrZ0k?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "120 Hertz: Probleme mit M5-Macs und Apples Studio Display XDR",
      "summary": "Offenbar schalten M5-Rechner von Apple bei Nutzung von 120-Hertz-Displays in eine Art GPU-Throttle-Modus, berichten Nutzer. Der Fehler besteht seit Längerem.",
      "time": "2026-12-23T14:03:00+01:00",
@@ -824,6 +813,20 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Kernkraft statt Stromausfall!",
+     "summary": "Meldung von AfD-Fraktion Sachsen.",
+     "time": "2026-12-23T10:35:15+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "AfD-Fraktion Sachsen",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1pU0VTYkdJOGJKVVJNeTJNZDFqSjdYcTh4NWRqR1RhQXFPOUNfXzlNNWMxTUpoQ2dLTy1KM0t2a2Q2QlI3THJ6cWNqSi14WElZVXgtandiVlM2aVkyTEhqdkpRWkJfNHN6Skh3T3B3?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -886,18 +889,18 @@
      "verified": true
     },
     {
-     "title": "OpenAI: Mitarbeiter löste unerwartetes KI-Verhalten aus",
-     "summary": "Berichtet von TradingView, Südtirol News.",
-     "time": "2026-12-24T05:06:47+01:00",
+     "title": "Nvidia hat im Jahr 2026 mindestens 70 Milliarden Dollar investiert und damit die Abhängigkeit der KI-Branche vom Chiphersteller verstärkt",
+     "summary": "Berichtet von Investing.com Deutsch, Informat.ro.",
+     "time": "2026-12-24T06:46:12+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBQSzVyVVl1R01GbXJwQUc1LVVPZG1NQ081aWRjeHZad3NjZnRPamdZRFFJaXZidURUeTdJRzdMbWJuR2kxZi1aVjVkdUlNVTVkdXdPa203czNWLThzVFdyTzdXcVItVHhnaE1Ib0dsMHloeUtERzM4?oc=5"
+       "name": "Investing.com Deutsch",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWFhqOVdueGJ0VDBuSk8tSEtTMXpmX3lHYVNqWVQ5NkhLdndTVnlURG9qTUgyRGdKSThxSEJwdFZZVEZFb3FHQ0dVVHI0WXNGbTZubXJPYVBLZTJkbl9pazhBTDNzZkV2ZXBOY1dwQnRacEMzenlNWDhmRHYwMFhMWFVVbVR1VzlsSmJfRWNjcTQ5U3JFRDZBOWp3QjBTRnlON19hVFViUjJpTTN6ajcyZHNWcmRtMkJzRzNGZHh2WTBmZw?oc=5"
       },
       {
-       "name": "Südtirol News",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZWxpdnVOcHNrOWhmcWJQaFhrQjRsbzU5eE1RSTFrcG44b1hJcFBVNkctcC16T1ZFV2V6QXd6N3JIaXJNRW1peDUxMHFTMFktT0xtU1RpMTdxeDkwUzNxMEx5M2pnbldKSndHYjRIQ2hwSTZGaWQ2dDUtbUIyWmdUS3hMNVJrS3ZFdi1RZThFSkc1QWJmUnIyTzNzcw?oc=5"
+       "name": "Informat.ro",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb0dvU3oyTE9ucDY4b0JmT2IxZXFtT1ptbDg0a1pCcmVOQzc5LXFKZDlzLVF2VkJ4dkVFY2haRUZkZW1TMjZIaXdqaXRBSTZ4TkpuUmVQM29uNkxUanNLMk1SQVM5R0F2X1dIWXRGRE1DbUVYRFY1cGpPajRmRUFIcFE5QWJ6eU1DMmxicFFmMWxjM1JFYzVQUHhfVUU2YmVhNko0dDZqak9BQQ?oc=5"
       }
      ],
      "verified": true
@@ -1053,6 +1056,51 @@
    "tint": "blue",
    "items": [
     {
+     "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
+     "summary": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
+     "time": "2026-12-24T06:06:24+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXVPaVhCOEtJcl9VemdweXFfWDZjRkJLeFNuTmdUZjdiN3FLWko5ZldfU0FtSHhCcDl3WXlWWG82dWdaa1IxS2VPcWxXOElDaFVQT0lOUFJ1VlpVc19McmF3XzVPcjZ0eGRLZkFkOGRvR190a2NNVjVCZkhGNVVPeDZIU0ZyS2kxR2o5NF9lOEljaU1QbTFWczVwRHJJczVvRm9NZWdPYjUwcWg5ZFFBek9hbTdOZHpYMXc?oc=5"
+      },
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
+      },
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1lxcGJVRDRyVndFT0pwOE03Y3hQWkV1NDRRNGRmZ3ZoWFBoeHVYWWZFcDZfUEp5TmdBcm1mTWVUZldtQjVrN1ZDbnotZkstTlhsWlc4U3JFSHN0ZnJyWHZ5YUxsSC1EcHRWRGFxeUdrRTlYQTBRRkVGcXE1eFo0d3BzamNZWU5FLV9JS3VWRlhMVzQtX3hDVG12aXFubjFCeHRwRU54M2NrSFRWYncyU19ncU1ZR3JpUkpPMmV2WnFueDlZanJSbk5IUjMxeC1z?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0FJLUZDb2p5QUpHYUlQNTVLNy04eVdtN2FrSi11cE1CbHk3NWwxTHVJNllJVWJzX2Z6ZWI0Zk9XNjktOW9vOHlObE80S3otY2k5WmNGaEY2elpzdzV6WURuTHRyT01VRXFUZTE0Qm83ODVXYUlMUzFCR0pJVGIzRG1NTl9ZTkVzUVRZZDEtOC1lSW5Vc1A0S2s5dnRXU0NjX2JiMG9lamQyeWRic1ZycDNrbVIzWW9FR3hkWkJZeEhsZw?oc=5"
+      },
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZ3pRb09ZYlpTRFp5emF5dng3TVRDUFdRNF9aZUlBQzRUYXl0NXVoX0pRN3oxUGZZSVkzZ3ZrTVZ2akhuTXJrY0JRbHFCQk1rdlYwRHlPbWxMbGZZSkJ3?oc=5"
+      },
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjVWY095LW1RV3JYUURud0JSS3pza2t5VFRMTTd0UzN6ak9TZEZOeGpGRHJpWGNFYm1hSlBMZWdiMWlvQnFQTGxpbG9YVWloakhmU2N2UzdWSlN2QnBPOV94NUtwbGdXZlN6WGNqdWg1b3RZc0ZUeUNBRnFMVWNNbm5yOEd3MU13UVhmaW1aTTZRZjR0RjFPWGI1V3h1eGNLZmRmaUdjUEdfZTlDcF8wSkZCcDFNSGVfZjdSc3FkMmxxNzQ?oc=5"
+      },
+      {
+       "name": "Jüdische Allgemeine",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0NDU2lQM3lZZHpwbGJUVEVyNy1LYVQ0em1JU1g5M1puMmU2M1Fud1dJUWtCY1ZmM25zMnRvUmh6bkZwbk13SktDSVBPTnlITURSazU0YlJSWmNQeHM0RDU3OWZ5dWU0T1A4ejFDR2gwcDdWeEw2Y21YLTRfWWVjQnFYSTFVNFdBX0JDUUpsNlpLRjhQeThiUzZBTGZrcG0zQVRF?oc=5"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVG1zWXVjZHFGUjN1RWQ2RFJ3WFFuc3pjMUkxZzVZclFESlV0TTFrdnN5YktpLTlTTEtwcHJKVWl5X25rWVRRaW5FMExWZUxVYlhoZmNqMlZZTnNHbW9FVlhhNk5CQWRwNG1FbHRhQ1lhcDcyZS1LZlhLZVBZaW51eUVZNjM3ZkprcVZYU0E2NF8tZzB2RDZTV21vNUhYc2pvUVdoY2ZlUmg?oc=5"
+      },
+      {
+       "name": "MDR.de",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNGZDUkoxTHEtVl96MW1ocFFtLWN3Vlc2c2duQXFQX1hTSlNlR2V3SGxubkQ0MWljZlN1M3lwdGQ2RG9zWVllNy04dmNYWGxuSGRRSy14V09neVRTa3pRd2ZCdW1uQlhlYktLbkg4OGpycVkwNUtDenZ3UFhSZV83SnhBYkhlZG5mVVJGWVhiWkJvQXJVT3JPMkxINWotV2ZJZnh6OFpOVXJpVDlfRXYwbjlWYndVQ2M?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Ricarda Lang bittet bei Friedrich Merz um Entschuldigung",
      "summary": "Auf TikTok spekulieren Ricarda Lang und Franziska Brantner von den Grünen über Weihnachtsgeschenke im Hause Merz. Es fällt das Wort »Therapie«. Jetzt hat sich die ehemalige Grünenchefin entschuldigt.",
      "time": "2026-12-24T03:28:13+01:00",
@@ -1151,101 +1199,18 @@
      "verified": true
     },
     {
-     "title": "Absage an Prüfung von AfD-Verbotsverfahren: Kritik an Kanzler Merz",
-     "summary": "Das Ringen um ein mögliches AfD-Verbotsverfahren geht weiter: Bundeskanzler Merz lehnt die vom Bundesrat geforderte Prüfung ab - und erntet dafür scharfe Kritik aus mehreren Parteien.",
-     "time": "2026-12-23T23:26:52+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNR1BpdWlTWmxWbXpfV0dIWGF1UkE1REtuUmNNWDYxM1R5VnJJOW1SVTk2NEJNXzBFMG9OekZhZmpfVTF5TTAzMEttYUdsV3Q2LW1xd3B5bnVUb1ZQcFJXNUF2dHNDWWFQakdVSmt5V19vM0g4QTViMFNHSGdlcG52SVdXR3g2cXlScXVidzFTaEdOT183ZV9GYmdfaUNYNW8?oc=5"
-      },
-      {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdXVPaVhCOEtJcl9VemdweXFfWDZjRkJLeFNuTmdUZjdiN3FLWko5ZldfU0FtSHhCcDl3WXlWWG82dWdaa1IxS2VPcWxXOElDaFVQT0lOUFJ1VlpVc19McmF3XzVPcjZ0eGRLZkFkOGRvR190a2NNVjVCZkhGNVVPeDZIU0ZyS2kxR2o5NF9lOEljaU1QbTFWczVwRHJJczVvRm9NZWdPYjUwcWg5ZFFBek9hbTdOZHpYMXc?oc=5"
-      },
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbotsverfahren-reaktionen-merz-100.html"
-      },
-      {
-       "name": "Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNc1lxcGJVRDRyVndFT0pwOE03Y3hQWkV1NDRRNGRmZ3ZoWFBoeHVYWWZFcDZfUEp5TmdBcm1mTWVUZldtQjVrN1ZDbnotZkstTlhsWlc4U3JFSHN0ZnJyWHZ5YUxsSC1EcHRWRGFxeUdrRTlYQTBRRkVGcXE1eFo0d3BzamNZWU5FLV9JS3VWRlhMVzQtX3hDVG12aXFubjFCeHRwRU54M2NrSFRWYncyU19ncU1ZR3JpUkpPMmV2WnFueDlZanJSbk5IUjMxeC1z?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ0FJLUZDb2p5QUpHYUlQNTVLNy04eVdtN2FrSi11cE1CbHk3NWwxTHVJNllJVWJzX2Z6ZWI0Zk9XNjktOW9vOHlObE80S3otY2k5WmNGaEY2elpzdzV6WURuTHRyT01VRXFUZTE0Qm83ODVXYUlMUzFCR0pJVGIzRG1NTl9ZTkVzUVRZZDEtOC1lSW5Vc1A0S2s5dnRXU0NjX2JiMG9lamQyeWRic1ZycDNrbVIzWW9FR3hkWkJZeEhsZw?oc=5"
-      },
-      {
-       "name": "tagesschau.de",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1TZ3pRb09ZYlpTRFp5emF5dng3TVRDUFdRNF9aZUlBQzRUYXl0NXVoX0pRN3oxUGZZSVkzZ3ZrTVZ2akhuTXJrY0JRbHFCQk1rdlYwRHlPbWxMbGZZSkJ3?oc=5"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORjVWY095LW1RV3JYUURud0JSS3pza2t5VFRMTTd0UzN6ak9TZEZOeGpGRHJpWGNFYm1hSlBMZWdiMWlvQnFQTGxpbG9YVWloakhmU2N2UzdWSlN2QnBPOV94NUtwbGdXZlN6WGNqdWg1b3RZc0ZUeUNBRnFMVWNNbm5yOEd3MU13UVhmaW1aTTZRZjR0RjFPWGI1V3h1eGNLZmRmaUdjUEdfZTlDcF8wSkZCcDFNSGVfZjdSc3FkMmxxNzQ?oc=5"
-      },
-      {
-       "name": "Jüdische Allgemeine",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ0NDU2lQM3lZZHpwbGJUVEVyNy1LYVQ0em1JU1g5M1puMmU2M1Fud1dJUWtCY1ZmM25zMnRvUmh6bkZwbk13SktDSVBPTnlITURSazU0YlJSWmNQeHM0RDU3OWZ5dWU0T1A4ejFDR2gwcDdWeEw2Y21YLTRfWWVjQnFYSTFVNFdBX0JDUUpsNlpLRjhQeThiUzZBTGZrcG0zQVRF?oc=5"
-      },
-      {
-       "name": "ZDFheute",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVG1zWXVjZHFGUjN1RWQ2RFJ3WFFuc3pjMUkxZzVZclFESlV0TTFrdnN5YktpLTlTTEtwcHJKVWl5X25rWVRRaW5FMExWZUxVYlhoZmNqMlZZTnNHbW9FVlhhNk5CQWRwNG1FbHRhQ1lhcDcyZS1LZlhLZVBZaW51eUVZNjM3ZkprcVZYU0E2NF8tZzB2RDZTV21vNUhYc2pvUVdoY2ZlUmg?oc=5"
-      },
-      {
-       "name": "MDR.de",
-       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNGZDUkoxTHEtVl96MW1ocFFtLWN3Vlc2c2duQXFQX1hTSlNlR2V3SGxubkQ0MWljZlN1M3lwdGQ2RG9zWVllNy04dmNYWGxuSGRRSy14V09neVRTa3pRd2ZCdW1uQlhlYktLbkg4OGpycVkwNUtDenZ3UFhSZV83SnhBYkhlZG5mVVJGWVhiWkJvQXJVT3JPMkxINWotV2ZJZnh6OFpOVXJpVDlfRXYwbjlWYndVQ2M?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "\"Viel geredet, aber wenig getan\": Seehofer prangert \"leere Ankündigungen\" von Kanzler Merz an",
      "summary": "Berichtet von T-Online, n-tv.de.",
-     "time": "2026-12-24T05:56:21+01:00",
+     "time": "2026-12-24T03:57:57+01:00",
      "importance": "medium",
      "sources": [
       {
        "name": "T-Online",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPalpiV2NBeC1QZ2t4aWVkQTZrS181VDNKc3d3c3lxMzVIUDZuNlo4MFIwbmxYZ054dEozdzdzQWRvYmxTdnVSZ29VNkVtU2FqdV9pcEJpUW1yUjRBekJXaTd5QTAtMGpUcVdRRU1WUWI1QkhucjktTkJyTDFYb0pLdVhNRmE5eGZRWEpTQnB5eTUzSmU2ZjlHUjZ6QXBvR2Z6eUlvTWUzMmdHWWc5TVl3MlJXNkNhZllLQktrN1lvaHVvMTVyNFRTMWlCV0lUVHp3ZVZQY2JvV0FOYjNMaWVpajlFc1A?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPYkUzS2lpTGowVm03Uzl4V0JMODg4eldFUkJha3ZoRlQtMjlrYlZ3Zjd1V3NuVDdDa3gtbGZqNkVjQTFUOVNZLUg2aDhBU3FfQjRkVHg5N1hDUmxUV2ZCOEl1Q2RESHBzcE5HUWtNMGI2MjVSdDd0Wm5aSndXM3laejM1aWY1U21KLURWMVZEamxUZEtkeklYZFRickdFcV9LQklBd2pMT0xwb2k5UTc2ZU1MeGk3U1VZU01JdENITzBWb1NwWWZINHNOcmVYaEdwc3pBWW1CTEVkQlZOREJKWGdObw?oc=5"
       },
       {
        "name": "n-tv.de",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRl9zc0JWdzdCYV9tdG5CdU1fZE1UcFY3N1FvRUtJUVAzU05UWHdqVW9mblhvX1F1cUxXV1hvbkxxTmhtWlNURU5fRXRpVVV0RGJPa0hMajVfQXJlUlpMZS1WcHNBajFmM2F5VWhhM1VuSjRSMW9sRTlrOHBYWkNNblJweW9NOHVDRndHRHh4WUF1YzZiX0x6QjFfTmc4bzdCMzBjVA?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Politischer Jahresrückblick: 2026 – Das politische Jahr in Tops und Flops",
-     "summary": "Was bleibt von diesem Jahr? Kurz vor den Feiertagen erinnern sich die Hosts an die Höhen und Tiefen der letzten Monate – und an ihre bewegendsten Momente im Politikteil.",
-     "time": "2026-12-23T19:25:42+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Der Beauftragte der Bundesregierung für Kultur und Medien",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OWFFHckItQXNjV3FSdW5ZNUE2MmhzeFNOYXRaX00zeDR4V01SUzRISnltam8wRFR0UXFjTks1ZVd4Z3ZoeDFGUDNEd3FoUlJQbkRVRFdMVEF0Y01qaWhfUlFVT04tV0R2WEV1X2QxSl9Qc2JiNkpzSHZ0OA?oc=5"
-      },
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/2026-12/politischer-jahresrueckblick-2026-top-flop-politikpodcast"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Mitgliederbefragung: FDP-Basis stimmt dafür, künftig Mehrheiten mit AfD-Stimmen zu bilden",
-     "summary": "Drei Viertel der FDP-Mitglieder haben sich für die Initiative »Rote Linien statt Brandmauern« ausgesprochen. Die Wahlbeteiligung lag allerdings nur bei rund 25 Prozent.",
-     "time": "2026-12-23T17:46:25+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/mehrheiten-mit-afd-stimmen-fdp-basis-stimmt-gegen-die-brandmauer-in-parlament-a-a99f1ec2-943c-4905-859f-07afac24c05a#ref=rss"
-      },
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/fdp-mitgliederbefragung-rote-linien-brandmauer-wolfgang-kubicki"
       }
      ],
      "verified": true
@@ -1348,18 +1313,52 @@
      "verified": true
     },
     {
-     "title": "Nachrichtenpodcast: Wie wir auf das Jahr 2026 zurückblicken",
-     "summary": "US-Geopolitik, folgenreiche Wahlergebnisse, künstliche Intelligenz: Das »Was jetzt?«-Team hat sich zu den großen Themen des Jahres zur Plätzchen-Runde getroffen.",
-     "time": "2026-12-24T06:00:06+01:00",
+     "title": "Krieg in der Ukraine: SpaceX hebt Tempobegrenzung von Starlink in der Ukraine teilweise auf",
+     "summary": "SpaceX hat erstmals zugegeben, die Geschwindigkeit von Starlink in der Ukraine gedrosselt zu haben. Teilweise sei das nun aufgehoben, teilte das Unternehmen mit.",
+     "time": "2026-12-24T06:15:31+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/2026-12/jahresrueckblick-2026-nachrichten-podcast-was-jetzt"
+       "url": "https://www.zeit.de/politik/ausland/2026-12/spacex-starlink-drosselung-ukraine-drohnen-russland"
+      },
+      {
+       "name": "inSüdthüringen",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSnVpbm5ZZDhXVEdlelo4dlpOMkpIbzZ1blZETXFDV1Q0aVZTdUkza0ZsZk8yTFMwUFBSLU1RaWZ5cndtOHh5Z0U0VnZxUXV5U2tRc252UU0yVnAxV1NlV3EzQmdvXzVkTGRmYXhsNlZ4aFcwNHltTTJ5dUFwdFJFYy1FZW5naEMwOFE2dHRwWmVuZ1hCWGlkdnVJUjNuQTVVbkh4b3M1Q2VNNU92NkNGTnJMQ3gzLUpNZVk3c1U4aGY2bUd3NTBBY0pQQ1prMGtINlpNc2hEQjV4VzhTNEJEYlRmNFRsbVdr?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "US-Jahresrückblick: Angriff auf Iran, ein »Blunami« und Dolly Parton – der Jahresrückblick",
+     "summary": "Donald Trump führt Krieg mit dem Iran und entführt Nicolás Maduro, die Demokraten schaffen ein Comeback, Jensen Huang und die Knicks: unser Rückblick im US-Podcast",
+     "time": "2026-12-24T06:05:06+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/usa-jahresrueckblick-2026-donald-trump-iran-dolly-parton-ok-america"
       }
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Handelsfrieden von Busan: USA und China verlängern Pause im Zollstreit",
+     "summary": "US-Präsident Donald Trump und der chinesische Staatschef Xi Jinping wollen weitere Zolleskalationen vermeiden. Ihr Handelsfrieden soll für weitere sechs Monate gelten.",
+     "time": "2026-12-24T06:05:04+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/handelsfrieden-busan-usa-china-zollstreit-donald-trump-xi-jinping-verlaengert"
+      },
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/usa-china-handelsstreit-122.html"
+      }
+     ],
+     "verified": true
     }
    ],
    "more": [
@@ -1436,6 +1435,23 @@
      "singleSource": true
     },
     {
+     "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
+     "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+     "time": "2026-12-24T06:45:04+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/zelenskyy-condemns-russian-strikes-ahead-of-christmas-ceasefire?traffic_source=rss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "US and China agree to extend trade truce by six months",
      "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
      "time": "2026-12-24T05:50:47+01:00",
@@ -1470,21 +1486,18 @@
      "verified": true
     },
     {
-     "title": "Zelenskyy condemns Russian strikes ahead of Christmas ceasefire",
-     "summary": "Ukrainian President Volodymyr Zelenskyy condemned Russian missile and drone strikes ahead of the agreed upon ceasefire.",
-     "time": "2026-12-24T00:23:27+01:00",
-     "importance": "medium",
+     "title": "Serbia’s ex-central bank chief Dejan Soskic asked to form next government",
+     "summary": "Student movement that won October's election names Soskic its prime minister designate.",
+     "time": "2026-12-24T06:21:14+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
-      },
-      {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/23/russian-strikes-kill-at-least-7-in-kyiv-hours-before-christmas-ceasefire?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2026/12/24/serbias-ex-central-bank-chief-dejan-soskic-asked-to-form-next-government?traffic_source=rss"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Saudi forces down missile, drones as Houthis claim hits on energy sites",
@@ -1494,7 +1507,7 @@
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/24/saudi-forces-down-missile-drones-as-houthis-claim-hits-on-energy-sites?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1523,48 +1536,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Trump signs $1.4 trillion farm bill into law",
-     "summary": "US President Donald Trump signed a nearly $1.4 trillion farm bill into law.",
-     "time": "2026-12-24T04:43:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/trump-signs-1-4-trillion-farm-bill-into-law?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Peru landslide death toll jumps as rescue efforts continue",
-     "summary": "Heavy rains linked to El Niño caused a landslide that destroyed homes, wiped out kilometres of a highway and buried vehicles under mud and rock.",
-     "time": "2026-12-24T04:38:18+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Bolivia floods destroy homes as El Nino brings heavy rains",
-     "summary": "Residents in Bolivia's La Joya community are searching through mud and debris after a river overflowed.",
-     "time": "2026-12-24T04:25:47+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/24-12-msv-bolivia-floods-el-nino-la-joya?traffic_source=rss"
       }
      ],
      "verified": false,
