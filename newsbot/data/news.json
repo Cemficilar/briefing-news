@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-25T18:56:38+01:00",
+ "generatedAt": "2026-12-25T19:40:29+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -11,18 +11,61 @@
    "tint": "orange",
    "items": [
     {
-     "title": "Bitcoin über 50.000 Dollar am Weihnachtstag: Strategy-Aktie hebelt das Plus auf 65,90 Dollar",
-     "summary": "Berichtet von AktienCheck.de, Finanzen.net, Investing.com Deutsch, Cryptonews.net.",
-     "time": "2026-12-25T18:34:44+01:00",
+     "title": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
+     "summary": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter. Welche drei Trends 2027 prägen dürften und warum Anleger dabei genau hinschauen sollten. Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-25T19:00:00+01:00",
      "importance": "high",
      "sources": [
+      {
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/krypto-trends-2027-was-nach-dem-crash-jahr-wirklich-zaehlt-242611/"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Ethereum Kurs bei 1.504,62 Euro – 1,84 % gestiegen - tixio",
+     "summary": "Berichtet von Berliner Morgenpost, AktienCheck.de, BTC-ECHO, Finanzen.net.",
+     "time": "2026-12-25T18:45:55+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Berliner Morgenpost",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVVFZnlnVURCWTR6d2N2N3Y0QkRQYy1hZmRvbTlzQUR3Q2c5YVE5eE5JMnliZ25EZGlqLU83bHFzLTNDWG9iVmdxYmVzLUROOVk0NFM2WEk3WTZrdXRKa1lLMTktYVNaN19oeGNKbjZzZDhsYktQcGhlRHFRUy0yN3FQNWtKUHEwSkwzaXk4dVJuZ1U2bzdvTGk3WklHcll4NmI5WUpnaGl2NnloT1lDUnU2YWFBdmR5dHc3c19WVGVnbkc1U01PeWZ2SEJLNFotSlF0RW1TSGdHUQ?oc=5"
+      },
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNanFmaUNaSGVkVFBvdDhheV9kSTEzbjJjbnBiR3hjZG12aGxHZnJ2Z253c3JyWl9fZVJZalNVcjFTYkJZcHFhUnNNZE1mZ0RtMnBZNDZWblN1Z05DMGsxbGtqTnFBVElxemRVMDV6ek1ncDlQcG55TFU0T3NqN213SG5ra25NamM4NkRMN1JUZzdIbXFEcThqN3lpVEE3WEVKbWdF?oc=5"
       },
       {
+       "name": "BTC-ECHO",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVFBVWZJcW1LdWpMX0h5QXpEVHphYTlKZzZfQ2ZsVVRpNTEySDJKYzBTYnNudXZfaVAyYzNEZjRrQWZ6VGpHbGhfd0JlU3pOcUVVUmxvWklWRnhrWjNrWjFKXzk4VWpnM01ESW0yQW1LNTJvTjI2bXI4Qm0xZ3NnVUJwdFNJYXhnS3lQSFJZNlRvenVjS0E1NzFoUUhHQzZ1cFJza1Z3?oc=5"
+      },
+      {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcW9zMnNCOGktRXZLeVpRS2VjSjhRbnpqRlFCQW5fWVVBWm4zT19PTm5jMEZuazh1WVdoc1BYRmxVc0xMMmNmOFhSd2w2SmFudmNza1ZCUVJWXzh1V3RobFB2dG9iemh4cC1pekdRejB5ejByLVdkU0NwYmNKbk1SSjJidHRFVE5uckJEV1VYemVkZWRNZXQ0TGRPWklQNzNiQ1JLZ1UyQjRDZmZ2cS1MREdVeGNwTXlXd285WUlKV3htUXFBZHlEUkdYTQ?oc=5"
+      },
+      {
+       "name": "Bitcoin2Go",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSjNIUUhvaUo5c0E5dUp5VG90ZUlUU2d6T1F3RWtZRWxhTnUwM1BoOXVuUnZQRHZmLVBMVmhieDBzd3VpTnZoU0pqNUxXM3VyaG9leGZtWldpNko3M0R0OWNDT2t3NHNiMEpRS3hPcjd0SEN5V2s4?oc=5"
+      },
+      {
+       "name": "tixio - Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWm1aN0NqaDNYRGlzMHVtRWNQYnZveWRGTUNNdHZRbU9YLWZlRzh1bE1wZHR0NVptZ181Ylpfa0NENXZqb2o3TUQ4cXBUMzItVlBacmM2eE1mTnk4Y0pXdDV3c1ZuVlRnSlZaVFl6WHR0Wk1NMllhU2p5aXhMWFM5OUR3RFk?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bitcoin über 50.000 Dollar am Weihnachtstag: Strategy-Aktie hebelt das Plus auf 65,90 Dollar",
+     "summary": "Berichtet von AktienCheck.de, Investing.com Deutsch, Cryptonews.net, wallstreetONLINE.",
+     "time": "2026-12-25T18:34:44+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9Qa3h5UnloMmVHXzVXNDJzS2tNSTFkTkx0U1pXOGJxYWtWdGc5LTBpWEs1TVZoOVFvVlZfQzljT1FaX3pyU01qZml4YlBWcWlCdzRyQUlVenZZSTR5eW1NWFhSRE1MRHpaektDSGxpRGh0bTVyQTFfSQ?oc=5"
       },
       {
        "name": "Investing.com Deutsch",
@@ -40,39 +83,10 @@
      "verified": true
     },
     {
-     "title": "Ethereum Kurs bei 1.467,60 Euro – 2,46 % gefallen - tixio",
-     "summary": "Berichtet von Berliner Morgenpost, BTC-ECHO, AktienCheck.de, Bitcoin2Go.",
-     "time": "2026-12-25T18:27:01+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Berliner Morgenpost",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaVVFZnlnVURCWTR6d2N2N3Y0QkRQYy1hZmRvbTlzQUR3Q2c5YVE5eE5JMnliZ25EZGlqLU83bHFzLTNDWG9iVmdxYmVzLUROOVk0NFM2WEk3WTZrdXRKa1lLMTktYVNaN19oeGNKbjZzZDhsYktQcGhlRHFRUy0yN3FQNWtKUHEwSkwzaXk4dVJuZ1U2bzdvTGk3WklHcll4NmI5WUpnaGl2NnloT1lDUnU2YWFBdmR5dHc3c19WVGVnbkc1U01PeWZ2SEJLNFotSlF0RW1TSGdHUQ?oc=5"
-      },
-      {
-       "name": "BTC-ECHO",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVFBVWZJcW1LdWpMX0h5QXpEVHphYTlKZzZfQ2ZsVVRpNTEySDJKYzBTYnNudXZfaVAyYzNEZjRrQWZ6VGpHbGhfd0JlU3pOcUVVUmxvWklWRnhrWjNrWjFKXzk4VWpnM01ESW0yQW1LNTJvTjI2bXI4Qm0xZ3NnVUJwdFNJYXhnS3lQSFJZNlRvenVjS0E1NzFoUUhHQzZ1cFJza1Z3?oc=5"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdFQwd2pST0c5R0VaVlgzWThHRm5uZ0ZkSldVa0FlN0dZSnNvVER5eHRfN1k0OV9EU1ZrcWhadUprZEVTZ1otaUFyT056a1pMd1Rxd1g1VV85b3oySUk0YmhxV0duQ2FENks3U0VqM1RNT1VwNmxzU3Bkd2puTEdSRmxOUWVmNk81SWlfVTJpLUhLV1RKTUhlaGRwYVJHQlo3bE9LR29JaWUydktwOUZV?oc=5"
-      },
-      {
-       "name": "Bitcoin2Go",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1ZSjNIUUhvaUo5c0E5dUp5VG90ZUlUU2d6T1F3RWtZRWxhTnUwM1BoOXVuUnZQRHZmLVBMVmhieDBzd3VpTnZoU0pqNUxXM3VyaG9leGZtWldpNko3M0R0OWNDT2t3NHNiMEpRS3hPcjd0SEN5V2s4?oc=5"
-      },
-      {
-       "name": "tixio - Nachrichten",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWm1aN0NqaDNYRGlzMHVtRWNQYnZveWRGTUNNdHZRbU9YLWZlRzh1bE1wZHR0NVptZ181Ylpfa0NENXZqb2o3TUQ4cXBUMzItVlBacmM2eE1mTnk4Y0pXdDV3c1ZuVlRnSlZaVFl6WHR0Wk1NMllhU2p5aXhMWFM5OUR3RFk?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Endjahresrally? Bitcoin steigt wieder über 50.000 US-Dollar",
      "summary": "Berichtet von Finanzen.net, Around Prague, CoinDesk, Blocktrainer.",
      "time": "2026-12-25T15:55:00+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "Finanzen.net",
@@ -140,23 +154,6 @@
       {
        "name": "Yahoo! Finanzen Deutschland",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcHp2ZE5BU1BkTFFHelNRbFhPNDc4VG9yNFJ6b2JRT3FKUzFjVG9YUDZDMlc4RHltZjlzNkpDdFRfclF5SWlGZ044Z1hLU2FQdzVLakh2RlFiODhyaGQxS0FxNUFxWWtsTkVId09XZmxOSERuTmpPY1hhQS1uaXd6WU83QzBnZ2lUaVVEbGVfb0RMbThGbUE?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "21Shares schließt sechs US-Krypto-ETFs mit 13,2 Mio. $ Vermögen, darunter 2x HYPE, SUI und DOGE",
-     "summary": "Berichtet von CoinMarketCap, Coinspeaker.",
-     "time": "2026-12-25T11:11:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "CoinMarketCap",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOczdnSEpNZVNacmZaNmZZXzJPSENOdlV4alN6YVU0bGlJV0tUT2tYaG80clhTZk43dmdBNlZuNzctNjRkdHFvRE80Rzh3cTQtNFk0cUI2N0R6Mk1uT3ZuejNqVURUZ0tpQWwzbFhUaDk1TVFYeXFEakNxRXdlUEFqcGxXX2ZiS0VMTkF6LXN4ck50eGVVRXc?oc=5"
-      },
-      {
-       "name": "Coinspeaker",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQckF6R2lBVk1TR0hMVUpnSWo4eXdKQnFJbE1IdU1zVEN5WXJFRWZmTlVlQVg4aVhnaEJjRzc4LV8zRzRhWUlvdzZDNWgtNW1RRE9QQndXWHRrcmRTajBLRnlhdFJqRFB3Q3FacjFqZWhqdHA3S2hONmZEal9VQU9hLXdmMW5pWUo5S3BkLTdsc0diUUd3WXlUWVBiZGljNVA1TWRxY3JpX0VtZ9IBsgFBVV95cUxNaWNERC1lLWh4T0NhbjZfbHhQTDBiZ0gzUXlhZm5rSC1kLTdDdWxHVkdackl1bEpGNEVNWGR0N3ZIcktmT0Z0aTV1MWwwZTZTYzE3eDdDMUJGODhHZUNGZnRhZ2E2V1lldkswcG14MGZ1UmpTZk1lVVhjTm1XZUVsVk10VEJnWHNyWjRYa3BNNTVjOG1ieXpCZDFNbk1Ua25KVUJrc1V4VldvbTJOMXlYY0pB?oc=5"
       }
      ],
      "verified": true
@@ -274,22 +271,18 @@
    "tint": "green",
    "items": [
     {
-     "title": "iShares Core S&P 500 ETF im Plus",
-     "summary": "Berichtet von Yahoo! Finanzen Deutschland, Börse Express, Finanzen.net, Kapitalmarktexperten.",
-     "time": "2026-12-25T16:11:25+01:00",
+     "title": "Vanguard FTSE All-World Acc ETF: Sieben Tage, ordentliches Plus im Depot",
+     "summary": "Berichtet von Börse Express, Finanzen.net, Kapitalmarktexperten, Finanztrends.",
+     "time": "2026-12-25T19:04:05+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rOFlMdjhQQUxPSUQ1TWtib0FXVkgwdnRVZ0h3X3dkS1Z4clRMOXpOWjloOHV5Zi1uU1NKSTJxSWdpeXZ0cFVVa19TYTZOSmh1Qk9ndXdFMUlFbVpQaVdfdQ?oc=5"
-      },
       {
        "name": "Börse Express",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdE1aRjJUWG51M1NJMVI1elBiWkZpdThCeFBsa3N6b1ROM1kzUWVRWjhPZHp2NFZ3bFY5ckRKWGhPT0tCYjh6MUhnUjZPTnA3UnBpeXIzZnFINlFEUDVzdVE4UGhSYlJVUWZHQ1dHT2M0bDg3dUdFQUVVbTcyTnFIUWlSeW91VzFqdFB5bUU3dWRqZ2xlX3JlQ1JtWkNlak1vY0k4T2dHaEh3ZkdrS1ZNV2dSWEhzanI0MDRRTy1uaw?oc=5"
       },
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xN1pQcmVPMWFJN2VwR3kxV0cxbVR3d3Nocjk4U2RaQW9KUDRpRG8xaTRlRWNhNUtwdVdMcjJlb3lhbzRJeUlScHlYY19OelU5a0VsVnJMSWF1cHRTdzFfMUlJdTA3RDRpc3Rweg?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMlRER0g3b0NKRHNlZWl4bGVtT0J3NmlNN1BCT1JYU1JuQlFoMVNIODBRbGlrMzllUGlxZzMxU256RXRicEZlUTI3Z1lUZzAwaExNNllBS3RaUHlaRG92aWp6UlFtQ242anBYcW8xTE5iQ3A0VF9VWjFxOFh3TnpYYjg4TWRfU1ZpanVhU3cydmxqVklub1E?oc=5"
       },
       {
        "name": "Kapitalmarktexperten",
@@ -298,6 +291,23 @@
       {
        "name": "Finanztrends",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeFBBOHZ3dEdyWFk1Q3pVbkQ1SDYtQ2RjYWFiQXdxci1zd1RJMUZJdjdMN3FHNE9pZERtaVFWSU9PU1p5Rm4zWExyRjVGcjAtSkZKckJTeGhQcmVsTEhGbTBpXzJvdGlLUEpKbnVCc2RlNDJIMjBIenZSbkRpR3NORThpRG1JZGZhOGxwUXo1Y1JSRDNLWUdCZ0lsVHFYUkV3LVAxTlh3?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "iShares MSCI World Small ETF auf grünem Terrain",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, Finanzen.net.",
+     "time": "2026-12-25T18:26:36+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rOFlMdjhQQUxPSUQ1TWtib0FXVkgwdnRVZ0h3X3dkS1Z4clRMOXpOWjloOHV5Zi1uU1NKSTJxSWdpeXZ0cFVVa19TYTZOSmh1Qk9ndXdFMUlFbVpQaVdfdQ?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0xN1pQcmVPMWFJN2VwR3kxV0cxbVR3d3Nocjk4U2RaQW9KUDRpRG8xaTRlRWNhNUtwdVdMcjJlb3lhbzRJeUlScHlYY19OelU5a0VsVnJMSWF1cHRTdzFfMUlJdTA3RDRpc3Rweg?oc=5"
       }
      ],
      "verified": true
@@ -365,6 +375,20 @@
      "singleSource": true
     },
     {
+     "title": "iShares Core S&P 500 ETF im Plus",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-25T16:11:25+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQbDNMYk8zRkdkWS1yeVJaTG5vZmIyYzZfM1F4QUQ3WEFuZVJOZDVNSGYwMDNjR2NocHNZZTFKV0hYTnQ1LUtJcnp3OUpwdHg1RFNFOU0zQ1lndENMaGc4bTVpTXRGazYzaTV0OUlNOW9EcFdzRjBhZ2VmRzduQTVyNHpDWUVWcWlPX0UwZnp2bGVubGtnZExkdlRiWTk?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "ETF-Schock: Diese acht Krypto-Fonds verschwinden im Januar",
      "summary": "Meldung von CoinPro.ch.",
      "time": "2026-12-25T16:07:05+01:00",
@@ -387,34 +411,6 @@
       {
        "name": "aktien.news",
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbGlKNndrSEdrSUdRNks1cGxIZmVKX0oxcVhKVlRDQU04TnJ6cmdSNDg3dzNqVWFtcjh6UTdYb0diMHI1bE1Jemo0VFM0WVJjX2Fpai1IUG9Qc2ZtTEdVN2xKODdNZG05VkVqOS05bjFGSm5zZWtMSjd3U3B2eEg5MmxXcVprNTdHQ2JEakk5UnZibVFHRW1vVEtKcHR0U2luc1FodHI4UF8?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Vanguard FTSE All-World Acc ETF: US-Riesen stützen den Weltaktienmarkt",
-     "summary": "Meldung von Börse Express.",
-     "time": "2026-12-25T15:28:06+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdy1nQ1d6SlNIVlA4WkJWNnhyZkd2SzVjWnBZQVVhbDRFN0hqdGpQNG5HcFltdFNBbTdGcHlYMmJxNTlyVHEwYUNiZWk2QU9CMjNMUXBWS0Q5TDdpRm84UHpHX1ZTeXEwMmE4cEZJblJsTFlYSjlqUHhJX2FZMUNfbDVxUGVZeHBLNW05Q1gtdVVHV1pybWhldzlDN1hTNUU4MzRsbDJGOHNyZUFmVGxsMm8xX1pUZm1wSTFHcHpmYw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Vanguard FTSE All-World ETF: FTSE Russell nimmt Anthropic im Eiltempo auf",
-     "summary": "Meldung von Finanztrends.",
-     "time": "2026-12-25T14:59:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanztrends",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNmcyV2pwZnpybnN5ekZxcldJZksybVBJdGIzcVJlQlhDR2E3N2tvZkg5dGZCSUFWdmttTGZETUM4TWVfbzQySldDVlQzdC1qNTFseld6VWZfUF80cFlseDQ2ZkNiWFdZOVFvZDk3WjhrX0x2a1dFLWY0R2xlSEo1R0pHWHV4bmRPWjZSZml1M0JEQy13X1hhOXlUUzFyQVpITFdjY09wUVE5Zw?oc=5"
       }
      ],
      "verified": false,
@@ -686,6 +682,10 @@
       {
        "name": "BSAktuell",
        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd0NGQ1Vka3FUOVVKNGJYVFlLLVRRTkZGVmphQlN2aVBuQ2IwX0V1bm84VlF3VEp3aG1KMktBZ282ZU8tRXBaS3M2X09BcXE5X2d3cTdrSGJCWUMyNzJ3VElhVVppY0FrNWtjQVRERVJ1VFRjMXhjN2doanF6TnF5NUxpb2daaU03ajFseVRvTFFWYmd1aGdmN2VmMjdIaFI3WFZPX3ZPaDUzbjJvVzRGUjJYQkxoOHpzMmwwU2F0bVVSMnVY?oc=5"
+      },
+      {
+       "name": "Newsflash24",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbG14UDJ6bjdWUE92aTBHcGZSMXZiTU9OUXlnd1JzbHdNZV8wTFU4R1JTdl9yQmp2QjBQX0JkWjNtOGJrMnlRdkF2Q2FkQm1tZnE1QVNPTW5RZ3ZqX3NSNmpRTWx0SDFTRFJOR0NRWE8zenVFLXBtQUpsMEdsb1pZMHZmamcyVTNPX3pIZ1FZb19SbE9HMXZfLVdsSVRjamhOdkQtb2sybndpTHR4c1E?oc=5"
       },
       {
        "name": "swp.de",
@@ -1082,14 +1082,10 @@
    "items": [
     {
      "title": "Ricarda Lang entschuldigt sich für „Therapie“-Witz über Merz",
-     "summary": "Berichtet von Audimax.de, inFranken.de, MOPO, Nacionale.",
+     "summary": "Berichtet von inFranken.de, MOPO, Nacionale, Der Tagesspiegel.",
      "time": "2026-12-25T17:03:49+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "Audimax.de",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcWVEYkl1RkdYSWRvQ1BjYkhWTURwaFZpM0VjcVV5WEM4TkVKWTVNQjJQWHFHWTQ5TUQtN1BQNHVwbFNLU3JWQWVxWXV3MnBHYlZpQ1FxSWJYamJyRmp3UVpJaUFOMUlFWlBWYUlBYXd3b09lLTlRSk8wSGZ4eWdIOE1Jd0ozdzVQVTRrNnF5LVpJSjNUQWMtSjZhWEFBdW5R?oc=5"
-      },
       {
        "name": "inFranken.de",
        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRlNYUjJxVmxKTXhXZmw2QmU0OEJ4SFItY0hhSmtpZWozbVFJVFViRE04NE1QWnAyWUlkTHZocHNWbndLU3dYcVNTTWFnSEFpZmZnVEQ0cVRQMEZjdVNCMjJVRHNwaE1zYjN6d2pNMVFRTTloZzhXb2FxeERReVExUXl4VDNPazNRbjQwU0ZEX1JmbXhLV01GYnhvLU1SVWpvVVNnV0RVQWpBbXNSOEZjbW80X094R1UtN3djU2xiaDlWWVE?oc=5"
@@ -1341,16 +1337,16 @@
      "importance": "high",
      "sources": [
       {
+       "name": "noz.de",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYzkxdm9nT1VQUzlTSjlaV0NBTUJWVG5jNGI4U0NoTkFXYjFKVGRwRlNqczBYN0ZiTUZCcVNnS2NVMkoycDRmUjhWeWJwb1ZTSk5zcm9OM0lUUDdFbDdfWFpfRWtRQ1lpUV9IVmp2a0l0SEpnSi16WllPUVBBS0JBdzNCU2VBbUMtYldSZHBONExvYWVoaWZCby1aYTQ2M2NKOW9kUjdWSTdjVjVUYjVuT1pkTW5JZkFnVmgybA?oc=5"
+      },
+      {
        "name": "Saarbrücker Zeitung",
        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGJRdjFaYmNoNmgyeW1rcW92OXVQd0dvRDVoR2hnU2IxZVhTZlp2R0I5X014UEZiSktIYjBNRk9oYTdCYVJRaDVWX1REcG5DSUJyS29heXdzV3dSVTFuem1LbzRCbVdwU2Jkb3FqTk5QZFp1cmJEbzNqS212cUxXdXNhOG04RG5lakJkT2duWFZ4R1JmanBfVUk4ekxjbVo0a0R3R3E4aXFtZHVXSFhQdVRWOXFmdzlMSUxBSHR5NnFZUXdKc2h3NzlraVA0S3VG?oc=5"
       },
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/ausland/europa/papst-weihnachten-messe-100.html"
-      },
-      {
-       "name": "WEB.DE",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMURsTTF6Q1FnZDBlNFAzYVZLdnhsWGhtWXNmaE1xLXFZeFBMWmxTZnM5eDd1VFM3WURybk1LNi1fakdBNUt2S24td2FUeDlMT18yYzQ1ZnIzTzR3V1FnYUZfUXd2dUIwSFR2bWlraXZIQ2paTFNOM0pKV2Y1UEJDUmlRS25FVFR6VVYzM0VLWENFM1N5Y2NjSm1RYVlwQ096Mk9qa3Zn?oc=5"
       }
      ],
      "verified": true
@@ -1388,6 +1384,48 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Finnischer Grenzschutz: Abgeschossener Marschflugkörper stammt aus Russland",
+     "summary": "Der über Finnland abgeschossene Marschflugkörper stammt nach Angaben des finnischen Grenzschutzes aus Russland. Sein Land sei militärisch nicht bedroht gewesen, der Vorfall sei aber äußerst ernst, sagte Präsident Stubb. Von Christian…",
+     "time": "2026-12-25T19:09:04+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/finnland-marschflugkoerper-russland-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Stampede at Nigeria Christmas charity event kills 19",
+     "summary": "Amnesty Nigeria calls for investigation into deadly charity stampede amid growing poverty and food insecurity.",
+     "time": "2026-12-25T18:57:12+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/stampede-at-nigeria-christmas-charity-event-kills-19?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Air attack kills two at Yemen fuel port",
+     "summary": "Saudi-led coalition says it destroyed a Houthi drone bound for Riyadh as thousands of families flee fighting in Taiz.",
+     "time": "2026-12-25T18:51:58+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/25/air-attack-kills-two-at-yemen-fuel-port?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "South African influencer Sbahle Mpisane, 33, found dead in Johannesburg",
@@ -1468,48 +1506,6 @@
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Where is Santa: How a wrong phone call started a Christmas tradition",
-     "summary": "A wrong phone call in 1955 sparked NORAD’s Christmas tradition of tracking Santa that continues to this day.",
-     "time": "2026-12-25T15:15:09+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/25/where-is-santa-how-a-wrong-phone-call-started-a-christmas-tradition?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Finnland: \"Höchstwahrscheinlich\" Rakete aus Russland abgeschossen",
-     "summary": "Am Mittwoch wurde ein Flugobjekt über Finnland abgeschossen. Präsident Stubb gab nun Details bekannt: Es handele sich \"höchstwahrscheinlich\" um eine russische, mit Sprengstoff bestückte Rakete. Der russische Botschafter wurde einbestellt.",
-     "time": "2026-12-25T15:09:48+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/finnland-russische-rakete-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "China warns of global economic chaos over US chip law",
-     "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-     "time": "2026-12-25T15:01:20+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
       }
      ],
      "verified": false,
