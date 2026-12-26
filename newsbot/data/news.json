@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T05:17:05+01:00",
+ "generatedAt": "2026-12-26T06:15:43+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -10,6 +10,39 @@
    "icon": "bitcoin",
    "tint": "orange",
    "items": [
+    {
+     "title": "Bitcoin erreicht ein Zweiwochenhoch.",
+     "summary": "Berichtet von CoinDesk, BeInCrypto, AktienCheck.de, TradingView.",
+     "time": "2026-12-26T05:29:46+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "CoinDesk",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORkFFc0pYWnVZeFJRckR4SnByTHpjeUtMdEZKQUV3UjV2TUxBQzk0ZG9xV01PM2hENlZXaXVMNWY3ZkpxNFM4M2RzbGxON0ZWV2Z2VmZDdFFmLWFWUFl0d2dkVTF5Y2xvdExWbFB0a3dRWXMybEVENFVPUnpoSEMwNFBYMUo0TFRiSzNMRkNQQnZONlI0R3QwLXR4RHlmUEdfS0hIQmFxaGs0TTJaempYeFpjc2ZLRV9OY3NlSw?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9va240VEtWdTBReFVsckJ2Y0NVTHRaeElIWDlxVGJ6YTkxZlVXSmRmV2NnYUxwTlRjeENuQ0ZNVVptQUFPVUdoVHRBeU1DQ0lGMUxyaVVjUWZiQ2ZfX0lmMHBJWmNhRGV6?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQjZfbjJqblBpUUQzWVJHQzl1LVhYZkZXbFJlY1FWenFOWmUzTWR2bm8weEJfbjk4eHRzQ0h4UDBCWHlGS0wzVHYyXy1CdUVhdjI1V19WN196SC1hYVQyUFpsOFRUVXJ3WUZWWkE3X24?oc=5"
+      },
+      {
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nZnFpRTV0YWVBckszMklOOS1QRV9wcnI5cTh0S0gtOE9hV0pqU3NaOHVmNmZ3QnpBUTNoMVROWUh1Z3Y2SHRKNjhVNDU5aktuYXF2WlpXWjRFQTRsNjI0WEMxUzVSeGVKejNFbU5UcGE?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzVxNmZxZEF0UzExWURDcEdnXzhEZjNGajFJZWZFMF9iZndIR2RTSndRdmNCVWlnNnM1a0Y3a05hb3QtSmE5SkhyUng4cjN3UGRoTmxvOXBYQnBzYm5wUEtadjA2QUR1RXl5aXJRVnFUZEM4T19kbm51UnJoY2thaWlleFUtRTl1?oc=5"
+      },
+      {
+       "name": "Vietnam.vn",
+       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WREpvbHhtcVNjaVdPQy1UUDREcS1wZ0YtLVQ4VWdyaUJoQkczY3U5ZmxyV2NxTzFQTjR4cVp2bXJTNEFJdk1mQkJwN0Q0VXpDNkVVR1VqQWpGMHk2VlpSemMydw?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
      "summary": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter. Welche drei Trends 2027 prägen dürften und warum Anleger dabei genau hinschauen sollten. Source: BTC-ECHO BTC-ECHO",
@@ -26,7 +59,7 @@
     },
     {
      "title": "Bitcoin über 50.000 Dollar am Weihnachtstag: Strategy-Aktie hebelt das Plus auf 65,90 Dollar",
-     "summary": "Berichtet von AktienCheck.de, BTC-ECHO, Finanzen.net, Investing.com Deutsch.",
+     "summary": "Berichtet von AktienCheck.de, BTC-ECHO, CoinMarketCap, Finanzen.net.",
      "time": "2026-12-25T18:34:44+01:00",
      "importance": "high",
      "sources": [
@@ -37,6 +70,10 @@
       {
        "name": "BTC-ECHO",
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVFBVWZJcW1LdWpMX0h5QXpEVHphYTlKZzZfQ2ZsVVRpNTEySDJKYzBTYnNudXZfaVAyYzNEZjRrQWZ6VGpHbGhfd0JlU3pOcUVVUmxvWklWRnhrWjNrWjFKXzk4VWpnM01ESW0yQW1LNTJvTjI2bXI4Qm0xZ3NnVUJwdFNJYXhnS3lQSFJZNlRvenVjS0E1NzFoUUhHQzZ1cFJza1Z3?oc=5"
+      },
+      {
+       "name": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBDX1FyZFVEa2pqVzM0VTZodjFNTndZYko1RVBFUjdTRk5BU3ZCbmRlNVh2Q1ExRTFFbjU4aEx0VFQtVFV0SGNBMUhOVXZGRjh5Qm9kZWU4MnB6QzZoSFZlVmVxbEtOT2d6U092Q19iYUFVbi15VkhWOG9NdWhuUGc?oc=5"
       },
       {
        "name": "Finanzen.net",
@@ -53,27 +90,6 @@
       {
        "name": "wallstreetONLINE",
        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVlIxTlAwT2gtamNTZDhVb0dxTG1rRjlybjFLR0hPaUFpTkxPaWFjdW42VjFTVkdWQU5oSXNWVnZNc3A4eGRoUlJxZHJocUdmbE92cG13ODhVOWNkaG40bXh5T0lrRzAxeU1VWXpEN0U1bk9rWXNVRHlTaFZsWDRFLTkzQWJNbVFsaElQMTE3RjA5UFc1TVQyNlpSMUxpOHQ0d3JyRkt4elZzZ2hCZlFCN2UtNHdYdjJEYk5fNWp3ZkxBZ25FWGc?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Bitcoin-ETFs ziehen an Heiligabend 282 Mio. US-Dollar an und kehren wöchentliche Abflüsse um",
-     "summary": "Berichtet von TradingView, FinanceFeeds, Cryptonews.net.",
-     "time": "2026-12-25T10:33:23+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWaVhWckhleWxnZlhNRnVLSXBRcUhvUXlTcDBaQXpxMHI5bkozMEdyYW1Ja293LWh4TjM5ckFvSGlvWU5qRFNHUGY1d2YyTm05WlNoQVl4SUd2dUZ3dUlUSG9XbnQ4VFZzQVRVT25XSUI?oc=5"
-      },
-      {
-       "name": "FinanceFeeds",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1k3NmFmcUxaU0c3WUVyWXJfUnpuUkhDWGc1NklobHdlbUMwMGlzaVgxTnRCYlR1NUk3dkRkY25zQXhfY2F5VUdHbWFkaTZTM1E1QU55TGJfaFZYVjZjZGhQSTlpeGYxbjZ3RzZPQklpSV9mNXJYSUNVMkFTc0t0c21qZFpBdw?oc=5"
-      },
-      {
-       "name": "Cryptonews.net",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aQldiSkphQ0N6UG9TMndvY0tXb2ljbmxpczE3Y2NHNUtPS0NKblI2MUFYN1VOVUZuRDdYSmdqU08wQUxiSXNoczg3R0NWZEliSWQ1Zy1IN21zUkJl?oc=5"
       }
      ],
      "verified": true
@@ -147,40 +163,6 @@
      "verified": true
     },
     {
-     "title": "Chinas Bitcoin-Mining-Verbot erreicht Maschinenhersteller",
-     "summary": "Berichtet von CoinDesk, FinanceFeeds.",
-     "time": "2026-12-25T14:00:08+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "CoinDesk",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORkFFc0pYWnVZeFJRckR4SnByTHpjeUtMdEZKQUV3UjV2TUxBQzk0ZG9xV01PM2hENlZXaXVMNWY3ZkpxNFM4M2RzbGxON0ZWV2Z2VmZDdFFmLWFWUFl0d2dkVTF5Y2xvdExWbFB0a3dRWXMybEVENFVPUnpoSEMwNFBYMUo0TFRiSzNMRkNQQnZONlI0R3QwLXR4RHlmUEdfS0hIQmFxaGs0TTJaempYeFpjc2ZLRV9OY3NlSw?oc=5"
-      },
-      {
-       "name": "FinanceFeeds",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzVxNmZxZEF0UzExWURDcEdnXzhEZjNGajFJZWZFMF9iZndIR2RTSndRdmNCVWlnNnM1a0Y3a05hb3QtSmE5SkhyUng4cjN3UGRoTmxvOXBYQnBzYm5wUEtadjA2QUR1RXl5aXJRVnFUZEM4T19kbm51UnJoY2thaWlleFUtRTl1?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "X-Mas-Rally schenkt Bitcoin die 50.000 Dollar zurück",
-     "summary": "Berichtet von TradingView, Trending Topics.",
-     "time": "2026-12-25T11:10:01+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5nZnFpRTV0YWVBckszMklOOS1QRV9wcnI5cTh0S0gtOE9hV0pqU3NaOHVmNmZ3QnpBUTNoMVROWUh1Z3Y2SHRKNjhVNDU5aktuYXF2WlpXWjRFQTRsNjI0WEMxUzVSeGVKejNFbU5UcGE?oc=5"
-      },
-      {
-       "name": "Trending Topics",
-       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5USU9Eb21vLWVWU0FrNUt1SFRiTkZfWm05Z3hJZ3VKc0hYbGdiQW9qVGJFaVloRDJuOE5tazdpQnZaNlJQMGNkLTZpQi00U25SVWxmbmhqR2RVLXZFS3NieUhaZEsxODJPYnNVNkZKVlJnLUVQcVE?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin nimmt Kurs auf 50.000 $ – ist die Korrektur beendet?",
      "summary": "Berichtet von FinanzNachrichten.de, Ariva.",
      "time": "2026-12-25T11:01:00+01:00",
@@ -198,18 +180,25 @@
      "verified": true
     },
     {
-     "title": "Kann Bitcoin 2027 ein neues Rekordhoch erreichen?",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-25T09:08:05+01:00",
-     "importance": "medium",
+     "title": "Bitcoin-ETFs ziehen an Heiligabend 282 Mio. US-Dollar an und kehren wöchentliche Abflüsse um",
+     "summary": "Berichtet von TradingView, FinanceFeeds, Cryptonews.net.",
+     "time": "2026-12-25T10:33:23+01:00",
+     "importance": "high",
      "sources": [
       {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1TQjZfbjJqblBpUUQzWVJHQzl1LVhYZkZXbFJlY1FWenFOWmUzTWR2bm8weEJfbjk4eHRzQ0h4UDBCWHlGS0wzVHYyXy1CdUVhdjI1V19WN196SC1hYVQyUFpsOFRUVXJ3WUZWWkE3X24?oc=5"
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWaVhWckhleWxnZlhNRnVLSXBRcUhvUXlTcDBaQXpxMHI5bkozMEdyYW1Ja293LWh4TjM5ckFvSGlvWU5qRFNHUGY1d2YyTm05WlNoQVl4SUd2dUZ3dUlUSG9XbnQ4VFZzQVRVT25XSUI?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1k3NmFmcUxaU0c3WUVyWXJfUnpuUkhDWGc1NklobHdlbUMwMGlzaVgxTnRCYlR1NUk3dkRkY25zQXhfY2F5VUdHbWFkaTZTM1E1QU55TGJfaFZYVjZjZGhQSTlpeGYxbjZ3RzZPQklpSV9mNXJYSUNVMkFTc0t0c21qZFpBdw?oc=5"
+      },
+      {
+       "name": "Cryptonews.net",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aQldiSkphQ0N6UG9TMndvY0tXb2ljbmxpczE3Y2NHNUtPS0NKblI2MUFYN1VOVUZuRDdYSmdqU08wQUxiSXNoczg3R0NWZEliSWQ1Zy1IN21zUkJl?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     },
     {
      "title": "Bitcoin-Prognosen 2027 – wer liegt diesmal daneben?",
@@ -220,6 +209,34 @@
       {
        "name": "BTC-ECHO",
        "url": "https://www.btc-echo.de/news/bitcoin-prognosen-2027-wer-liegt-diesmal-daneben-242956/"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "The 10 Most-Hyped Crypto Projects of 2026",
+     "summary": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+     "time": "2026-12-25T19:01:02+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Decrypt",
+       "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+     "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+     "time": "2026-12-25T19:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
      ],
      "verified": false,
@@ -245,14 +262,10 @@
    "items": [
     {
      "title": "Vanguard FTSE All-World Acc ETF: Chip-Exportpläne drücken auf Tech-Werte",
-     "summary": "Berichtet von Kapitalmarktexperten, Börse Express, Finanztrends, Finanzen.net.",
+     "summary": "Berichtet von Börse Express, Finanztrends, Finanzen.net.",
      "time": "2026-12-26T05:08:05+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "Kapitalmarktexperten",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPamg4RlZIZng4MF96anFPcW04Rk9xT3UwbTJNOU9LamtpQlFiVTBtOGpaajlTNHVhUGhsSnVfM0JBZWFyNEJyX25hMHlacHFXbFh1TmhPbXM0RTRGZ2tMWTZZSkdNRW81UzlROVZzOXZuSTN0QUFkNFYwa3JvSjMtRTM5bUZxa0FLZ0FnaU5acGdNQktzRFhnaFpmRlQxdw?oc=5"
-      },
       {
        "name": "Börse Express",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQandueW1HZEphWks1Ui11Vmx6dkJWOWlLWDctUVM0elVrdjVKb3hselNtcnQtUUxJRDVuakZCNXd5dk9kOUkyYzhYdFlFVVpCcFNCY3U2YWhGTlhqR0lQaUNCdjM3My1RVktfdnZoc2VjUzVCTnk1b1lHUS05R0tkbDRlazFwaDlDXy1fcW9vSU4tZ3pQanBpU3JmcTBSOVZqcUZLZ0RqOXlzYkhMd0lwZ24xVjRJdjhYb0dscHQtRQ?oc=5"
@@ -306,23 +319,6 @@
       {
        "name": "Cryptonews.net",
        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBraUhmU1Y1M1JISGh4MHozZG5uTVBSVW5qc2JPZDJJUV9zU2E0MVpLNGstZHZHbVJ6OHV4elp0aHVzbW1tWmxSWkxXOXVkN194X3hWR0lRYzJVSE95bXc?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "iShares MSCI China A ETF mit Abschlägen",
-     "summary": "Berichtet von Börse Express, Finanzen.net.",
-     "time": "2026-12-24T15:30:50+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWnUteXBqS1hiWlozRFlkWmJ2clpyck50cWNxakdZYTRSbzlKZ3JHWHNBczBEUE9Wa3pCTHRHUXNNYjhOLVRyOUp1c3otNlJSTlljQ2xUbnpoWEFieVptSDNSUUpqb3IzMy1Fb1dvWXNhVFkweE1TRndMSDhtbWxuT3puRFlxZlY1d2Y5MFRra2lCcmtWWjFsWWx0bFozZjU2M2xJMnJoTGlNX00xaFZDR1o0VkNYa1Yzd3ozeGVuNlNpams?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORGRteGdwMmhmeVZQbjRNM09nT09ob3JfLWRPQ3dwTmctSm83UXotSEVyUXF1LUZfcUUzeVNsa0t2RnhNQXZnSGx2MXdaLXFpck9JMTJXaUp3Yk1icDV1UTJEdTdBZWFRMkJmWDBFYjlyRlFpTlRDY3RncXNYUzZEV2ptY0RSWmZVNDJzNlNUYzdlVG1mQVU3RDN6TWk?oc=5"
       }
      ],
      "verified": true
@@ -412,6 +408,20 @@
      "singleSource": true
     },
     {
+     "title": "Vanguard FTSE All-World Acc ETF: Sieben Tage, ordentliches Plus im Depot",
+     "summary": "Meldung von Finanztrends.",
+     "time": "2026-12-25T19:04:05+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUTZ4Z3ZNTnc1OUVsaEF5bE14aGVvcmY0OUZYUVpnM1NOaGtHWkItYjVKZnJSczg1SjlwTWlDekdqRXF3b3d0RXN6SkRBdVdOSUZzRl8xYmZ3VVpnb044Rjc5dzBmc2psaUx3amZnR1EzcTNoVU1VSDAwaldxOTB4WWtOeEFieTBwWjFUMWdXT3pEclNMWGswRmVSV3VyczBDWmZuVTZWSQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
      "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
      "time": "2026-12-25T09:44:07+01:00",
@@ -444,6 +454,20 @@
    "tint": "indigo",
    "items": [
     {
+     "title": "Aktie erst nach 2028? Warum ElevenLabs beim IPO trotz Milliardenbewertung bremst",
+     "summary": "Meldung von finanzen.at.",
+     "time": "2026-12-26T03:12:00+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "finanzen.at",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQRHk0aGFXcWR0c1c1MjF1bTdUZVhOSDY1c3MwMXNCa0pMbi05ZGNuMGJVUjJSanhkc2JkR0luTzhwb1A0OFpER3F1RGR6VWN2bTIwdnJ1YWlOLVlyWVd3cGNXZ1BaUjY2djZ1bnNGcGlXNE5wVW1SQktEOE4ybXZremRCSFgxTFBhN19EUkRoTjUzZV9Mem9Mc0RGWHpSUDU5SHNVc0tEdWtxam1CVnVBVnRqdHdNeFZob2pkZDlTcXlNMjlHZVd3b0VXQ05xZw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "SpaceX-IPO: FT-Reportage blickt auf Musks Mondabsprung und die Bewertung",
      "summary": "Meldung von aktien.news.",
      "time": "2026-12-25T12:28:38+01:00",
@@ -475,7 +499,7 @@
      "title": "SB Energy könnte Börsengang stoppen, Erholung der SoftBank-Aktie dürfte nicht von Dauer sein",
      "summary": "Meldung von TradingKey.",
      "time": "2026-12-24T22:00:00+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "TradingKey",
@@ -605,20 +629,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "SpaceX und Anthropic treiben den IPO-Markt 2026 auf Rekord",
-     "summary": "Meldung von aktien.news.",
-     "time": "2026-12-22T19:34:39+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTlloY0J2SUluMExYZDd6NHc1ZUJOSk1MUVZfSXdWZ2ktaVVLY0JOd2tJN0ttSUtsR3hPRm9TcTNPR1I2MWtYcHRVTVJZT0g3VXE0V0U4c2ZJc3Znc2tkLUNaUTd4a05relFGTVNVZ2ZFSEhHdmltTnRFRjVFQ0U0NDAyNDhqTWUxZmc?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -703,7 +713,7 @@
     {
      "title": "Australien - Niedrige Temperaturen und Stromausfall statt Hitze an Weihnachten",
      "summary": "Meldung von Deutschlandfunk.",
-     "time": "2026-12-26T02:03:49+01:00",
+     "time": "2026-12-26T05:21:09+01:00",
      "importance": "low",
      "sources": [
       {
@@ -880,18 +890,18 @@
      "verified": true
     },
     {
-     "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
-     "summary": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
-     "time": "2026-12-25T15:54:00+01:00",
+     "title": "Großbritannien: König Charles III. warnt vor Gefahr von Technologie für Menschlichkeit",
+     "summary": "Neue Technologie könne Gutes, aber auch viel Schlechtes bewirken, mahnt König Charles III. In seiner Weihnachtsansprache ruft der Monarch zu Selbstlosigkeit auf.",
+     "time": "2026-12-26T05:33:02+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOEVrZ3lBZmRHYmFKRTVna2E5b28xanNYY0VfREVXdENCTHVOS21GeWRmcEdIN19vWWl6alZldHBPRzAzVGVjcERpZVV1bzEzOTZ6ZHh5MWY1ZVBtb0JBN0piX1dlSWNoNGhlcjMtNjhiclc3ZG8wXzZ3aEF6M0UyZkczcllTWTBfOWp0TlRhMnJSSFQxWk93NlVlMmdMblY1YUkxc3c0T3ZBM194V3dYNU1wVC1PbjlYbEtHdVROQXlEVWFXb1BCc0hiemxmQjlKS0NGTEJES0ZrN2VUeHc?oc=5"
+       "name": "Nacionale",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQY196dzVodURIOThfSUIxVlNaeWdqaGFmYVlRQnByNWtaQWVRNWQwM3VoZm9MMXZuVjVMZWdEZENCYUNUQjNpeThnbDBCTnJwUEp0U2FXdm1ST3dtaHllcktlLTBjZ2I5bWVKMHVGaldXaHlsT3BnVVk2Z1A4TzhTQnNES19EWHV4Z3c?oc=5"
       },
       {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/koenig-charles-iii-weihnachtsansprache-kuenstliche-intelligenz-technologie"
       }
      ],
      "verified": true
@@ -993,6 +1003,20 @@
      "singleSource": true
     },
     {
+     "title": "Trump akzeptiert KI-Chip-Exportverbote, China droht mit Vergeltung",
+     "summary": "Trump will trotz wirtschaftlicher Bedenken schärfere Exportkontrollen unterzeichnen. Auch europäische Chipausrüster wie ASML geraten unter Druck.",
+     "time": "2026-12-25T15:54:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Trump-akzeptiert-KI-Chip-Exportverbote-China-droht-mit-Vergeltung-11571771.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Jensen Huang and the dark side of the founder myth",
      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing…",
      "time": "2026-12-25T13:00:00+01:00",
@@ -1029,20 +1053,6 @@
       {
        "name": "TechCrunch",
        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1…",
-     "time": "2026-12-24T19:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
       }
      ],
      "verified": false,
@@ -1092,27 +1102,6 @@
      "verified": true
     },
     {
-     "title": "Krieg in der Ukraine: Luftalarm und Angriffe auf Kyjiw nach Ende der Waffenruhe",
-     "summary": "Kurz nach Ende der ersten Waffenruhe hat Russland die ukrainische Hauptstadt mit Raketen angegriffen. Ein Wohnblock wurde getroffen und die Wasserversorgung unterbrochen.",
-     "time": "2026-12-26T04:47:58+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "EU-Schwerbehinderung",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQYkd0WkoyTnpLTl92eERITU9FVGxSbjhmNGxlSlVwRzFXb3B1WFJpTXNnQTNQbHEwOXZvTjdnMmxEVWh4ME9OMFZQcmpUWi1ERnNEQ3ZFanFsOFVBSW1GVVU0UnZFcXMtcGRCZjFLMW1xMG9rNXpkNlZaR1pieEtBSUpDT2ZZVGlPSlNmSTJtbDFPbS1tc0RFM2UzcTRSZnJLdGZVenJESGpyMTluQmEwV0F6eGlFRThocXdUWEk0bjhVazBTZFpBMWtjYUlnY2dQczl4aWZwN2FXYl9oUmZ0U3g5Y09BbXp2SHdCSnZn?oc=5"
-      },
-      {
-       "name": "DW.com",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQ29pZGdJYjVqOU5NbndWYkZxRFNqZE1TOGZCd0otcTdXTXNKRTFqa25obnhJbERhNkp5eHNtVWJILWdjNm5xZENsUUdrQXBxWVhJbW56ekl1XzFoakNNTEg1YkRJcWs2cmdSSkZYa0FPMUxJU3BzSkdZNWpWZEhpTUt3aGx5X3ZscE5FM1pEVWRHQnZDVFBn0gGXAUFVX3lxTE5tZVVvbHdOZWV5aUlPUmpYUW5iWjE5dGdaODE4NFNCRGV2bjh6cjZUOHZuYXJvNVdwQllXbFEwUnVXZHl5UnBkY05mNDlSc3ZLNm1FUy0tckpPanRlRWUxdDEwS081SlpuTTZmMjF5aTNyMjhlSDMwOFVKQXhlcWgyVTFTemV5ZXBUeUM0ZzdlQnBtRG9xWjg?oc=5"
-      },
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Ricarda Lang entschuldigt sich für „Therapie“-Witz über Merz",
      "summary": "Berichtet von Tagesspiegel, inFranken.de, RTL.de, MSN.",
      "time": "2026-12-25T17:03:00+01:00",
@@ -1142,27 +1131,10 @@
      "verified": true
     },
     {
-     "title": "Bundeskanzler: Merz und die falsche Rede von der „ethnischen Säuberung“",
-     "summary": "Berichtet von FOCUS online, WELT.",
-     "time": "2026-12-26T01:36:11+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "FOCUS online",
-       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSUpuYjl2M09WejY1ekpubG1hN3otQkxrbFZOQnh0bkV3cHk3TjNHMlFxM0RNMnpvNVRWQU5DT3gzREVWMGJleFJzR2tJRjFiZ0ZUeTFxTFNnOGpvTDJjZlpqMlhIbGJmbl9zbElEYmhMa3V2R3Y2clRlOVFGZFY5czNURzctVC1ndzdUNHNPUTg3UHJ0UzNKQy14dEdUS1lEMU40VWhyRzd4NU4zM01mQ0stUjdrblZIRFZ5QTFLdnBUc1NXODlzWFhmOXQ4LUdFS1dPTXk2MGE?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVFnUWNleUpJV25IQ1JYT21URFh5TXBYTWJvbTZSTU1ORmlRY1JpdjJHa3RDd3NNTFFKWDdTLVJxRDB0NDl3MHhFR2plR3N4dDlxWHdUQ2JrR3psVi1sVlcyV0hGdS13TVJ0dDBMWl9TSEY2a2RsVVdhUVVuZExoaDBSY0pqWmJZMlNDVHFsVEZLemE4bGlhSkZtVnVqWGJpNTVISFVVYkFjSWlVMEJKRnZFRU9ZX2JoSFBpZXNPWmRhbkM1UnB3UVFkaw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": ":newstime – Merz sendet Weihnachtsgrüße an Soldaten",
      "summary": "Berichtet von BILD, GMX, Joyn.",
      "time": "2026-12-25T09:24:27+01:00",
-     "importance": "medium",
+     "importance": "high",
      "sources": [
       {
        "name": "BILD",
@@ -1180,6 +1152,57 @@
      "verified": true
     },
     {
+     "title": "AfD: Ex-Pornodarsteller Phillipp-Anders Rau sitzt jetzt im Bundestag",
+     "summary": "Berichtet von BILD, BZ Berlin.",
+     "time": "2026-12-26T06:03:07+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BILD",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSGJ6dVJuS0hkZzFSMUV1T3RRMFUteDBVZjFmbmtORUZEaUxiTXNNY2lVN1B2cGExZThNRWZpZFlpRGhOQzE3amphMXY3V0gtTGZrTUtVMHo2Ym9BZFMydEZqMmhBaUs4ZnJ3TUZkM1UwNWo1UmN0X3dMcTZDTXBDT3RmRGZPbEZYT1U5OUo3RlJHckhKZ0E2ZmluNjRSczhnUUxLVmNSQy1SNmFfUENjbEJ4dVNwdHFOZUVXQ2ZB?oc=5"
+      },
+      {
+       "name": "BZ Berlin",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZXpRZFc3RzJNeDhINW5TOXVCeVpCYmRlWTF1NDVKMWFWcXM1RDVfeFVhVnlhSm80amJ2S0haU2p4aTZ1U25BQ0NZbzVCZzRrbW9vVXY2NlhYQTBuNC1hWXcyZTIwenBKc3RxUF9fNlh3S0JXQnJncE42VnVxSGpSenJCRnRhVzM5bkc1TU9vNEJVb001aWN2X1lSTWtBZEhHbVYwRTBZTUFodEFBSjVMYUZOalJlYjVKbU9EWXVsNDNZdw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Schlager-Star singt mit Julia Klöckner im Bundestag: So bewertet sie das Gesangstalent der Abgeordneten",
+     "summary": "Berichtet von Merkur.de, Südkurier.",
+     "time": "2026-12-26T06:01:13+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Merkur.de",
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWx0VV9JWWZWMU1mU1lvQjJlNHZVbWJkd1Nuc2VDQkV2NEZONkpCYlpFRE5lY3VTRjhsalhDQnRSczk2N2NtajFfcUZnNzNHTjdoWnc0TDFqMmpaODNZb0tnOEFyUVM3UjN6OUIzcGtiOGVwaEM4UHBRcjBXUVRGZDV2T1dhSVZFVWU5TEdCV2lsVHNETW9MOUY1ajFsUF9kdnVCUEt3?oc=5"
+      },
+      {
+       "name": "Südkurier",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPakVpajdCeUJWVVpwMXNUVGNCSy1vbUZFellsMU14a1NzZi1KQmxSNTNpNVlPRlZGU20tNTJFdjlyWWJ0WkVDeWZxWjZZb2dQTGNLUDBpUG93OXJKTUE5NUVDM2JPbDBmcWtDY1hiV2JPVlJOWVZHQkNuU25nOXZnVVZGUHFzd3c4YVBpaU5namxQNVlEMmJUU3k2LTRjZWNabFA3cXQweFEtUmZnZ1puMHNKZmJwVFplM2ZwNlo4ZEROaVZQSHRZbGNhYnk5SU9XRVZwbHk3NzJMSVNpVnZJeVRIZUI?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bundeskanzler: Merz und die falsche Rede von der „ethnischen Säuberung“",
+     "summary": "Berichtet von FOCUS online, WELT.",
+     "time": "2026-12-26T01:36:11+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "FOCUS online",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSUpuYjl2M09WejY1ekpubG1hN3otQkxrbFZOQnh0bkV3cHk3TjNHMlFxM0RNMnpvNVRWQU5DT3gzREVWMGJleFJzR2tJRjFiZ0ZUeTFxTFNnOGpvTDJjZlpqMlhIbGJmbl9zbElEYmhMa3V2R3Y2clRlOVFGZFY5czNURzctVC1ndzdUNHNPUTg3UHJ0UzNKQy14dEdUS1lEMU40VWhyRzd4NU4zM01mQ0stUjdrblZIRFZ5QTFLdnBUc1NXODlzWFhmOXQ4LUdFS1dPTXk2MGE?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMVFnUWNleUpJV25IQ1JYT21URFh5TXBYTWJvbTZSTU1ORmlRY1JpdjJHa3RDd3NNTFFKWDdTLVJxRDB0NDl3MHhFR2plR3N4dDlxWHdUQ2JrR3psVi1sVlcyV0hGdS13TVJ0dDBMWl9TSEY2a2RsVVdhUVVuZExoaDBSY0pqWmJZMlNDVHFsVEZLemE4bGlhSkZtVnVqWGJpNTVISFVVYkFjSWlVMEJKRnZFRU9ZX2JoSFBpZXNPWmRhbkM1UnB3UVFkaw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Dmitrij Medwedew: Neue Drohungen gegen Europa – Putins Vertrauter attackiert Merz und von der Leyen",
      "summary": "Berichtet von BILD, News.de.",
      "time": "2026-12-25T08:30:02+01:00",
@@ -1192,23 +1215,6 @@
       {
        "name": "News.de",
        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPajFqekZRWXJKY0dKdW51RjZBME4wYmNucHN5cEg0VW1CUDN1eWFnSmxkbmVrRnFIXzdKZkFpU2t3V0JoTGswdTFCZlZjOExmd2JMRFhmdkxPSXp3d05rRVhXeXlVSHNOM3Zmb3BrZEZXMHZqNF9WVExEb0VCUlI2MUtJU28wRjNaTjN1Q093dnhlNVQwT3lKVjdGbE1rMmd3THFNUWNONGRfZHFqc2locWRaNjJNbHJYVUJnVjRCT1BBYXk0WmNsZTktYkY5bTdIdTFiMTZUX2tjbGNhcUJ3NmQtVmZ2NlBvUGVFaU13?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Schlager-Star singt mit Julia Klöckner im Bundestag: So bewertet sie das Gesangstalent der Abgeordneten",
-     "summary": "Berichtet von Merkur.de, Südkurier.",
-     "time": "2026-12-25T06:01:16+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Merkur.de",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMWx0VV9JWWZWMU1mU1lvQjJlNHZVbWJkd1Nuc2VDQkV2NEZONkpCYlpFRE5lY3VTRjhsalhDQnRSczk2N2NtajFfcUZnNzNHTjdoWnc0TDFqMmpaODNZb0tnOEFyUVM3UjN6OUIzcGtiOGVwaEM4UHBRcjBXUVRGZDV2T1dhSVZFVWU5TEdCV2lsVHNETW9MOUY1ajFsUF9kdnVCUEt3?oc=5"
-      },
-      {
-       "name": "Südkurier",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNVGZRUVR2Z29pWjNyODVJOWhqTWwxc0t4elNGSk1IUDg1V0szZTF2NlJJY1dGNUxwMXZVTS1oX0pBVTZUbGtqcEZfWVN1c1lkdmRpUWtIM3U1VE9oSWtiQmkwWlFUWXBfSThXX3pvcnpRRnNpcl9kclprY2ZiNGtqWWhMUmhDNnh0UUxfeDRNcnRsYXFrUXFTSzRmU21BdDBBSllUV0NOSWpVQXc1c1JqTkJ4OFVZNW1fR0lxWGZzUnhsZnhMWDJaWVBjSmxVc2dPQ3VPQ0xXaEJiNUl3OXBNTmlpVi0?oc=5"
       }
      ],
      "verified": true
@@ -1232,17 +1238,13 @@
     },
     {
      "title": "„Viel geredet, aber wenig getan“: Seehofer greift Merz wegen gebrochener Versprechen an",
-     "summary": "Berichtet von FOCUS online, WEB.DE, Frankfurter Rundschau.",
+     "summary": "Berichtet von FOCUS online, Frankfurter Rundschau.",
      "time": "2026-12-24T11:34:22+01:00",
      "importance": "medium",
      "sources": [
       {
        "name": "FOCUS online",
        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNEt3cFl0NlpOdlktYTB1UVdMT05yRWF5T2pBb2dTQ2RqOVlqS1NQYnhnT2pLR3k3QkFfRm1Ma3RVYnV1b29LeVJpQmhkZXNIczc2MHFuWmlVNjN4QWJhTUo0MGppcWU0NHU2Qmh2M2NRcWFNbDR1Vm5vZDJFRWtyV0RVaXl1cnVHMGc5SGdhX19BWmlTRElVem5YNk93ek9lX2FEbUFKLWVZU2tUY0dsNXgwS193OHpNLWZBZnVXYVk0cjB5V2Rua0xuSzRWd3haNnc?oc=5"
-      },
-      {
-       "name": "WEB.DE",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaHpnaE1wQWsyV1lfZjFrOTFEb292WF9feHRWbVlBeDl1Ykl3LVJYVXpZSXBVTDRud3JlTEtOZDJnbldFcDhCY25pelp1ZDdQU19VUVF1c3htY2hLT2lEallZczBUbGczTldoS2Y0dXNuMWg1TVF3YnJfVGtGQUZ3a2ZZSWZGNWJBcm1Pd2JkOHBrVDBzbVBWdXhzQ1U?oc=5"
       },
       {
        "name": "Frankfurter Rundschau",
@@ -1287,17 +1289,13 @@
     },
     {
      "title": ":newstime – Seehofer kritisert Merz deutlich",
-     "summary": "Berichtet von WEB.DE, GMX, Berliner Morgenpost, Joyn.",
+     "summary": "Berichtet von WEB.DE, Berliner Morgenpost, Joyn.",
      "time": "2026-12-24T08:17:24+01:00",
      "importance": "medium",
      "sources": [
       {
        "name": "WEB.DE",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeWU2VVlVSVM4RERyZDhJZHp2MnZ4WkZ0TnNKWV9sa2dBXzN1OE93U0J4clJEN01PalBYVGF4Y0lyWHpUS29SRVV3NWFsUVpJVEFpd00zWUJDVldWeWsyNG1vRmVsWXZpQmFLVkIydTFQRGlqM3lkcGE2eDVSUkpObjVaeldsRVNMWjc3V0JCN0xxZGg3aXpiTDJUd29uNEJvUjJB?oc=5"
-      },
-      {
-       "name": "GMX",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNWHFfb2gwNjcxNWhDbFZpQ3B6M0JDbzI5UF9FRXRiajFrWkoxM00tRmxONWswLWs4RmE0UjdMbE80Z3JlNndRN0Y5TlltZVNMbkFoRzFpMTVpRW5tOGJXbk02bExjYVNfVTlUcWUxMlNleVo5SmR4WnNTOGM3UnZiSEMwMXV5WXh0dHlNRnhR?oc=5"
       },
       {
        "name": "Berliner Morgenpost",
@@ -1331,7 +1329,7 @@
     {
      "title": "Russia strikes leave much of Kyiv without water after Christmas ceasefire ends, says city mayor",
      "summary": "At least 11 people were reported injured, and water supply cut to the entire eastern part of Ukraine's capital.",
-     "time": "2026-12-26T05:14:53+01:00",
+     "time": "2026-12-26T05:59:12+01:00",
      "importance": "medium",
      "sources": [
       {
@@ -1361,6 +1359,48 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Al Jazeera Exclusive: Palestinian woman speaks out over Israeli army abuse",
+     "summary": "Siham Tantash recounts how Israeli soldiers assaulted her during a raid on her home before posing for a selfie.",
+     "time": "2026-12-26T06:01:44+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-exclusive-palestinian-woman-speaks-out-over-israeli-army-abuse?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Eisenkot to restore regular briefings for opposition head Netanyahu",
+     "summary": "The Israeli PM says he will revive a practice that lapsed under Netanyahu, who calls for more anti-government protests.",
+     "time": "2026-12-26T05:53:51+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/eisenkot-to-restore-regular-briefings-for-opposition-head-netanyahu?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "New Zealand wildfire destroys 16 homes, forces hundreds to evacuate",
+     "summary": "More than 600 people forced to evacuate on Christmas Day, while almost 100 firefighters deployed to contain blaze.",
+     "time": "2026-12-26T05:19:01+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/new-zealand-wildfire-destroys-16-homes-forces-hundreds-to-evacuate?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "MahamaCares: After US aid cuts, Ghana looks within",
@@ -1455,48 +1495,6 @@
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/ausland/europa/finnland-russland-luftraum-marschflugkoerper-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Ukraine: Gleich nach der Waffenruhe fallen wieder Bomben",
-     "summary": "Die kurze Waffenruhe in der Ukraine ist erst seit wenigen Stunden vorbei - und schon schlagen russische Raketen wieder in der Hauptstadt Kiew ein. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Bomben gegeben.",
-     "time": "2026-12-26T03:50:56+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-waffenruhe-106.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Families in DR Congo grieve over Christmas after deadly floods",
-     "summary": "Families in Kinshasa spent Christmas Day mourning loved ones killed in floods triggered by torrential rains.",
-     "time": "2026-12-26T03:48:15+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/families-in-dr-congo-grieve-over-christmas-after-deadly-floods?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Cockroaches, memes and cricket: What got India talking in 2026",
-     "summary": "Here are some of the memes, personalities and moments that defined the Indian internet this year.",
-     "time": "2026-12-26T03:46:24+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c6x22n1gle1do?at_medium=RSS&at_campaign=rss"
       }
      ],
      "verified": false,
