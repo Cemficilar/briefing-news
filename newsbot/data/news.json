@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T12:36:41+01:00",
+ "generatedAt": "2026-12-26T13:35:31+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -29,6 +29,10 @@
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE93S3A1TU5CWVVDUG14WnF2dUthWTNPLVdHYkNReEpFTkM5NE50MXU2WUR6VW0wbk8yU1pfNTlXVHBycjNtMmE3YW1KdTc2SnVPcjhxYTJQTmJmNERPMnlPaml0Rk9DNlowOFpaQjM1UExYNFRmX1VqS3JsMA?oc=5"
       },
       {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQelQ2TlVlbTI2UGUzejJTcmJKcUJfOE9TVXZ4eXMtVXhmMGlvaWJkNkU3Ni1xaXF4X3d1M0NVbkRSUVl5bkZCT1BOTUdJQW44TUVVNVJZSlF5b3dzcW9KMUhRME5uT0RUSUxzSjRRcVVWRjFBVGh4NThxbEI4MHRVaE93UzdTRUFHNnBmNWI0WkVOOUw0S0dHZl81bGlWWlU?oc=5"
+      },
+      {
        "name": "BTC-ECHO",
        "url": "https://www.btc-echo.de/news/arthur-hayes-bitcoin-steigt-auf-90-000-dollar-dann-der-crash-243077/"
       }
@@ -37,14 +41,10 @@
     },
     {
      "title": "Bitcoin nähert sich 50.000 Dollar: Erholung dank Risikostimmung und Quantenforschung",
-     "summary": "Berichtet von BTC-ECHO, AktienCheck.de, Investing.com Deutsch, CoinDesk.",
+     "summary": "Berichtet von AktienCheck.de, Investing.com Deutsch, CoinDesk, Open4business.com.ua..",
      "time": "2026-12-26T09:10:39+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "BTC-ECHO",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRVFBVWZJcW1LdWpMX0h5QXpEVHphYTlKZzZfQ2ZsVVRpNTEySDJKYzBTYnNudXZfaVAyYzNEZjRrQWZ6VGpHbGhfd0JlU3pOcUVVUmxvWklWRnhrWjNrWjFKXzk4VWpnM01ESW0yQW1LNTJvTjI2bXI4Qm0xZ3NnVUJwdFNJYXhnS3lQSFJZNlRvenVjS0E1NzFoUUhHQzZ1cFJza1Z3?oc=5"
-      },
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVNPSUZYUDVKV2hKUi01OWpvRnpHV1NBOGQ4SkhCdE1qYkQyb2JsamxsakRNc0oteFpmSWNXQ041VGNic3Z5YUxHbzdHX1RxRm5VdXREZU54QjVlZXR2Y0ZVU0RqRHBxcXF4UGVSVXRJc05kNmRkMU5xUkVWN2ZFYmR3b2Zobi1Ga1M2Y3N2dXN1Ym9USzJacVh2YjBSaHg2MllDc3dmTUw3UQ?oc=5"
@@ -69,22 +69,32 @@
      "verified": true
     },
     {
-     "title": "Bitcoin erreicht ein Zweiwochenhoch.",
-     "summary": "Berichtet von BeInCrypto, TradingView, Vietnam.vn.",
-     "time": "2026-12-26T05:29:46+01:00",
+     "title": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
+     "summary": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter. Welche drei Trends 2027 prägen dürften und warum Anleger dabei genau hinschauen sollten. Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-25T19:00:00+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9va240VEtWdTBReFVsckJ2Y0NVTHRaeElIWDlxVGJ6YTkxZlVXSmRmV2NnYUxwTlRjeENuQ0ZNVVptQUFPVUdoVHRBeU1DQ0lGMUxyaVVjUWZiQ2ZfX0lmMHBJWmNhRGV6?oc=5"
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/krypto-trends-2027-was-nach-dem-crash-jahr-wirklich-zaehlt-242611/"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "So entwickeln sich Bitcoin, Ripple & Co am Mittag am Kryptomarkt",
+     "summary": "Berichtet von Finanzen.net, Finanzen.ch.",
+     "time": "2026-12-26T12:43:06+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNbmVvR0d4MlR6MXRVcXlTcVFVbFE0MXZENkxRa052Q2dUUGhCclFjVFdCNG8yRER5S1pxZjNOS1ZMY0psUm4xR2dSSXdENWxESUhSaWktQ1BaSWpyREp6Z2V2d3lubV9STjRFZ1VkVXczRTJ4MG9PaHhzYlp1akNHcnBtRndnZkpadk1ScVNYZzBtZlloaWZFZlRTNWpaUFNPclU2Vnc4dVkzQk5mNUs1Q3hzMy1lbnUyaFk5V0RmekgtRUhONWFycVVQQk5XUnM?oc=5"
       },
       {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90NWRiSVpQY2k5a2JLVzc5eHp1NldBV0x0VVVBUVVfTmcyTkhTRk10WnFoV3NpQlVYUlJBWjgtTjlUN1F5QVRrc2VyeFVVSGsxOXVGNmU3Tms1ZExKQVJGR2NmcU5PS203a3UwbmdnU3E?oc=5"
-      },
-      {
-       "name": "Vietnam.vn",
-       "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WREpvbHhtcVNjaVdPQy1UUDREcS1wZ0YtLVQ4VWdyaUJoQkczY3U5ZmxyV2NxTzFQTjR4cVp2bXJTNEFJdk1mQkJwN0Q0VXpDNkVVR1VqQWpGMHk2VlpSemMydw?oc=5"
+       "name": "Finanzen.ch",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbzBaQlhtMWFDckhTWmI0ZlM0cFFOOGxlYUQ1bktCZGFZLWMxczhjSGhBTWVTZ3dIWFBUdHdNNVJNTmUwLVJQWXp2OGZrbHVzQzBmZldkYklLRlNubzJ3SVRJSlgzRWpaVG1NRks4UFhDcEFpZHBUYl84WEtxaFRLbkI0bXQzWGg3el93UG5FY09fQVkydEhIYmlLRzRSLXZDc3liOEZxbTk3aW1EYnNydG1zbzA3MERldnc?oc=5"
       }
      ],
      "verified": true
@@ -102,23 +112,6 @@
       {
        "name": "FinanzNachrichten.de",
        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0RQMG4tUG9aTjJKMkJTS29qOTMtcmh6TGlmMHBOdTZTS0FFSHpXenEycGQ3bndRSDNOR1VyREVmZ1NMcW1MLWVMcDJhQTFDQmprLVA0UmZWbzV1UVBFVXRYdW5CQi1rdVlua0tHUzdqWGN1cVU3cHZ0a3YxM3ZfR0tlZ2p5bnR0NzlXNW53NmstQlkxRTdtN3U2Rzd0eWJ3dzlUN0FNakZkR3A4WU81cHhyVlRGN3VVU0lIWVNDS2NscFVicGxnWDVFNFJvV0NqRU5VVnlMeWtJZw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "So bewegen sich die Kurse von Bitcoin, Ripple, Bitcoin Cash und Ethereum am Vormittag",
-     "summary": "Berichtet von Finanzen.net, finanzen.ch.",
-     "time": "2026-12-26T09:48:20+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX2hMMm4xcjVJc0I3NTBpaU8tamppUmFoZW16WFlBSWFkVmpnUXpHa1d2RDdLV1RDTE9na3Y5STVSSzhQOUdDeXZGUXh6TjRhY1EwSS10bzgwNlVMc0N0X25TY3hXenZxR1JRem9YdEllaWJSYUwwVm16eUo2RXZ3cWQ2MW9weElwRjliWEF3aFY2U0g1NUJ5bjNDb0VWQXM4ZnZrUVdaNjFXS0J1TVlBN2taR2ZPdi0yZjdzelYxc0N6V0E4?oc=5"
-      },
-      {
-       "name": "finanzen.ch",
-       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxORk50XzcwLXBnb0ZqWFNaMUxzMmU0S3lSQU11QkZzbnpuTnN4bUI4UmJUZFFJNDE4dVVNM1BQUUFqU3F1NndPY2dpS0JHekk4NWticVB0RTdaeGlRaEc3djJsSHlnMVdFNmNvVUlyMFpNbW5XN1FMaDBfSmRCSWRXYkxEWkhmQ3YwVXVVdE1NTmozTXJMS3ZFUmM4UWFQajFJUUY4U0hMQlg4bmxHQnExMnFCZENLLVc0OTVOU1FPY2dRSmZTLWxMb29ZbVdCbnI4ZmFpVg?oc=5"
       }
      ],
      "verified": true
@@ -192,20 +185,6 @@
      "verified": true
     },
     {
-     "title": "Krypto-Trends 2027: Was nach dem Crash-Jahr wirklich zählt",
-     "summary": "Bitcoin und Co. haben 2026 massiv verloren, die Nutzung von Krypto wächst trotzdem weiter. Welche drei Trends 2027 prägen dürften und warum Anleger dabei genau hinschauen sollten. Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-25T19:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "BTC-ECHO",
-       "url": "https://www.btc-echo.de/news/krypto-trends-2027-was-nach-dem-crash-jahr-wirklich-zaehlt-242611/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "Bitcoin nimmt Kurs auf 50.000 $ – ist die Korrektur beendet?",
      "summary": "Berichtet von FinanzNachrichten.de, Ariva.",
      "time": "2026-12-25T11:01:00+01:00",
@@ -223,14 +202,28 @@
      "verified": true
     },
     {
-     "title": "Inflation 2027: Werden drei Prozent zur neuen Normalität? Dr. Thomas Mayer warnt",
-     "summary": "Die Hoffnung auf niedrigere Inflationsraten könnte sich auch 2027 zerschlagen. Top-Ökonom Thomas Mayer erklärt, was das für deutsche Anleger bedeutet. Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-26T11:30:00+01:00",
+     "title": "Krypto-Reichtum: Binance-Gründer CZ überholt Bitcoin-Erfinder Satoshi",
+     "summary": "Trotz 1,1 Millionen Bitcoin ist Satoshi Nakamoto nicht mehr der reichste Krypto-Milliardär. Diese beiden Industrietitanen ziehen an ihm vorbei. Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-26T13:15:51+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "BTC-ECHO",
-       "url": "https://www.btc-echo.de/news/inflation-2027-drei-prozent-als-normalitaet-thomas-mayer-243054/"
+       "url": "https://www.btc-echo.de/news/krypto-reichtum-binance-grunder-cz-uberholt-bitcoin-erfinder-243080/"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+     "summary": "ESMA’s MiCA register faces scrutiny over broken white paper links, duplicate provider records and missing firms as the regulator prepares a new system for 2027.",
+     "time": "2026-12-26T13:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/magazine/eu-mica-register-cracks-two-years-rollout?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
      ],
      "verified": false,
@@ -331,6 +324,34 @@
      "verified": true
     },
     {
+     "title": "Fast jeder Achte ist ein Zinschamäleon: So holen sich ihre Zinsen lieber mit einem Geldmarkt-ETF",
+     "summary": "Meldung von Merkur.de.",
+     "time": "2026-12-26T13:30:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Merkur.de",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQNnhnMWdhZ0EzN294emtvbnY1QmsxTHYwZlhYTDBjZnNCZWROcXJhWld5X2RxYlAyZmsyazRFTEo1dDctamtMOHYzSGVUX3JJcDl6czVyREFva2RyXzAtajhYTmhDZU1SYk1zZEdZbFVyV3k0d3lvUXcxVWV2YVhTckRXT2JNajA3TWZSYjE0TmdyRndMRnFnXzEtUUxyb29HWlZ5OUc3TWRKMlJVbzhhYnplai0zWEw2bWt6b1RhTVdMbkR0czBXNU9yaXkwOHpXc0pkM1J5dV9aRTlHUVVN?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Vanguard Growth ETF: 300 Dollar monatlich könnten 456.000 Dollar werden",
+     "summary": "Meldung von aktien.news.",
+     "time": "2026-12-26T13:08:39+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZDdCTHZjLTViYW9USUNFdkpUWnZvbDhwVE11QTQxdkJyT0dZWV9yeHVmajNSWXQtd284WFdNQkZ0ajd5VldKNkdIX01mVkdSVGtHejdMa0J3RXE4M2ZfZXF4aXNTSzNsUkt4TWVOZUlOdTJCVk41cnJEQ2x2X05aNXpycWl5cHAtRzZId2pFWm9jNmthZEdVVQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Cannabis-ETF MSOS reduziert Hebel und verliert weiter Anteile",
      "summary": "Meldung von aktien.news.",
      "time": "2026-12-26T11:18:40+01:00",
@@ -395,34 +416,6 @@
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1oMFFVVGZEOVdhY2NWMFBMRy1qMTIySjVmZ04wOTlTMGdoLWdyckNZOHU4bEJtU29nQ1J3WktJaG81Q21ZSFhZZDlIb2o2LXlzZUN1dFJrYjhQVzVINWpPOV9nQVl5S2JpY2c?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Vorabpauschale zum Jahreswechsel: ETF-Anleger sollten jetzt auf ihr Depot blicken",
-     "summary": "Meldung von aktien.news.",
-     "time": "2026-12-26T08:06:40+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxON2hxZk1rcF9HQUpKOEJFcGthcV91bUloQkxGaHY5bTJ5aTNtS2lkWGVIQVZoZ3dwN1VzQkZOdmZzQXF0U1o2TWR4ckR0bTJGc2RRQnJWcEdlNWE3ckNTbGwxVEhyY19mR0Q4endVUHd3OWJTSm9zUWRheTc5UXpPeVpaeF9tTWtaNmsxSkVUNm1MQjBPc0pxejVxU1BoVkVGSUtXWFFMNA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Ausschüttende oder thesaurierende ETFs? Warum die 41-Euro-Vorabpauschale 2027 die alte Faustregel auf den Kopf stellt",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-26T07:35:08+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNY0cyLTVsM1pkQkJJakQycmJydWlmd0xQUkxDWDdxUDI4SEd4eFN5Z0xmS05UREo5b1Q5Q3N6NURmTEFSQXIxaVpXME5tLXUyMElacEZrSDhmRTMtOGEycVhtXzdCUDRsYVR0MDFhWHNlU2xpcy01WURTYUZTUzNSNA?oc=5"
       }
      ],
      "verified": false,
@@ -653,9 +646,9 @@
    "tint": "red",
    "items": [
     {
-     "title": "Störung am Flughafen Düsseldorf - viele Koffer werden nachgeschickt",
-     "summary": "Berichtet von Lintorfer – Internetzeitung für Lintorf und Umgebung, Ddorf-Aktuell, WDR.",
-     "time": "2026-12-26T12:23:21+01:00",
+     "title": "Technische Störung löst Wartechaos am Düsseldorfer Flughafen aus",
+     "summary": "Berichtet von Lintorfer – Internetzeitung für Lintorf und Umgebung, Ddorf-Aktuell, tagesschau.de, Spiegel.",
+     "time": "2026-12-26T13:10:31+01:00",
      "importance": "high",
      "sources": [
       {
@@ -667,37 +660,36 @@
        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1cyQnF2cTVtX29fR3o2TmFrbExLRnA5OU40RzZVUEE5ZzB6T2RDVTBTaFZLU1pfR0RQaXduUHNaQktzakZ4YjRZaFBsVW0tREV6SlJkLXZhczN0YnNKM2N6dGNpZm83SnZCaFJIbEd4Y1plRmlBMXNRQ1hUajU5NE11QlRWNlVEV00wUERzTklPRWEza2IyeUoyVGVodmpPd21VMkNLTm9FOTNJaG8zRV9QU3N0V05PWWZOUjNmUWFnRWRZeG4tMS1LX2NJdw?oc=5"
       },
       {
-       "name": "WDR",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVRKNlpTM0sxeVpyaFNBb1RMWG9pVzRtUURpWEpmc2RvM203Q0t0ei1FUzdlSURieFZGdWRKZjcxQV9Rem5kQkZXeFFZcTNMaGEybHFJYUwxeGwzSkUzMG1FZk05ZE9ZLThXM2c5a2c0Tk0teGRVZ1VDbXp6NmY2SnZSSnpiR3h2MlpyaXloam91OXprZEHSAZQBQVVfeXFMUGZtNFlCYXlDcTJ5OFV3QmZEUlZlRkF3WWV4TjhiOUpzYkpuWHNHZ2VqNjBPODNiOHppSW0yZm1icFNyTGJyWnY1NXQxLWJxOUlTOU0wY3lGWFowMHRWbzZHM2ZNY3hjY016SXFuUkpPN1phek1CbjNPdGdiTFgyMndrMXFydkNVTU1JWjdQbVdFcDlJeQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Wartechaos am Düsseldorfer Flughafen - Gepäckaufgabe gestört",
-     "summary": "Berichtet von tagesschau.de, Spiegel, Reisereporter, SZ.de.",
-     "time": "2026-12-26T12:06:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
        "name": "tagesschau.de",
        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnNxbEZWSVhFaUVJUFVKNk0tTUxEemxkZDd1UjM5YUxRLUZiWUVxTFo1WHpLUkx4Y2toSW5STXVteE92c2ttNndFdjJoMlR0d2tPdHFhakxCWS0wd1pNOGticWFrNGdtUF9FM1lGaXVXa0lzajFUQjJpenpKRkl2UEtRaEZLN05zdlF1akpZbnFhRC1Ucm9ZMktRUnVEREZxck52QTBUcC1lNE9PZ0VFOWhYbnNpdnZCV2ZMSFhaZ08tb3N4VFFabGJyRGxOVW45MG1fa21RVEVHUHJuTkpj?oc=5"
       },
       {
        "name": "Spiegel",
-       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWlE4bkExdldHZVVZMERFS3BmajFvME9qTTQyeDN2eU1BRHoxY1E2QVpHU1NTdWRZSlgxdl9xU0hYRklZdWxHRTZ2NWk4dUhTV2pDTU80MHJyQnpwQmg4c3QzNXBFN3QtM1Z3c1lwN1RwbGF6RkJ4T1lmdHpJNHlBejBOaGw2VXJocDVKclJ0LWhFWnVibFFVYWpic1lLWExkMmZZTmJUU1BxOFhLeGU0eG92NFc5Sm1HLW5HNHNZRndac1NtTWFkOFJwS3lBRUFrMjFTSUE2Y0M4dXN6a0YxRTJmM20wOVJIMGc?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZm9JcElMaDg4WmN0ZmVNdVZiQ3A5blVaWDN1RktBc1NCS04xRGN2R0ZrQm1BbHZNRElYVnVXS2I0dlFlcElKNTZBdERLdDJISVFnVk0xZ3d5SmNQNlFKbjJHYW1laFVPWGhnLWtkdlNWMlprbW1uOTFmR0tyRXp4YzEtMlNBU19Qdkc1a1ZpUzNUMWtRRFdkWVlFcjcwUGpTUHo5eWVrM3I4cnNBcWthMzNRMFAwNXNHY2pyR3lmZjZWaEZWeUJkNGJsdnR3MEUzT1BMSWxja1haZ01RMzJ1VmJlWllDcm1NSzE0?oc=5"
       },
       {
        "name": "Reisereporter",
        "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNUHNlbWRqanJ3bGZFRTdxVDBRLUhibDYyTTlpRkRabE8tYWRZUjJWYlJyb2FiRTR2dkYzYlBQWkhBLUVQZlNKSXE2ZUctXzlkSi1KYlFHX2loLXRkTjZzdERPckpJb1Q3MGpiZ1lBcFlUc0hrcFRkWW1BSGVndldyM0ZIX2JxQ3FHbGZZdVpPOERBaHowck5jNldFOUpJbjR6S0ZudVlfUDNZLVdKaEtVdVVLWkEyd2p0R2JZUDd2ZDRxTnZNc2drT3ZBVkROa1pVM0FjdHMtTGhFODl3SXNKT2Q1OE1LWkxNZ2o3a09OeTVCX1hjUnc?oc=5"
       },
       {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNVXN3YzNmZEktczN0R2FJUGc5YXQ0YUhtOXZ5MHhaLWRSZjVMR0FKMlF6czI1QWpfdGVtQnliNzNkM2g1UDdEeG5UcU5oRS1ROWR5MUxEcjRSQnYzVWVLOC14aUJVRTkzWEpfRkpWdlVYS3lWd0tMQ0lQRlU4aDZFUDRYZVNfc0hGSjlDaFBENGJVQjBVeFV6dlNPRmFiUFdBSlFiMHFXbGRhaHBaWVFxbHRncVlHUVZ5RzZiTFRvWk55c195b0NITlpaQThmLWZwMk1pVnFIbVB3UU5iZVBpbGtjQVVxZXo3cElxeGlJWmljS2tJejNCcGdhQmxhb2c?oc=5"
-      },
-      {
        "name": "Vodafone live",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaElTcjU4dTFwbjZaMElMSzIzVkM4V0ZUUE1ZTEJhbVY2RzB1MTZudmR1OTdRUnB5eE1sMllJRld4UGlqUVBpdVRyWVBFZDNYWFZNdTVvQi1LZGlWTVRjWHRkaTdwdnZINUZ1SkVjZklqbzhqLUVpaWpUNFZrY3pqcWRQRE9TTVRaTk82Nm9PWVRYUHVCa2xpWk45Ukx2MjZ5a1J6QWdKTzV3WjZtSlZrZ1ZtQWc3R1V4VzV6TFNn?oc=5"
+      },
+      {
+       "name": "WDR",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPeVRKNlpTM0sxeVpyaFNBb1RMWG9pVzRtUURpWEpmc2RvM203Q0t0ei1FUzdlSURieFZGdWRKZjcxQV9Rem5kQkZXeFFZcTNMaGEybHFJYUwxeGwzSkUzMG1FZk05ZE9ZLThXM2c5a2c0Tk0teGRVZ1VDbXp6NmY2SnZSSnpiR3h2MlpyaXloam91OXprZEHSAZQBQVVfeXFMUGZtNFlCYXlDcTJ5OFV3QmZEUlZlRkF3WWV4TjhiOUpzYkpuWHNHZ2VqNjBPODNiOHppSW0yZm1icFNyTGJyWnY1NXQxLWJxOUlTOU0wY3lGWFowMHRWbzZHM2ZNY3hjY016SXFuUkpPN1phek1CbjNPdGdiTFgyMndrMXFydkNVTU1JWjdQbVdFcDlJeQ?oc=5"
+      },
+      {
+       "name": "reisetopia",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5UVGZ1aVZVUHk3SWwwa0RHSjBQNFVfdzMzQnJPWGt1QnZfa2REQ1JCRGduZWMzOVZ3N3lXZV9IMndaeGxZc2NRTmRvbE1VYXZGQmQ5dEZHSXV1QlBCMkxVbEpsMTh5b1VaYl9lTVZNVUlrUQ?oc=5"
+      },
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSXlqdU4zT0JLSXVyeDFrd21RSzBYTDF6UWdrZzBpR1JHWmRVT3ZGSFNGUF8yUXY4ekFWOFd0VnBqMWd4M0RHQUE0RDV0a3JQa2NoY0V2bmFqa3pjVGJmRTZHTWN1dHk5VHFtVG9XcWVaNVpVb1BuMmpmMVZ6QVlTNG84ckpBR3pCQ1podFNXb0VtU0JKRGN2dE1JU0FDSTdMNXdsbzRyRQ?oc=5"
+      },
+      {
+       "name": "WEB.DE",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNVVZRU2J6SEFXRlJrcEhrTHdpOGRmSm5jY21aQ2x1SHZiLWRROW92MW9SenhwWTg0cnhObkxMQnRORXVvOVVxM2pmd0c2b2ZUdjg1dnA1UVRmZHRKUWp6QnlRVFBWY3ZLNWlOelNhbDhyY09HM1BoLVBHME4zTElQUkZsMmRXT2ppYWdHNmYxQlhCbzBfMjJfV2VjbDJNLUNkZHJlV2psa1BxRk9uOTFPVHNfZWE3aWpTdWZ6TkJReVliQm9QWTg5MA?oc=5"
       }
      ],
      "verified": true
@@ -741,22 +733,10 @@
     },
     {
      "title": "Vorübergehende Störung bei Spotify",
-     "summary": "Berichtet von Netzwelt, Teltarif, KarloBag.eu, Nau.ch.",
+     "summary": "Berichtet von Nau.ch, mallorca-services.es.",
      "time": "2026-12-24T17:00:02+01:00",
      "importance": "medium",
      "sources": [
-      {
-       "name": "Netzwelt",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTm5mdlJob0Vob003NzBCZk1lRElJQ21ocTdETVRFNDF5QjFYUjNPbXczcUhwS212VDA2dEY0eFBidGNGU1R5WkpockktejhLNTEtLWNCalNSQ3I3Ymp1SHBtMDBkSDg0SUFQYlhBcXBxa2RDV1Fya0dyOHhjNnkwS1JpRklzLUdVeHJUazNYa0N1aG1CcGFqaUVYVFdsVk5DTVd1RV9vbEh5OEZ6UkE?oc=5"
-      },
-      {
-       "name": "Teltarif",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE8tYlJSeF9yQm9LQ3IwNEx6dW50WFdMWjNRZ1B6ekM4dFRtVHUyTmpVUmwxTVBKeWlhbnhFTWZmX1FCbEN2Y1RIaXhFU1BLZXRZSmFKZnFRTFVvUm5DS0lwSWZxbVkzeXVvOExKdG5KcnQyMFAxX2daeg?oc=5"
-      },
-      {
-       "name": "KarloBag.eu",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd21WcnZYdnZBckF6UUVGRlRDaFJxOWtvem5aeEI3V2JDdFBPX3EzUmFGUFlfbm1UWDRsMHUxRFE1Vy1HMzVSbWxpYllkR1BOLVZ6UmFJWDNRWUxkUUV6UTRlVmFIMWZxcFNTTHpQZVRRWDZHNjZzOTFIb0NfYXZRQmdxQXBYdHdvZzFXdU9wSnp1T1FFOFRDT3Q2UGpNRHhGc2c0VVpGczZHNUtWTmFweWVzVkJEa1dI?oc=5"
-      },
       {
        "name": "Nau.ch",
        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORXhCZVM4em50VjlVcXFmRDR6bTdLWlR2dUh1alAzN3dxZWUwRmg4bDVJb0szOHJCS0EyeEVSVzdLRWMzR3pIRUZydmtHQVRSVmJlelE1cDkxdUpkWVNmZFVKT00wWF8yRVVuUDNkbEEyOVJiTy1ZZUtUWlJwWVc3dTFRWm5KaTlpdUk0RU1ieFdTLUcxdDZyb2Z4X1N0c3Z0SG5F?oc=5"
@@ -769,6 +749,20 @@
      "verified": true
     },
     {
+     "title": "Stromausfall in Weinsberg heute, am 26.12.2026: Diese Störungen liegen vor",
+     "summary": "Meldung von News.de.",
+     "time": "2026-12-26T13:28:24+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZldEUGlmbGw3clhPMk1uckRsc24xUFhnNm1OQ1Fxak1pZ2FjVXE1VWZJeXhiampCdjlKWnF6cWlUNEQtRHJzV3d6TG5UZXFVUWFVamJWS0E5UkpuMDJla0NpYUVoVWw0X0I3STVLZk9mRlJOV0QyMFk5TmFpaHl0VzI0cEZvaHZtZjNlYmV6NUVFX2lxSnFvRlRQLVdqa0E?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Australien - Niedrige Temperaturen und Stromausfall statt Hitze an Weihnachten",
      "summary": "Meldung von Deutschlandfunk.",
      "time": "2026-12-26T11:39:21+01:00",
@@ -777,20 +771,6 @@
       {
        "name": "Deutschlandfunk",
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSmVXeUNqeG5IRDlkaHFicjBiNmR4LWZQZzV1MGFNdGdqVzhsM0lHdHJKaklYLVVoalpMdmwzenFCS042TS05eHdiS0xRek55LTZydmdPOWVUYjY0b1hDcjhsblhHTkM4bGxUeTNiWEJET25GY3ctbXBGazNUYzRIREZtOVhVTTRhVHlVRVV2dnVZZEZaTE1qQkVlQUJOMUtkbGFGVDZQMHU?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Flughafen Düsseldorf: Störung verursacht Reisechaos – Flüge teils Stunden verspätet",
-     "summary": "Meldung von t-online – Düsseldorf.",
-     "time": "2026-12-26T11:29:56+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "t-online – Düsseldorf",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQV84YlFyanNxZHk0bDJfb29kTnFvM09iYUFETldOaWN3Q1dKeHVoNmpMaGZQOTJuSVprbTFfd3ZfQ1VkUkVjdi00R2d1R3ZrSTZwaF9aMjJhTThPLS0xc01KSFlkWEN4RUt3cVpLX3dDM1doN1lpUkVLZ3h2QlZrcURyMVNpenF6NG5SOTBUXzl0VzlqSWs0T0hZUmZkRlZYS3dnRG5tcUpqNDJMTkgzbV9CUUJlbW1MdXpfcF84c3dhVjR6UVJJMHhfWGZIVnNZTGdv?oc=5"
       }
      ],
      "verified": false,
@@ -819,20 +799,6 @@
       {
        "name": "Blackout News",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTVpYUGRCa2FISFRMMVF2OG1JUFM5Qk9HZ2ZDWnk2MU9wUG51dnpteVRxaEhWcW1pQXRmbHBTR1lBWGJYb0hyMURqOGZ0ZTQxTmgwdzcwOXhCcFVvLUZQSnRQMC1aTEVYQngzcF9pS2gzVXFJaDYxTV8zWU1HM0Y4c0c3VDQ1SWhqRVhFeTNMTWJOYlpwMGp3NzRvRmxXczF4MGhVQjJwemVmN21aTEtvVzAyZU4?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Stromausfall in Laage heute, 26.12.2026: Wo es momentan zu Störungen kommen kann",
-     "summary": "Meldung von News.de.",
-     "time": "2026-12-26T05:28:02+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "News.de",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZldEUGlmbGw3clhPMk1uckRsc24xUFhnNm1OQ1Fxak1pZ2FjVXE1VWZJeXhiampCdjlKWnF6cWlUNEQtRHJzV3d6TG5UZXFVUWFVamJWS0E5UkpuMDJla0NpYUVoVWw0X0I3STVLZk9mRlJOV0QyMFk5TmFpaHl0VzI0cEZvaHZtZjNlYmV6NUVFX2lxSnFvRlRQLVdqa0E?oc=5"
       }
      ],
      "verified": false,
@@ -879,6 +845,34 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Plötzlich dunkel: Stromausfall an Heilig Abend im Leipziger Westen - LVZ",
+     "summary": "Meldung von LVZ - Leipziger Volkszeitung.",
+     "time": "2026-12-25T13:23:47+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "LVZ - Leipziger Volkszeitung",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPSUQtTXFRLWJoVGhZdjI4UFNxMlJtOTdxdUdnd0NOTGZZbGwyOTJFcklFMkM5LTJYNE9nMFZnMUtjQmNGYVNHM2FiQkt4Zi10RThicGltVjVIZmh1WHhnTFhmVnJGVUIzcF8zUDFSTHptTEkyczJDRlprVEVBWkpxZ0dJTVhBZU5NeDJ1ZVN2Vi03Y3U3NzZBR0pwSlc4aEkzdHVYU013bHZ3aFdld19jVk53OGlwNGFRUnctOE1fZzBqRHFVU05xR0lhVE00Z9IB6gFBVV95cUxOcDk0NzlVaEJvdDFUUFp5Ymc0R0RUeVRLR1QwQi04VWw3R3RuUC1Db1paN0hpcHRZNXRTOVBrYzVndmthckNrSWFlRjZsRTlXZjdDM2p1TEtoRVpYNjM3Q0ZMLW5OZjJqZGNIS24zc3M1ZUJQZFFaeEdiWXdsdXZXVTJPR0kwU250bnpSbnNxUVlibWpHQ0xxOWpjanEtelNKWGxLd29WeHpDWU1uZWcwWVBFUkQ2clBYTktxTTJRenI1UlFzNUxaRGN5ckpiejQxRUgyb0x3NVlfb0M3c3FwU0lhQ28yby1EdXc?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Unwetter: Stürme und Stromausfall an US-Ostküste - Panorama - SZ.de",
+     "summary": "Meldung von SZ.de.",
+     "time": "2026-12-25T12:36:19+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXBHYzlOQlhhYy1faDdVR1dLX3BXZXE4REJ3NUJFdTd6WVNmMkhEblhWR1RqaGhYMlRvajBEbEZNOV9fYmlRSkx3S2hrb0hQNnUtZWdXMnhia3hzN29MMWhPOXhDR3hISlAxMFd3S3JvREJZbTBHZlJjcWNsQlM2a3NIUmtSVkZhRUk5TFdDYzVmZ3RUcmxoZUo2Y2U5aDdmZ1QzdXRHM2MwbkZTZFFLRGlaVVlGYTVJOHNUOVB4QzlfQQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -898,6 +892,23 @@
    "icon": "sparkles",
    "tint": "purple",
    "items": [
+    {
+     "title": "Speicher wird zum Herz der KI-Revolution: Welche zwei Aktien jetzt im Fokus stehen",
+     "summary": "Berichtet von Ariva, FinanzNachrichten.de.",
+     "time": "2026-12-26T12:41:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Ariva",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQlR0eTZrLVIxYTY1UGNiUjQtWnBOYUFXbTd6YVItM1BqeVRObzhmdEtJOXVYVnJ0YWxDZWV1T1J1S2VhcDhpdUZOclE2amREZXFoTjFhN2diWDN0TmRsUU5IenpRZW5ORHh0Zml0TW9QbGo2aVgyUlNMRi1wMUc2UzhsMHhFRXBEdU96dWMzUTVVOG5hMW1PQ0t3?oc=5"
+      },
+      {
+       "name": "FinanzNachrichten.de",
+       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb2JqWC1ueEJyVjBMSmhLRU1QVTVkeHBqd1kxckxaVnVSLUhINnNMRjFNMGk5Mksxc3R5YVg2blJBMVV4TGg4MmctMmFkczdVaDRHRzAtUGxrLVBpbkVYaXhpTEFzeXJ3bm5vT3VGT1FycWFJZkRIZU15ZEV3SzdjVFdrMnFmZUppUThaUU1FSnVGd3RJUmYwakVDbHVsdkdLSE1YMEVYX1Zod0w1OWhTX3g5U0RfMmJUM2QwbmdWQVFPRHh0U3Z0MkJpaDFNVHBIT0JsdUVuOEYtc0F0YVBvNmh2dk1CZw?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": ":newstime - Trumps neuer KI-Konflikt mit China",
      "summary": "Berichtet von WEB.DE, Joyn.",
@@ -1060,20 +1071,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Why tech made us feel insane this year",
-     "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-     "time": "2026-12-24T17:01:28+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1094,29 +1091,8 @@
    "tint": "blue",
    "items": [
     {
-     "title": "Bundeskanzler Friedrich Merz hat während seiner Amtszeit nicht nur auf dem politischen Parkett für Diskussionen gesorgt. Die schwarz-rote Koalition jagt sprichwörtlich einen Skandal nach dem nächsten. #merz #news #fyp",
-     "summary": "Berichtet von Deutschlandfunk, WELT, Facebook.",
-     "time": "2026-12-26T12:05:41+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMkhmSjExV2Q3T3l3bW10RzdhWFFCdFNzMmRMNEo2YVNRaERyYlNvbmx1eFVfTGt2QUJLdkYxUnVVc05uNmlha2txb3lnN1g0Tk8zV1pEcWZ2eFp3WDNULVVwR1YyUC1BYnFJZWU0eDhxZG02c0hNQVVtOGZ2dFh0UmlVNGlOZi1ub3A5VUxZR1otTG1ZSEF1R1ZrRklYSzFzWHR5cjZ5bWJKUHcyS3FDaXZ1YlR2VXZUY1o4?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPNWVPN0o5QzlyVXZCRjZjNDF1ODRYQXJvenhpeHV3NVd3YUp5Q1ZsZjRUamJFbzVCUE1vRUhXWXMxVHlmRkxkY1gyMl82OHJZRmJqOGdSaHRvV0t6S1ZtckdlOW1jTFZWSXRJZVdCUHU0VENzbFhLWk41ZHc1YUEtd010R0xrTEtTeEdDM1lqdG5DVVNaVGVUdnlEdEdZNkdpdTBYNzlCSEY3WVZjWUppWkN0SFY3TW9DUTBsZW04RHJ2OEtnQ0dqQV9La3RFdTlfbzFlQ0Nrb2xpbnJRQ1g0Wm05ZnBiU3JrcUJ3?oc=5"
-      },
-      {
-       "name": "Facebook",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNW9XZm5SV2drQkFQUHZicldRUXlNZzBUbEpnY1RncGw4cllKckRwYzhWbjRBZWNteU1JUUdyTjllMUh6NndKYW9pb25zamNESU05bkFLMUR6dVNqSVlHZW5tUHV4UEQ5Ykhqdmk4SkY1M2ZBOTgwU3JWNmk5RjZkNUVHWHdOekJhMHFrWWpsb0trMXNwcklONTZ0SEJHY1JscDgzSGVpSnhoakRYbW50clFSX2JWV3dmT1JHeTBXR3hZbncxT2FJa2taVU5MYjRRajNBcGxsZ2pDUQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "China: DGB-Chefin Yasmin Fahimi warnt vor Dumpingprodukten",
-     "summary": "Berichtet von Vodafone live, Nürtinger Zeitung, GN-Online, WELT.",
+     "summary": "Berichtet von Vodafone live, Nürtinger Zeitung, GN-Online, Wetterauer Zeitung.",
      "time": "2026-12-26T11:38:00+01:00",
      "importance": "high",
      "sources": [
@@ -1131,6 +1107,10 @@
       {
        "name": "GN-Online",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWd3NmdOQndZSlJockc1SWN2QU56R3NFT1hHS21VMl9palpmSDcyckF6aVRqSlAyTXJ6WlFhTVpEV2t5dHZpMGw4U2RvelBLTTEyaVdxY0ZVVDFGOHlnalBITEJjbWo2ajBlamFzNWhsdjJHdklqV29sTHE2T1RWN0VhVmR0cFRsUFVMM2VmZlFOV0syVnN2YjFaMExyUjdFQjNpb2p5SFJVT09x?oc=5"
+      },
+      {
+       "name": "Wetterauer Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUW9mTVB2NjJrby0tQy01MEFWVVBuVE03Z0RGeVdCRUl5Mjk1OGRDZEo3c1BpX0JoekNTRzJHZHBvbXE1NUVublBFMWtSQ0R3YnFNS2dCeFZHT29WeWRWbDRYcTB6SEdzdmtjZ1hac3Z4UE9fa0doVUlKYkFRd0x3R2g5OFpoSDBrM053dlJsd1U3bW11ejItcGtzU0t5VVJvRzljOWZFTXphaW10R3c?oc=5"
       },
       {
        "name": "WELT",
@@ -1169,27 +1149,10 @@
      "verified": true
     },
     {
-     "title": "Merz lehnt Arbeitsgruppe zu AfD-Verbot ab – und erntet Kritik aus den eigenen Reihen",
-     "summary": "Berichtet von Deutschlandfunk, WELT.",
-     "time": "2026-12-26T09:24:39+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1NmV0lJczhFRlhkaWZ3ZTlLcWpWeG5lWnF0dGowU2JQR29xZ1lpcEFHeFhXLWlMRTM1UmZmSmVCTktIMi1LbERBTFhTa0lnMXVJV0pMRVJMaHRrNWNFbVMwSkZ4RWY3SHBlMVhfbUFpNEpSVVJhRlFIMzJQRlRRN0NtSnhUR3dZWnItYlZoS2Y2WDBjTlczODhJYlItTEt3YTFlVktiOU1WNjdRWF90dEpKR0hPWksteGZzaw?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMEpScVh1Q2F2VEVORTdyRG1BbGE1X2cwTWFjamJVVjhuRm02c3FsRDl2NVJvcDNDN0hhTFpFcU5uUkVSdnZrLWdINGpNYlZvQ1RWZjNJZy1KSl8xZGpWVzBnWno1MjNkcEt5WXBsamJGWWVtLUtiN0tjU25LMFVZc25aY2tjRktDeWdERXJ4enZqSXZxTUxvbDU3ejZBcW5uZFh0dkl5dW1DNDg0dDNNd0MxTmNKWlF1NlR4OWdnYXNhX1YzcHl2TzFkck95OUlvMmJNdTR3UHJKdWNXTkZwZmQ3S01iOEg2eW1DaUZrV0Q1Z1JBZnVRUGJScWJRWUd2NXk5OVliQkI3ZjFieTNfVQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "«So sollte man nicht miteinander arbeiten»: Hessens CDU-Ministerpräsident fordert Kurswechsel der Bundesregierung",
      "summary": "Berichtet von Dosya Haber, WELT, Die Weltwoche.",
      "time": "2026-12-26T07:33:27+01:00",
-     "importance": "medium",
+     "importance": "high",
      "sources": [
       {
        "name": "Dosya Haber",
@@ -1202,6 +1165,23 @@
       {
        "name": "Die Weltwoche",
        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFVfdTVIbEJJQ3FEeHlQRllaUjBEYWJjUzJHaE1DWW5GcnE2VWI0STZNV2FBNTZiSHY0M19tQ3Z3WDJVRkNtRGhqRFlUYmxSNzBQZkt4MkNfV2tXaU1ZRlRFVDM2bl8wRElLMzBUbVUzVFBZdEhTMV9aM1RJdThFWFQ0UGlkVnA2Wk94VXdPLXpZanRyc1RWZnYydjk2VXpwcFBPN3F1QkdqcWJocEg3cTVZall6MUFOaDA3a29yc193b29yWDF1M0xSSmc1Qjh0M3JQa2JB?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Merz lehnt Arbeitsgruppe zu AfD-Verbot ab – und erntet Kritik aus den eigenen Reihen",
+     "summary": "Berichtet von Deutschlandfunk, WELT.",
+     "time": "2026-12-26T09:24:39+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQ1NmV0lJczhFRlhkaWZ3ZTlLcWpWeG5lWnF0dGowU2JQR29xZ1lpcEFHeFhXLWlMRTM1UmZmSmVCTktIMi1LbERBTFhTa0lnMXVJV0pMRVJMaHRrNWNFbVMwSkZ4RWY3SHBlMVhfbUFpNEpSVVJhRlFIMzJQRlRRN0NtSnhUR3dZWnItYlZoS2Y2WDBjTlczODhJYlItTEt3YTFlVktiOU1WNjdRWF90dEpKR0hPWksteGZzaw?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNMEpScVh1Q2F2VEVORTdyRG1BbGE1X2cwTWFjamJVVjhuRm02c3FsRDl2NVJvcDNDN0hhTFpFcU5uUkVSdnZrLWdINGpNYlZvQ1RWZjNJZy1KSl8xZGpWVzBnWno1MjNkcEt5WXBsamJGWWVtLUtiN0tjU25LMFVZc25aY2tjRktDeWdERXJ4enZqSXZxTUxvbDU3ejZBcW5uZFh0dkl5dW1DNDg0dDNNd0MxTmNKWlF1NlR4OWdnYXNhX1YzcHl2TzFkck95OUlvMmJNdTR3UHJKdWNXTkZwZmQ3S01iOEg2eW1DaUZrV0Q1Z1JBZnVRUGJScWJRWUd2NXk5OVliQkI3ZjFieTNfVQ?oc=5"
       }
      ],
      "verified": true
@@ -1314,13 +1294,27 @@
     },
     {
      "title": "Irankrieg: Irakische Miliz reklamiert Angriff auf US-Basis in Kuwait für sich",
-     "summary": "Eine mit dem Iran verbündete Miliz im Irak hat nach eigenen Angaben einen US-Stützpunkt in Kuwait angegriffen. Zu möglichen Schäden machte der Golfstaat keine Angaben.",
-     "time": "2026-12-26T11:55:06+01:00",
+     "summary": "Eine mit dem Iran verbündete Miliz im Irak hat nach eigenen Angaben einen US-Stützpunkt in Kuwait angegriffen. Zudem droht sie mit weiteren Attacken in Bagdad.",
+     "time": "2026-12-26T13:16:46+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/kataib-hisbollah-drohnenangriff-kuwait-irak-usa-gxe"
+       "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "USA und Kuba: Landungsschiff der US-Marine vor Kuba gesichtet",
+     "summary": "Inmitten der Spannungen zwischen den USA und Kuba haben Touristen ein US-Kriegsschiff vor der kubanischen Küste gesichtet. Zu den Gründen schweigt das US-Militär.",
+     "time": "2026-12-26T13:03:26+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/us-kriegsschiff-hershel-woody-williams-kuba-ms-volendam-gxe"
       }
      ],
      "verified": false,
@@ -1345,6 +1339,23 @@
    "tint": "teal",
    "items": [
     {
+     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
+     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
+     "time": "2026-12-26T13:10:29+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Chad says 56 soldiers killed in Boko Haram attack",
      "summary": "The army says 200 Boko Haram fighters also killed during attack on soldiers on patrol.",
      "time": "2026-12-26T10:08:28+01:00",
@@ -1357,23 +1368,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/26/chad-says-56-soldiers-killed-in-boko-haram-attack?traffic_source=rss"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "At least 14 people killed in retirement home fire in southern Brazil",
-     "summary": "At least eight others were injured and brought to different hospitals in the state of Santa Catarina to recover.",
-     "time": "2026-12-26T08:30:35+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
       }
      ],
      "verified": true
@@ -1397,20 +1391,90 @@
     },
     {
      "title": "Katholische Kirche: Papst mahnt Menschlichkeit in Zeiten von Krieg und Krisen",
-     "summary": "Berichtet von Saarbrücker Zeitung, DIE ZEIT.",
-     "time": "2026-12-25T12:43:01+01:00",
+     "summary": "Berichtet von Allgäuer Zeitung, Saarbrücker Zeitung.",
+     "time": "2026-12-25T12:43:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Saarbrücker Zeitung",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGJRdjFaYmNoNmgyeW1rcW92OXVQd0dvRDVoR2hnU2IxZVhTZlp2R0I5X014UEZiSktIYjBNRk9oYTdCYVJRaDVWX1REcG5DSUJyS29heXdzV3dSVTFuem1LbzRCbVdwU2Jkb3FqTk5QZFp1cmJEbzNqS212cUxXdXNhOG04RG5lakJkT2duWFZ4R1JmanBfVUk4ekxjbVo0a0R3R3E4aXFtZHVXSFhQdVRWOXFmdzlMSUxBSHR5NnFZUXdKc2h3NzlraVA0S3VG?oc=5"
+       "name": "Allgäuer Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQLUU1T3FqSGpRWFF2d3dpNnFmMXB0bGpCZ0I4WlFUVzY1X2tzQ3dHbUlvSXlUaVJGOGtGN3pPb0pxb2tMR1cwUDl2aUNuX0xNQlBTR2RYRGhXLXBJSW1aWWlmcDR1RGYyT2M2RHF4UkVtU2dFMUFUWEpYbUJ0SGc5Z3NWbmczUUFpWHRwekhPaWo2UktDWGRfYWlDYVdJYXBnMUM5c3dHQUh2b2tnWVg4RnBjZHRJRG1kRm1nSm05Q29kTEVMQUNRMQ?oc=5"
       },
       {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNQXp2aTZQWFl1X2xCSUdGZDVYbGwyUnE0Nk5fZkdxbjI5Mm5oSEVJVEplY0hKRm9pVXctNGtzZEZ2MXl5Y3VsWFJ6aVRYUm9Ub0VXMXdtdEJmdTFlMFluREhwMk9yMlRkcEJ3NXBkVFI1dGY1Y1d3MVVEZHo0RTJ2cTBwZHRxelF0UC1XRDNGRHdpMnYwLTdYZ2thYw?oc=5"
+       "name": "Saarbrücker Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQSGJRdjFaYmNoNmgyeW1rcW92OXVQd0dvRDVoR2hnU2IxZVhTZlp2R0I5X014UEZiSktIYjBNRk9oYTdCYVJRaDVWX1REcG5DSUJyS29heXdzV3dSVTFuem1LbzRCbVdwU2Jkb3FqTk5QZFp1cmJEbzNqS212cUxXdXNhOG04RG5lakJkT2duWFZ4R1JmanBfVUk4ekxjbVo0a0R3R3E4aXFtZHVXSFhQdVRWOXFmdzlMSUxBSHR5NnFZUXdKc2h3NzlraVA0S3VG?oc=5"
       }
      ],
      "verified": true
+    },
+    {
+     "title": "As the US threatens Cuba, what are the possible scenarios?",
+     "summary": "Analysts say the possibility of US military action against the communist-led country in the near future is 'very real'.",
+     "time": "2026-12-26T13:17:42+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "DR Kongo: Zahl der Ebola-Toten steigt auf mehr als 7.000",
+     "summary": "Bei dem Ebola-Ausbruch in der Demokratischen Republik Kongo sind inzwischen mehr als 7.000 Menschen ums Leben gekommen. Fast 14.000 bestätigte Fälle wurden registriert. Für den Erregertyp gibt es bislang keine Impfstoffe.",
+     "time": "2026-12-26T13:10:16+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/afrika/ebola-tote-dr-kongo-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "PSL’s overseas spending spree driven by market reality, says Sultans owner",
+     "summary": "There is heated rivalry between the Pakistan Super League and the Indian Premier League for top international players.",
+     "time": "2026-12-26T12:50:13+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/12/26/pakistan-super-league-psl-mitchell-marsh-travis-head-steve-smith-multan-sultans?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Ebola death toll surpasses 7,000 in DR Congo",
+     "summary": "Fatality ratio tops 50 percent as WHO warns ongoing fighting in the east is hampering Ebola containment efforts.",
+     "time": "2026-12-26T12:35:49+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "India’s women Gen Z protesters fighting for change",
+     "summary": "As protests against India’s government continue, 101 East meets the young female leaders defying a severe crackdown.",
+     "time": "2026-12-26T12:30:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/101-east/2026/12/26/indias-women-gen-z-protesters-fighting-for-change?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Sorgen vor Militäreinsatz: US-Drohungen inmitten der Krise in Kuba",
@@ -1449,76 +1513,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "China says US must ‘stop threatening Cuba’",
-     "summary": "China’s foreign ministry has condemned threats by the United States towards Cuba.",
-     "time": "2026-12-26T11:24:52+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/china-says-us-must-stop-threatening?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "What’s happening along the Sudan-Ethiopia border?",
-     "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
-     "time": "2026-12-26T10:48:32+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "US warship seen near Cuba after Trump’s latest threat: What we know so far",
-     "summary": "USS Hershel 'Woody' Williams seen near Cuban waters, days after reports of US military drills close to Guantanamo Bay.",
-     "time": "2026-12-26T10:35:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Russia resumes strikes across Ukraine after ceasefire ends",
-     "summary": "One person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odessa.",
-     "time": "2026-12-26T10:35:19+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Nach Ende der Waffenruhe: Russland greift erneut Kiew mit Raketen an",
-     "summary": "Kurz nach dem Ende der Waffenruhe in der Ukraine hat Russland erneut angegriffen. In Kiew starb mindestens ein Mensch, weitere wurden verletzt. Zuvor hatte es zumindest für einige Regionen ein Fest ohne Angriffe gegeben.",
-     "time": "2026-12-26T10:18:59+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/ukraine-russland-nach-waffenruhe-100.html"
       }
      ],
      "verified": false,
