@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-26T17:30:19+01:00",
+ "generatedAt": "2026-12-26T18:28:50+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -10,6 +10,35 @@
    "icon": "bitcoin",
    "tint": "orange",
    "items": [
+    {
+     "title": "Bitcoin ETFs ziehen 281,7 Mio. an, Abflüsse bei 1,7 Mrd.",
+     "summary": "Berichtet von Finanzen.net, AktienCheck.de, FinanceFeeds.",
+     "time": "2026-12-26T17:30:08+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcW9zMnNCOGktRXZLeVpRS2VjSjhRbnpqRlFCQW5fWVVBWm4zT19PTm5jMEZuazh1WVdoc1BYRmxVc0xMMmNmOFhSd2w2SmFudmNza1ZCUVJWXzh1V3RobFB2dG9iemh4cC1pekdRejB5ejByLVdkU0NwYmNKbk1SSjJidHRFVE5uckJEV1VYemVkZWRNZXQ0TGRPWklQNzNiQ1JLZ1UyQjRDZmZ2cS1MREdVeGNwTXlXd285WUlKV3htUXFBZHlEUkdYTQ?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVNPSUZYUDVKV2hKUi01OWpvRnpHV1NBOGQ4SkhCdE1qYkQyb2JsamxsakRNc0oteFpmSWNXQ041VGNic3Z5YUxHbzdHX1RxRm5VdXREZU54QjVlZXR2Y0ZVU0RqRHBxcXF4UGVSVXRJc05kNmRkMU5xUkVWN2ZFYmR3b2Zobi1Ga1M2Y3N2dXN1Ym9USzJacVh2YjBSaHg2MllDc3dmTUw3UQ?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1k3NmFmcUxaU0c3WUVyWXJfUnpuUkhDWGc1NklobHdlbUMwMGlzaVgxTnRCYlR1NUk3dkRkY25zQXhfY2F5VUdHbWFkaTZTM1E1QU55TGJfaFZYVjZjZGhQSTlpeGYxbjZ3RzZPQklpSV9mNXJYSUNVMkFTc0t0c21qZFpBdw?oc=5"
+      },
+      {
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWaVhWckhleWxnZlhNRnVLSXBRcUhvUXlTcDBaQXpxMHI5bkozMEdyYW1Ja293LWh4TjM5ckFvSGlvWU5qRFNHUGY1d2YyTm05WlNoQVl4SUd2dUZ3dUlUSG9XbnQ4VFZzQVRVT25XSUI?oc=5"
+      },
+      {
+       "name": "Cryptonews.net",
+       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aQldiSkphQ0N6UG9TMndvY0tXb2ljbmxpczE3Y2NHNUtPS0NKblI2MUFYN1VOVUZuRDdYSmdqU08wQUxiSXNoczg3R0NWZEliSWQ1Zy1IN21zUkJl?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Krypto-Start in Russland: Sberbank beginnt den Handel mit Bitcoin und Ethereum",
      "summary": "Die größte russische Bank schaltet den Handel mit Bitcoin und Ethereum offiziell für ihre Kunden frei. Wie enorm das Interesse der Anleger ausfällt – und welche Einschränkungen es gibt. Source: BTC-ECHO BTC-ECHO",
@@ -38,14 +67,6 @@
      "importance": "high",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOcW9zMnNCOGktRXZLeVpRS2VjSjhRbnpqRlFCQW5fWVVBWm4zT19PTm5jMEZuazh1WVdoc1BYRmxVc0xMMmNmOFhSd2w2SmFudmNza1ZCUVJWXzh1V3RobFB2dG9iemh4cC1pekdRejB5ejByLVdkU0NwYmNKbk1SSjJidHRFVE5uckJEV1VYemVkZWRNZXQ0TGRPWklQNzNiQ1JLZ1UyQjRDZmZ2cS1MREdVeGNwTXlXd285WUlKV3htUXFBZHlEUkdYTQ?oc=5"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOVNPSUZYUDVKV2hKUi01OWpvRnpHV1NBOGQ4SkhCdE1qYkQyb2JsamxsakRNc0oteFpmSWNXQ041VGNic3Z5YUxHbzdHX1RxRm5VdXREZU54QjVlZXR2Y0ZVU0RqRHBxcXF4UGVSVXRJc05kNmRkMU5xUkVWN2ZFYmR3b2Zobi1Ga1M2Y3N2dXN1Ym9USzJacVh2YjBSaHg2MllDc3dmTUw3UQ?oc=5"
-      },
-      {
        "name": "CoinDesk",
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZVJsbzZVRk1JVlFkQ2NGU3VLOHdnNWprd2tkTlQ5RFpHa19mZEZobUNGdkNXRmQ3bGxQd2o0ckFUZnI3MXl4MG9GcTJ3U3pPN2x5T2lvMVJOcmJpVkk2cjJYQmtmNmRyZHdJTDY0SUUxOW93NWtRMDhRcXpCZldwbUMyNFFEUmxWWDJBNWRlbkZna0RBT25aTUJ6RUNNZmlHTU5WTHJYd3kxWFk3S05vbm5IQWd4UQ?oc=5"
       },
@@ -61,10 +82,27 @@
      "verified": true
     },
     {
+     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+     "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+     "time": "2026-12-26T17:15:07+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaktsNUFpbHBVSnBwYXhic2VtR05GOERiMVo1dU1mdG5TTTZIekRHMnNjSUEyMS1tVURmRTEzSXFQbjktZXd0dVBmcVoxdzhzQ3dpVGl2LWxOUTVUQjhQZWVPMWJHVzJoTnY0amY2bDdPUi0ySVdzd0NFSm9Rdm5Gd250aWswNFM0?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Krypto-Diebstahl an Weihnachten: Coinbase verliert 85 Millionen Dollar",
      "summary": "Am ersten Weihnachtsfeiertag haben Angreifer einen Plattform-Bug bei Coinbase ausgenutzt. Warum Kundengelder laut der Krypto-Börse trotzdem sicher sind. Source: BTC-ECHO BTC-ECHO",
      "time": "2026-12-26T16:06:59+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "CoinDesk",
@@ -172,23 +210,6 @@
      "verified": true
     },
     {
-     "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
-     "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
-     "time": "2026-12-25T22:50:46+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9hOUxyRUtzNWhBVDlwYV8xOU1WMWx6cklSSHpDX2x3OGprQnVScExsMTRqLVNyTHRVcjNtNjJNTXhKRWsxeXIzVk83eTFOdUZyRkJETnJMSzFIbjllMkNVY29rTFc3S2VKNTlUOEN5a1I?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Russischer Krypto-Trader und Ehefrau tot in Dubai entdeckt - Umstände unklar",
      "summary": "Berichtet von BILD, upday News.",
      "time": "2026-12-25T22:19:56+01:00",
@@ -218,23 +239,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Bitcoin nimmt Kurs auf 50.000 $ – ist die Korrektur beendet?",
-     "summary": "Berichtet von FinanzNachrichten.de, Ariva.",
-     "time": "2026-12-25T11:01:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "FinanzNachrichten.de",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYU5qUFU5UUZ3QXNuUUVyMkRGelZjLTd3NVl0OEVRNEhaZUhtekJxOTdNbTZueEFYb3I5dDU2ZndTN0NxRThiUWljQzkybkJaNVNKM1lEX0pjcXVrRG15dHE2eTlqTjh4WHpkejR2QUYwZFNPUzRQdFZhWkFBdDcyNndNNUNsM0NHSjlJMkVLTVNnN1hnSENNWFQ3N0djaEF3cnp3YmdETW1ZaHl0N3dBX1NlUXJoTU53aThjWGpCQ3Q0VXpmM1h0SDBKOVA?oc=5"
-      },
-      {
-       "name": "Ariva",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWEE4VEV3OWNsQU1nNjJrU3J1d0JTR21zTm5YR1loY1FWanVhMmJXWVgycWhDNFdIQTVGZlFPSV84Z3F4RHp5ZTlucDhTd3VKUG5LZDgwNzM2Mi1XUENrZUwyWTd3cndlNDlORTRfVmg5M2puWmc1ODBiRFlUb2dtZjlzTVByeU5oNVJoUWd3NjhsZlp3TEl0dC1n?oc=5"
-      }
-     ],
-     "verified": true
     }
    ],
    "more": [
@@ -254,6 +258,27 @@
    "icon": "chart",
    "tint": "green",
    "items": [
+    {
+     "title": "Vanguard FTSE All-World Acc ETF: Peking droht Trump mit Konter",
+     "summary": "Berichtet von Finanztrends, Finanzen.net, Börse Express.",
+     "time": "2026-12-26T18:13:05+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0F0NWdZWEw5T3YydE9ZUW9sZG1wTHJuV09xbXdZbm83Q296QldBbWF1M3dYQmdyc0M5NUQ1N09DS1VvVzQ4cGw1dnpGYVNBZHZlTENyX2YwQjRyMWt5STdQenN5ZVhkUVFjWDRJRFYyZDVxWHBBZTZwQktGampMcS14eG5Jbko0Y1JzVDBDcGlWSGNfN09MMURhRzRQelU?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlBhRnd4cFFIcEZlUDNnNlFWT3YybGRJMndDdVpPS3hpWk84ZHV0ZG9JSjVveEJpV3RLQXVaX3FiMlllNXlRekVEMmVYNThWVmx1WDJPb1phcDBYR05iQVJISmk4a080eTVnMXFuWW80UjhObEN6Wi1DcUo3SVRyVlNUWTRudnU1UDBRaEVjUldya0hQYzdYS1RzVHMxX00w?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVUZrVWVKTjdBMUlnM0d5SHQ3eUpNYXF6VXBWdHE1MWxXR0FMZjdudnRSMVpPQUtNQ1VSR1gyZi1rM1NMX2FqXy0xeWhONTZLdjVDWENXaGhORWNybzh1NlFwbDE2Y3ZtR20zdTJCbXNrQlNHeXRNOGNpVlBoQjc5Tmw4MnFKZXBMZjh3Nlczdk00Znd3Mzd3STItVWstV2xyejZ5R3lTWHdIRURTbTdfNjZMaw?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Bitcoin-ETFs beenden Feiertagswoche im Plus nach 282 Mio. Dollar Zufluss",
      "summary": "Berichtet von FinanceFeeds, AktienCheck.de, Cryptopolitan.",
@@ -276,23 +301,6 @@
      "verified": true
     },
     {
-     "title": "iShares Core MSCI World ETF mit positiven Vorzeichen",
-     "summary": "Berichtet von Finanztrends, Finanzen.net.",
-     "time": "2026-12-26T10:10:29+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Finanztrends",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0F0NWdZWEw5T3YydE9ZUW9sZG1wTHJuV09xbXdZbm83Q296QldBbWF1M3dYQmdyc0M5NUQ1N09DS1VvVzQ4cGw1dnpGYVNBZHZlTENyX2YwQjRyMWt5STdQenN5ZVhkUVFjWDRJRFYyZDVxWHBBZTZwQktGampMcS14eG5Jbko0Y1JzVDBDcGlWSGNfN09MMURhRzRQelU?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNlBhRnd4cFFIcEZlUDNnNlFWT3YybGRJMndDdVpPS3hpWk84ZHV0ZG9JSjVveEJpV3RLQXVaX3FiMlllNXlRekVEMmVYNThWVmx1WDJPb1phcDBYR05iQVJISmk4a080eTVnMXFuWW80UjhObEN6Wi1DcUo3SVRyVlNUWTRudnU1UDBRaEVjUldya0hQYzdYS1RzVHMxX00w?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "XRP-ETF 82 % unter Rekord: Reverse-Split 1:10 geplant",
      "summary": "Berichtet von Bitcoin News, Cryptonews.net.",
      "time": "2026-12-25T14:02:13+01:00",
@@ -310,21 +318,18 @@
      "verified": true
     },
     {
-     "title": "Bitcoin-ETFs ziehen an Heiligabend 282 Mio. US-Dollar an und kehren wöchentliche Abflüsse um",
-     "summary": "Berichtet von TradingView, Cryptonews.net.",
-     "time": "2026-12-25T10:33:23+01:00",
-     "importance": "medium",
+     "title": "Rentenreform 2027: Rente ab 63 wackelt, so helfen ETFs",
+     "summary": "Meldung von AktienCheck.de.",
+     "time": "2026-12-26T17:53:13+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBWaVhWckhleWxnZlhNRnVLSXBRcUhvUXlTcDBaQXpxMHI5bkozMEdyYW1Ja293LWh4TjM5ckFvSGlvWU5qRFNHUGY1d2YyTm05WlNoQVl4SUd2dUZ3dUlUSG9XbnQ4VFZzQVRVT25XSUI?oc=5"
-      },
-      {
-       "name": "Cryptonews.net",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aQldiSkphQ0N6UG9TMndvY0tXb2ljbmxpczE3Y2NHNUtPS0NKblI2MUFYN1VOVUZuRDdYSmdqU08wQUxiSXNoczg3R0NWZEliSWQ1Zy1IN21zUkJl?oc=5"
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5hcTVtREZrQnJab3FqdmM3WFNCUWxpYk9oY1k3TUZ2TTJjbWJxdlpwUTRmZkdrY2JGU205X3AxMkdpTGRuSjJ3dzFPS2dObEY1cTBJQU5CNlFPaVZUUE9mSXVfc2tWRDRUZVBLLXJQNzlSZw?oc=5"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Equal-Weight-S&P-500-ETF erhält 16,5 Milliarden Dollar an neuem Anlegerkapital",
@@ -405,20 +410,6 @@
       {
        "name": "TradingView",
        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMVVhSlUwQ3lvVGlrNUdlY2pNQ3lLU3dTLXhQRjQ5RC1PWGFfWGVUaERKVzVuc1d6YTZlZnhBN2ZYeHdjVXRLTTY2OFdROVhBME5iN2ktaFhGbDIybE1HbUdDUkJCNGxZdXRvQXYzYTVPTWxmQkZJaTlVWHJ0Vzc5Y2NTTUdteGZoQ3QydloxNDB2SE1oMWFJWmE0dmhLQ3RsZlNoVm9jRi03elNzYzFnMEZuRkRLbWstTTRmVnZMZW1GV2c3OHpEU2VDSHpUNy13Y0JCa1NNcVh4allEUklIbVZJdWpLUmhmWGVuaQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Cannabis-ETF MSOS reduziert Hebel und verliert weiter Anteile",
-     "summary": "Meldung von aktien.news.",
-     "time": "2026-12-26T11:18:40+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQejNxc25ZQTd5aVhMSGxxa1hpLWpOUUV1VmJMYVVvSGY4X2tfOEJad0U3MVNTTHhpdmROUHdldUs4OFpTcmI4OEM5YkJpSU9tdThlVDloT0c4Qld5WlVCUFpFbDBwZVZQTkU0b01waUFUODZMWW1JVDZxTi04dGEtTHpRWFJ5ZE1kU1lkUmlR?oc=5"
       }
      ],
      "verified": false,
@@ -650,7 +641,7 @@
    "items": [
     {
      "title": "Störung am Flughafen Düsseldorf - viele Koffer werden nachgeschickt",
-     "summary": "Berichtet von Lintorfer – Internetzeitung für Lintorf und Umgebung, t-online – Düsseldorf, Ddorf-Aktuell, tagesschau.de.",
+     "summary": "Berichtet von Lintorfer – Internetzeitung für Lintorf und Umgebung, t-online – Düsseldorf, Ddorf-Aktuell, Spiegel.",
      "time": "2026-12-26T14:39:03+01:00",
      "importance": "high",
      "sources": [
@@ -667,10 +658,6 @@
        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQS1cyQnF2cTVtX29fR3o2TmFrbExLRnA5OU40RzZVUEE5ZzB6T2RDVTBTaFZLU1pfR0RQaXduUHNaQktzakZ4YjRZaFBsVW0tREV6SlJkLXZhczN0YnNKM2N6dGNpZm83SnZCaFJIbEd4Y1plRmlBMXNRQ1hUajU5NE11QlRWNlVEV00wUERzTklPRWEza2IyeUoyVGVodmpPd21VMkNLTm9FOTNJaG8zRV9QU3N0V05PWWZOUjNmUWFnRWRZeG4tMS1LX2NJdw?oc=5"
       },
       {
-       "name": "tagesschau.de",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnNxbEZWSVhFaUVJUFVKNk0tTUxEemxkZDd1UjM5YUxRLUZiWUVxTFo1WHpLUkx4Y2toSW5STXVteE92c2ttNndFdjJoMlR0d2tPdHFhakxCWS0wd1pNOGticWFrNGdtUF9FM1lGaXVXa0lzajFUQjJpenpKRkl2UEtRaEZLN05zdlF1akpZbnFhRC1Ucm9ZMktRUnVEREZxck52QTBUcC1lNE9PZ0VFOWhYbnNpdnZCV2ZMSFhaZ08tb3N4VFFabGJyRGxOVW45MG1fa21RVEVHUHJuTkpj?oc=5"
-      },
-      {
        "name": "Spiegel",
        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOWlE4bkExdldHZVVZMERFS3BmajFvME9qTTQyeDN2eU1BRHoxY1E2QVpHU1NTdWRZSlgxdl9xU0hYRklZdWxHRTZ2NWk4dUhTV2pDTU80MHJyQnpwQmg4c3QzNXBFN3QtM1Z3c1lwN1RwbGF6RkJ4T1lmdHpJNHlBejBOaGw2VXJocDVKclJ0LWhFWnVibFFVYWpic1lLWExkMmZZTmJUU1BxOFhLeGU0eG92NFc5Sm1HLW5HNHNZRndac1NtTWFkOFJwS3lBRUFrMjFTSUE2Y0M4dXN6a0YxRTJmM20wOVJIMGc?oc=5"
       },
@@ -685,6 +672,10 @@
       {
        "name": "Vodafone live",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaElTcjU4dTFwbjZaMElMSzIzVkM4V0ZUUE1ZTEJhbVY2RzB1MTZudmR1OTdRUnB5eE1sMllJRld4UGlqUVBpdVRyWVBFZDNYWFZNdTVvQi1LZGlWTVRjWHRkaTdwdnZINUZ1SkVjZklqbzhqLUVpaWpUNFZrY3pqcWRQRE9TTVRaTk82Nm9PWVRYUHVCa2xpWk45Ukx2MjZ5a1J6QWdKTzV3WjZtSlZrZ1ZtQWc3R1V4VzV6TFNn?oc=5"
+      },
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdHNUc056MGltZlJ5QWpiWGh4VEtkZERLVGd1MVhPNnFIdTF6NTE3Vm1rb1BQM1BzbnBNZGZDVUkycnFNN0xKMXpPLXlkU2xvcU9tMXp1X2xWN0ltZF9LQl9Nb1VsM0tyUm9ncTVMVUxsQkhrdXA4YmtPd1h5MzdicTBUNUN3VFU1YkxXS3Q1VDdBbHB6aV9JZTJILXYtaWFraXRXZXpsYzFnR08ycjR1Y0ZjdGRjcG80eW9oTmtwcUp6WlVCeHdfZXJONWgzWlVVc19lRWY4bW5kaDVEQ29Bb0x3?oc=5"
       },
       {
        "name": "reisetopia",
@@ -741,12 +732,26 @@
     {
      "title": "Stromausfall in Weinsberg heute, am 26.12.2026: Diese Störungen liegen vor",
      "summary": "Meldung von News.de.",
-     "time": "2026-12-26T13:28:24+01:00",
+     "time": "2026-12-26T13:28:00+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "News.de",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZldEUGlmbGw3clhPMk1uckRsc24xUFhnNm1OQ1Fxak1pZ2FjVXE1VWZJeXhiampCdjlKWnF6cWlUNEQtRHJzV3d6TG5UZXFVUWFVamJWS0E5UkpuMDJla0NpYUVoVWw0X0I3STVLZk9mRlJOV0QyMFk5TmFpaHl0VzI0cEZvaHZtZjNlYmV6NUVFX2lxSnFvRlRQLVdqa0E?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Nordrhein-Westfalen: Flughafen Düsseldorf: Große Gepäckprobleme am Morgen - Störung behoben",
+     "summary": "Meldung von tagesschau.de.",
+     "time": "2026-12-26T13:15:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOVnNxbEZWSVhFaUVJUFVKNk0tTUxEemxkZDd1UjM5YUxRLUZiWUVxTFo1WHpLUkx4Y2toSW5STXVteE92c2ttNndFdjJoMlR0d2tPdHFhakxCWS0wd1pNOGticWFrNGdtUF9FM1lGaXVXa0lzajFUQjJpenpKRkl2UEtRaEZLN05zdlF1akpZbnFhRC1Ucm9ZMktRUnVEREZxck52QTBUcC1lNE9PZ0VFOWhYbnNpdnZCV2ZMSFhaZ08tb3N4VFFabGJyRGxOVW45MG1fa21RVEVHUHJuTkpj?oc=5"
       }
      ],
      "verified": false,
@@ -823,7 +828,7 @@
      "singleSource": true
     },
     {
-     "title": "Telegram-Störung: App lädt langsam, Nachrichten werden nicht gesendet",
+     "title": "Telegram-Störung am 25. Dezember: Was war los und geht die App wieder?",
      "summary": "Meldung von Around Prague.",
      "time": "2026-12-25T19:37:50+01:00",
      "importance": "low",
@@ -863,20 +868,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Unwetter: Stürme und Stromausfall an US-Ostküste - Panorama - SZ.de",
-     "summary": "Meldung von SZ.de.",
-     "time": "2026-12-25T12:36:19+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeXBHYzlOQlhhYy1faDdVR1dLX3BXZXE4REJ3NUJFdTd6WVNmMkhEblhWR1RqaGhYMlRvajBEbEZNOV9fYmlRSkx3S2hrb0hQNnUtZWdXMnhia3hzN29MMWhPOXhDR3hISlAxMFd3S3JvREJZbTBHZlJjcWNsQlM2a3NIUmtSVkZhRUk5TFdDYzVmZ3RUcmxoZUo2Y2U5aDdmZ1QzdXRHM2MwbkZTZFFLRGlaVVlGYTVJOHNUOVB4QzlfQQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -896,6 +887,23 @@
    "icon": "sparkles",
    "tint": "purple",
    "items": [
+    {
+     "title": "Studie: KI-Chatbots gefährden bei Widerspruch medizinische Sicherheit",
+     "summary": "Berichtet von ZDFheute, L'essentiel.",
+     "time": "2026-12-26T16:27:46+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "ZDFheute",
+       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFREM0aGdTSGFHWC1wSTVib3FwSzdOb0xvOWNpNEs4R1hFUERrUG0yU1hhWVk1UlVVdk5zenNrVmx6blNGcjluNjRWeWFOdldYcVRxMXB1NVgxXzJhTmJQM2gtekJiZFFPMS01bVpGTzhqdw?oc=5"
+      },
+      {
+       "name": "L'essentiel",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVdjVHRYT2txSlR1QnA0QzJmT21JQy1DdlhkZWVXeUk0M1Q1OWlhX0RFN0RNNEJxSExrZ3laMDBQd1luX2djT3M3YTZvNS1qbVhNeFBLTlduNVJWekJIVGgxR25qUVY2Nk5jOUoyRXRyZmNBTS1rc3prNUFDd0VtbXVOZFk4dTVxOFp0NUNWeG5FbjEwVXpaaUM3TENFZ2ZnLXJXUlB5Z3FJZmpRUXpKU2g1V09RY0p4SXVBNW9SdXk?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Digitalminister Wildberger warnt vor Abhängigkeiten im Bereich KI",
      "summary": "Berichtet von Kölnische Rundschau, tagesschau.de.",
@@ -1054,20 +1062,6 @@
       {
        "name": "TechCrunch",
        "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-     "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1…",
-     "time": "2026-12-24T19:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "The Verge",
-       "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update"
       }
      ],
      "verified": false,
@@ -1282,6 +1276,20 @@
      "verified": true
     },
     {
+     "title": "Diese Änderungen kommen 2027 auf Versicherte zu",
+     "summary": "Von Medikamenten bis zum Klinikaufenthalt: Wie viel müssen gesetzlich Krankenversicherte im neuen Jahr draufzahlen? Eine Übersicht über die wichtigsten Änderungen.",
+     "time": "2026-12-26T17:33:47+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/gesundheit-was-aendert-sich-2027-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Flughafen München: Bundesinnenministerium bestätigt Abschiebung nach Syrien",
      "summary": "Zwei Personen am Münchner Flughafen sind nach Syrien ausgewiesen worden, bestätigt das Bundesinnenministerium. Dabei dürfte es sich um eine Frau und ihre Tochter handeln.",
      "time": "2026-12-26T17:12:36+01:00",
@@ -1290,20 +1298,6 @@
       {
        "name": "ZEIT ONLINE",
        "url": "https://www.zeit.de/politik/deutschland/2026-12/rueckschiebung-syrien-flughafen-muenchen-mutter-kind-pro-asyl"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Nach wochenlangem Kampf: Syrerin mit Tochter muss nach Damaskus zurück",
-     "summary": "Wochenlang hat eine Syrerin mit ihrem Kind dafür gekämpft, zu ihrem Ehemann nach Deutschland einzureisen - vergeblich. Die Bundespolizei hat die beiden in einen Flieger nach Damaskus gesetzt.",
-     "time": "2026-12-26T16:45:43+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/abschiebung-syrien-106.html"
       }
      ],
      "verified": false,
@@ -1327,6 +1321,20 @@
    "icon": "globe",
    "tint": "teal",
    "items": [
+    {
+     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
+     "summary": "Meldung von Al Jazeera.",
+     "time": "2026-12-26T18:05:04+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
     {
      "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
      "summary": "Awami League activists erect barricades as police boost security ahead of the ex-PM's planned return.",
@@ -1379,23 +1387,6 @@
      "verified": true
     },
     {
-     "title": "At least 14 elderly people killed in retirement home fire in Brazil",
-     "summary": "A number of others were rescued from the facility in the southern Santa Catarina state, officials say.",
-     "time": "2026-12-26T13:10:29+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"
-      },
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Weihnachts-Waffenruhe im Ukraine-Krieg offiziell zu Ende",
      "summary": "Im Krieg gegen die Ukraine ist die befristete Weihnachts-Waffenruhe am Abend ausgelaufen. Die Feuerpause brachte dem Hinterland der Ukraine weitgehende Ruhe. Viele erlebten ein Weihnachtsfest ohne Angst vor Luftangriffen.",
      "time": "2026-12-25T23:55:12+01:00",
@@ -1430,84 +1421,84 @@
      "verified": true
     },
     {
-     "title": "Selenskyj warnt vor neuen russischen Angriffen",
-     "summary": "Kurz nach Ablauf der Waffenruhe hatte Russland die Ukraine erneut attackiert. Der ukrainische Präsident Selenskyj warnt nun vor weiteren massiven Angriffen in den letzten Tagen des Jahres - Russland sammele aktuell dafür Raketen an.",
-     "time": "2026-12-26T16:56:28+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/ukraine-angriffe-222.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-     "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-     "time": "2026-12-26T16:43:43+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Hezbollah supporters block Beirut airport road as protests resume",
-     "summary": "Travellers were forced to haul their luggage on foot as Hezbollah supporters blocked roads leading to Beirut’s airport.",
-     "time": "2026-12-26T16:42:01+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/hezbollah-supporters-block-beirut-airport-road-as-protests-resume?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Ukrainian war widow joins border guards after husband’s death",
-     "summary": "Mother of two Svitlana Trubacheva buried her husband, a Ukrainian border guard, twice. Now, she also serves as a guard.",
-     "time": "2026-12-26T16:27:40+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/features/longform/2026/12/26/ukrainian-war-widow-joins-border-guards-after-husbands-death?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Cars torched in Bangladesh as ousted PM Hasina expected to return",
-     "summary": "Supporters of Bangladesh’s ousted prime minister Sheikh Hasina have rallied ahead of her anticipated return from India.",
-     "time": "2026-12-26T16:13:38+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/cars-torched-in-bangladesh-as-ousted-pm-hasina-expected-to-return?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "US storm continues to disrupt holiday travel",
-     "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-     "time": "2026-12-26T16:12:08+01:00",
+     "title": "Why are tensions high between the US and Cuba right now?",
+     "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+     "time": "2026-12-26T18:10:46+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss"
+       "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Drohung gegen US-Botschaft: Machtprobe mit schwerbewaffneter Miliz im Irak",
+     "summary": "Die irakische Regierung will zahlreiche Milizen im Land entwaffnen. Der Konflikt mit einer der mächtigsten von ihnen spitzt sich zu. Die Kataib Hisbollah droht mit einem Angriff auf die US-Botschaft.",
+     "time": "2026-12-26T18:01:02+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/irak-kataibmiliz-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Iran says oil tanker ablaze after sea mine collision in Hormuz",
+     "summary": "An oil tanker caught fire after hitting a naval mine in the Strait of Hormuz, Iran’s navy said.",
+     "time": "2026-12-26T17:55:29+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/iran-says-oil-tanker-ablaze-after-sea-mine-collision-in-hormuz?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+     "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
+     "time": "2026-12-26T17:48:08+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Israel: Erneut Proteste gegen Eisenkots Regierung erwartet",
+     "summary": "In Israel sind am Abend wieder Proteste gegen die Regierung von Premier Eisenkot geplant. In Tel Aviv wurden die Einsatzkräfte verstärkt. Ehemalige Parlamentarier kritisieren eine \"rassistische Hetzkampagne\" und warnen vor einem…",
+     "time": "2026-12-26T17:43:58+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/israel-proteste-regierung-108.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "US lawmakers increasingly warn Trump against taking military action in Cuba",
+     "summary": "President Trump's escalating pressure on Havana has raised fears of another US military intervention in Latin America.",
+     "time": "2026-12-26T17:39:26+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/26/us-lawmakers-increasingly-warn-trump-against-taking-military-action-in-cuba?traffic_source=rss"
       }
      ],
      "verified": false,
