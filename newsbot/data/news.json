@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-27T04:22:04+01:00",
+ "generatedAt": "2026-12-27T05:20:40+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -13,7 +13,7 @@
     {
      "title": "Krypto-Diebstahl an Weihnachten: Coinbase verliert 85 Millionen Dollar",
      "summary": "Am ersten Weihnachtsfeiertag haben Angreifer einen Plattform-Bug bei Coinbase ausgenutzt. Warum Kundengelder laut der Krypto-Börse trotzdem sicher sind. Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-26T16:06:59+01:00",
+     "time": "2026-12-26T21:00:00+01:00",
      "importance": "high",
      "sources": [
       {
@@ -34,7 +34,7 @@
     {
      "title": "Bitcoin Crash 2026: Von Trump bis Quantenpanik, die 5 schlimmsten Tage",
      "summary": "Meldung von Bitcoin News.",
-     "time": "2026-12-26T16:01:04+01:00",
+     "time": "2026-12-26T19:00:00+01:00",
      "importance": "high",
      "sources": [
       {
@@ -248,17 +248,17 @@
    "items": [
     {
      "title": "Vanguard FTSE All-World ETF: USA und China strecken die Handelspause",
-     "summary": "Berichtet von Börse Express, Finanzen.net, Finanztrends.",
+     "summary": "Berichtet von Finanzen.net, Börse Express, Finanztrends.",
      "time": "2026-12-26T20:49:04+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSWZaTDdlVnNHRjBTSVNFVGk3b0xXX3JWeUlKUVk0T3IxTkg3NUtfaTlnSlVuTHkzQjd3aW5KeTQ2OTBqS2N3ZGlvMU4walUxeEcyV0ZPTk13Q1VZMGg4ZklpU0JvYTFtb1A1M01TbGZhOGp5NnV4RFNzeXdrT0lyak5icUxPWV90UTlVbVB5WWZPbkM5S2dRUmlOcTZaWDVkNWtmd1RYRjdsTGRkZkhHeUh2TnFIem9GVkJoY082UDB4UQ?oc=5"
-      },
-      {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSmJFWmpoa19yLV85d1pPaW1Lb0ZIei10LVJxeVFpMlYtSlZzYlh5Q2Vka3RZX3hNdDdac2dVdjRURjc0d1BtaFV0NUJPVkppdklCbkxIMzlOVFEyeWZ6TV9CU255bTRzUFdwYjdiRm9qeENJWFF0ZEM2ZS1RYTItMmhzelNvN2d1azhiQlgwMGVVWVE3dWRDTlVOcU5ycTRDeHc?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdy1nQ1d6SlNIVlA4WkJWNnhyZkd2SzVjWnBZQVVhbDRFN0hqdGpQNG5HcFltdFNBbTdGcHlYMmJxNTlyVHEwYUNiZWk2QU9CMjNMUXBWS0Q5TDdpRm84UHpHX1ZTeXEwMmE4cEZJblJsTFlYSjlqUHhJX2FZMUNfbDVxUGVZeHBLNW05Q1gtdVVHV1pybWhldzlDN1hTNUU4MzRsbDJGOHNyZUFmVGxsMm8xX1pUZm1wSTFHcHpmYw?oc=5"
       },
       {
        "name": "Finanztrends",
@@ -300,6 +300,20 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Fonds & ETFs: 7 gute Basisanlagen fürs nachhaltige Depot",
+     "summary": "Meldung von ECOreporter.de.",
+     "time": "2026-12-27T02:00:02+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ECOreporter.de",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQa0kydzl0VklJVEF3aEtndEM0RkdRdzNoTDlzOTB1SC1iakJoMi1DUXppdkM4MmhSWUsyQ2R4VFhxZGtzU2xtdWpIUW4xczBlQ2xXNW13QklfNE5ZQzN1Z1VIZDNLaW80MFF1aS1NVTZlc3ZaM1k1RXZkSnB1S2dfS1F4a3l1N0VYb2V0d3k5bFBlUFE?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "iShares MSCI World ETF: Anleger holen 140 Millionen Dollar raus",
@@ -380,20 +394,6 @@
       {
        "name": "aktien.news",
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb1FvbWFOTGtxaUpYZ3l1cFEyNm85em81SVl4dGtXWkkzSHdEVGRULUJFOVl5RFBZdE5pRFlvNFJSSGVHMWJpNnY4cXJMRlpKZjM0b0pOZkx5aWlGSUVNeV9jQ1dsWTVLNVNramhCSUxYN2NvNGY5bDVFMDc0ek5PeUZn?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "ETFs investiert in East Star Resources PLC-Aktien",
-     "summary": "Meldung von TradingView.",
-     "time": "2026-12-26T14:41:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43ZmUtck1JVnBMY0VKeXFEZDVGaF9xcnd4aldqckpMaEluQjdyNElhSHpubmZSRXBUamlaSnZjY1F5b2hmZGtmcEJteDVJamM2MUdYRWZlU1ZnNnVEMmJ1Sw?oc=5"
       }
      ],
      "verified": false,
@@ -878,6 +878,23 @@
    "tint": "purple",
    "items": [
     {
+     "title": "Raubkatzen-Suche in Erding: KI-generierte Bilder von Puma ohne strafrechtliche Folgen",
+     "summary": "Berichtet von Allgäuer Zeitung, SZ.de.",
+     "time": "2026-12-27T04:40:06+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Allgäuer Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYzRueTN0UkdRWllSWF9uY1JiOXp4SUI0X1lxVGM3eDM5SkNXU2ZqSzhOS1M1T3k3MGg3Yl9FRVdFM2RaN1V6cUFlYjgzQ09lbFl6TWVjR2N2dzRzSE02V0NUcU44OXNNVUlWY2wyaENUWC1GVTFxNVIzTmNCUXhFNDdrdDhkNGViZF9VZUxXVzhlcE8yOTVQVWZPUWRZeHpKTmxycUVLX1Rfa0loa1B1VEdwYlJMc3JHOVVtbkJ4Q3JmT1hJaVo2Vg?oc=5"
+      },
+      {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPcGRTaENMOEp0Y0ttVWJkTC02d1o4bnQwalByTXphMmh2eG1iRUlkbXFlQ3A1QzJ1YXdNaXR2bERQTzh6U2djN3NuUHJNS0s2ZHRhcnRtVGxIZGphcnI5bnJkVlFCWE5uSG9MOWRCandHT1MyaVJsamJCcWVTX0xSWU43X3ZwSExadkQ0V0pMM0pKaWZncGJHRVp2SFNIMFE?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Wildberger warnt vor KI-Abhängigkeit: „Durch Überregulierung viel Innovation abgewürgt“",
      "summary": "Berichtet von tagesschau.de, myheimat.de.",
      "time": "2026-12-26T19:52:21+01:00",
@@ -895,31 +912,14 @@
      "verified": true
     },
     {
-     "title": "Studie: KI-Chatbots gefährden bei Widerspruch medizinische Sicherheit",
-     "summary": "Berichtet von ZDFheute, L'essentiel.",
-     "time": "2026-12-26T16:27:46+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "ZDFheute",
-       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBFREM0aGdTSGFHWC1wSTVib3FwSzdOb0xvOWNpNEs4R1hFUERrUG0yU1hhWVk1UlVVdk5zenNrVmx6blNGcjluNjRWeWFOdldYcVRxMXB1NVgxXzJhTmJQM2gtekJiZFFPMS01bVpGTzhqdw?oc=5"
-      },
-      {
-       "name": "L'essentiel",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVdjVHRYT2txSlR1QnA0QzJmT21JQy1DdlhkZWVXeUk0M1Q1OWlhX0RFN0RNNEJxSExrZ3laMDBQd1luX2djT3M3YTZvNS1qbVhNeFBLTlduNVJWekJIVGgxR25qUVY2Nk5jOUoyRXRyZmNBTS1rc3prNUFDd0VtbXVOZFk4dTVxOFp0NUNWeG5FbjEwVXpaaUM3TENFZ2ZnLXJXUlB5Z3FJZmpRUXpKU2g1V09RY0p4SXVBNW9SdXk?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Bayern: KI-generierte Bilder von Puma ohne strafrechtliche Folgen",
-     "summary": "Meldung von n-tv.de.",
-     "time": "2026-12-27T04:11:30+01:00",
+     "title": "Chinas Industriegewinne wachsen deutlich langsamer - KI stützt Elektronik",
+     "summary": "Meldung von TradingView.",
+     "time": "2026-12-27T04:30:00+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORjhTQ3YwZG1vdWZxZ3R2VzNZd2VMdEZKMnRNWFo3ZjJ0ZThTYi1Lc0NXTHRnNkRmRXBBSnBacEdocktqMXdRcUE3eVVLVXZNcFRMclkyMFZYMnVhd1dQbEVfNnhFcjBSWV9Yc3VGUXBKZVdPYkdfRDMxZy1LajdiejZhRS1RZy1jSWxYdU5UVElXeUhvTjE1M0dvQ1VuWEN2TDhIX0JOdi1BazFHbTJrMw?oc=5"
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DeWlmU1VxSUppVC1Xd3h0VC1jN1JRSlRMS0hhSzU1cDVTOTdpVENUN0cyX3Q2VkVaX2JEN1d6eHlaM1E3dVlIR0lneXlFZ24zeEpuSTlNN2kwcXFsRlQxZTgtS0YyYWlsM0tiRE9KQlFXei1rX0tR?oc=5"
       }
      ],
      "verified": false,
@@ -1070,6 +1070,27 @@
    "tint": "blue",
    "items": [
     {
+     "title": "Meinungsforscher: Merz hat Aufstieg der AfD befördert",
+     "summary": "Berichtet von Tagesspiegel, AD HOC NEWS, nachrichten-heute.net.",
+     "time": "2026-12-27T05:12:04+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLTVTY3hRYmxHNDV4SHUyUVVxN0VCSGR5QkdDOUU3MzU1NWEzakZqT1lpX3gtMWNIRzdkQ0ktOWpkWXNDTUk2OWZ3eW1HcGVKR20yWlktX3ZmUTRJT2FZeUoza2xDZUQwTnBQQ1dNVTVqQUhnVU16anliMFdNV1dxX3kxb2RZbm8zQkx5NTA5Mk1na1dFRndDUy1pTGpDeUlGVC1yU0J4X2Z4ejhjS1FKczl0MVNuZXprRnEzTQ?oc=5"
+      },
+      {
+       "name": "AD HOC NEWS",
+       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRDF4RFB3SklZX1VDY1ZibU9CVDV3WXotTkM5SGxjMF9UdnBEd0k0VE83SWVZcFFYbkVXLXJxTk5STnE4UGdHUktQZF9SLWRTN1VlNEI4cTVDUUl2T2hzSVBYcm91cF9NYW5ReGxSV1U2WUV1QlNtT2tfVnV2S2NLM0YtTF90VUh0TEN5VGpJd0VsbWkzUzdJQlJyS0hncUdkbVVsX3Zub1hJcE1UaEpNTUxQWEtuZko5LUVR?oc=5"
+      },
+      {
+       "name": "nachrichten-heute.net",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMTNTRndXU2pWZnNDZnRLTkQ4SVdLTE9iM2QyQzljSlBwQWo4NUlqWDRFeGxERThwTTFvMXhuel96MmZWSTR3RHFiSy1UQ1pEZW95TnZfWEd1M0hXU1JFUS1rdUtyYTRPSTlqSnpEdUZaZktLbGYwUk55Ry1WUW1GdzRObnFoUEtjSWR4VHBPV2E2V3l5cVRpbXktaHhsT3g1bGc?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Rente mit 63: Reiche erhöht den Druck und warnt vor wachsenden Verteilungskämpfen",
      "summary": "Berichtet von Frankfurter Rundschau, Soester Anzeiger, op-online.de.",
      "time": "2026-12-26T13:33:54+01:00",
@@ -1092,14 +1113,10 @@
     },
     {
      "title": "China: DGB-Chefin Yasmin Fahimi warnt vor Dumpingprodukten",
-     "summary": "Berichtet von Vodafone live, GN-Online, Wetterauer Zeitung, WELT.",
+     "summary": "Berichtet von GN-Online, Wetterauer Zeitung, WELT, upday News.",
      "time": "2026-12-26T11:38:00+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "Vodafone live",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2d1ckQ5cjFhLTduQ2s5TjA2T2VQX1l1S3AwOV9hSktOY1FWZjhrR2EzZTUzbmVtWlJqVVp2WkVyMjlkOGpxQUdpTUFRYThaU3lnLUQwYW16T0FJMlpOemRHaGtmNnMzWWZxZTJ1NFdPS0ZhdkpFcENBbnNydnFNNzNjQkdKNGtfbHVNMGhDemtaYWI4MllycVhPVFpBRnZsNlg2T3JDYjVZNHJl?oc=5"
-      },
       {
        "name": "GN-Online",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWd3NmdOQndZSlJockc1SWN2QU56R3NFT1hHS21VMl9palpmSDcyckF6aVRqSlAyTXJ6WlFhTVpEV2t5dHZpMGw4U2RvelBLTTEyaVdxY0ZVVDFGOHlnalBITEJjbWo2ajBlamFzNWhsdjJHdklqV29sTHE2T1RWN0VhVmR0cFRsUFVMM2VmZlFOV0syVnN2YjFaMExyUjdFQjNpb2p5SFJVT09x?oc=5"
@@ -1119,27 +1136,6 @@
       {
        "name": "Manager Magazin",
        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOT0FSN052ZFRSMVZJc1VsczYwSlN5RjFUd2NrWnl4NFFHaHFNZ3RITHdOWVE5ZzcwRmFocW1tdnNXWTdPMHg0MWxYOERrVTI4LVZFNmNkdDBfc29QTG1RMHFRel9VOFFUWTdCaUJpSXFEOUMyQ292QlpDcmUzMjM0SnF3ai1iUzF1VjZnWTZ0U1lSdjhUYU44aVRwNEcxOFZLUENyRE5wRUtLUHE1TlI2Y2hFTzVZSHpWSl9SdnNqWlJjZkh5cGNwU2tJYUdHd2VYOFZNbGhMNlRBQjlvT3BhTFUwYlo?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "ZdK fordert von der Bundesregierung mehr Einsatz für Menschen in Gaza",
-     "summary": "Berichtet von GMX, GMX.AT, Domradio.de.",
-     "time": "2026-12-26T11:20:03+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "GMX",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVuZW1TeWMyVFFYXzk1VWpXa3Y1T1M5SzU4UWN3Y2p5M1ZOeTcwcUE5Q2hFeFVUY2RvYl9tTjFqejFTM1JuR2FMMmhZZ2hBNFBzc3JJQk9qM0xLLVJONVNFOXpXOU0zUmNoR2JrbFZhdnBrdzljYlRSQVNQT0xMNkJnT19jRFI1c0xTX3k2bGYwaGpPSTNSUEg3dzJqeXFYTUszeA?oc=5"
-      },
-      {
-       "name": "GMX.AT",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE4ySjlIQ0dEYzlWeW1DMTI0NnFnQ0RZSG9DWEREeGdrZ2U4Z3Y1YmFuVGQtREJ2WlNQbkI4SkNiRWtTU29ScW1HMzdVR1FEOVJiOVFKNVhFdFJKMTVGUDlPTTVQdFVjRHlDTkd4WFEwVkVVODRwdDFScTNqTHRfVk14R0lxQnVVdGstU0FWN3IzUEQwTFZtYzRkTi1YS2tXNC1R?oc=5"
-      },
-      {
-       "name": "Domradio.de",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNME5selpBN1RGbGJNZkJJNjdhQjZvSm1Mbm9VZGQ2YngxbV9Ca3dlRnVzOTBGR3g2YlRaZUpiTDhyWFdzeXBSbTJyU25Td1prSi1IU09vekFSeG9hWk45UWpiRFl2QWJNWFJXaENjY2lvc1kwNzdKMS05LVI5Qm5fRFpmZ3BodDVtYU5tM0VNM2dQOGwyMzJQeWpzWVZoX3hE?oc=5"
       }
      ],
      "verified": true
@@ -1179,18 +1175,22 @@
      "verified": true
     },
     {
-     "title": "«So sollte man nicht miteinander arbeiten»: Hessens CDU-Ministerpräsident fordert Kurswechsel der Bundesregierung",
-     "summary": "Berichtet von WELT, Die Weltwoche.",
-     "time": "2026-12-26T07:42:57+01:00",
+     "title": "ZdK fordert von der Bundesregierung mehr Einsatz für Menschen in Gaza",
+     "summary": "Berichtet von GMX, GMX.AT, Domradio.de.",
+     "time": "2026-12-26T11:20:03+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNZTMtajYyaHd2eGZYZFk4bXRiRXFBU056b2htMHlSdTNQWnh1TUtFSDVSTjB1NTBwb3pmOTdFMGlCMDd0b1N5RklEWlZ4WTMzR1hlOXRPYi1uUzdGdmYzRGI4MHllNmtVc1BYODExQWVFbDRYUzZQTHpwOFZGUGhMb0JNUFNnVThWcWw2c2h0bFY2dGx1clc2cDVCUzdMYk9xNm9CNlBjYUpxeDFuZE5ONld3bWUxNUFOVUpMZTdFaVQ0WkJWTWVjWGNLUnBOSkFrWEROVE92bGFBeUtma0QzME1xSWRpRjVRenhFUXJ4Qk52TEtEaG0ySVpfZEZCTy13cWhrV0NLQkxWUmZV?oc=5"
+       "name": "GMX",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdUVuZW1TeWMyVFFYXzk1VWpXa3Y1T1M5SzU4UWN3Y2p5M1ZOeTcwcUE5Q2hFeFVUY2RvYl9tTjFqejFTM1JuR2FMMmhZZ2hBNFBzc3JJQk9qM0xLLVJONVNFOXpXOU0zUmNoR2JrbFZhdnBrdzljYlRSQVNQT0xMNkJnT19jRFI1c0xTX3k2bGYwaGpPSTNSUEg3dzJqeXFYTUszeA?oc=5"
       },
       {
-       "name": "Die Weltwoche",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRFVfdTVIbEJJQ3FEeHlQRllaUjBEYWJjUzJHaE1DWW5GcnE2VWI0STZNV2FBNTZiSHY0M19tQ3Z3WDJVRkNtRGhqRFlUYmxSNzBQZkt4MkNfV2tXaU1ZRlRFVDM2bl8wRElLMzBUbVUzVFBZdEhTMV9aM1RJdThFWFQ0UGlkVnA2Wk94VXdPLXpZanRyc1RWZnYydjk2VXpwcFBPN3F1QkdqcWJocEg3cTVZall6MUFOaDA3a29yc193b29yWDF1M0xSSmc1Qjh0M3JQa2JB?oc=5"
+       "name": "GMX.AT",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRE4ySjlIQ0dEYzlWeW1DMTI0NnFnQ0RZSG9DWEREeGdrZ2U4Z3Y1YmFuVGQtREJ2WlNQbkI4SkNiRWtTU29ScW1HMzdVR1FEOVJiOVFKNVhFdFJKMTVGUDlPTTVQdFVjRHlDTkd4WFEwVkVVODRwdDFScTNqTHRfVk14R0lxQnVVdGstU0FWN3IzUEQwTFZtYzRkTi1YS2tXNC1R?oc=5"
+      },
+      {
+       "name": "Domradio.de",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNME5selpBN1RGbGJNZkJJNjdhQjZvSm1Mbm9VZGQ2YngxbV9Ca3dlRnVzOTBGR3g2YlRaZUpiTDhyWFdzeXBSbTJyU25Td1prSi1IU09vekFSeG9hWk45UWpiRFl2QWJNWFJXaENjY2lvc1kwNzdKMS05LVI5Qm5fRFpmZ3BodDVtYU5tM0VNM2dQOGwyMzJQeWpzWVZoX3hE?oc=5"
       }
      ],
      "verified": true
@@ -1281,7 +1281,7 @@
      "verified": true
     },
     {
-     "title": "SPD: Tim Klüssendorf kündigt außenpolitischen Kurswechsel in der SPD an",
+     "title": "SPD: Tim Klüssendorf fordert außenpolitischen Kurswechsel in der SPD",
      "summary": "Der SPD‑Generalsekretär stellt Änderungen bei der Außenpolitik seiner Partei in Aussicht. Man wolle wieder mehr »über Friedensperspektiven und Diplomatie« diskutieren.",
      "time": "2026-12-27T02:16:07+01:00",
      "importance": "low",
@@ -1313,18 +1313,35 @@
    "tint": "teal",
    "items": [
     {
-     "title": "Moment landslide crashes down an Indonesian hillside on Christmas Day",
-     "summary": "Meldung von Al Jazeera.",
-     "time": "2026-12-26T18:05:04+01:00",
+     "title": "Serbien wählt nach dem Rücktritt von Vucic einen neuen Präsidenten",
+     "summary": "Nach dem Wahlsieg der Studentische Liste stehen die Zeichen in Serbien auf Reform. Nun wählt das Land auch einen neuen Staatspräsidenten. Auch hier ist der Kandidat der Studentischen Liste klarer Favorit. Von Oliver Soos.",
+     "time": "2026-12-27T05:03:54+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/moment-landslide-crashes-down-an-indonesian-hillside-on-christmas-day?traffic_source=rss"
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-100.html"
       }
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+     "summary": "An Israeli strike targeting Hezbollah commander Bilal Abu Issa threatens to break Lebanon’s fragile truce.",
+     "time": "2026-12-27T04:21:40+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": true
     },
     {
      "title": "Poland and Finland report new Russian military airspace violations",
@@ -1378,6 +1395,62 @@
      "verified": true
     },
     {
+     "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+     "summary": "A number of people died during a crowd surge before a stadium concert in Yaoundé, officials say.",
+     "time": "2026-12-27T05:12:33+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+     "summary": "Student-backed candidate leads Serbia’s presidential race after deadly factory blasts disrupted campaigning.",
+     "time": "2026-12-27T04:55:34+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "El Niño sorgt in Südamerika für Hitzewellen und Überschwemmungen",
+     "summary": "Die einen suchen Abkühlung im Wasser, die anderen fliehen vor den Fluten. In mehreren südamerikanischen Ländern sorgt Extremwetter für Hitze und Überschwemmungen. Das Klimaphänomen El Niño hat in diesem Jahr besonders heftige Auswirkungen.",
+     "time": "2026-12-27T04:51:34+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/amerika/suedamerika-el-nino-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+     "summary": "Protesters tore down posters for Bollywood star Shah Rukh Khan’s latest film ‘King’ over a controversial fight scene.",
+     "time": "2026-12-27T04:44:05+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
      "summary": "Border clashes raise fears that Sudan’s war could draw Ethiopia and other regional powers into a wider confrontation.",
      "time": "2026-12-27T03:30:37+01:00",
@@ -1414,76 +1487,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "OSZE einigt sich auf Vorsitzstaaten für die kommenden vier Jahre",
-     "summary": "Ein Durchbruch kurz vor Jahresende: Die OSZE hat sich auf vier Staaten verständigt, die in den kommenden Jahren rotierend den Vorsitz der Organisation übernehmen. Die Einigung wäre fast am Streit über den Ukraine-Krieg gescheitert.",
-     "time": "2026-12-27T02:45:48+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/osze-vorsitz-102.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Clashes erupt at anti-government protests in Israel",
-     "summary": "Thousands joined anti-government protests in Tel Aviv on Saturday.",
-     "time": "2026-12-27T02:37:04+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
-     "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
-     "time": "2026-12-27T01:40:13+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-     "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-     "time": "2026-12-27T01:38:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Arab bus driver attacked by group of yeshiva Jews",
-     "summary": "An Arab bus driver was injured after being attacked in an illegal Israeli settlement on Saturday.",
-     "time": "2026-12-27T01:12:17+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss"
       }
      ],
      "verified": false,
