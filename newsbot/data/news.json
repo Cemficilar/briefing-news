@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T23:08:25+01:00",
+ "generatedAt": "2026-12-31T00:06:57+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -11,9 +11,23 @@
    "tint": "orange",
    "items": [
     {
-     "title": "Gerüchteküche auf X: Bitcoin aus der PlayStation 3?",
-     "summary": "Satoshi Nakamoto soll Bitcoin mit einer PlayStation 3 gemined haben. Was steckt hinter dem Gerücht und wie reich ist er wirklich? Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-30T20:13:00+01:00",
+     "title": "Fed-Protokoll deutet auf weitere Zinserhöhungen hin, Bitcoin kaum verändert",
+     "summary": "Meldung von CoinMarketCap.",
+     "time": "2026-12-30T23:00:23+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOdTFkZjV0dnoxQTVpaTAwa1Vnb09tNGVDX0tyU0dybGI4ajhSUWJWbmJaZDJWUHh4dzE4VWYzTEh4LTc0Wk9CNE51Z0F0U016amEza05GMnd6TlRVUXUxeFlUZURCeWo4ZVBnTWtVS3p6LUNxVDZkMjlLd09pZHhiRU9MU0ZKMS1EeEpxQU9OSmhEc3dXYngtZDNR?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+     "summary": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto.",
+     "time": "2026-12-30T22:43:34+01:00",
      "importance": "high",
      "sources": [
       {
@@ -21,12 +35,29 @@
        "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
-       "name": "Blocktrainer",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGRZV2FLOEFDcGxoNXpLS21lMkxiLTd0MFRvbTl4Z2pKTWU3VnNMeWVuTUV2d2dKcEdTYTBXcE5hQ1paODMza20yd0RMTGpWcnBwSHFUZjdpUWpUMTFLNllkbVU2ckpubGk5QTRITGtQbXNZek1rZ21OczZwMGlnWVp2MGx4VUdfaVJwZFZhMXFPSktNQnc?oc=5"
-      },
-      {
        "name": "FinanceFeeds",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOG5iNzJfOW0xRklpYWRIb2tqV2wxcmVpeFptb1BqaHRUa1ZIUmZ0U1Y5VVlVVnNJN0l4T0VoNzB3M0FLb3ZqRDBiR0ZiYm4wbV82dWZxVmkwcXJxT1FLR2NvbkV6R1V0d3o0STJOR2VYUllfekJLaXllQVp3aHIxd01INlBQdDNYTGdoWDF2UGducFowWVE?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmhNaXBvU1psa2ZKM0FnQUd0Si04VzZsREE1dUpUVlplOEFIMmxIZk9zbWFKd3lCUDJEbUd0T3VOelp5V2hEdDVvNFFpZUp3Qzhza3JWR3E5VVMzSTgwaFlKZVcxN3VGdmJ5cmp0WmRpWWxqZXRuNEVtbXVPX3FMcmRPS2htZkx6Q0VZcmhhNWR1N3JSWTMtb3dKT0M1Z3lOTV9nSGtXaWhTSmRkeGc0Tg?oc=5"
+      },
+      {
+       "name": "Bitcoin News",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUhRYTlwdTV2Qk91cE1vNzlMWFE3M1R2bGNBXy1QUGYtS0VESWI4S1FmTDJIYWdNX3JfZDAxZjBvVUhZcXZIV0Qta2RTaDVqUDZUWEJpdjg0SVg5WUJuMGZ0ZDVsT1duMzBFdlphN1ExQlhkeXJMOE5ZLWxFQTZUcmRfenFQQXU2bnZaR19KWHMtamxrZDBpSDNmNmxHQQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Gerüchteküche auf X: Bitcoin aus der PlayStation 3?",
+     "summary": "Satoshi Nakamoto soll Bitcoin mit einer PlayStation 3 gemined haben. Was steckt hinter dem Gerücht und wie reich ist er wirklich? Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-30T20:13:00+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Blocktrainer",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGRZV2FLOEFDcGxoNXpLS21lMkxiLTd0MFRvbTl4Z2pKTWU3VnNMeWVuTUV2d2dKcEdTYTBXcE5hQ1paODMza20yd0RMTGpWcnBwSHFUZjdpUWpUMTFLNllkbVU2ckpubGk5QTRITGtQbXNZek1rZ21OczZwMGlnWVp2MGx4VUdfaVJwZFZhMXFPSktNQnc?oc=5"
       },
       {
        "name": "BTC-ECHO",
@@ -35,6 +66,40 @@
       {
        "name": "Newsbit.de",
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdnhTYy1BUUNQYTR4X19Ic3ZHS2xpa2NmU2RSUm95OXdxbjZGWklrRlhUTUh1LTNGYWdwRzlhWFNXcWtHb3EzMkIxSXlRdXpWVTFHMmpubWwtWUo4UUZJY2pmeno5UmJtMUpjc1VfdW9hNXA5bzZKWENZdUlSbWphM2oyaEZPVkNsdkZ1enZUWQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "DAC8: EU-Krypto-Nutzer vor Steuer-ID-Frist am 1. Januar",
+     "summary": "Berichtet von TradingView, FinanceFeeds.",
+     "time": "2026-12-30T18:50:24+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVYnNKMHgxNlFEU05ubkNXMnVheGZPYmxpRWk1WXQwOFZfYVBjVFdVU29sUElYOU9JLXc1cnJpSWEyNVNxYXJfRWRPdGJZa3JtbUh0ZVBNQVZvXzJQNWxQNk5HTGp4blcwQmNvVGVOeFI?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBPdVBBcTBfUzh6WFkxTDh0SHNDQXo1OFhaWWhMRDVINXJfV090azFfM1Y1QWdyU3QxdjF3eFZqTGZIbFRpUDFCMll0ZkFkTWZLNkExMko2Z25qNWo1ZUh1aVVMZHdOV2MxZDJNa01UUTJzbEw0?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Wie Aktien und Bitcoin auf das Ukraine-Friedenssignal von US-Präsident Trump reagierten",
+     "summary": "Berichtet von BeInCrypto, Yahoo! Finanzen Deutschland.",
+     "time": "2026-12-30T18:01:08+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFhvcUxyeDF3ZEJBM19neVNnUHFHaFpyTXk4SkVFWW5OTjRmVDM2WmVYSUp2MHR6a0JwWlVJemhORjFQdHlCS0RQVnJvcW83ZXp1S0xLc2Jmczh0NkFFRGZxRHpqZTJJQ25Fa1ZSaGg2UGZGVGNmaVB4LXJ2eUx0dkRPVEg?oc=5"
+      },
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZORlA3cHEtNmNRQWc2T3ZkajJrRmtHelVUaWlnZjVsU25TQ0J6eUZxenFkaDFiTWFYVDY1VzhCaUgycmlSUDJtSjVNSGtVQ2VUblZzMHVpa2gxOGFhMWJneS00b1d5RlQ1dWZ4ZnVpVy0tNGtBcXZvUjNpeVlfaFJUeWFKSWFTT2ZyNnpDMnZudjRmd1BhSzh4Wlc?oc=5"
       }
      ],
      "verified": true
@@ -60,61 +125,6 @@
       {
        "name": "FinanceFeeds",
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3R1c2Nl8wTzAweVd1S1hfRV9menFyc1NtSDhjM3J4OFpjQkwzeEs0M0lBaUNkT3I0ZnkzUERzNlhwbUN3c3dFanJHMTlJZXFQZktSR2JDbVJhM0otbGRORHJCN2pEX25kX0V3dTlpY0FPQjdaakE?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Bitcoin-Prognose 2027: Bodenbildung oder neuer Bullrun? Das sagen Analysten",
-     "summary": "100.000 US-Dollar oder Absturz auf 10.000? Bei Bitcoin gehen die Prognosen für 2027 weit auseinander. Worauf es im neuen Jahr ankommt. Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-30T11:00:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "BTC-ECHO",
-       "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-wie-hoch-steigt-der-btc-kurs-243108/"
-      },
-      {
-       "name": "Finanztrends",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zNkZRRE16ckxYcGQtWk01QlpXclFyOWFacmM4NmUySDBsb0M1YS1KanltRUhaUERIdXBGcmRtMkgxVlkzTktXMlZybFZ4RGxwWTJQRmtza045N0U5UXFmU0lOdm5zOVNmVlVydFlfQTlwSjNkZGd3a01ZZw?oc=5"
-      },
-      {
-       "name": "das investment",
-       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZU3hjZXhYTjRSQTdKdTcwU0ZlVjlncTRFMGhvNVpZSXZkeVhmVmtSbDJ3QlhsN1F6R0VVTjdsOVZ0Unk2R1FNN2RTSjFSdXhvX2lScDQ2aUlNN19GeFk2Q0dZZUlDb1hYV3N1dTQzaTR6OHByaHZHSDFQOA?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Satoshi Nakamoto: Coinbase-Manager entdeckt 20.700 Bitcoin",
-     "summary": "Berichtet von AktienCheck.de, Bitcoin News.",
-     "time": "2026-12-30T19:46:59+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmhNaXBvU1psa2ZKM0FnQUd0Si04VzZsREE1dUpUVlplOEFIMmxIZk9zbWFKd3lCUDJEbUd0T3VOelp5V2hEdDVvNFFpZUp3Qzhza3JWR3E5VVMzSTgwaFlKZVcxN3VGdmJ5cmp0WmRpWWxqZXRuNEVtbXVPX3FMcmRPS2htZkx6Q0VZcmhhNWR1N3JSWTMtb3dKT0M1Z3lOTV9nSGtXaWhTSmRkeGc0Tg?oc=5"
-      },
-      {
-       "name": "Bitcoin News",
-       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUhRYTlwdTV2Qk91cE1vNzlMWFE3M1R2bGNBXy1QUGYtS0VESWI4S1FmTDJIYWdNX3JfZDAxZjBvVUhZcXZIV0Qta2RTaDVqUDZUWEJpdjg0SVg5WUJuMGZ0ZDVsT1duMzBFdlphN1ExQlhkeXJMOE5ZLWxFQTZUcmRfenFQQXU2bnZaR19KWHMtamxrZDBpSDNmNmxHQQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Wie Aktien und Bitcoin auf das Ukraine-Friedenssignal von US-Präsident Trump reagierten",
-     "summary": "Berichtet von BeInCrypto, Yahoo! Finanzen Deutschland.",
-     "time": "2026-12-30T18:01:08+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcFhvcUxyeDF3ZEJBM19neVNnUHFHaFpyTXk4SkVFWW5OTjRmVDM2WmVYSUp2MHR6a0JwWlVJemhORjFQdHlCS0RQVnJvcW83ZXp1S0xLc2Jmczh0NkFFRGZxRHpqZTJJQ25Fa1ZSaGg2UGZGVGNmaVB4LXJ2eUx0dkRPVEg?oc=5"
-      },
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZ3ZORlA3cHEtNmNRQWc2T3ZkajJrRmtHelVUaWlnZjVsU25TQ0J6eUZxenFkaDFiTWFYVDY1VzhCaUgycmlSUDJtSjVNSGtVQ2VUblZzMHVpa2gxOGFhMWJneS00b1d5RlQ1dWZ4ZnVpVy0tNGtBcXZvUjNpeVlfaFJUeWFKSWFTT2ZyNnpDMnZudjRmd1BhSzh4Wlc?oc=5"
       }
      ],
      "verified": true
@@ -154,23 +164,6 @@
      "verified": true
     },
     {
-     "title": "Strategy-Aktie: Mit 62 US$ einsteigen trotz weniger Bitcoin?",
-     "summary": "Berichtet von sharedeals.de, FinanzNachrichten.de.",
-     "time": "2026-12-30T14:10:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "sharedeals.de",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSklzV05NR2drWDMzRE9XNWhMR3RSZXRUMU5YOURnR1dRQWNTd2NKNmJWNXNvNlFhck1Icy1wcDVIYURSLWRHVGxNQUJJbmpRWkEtV2R1c1JobUo4M2ZYWDFkcXdhZktXQkhKNVIzdGhjbjVqWlVwMnlhdGlfUGpqd0xsNWV1YzFEQmJfazV0SFM5S0lJblhV?oc=5"
-      },
-      {
-       "name": "FinanzNachrichten.de",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTzFjb0JYcTlielVDLWs3WnJrVDktQ2MxN3dmYk1yQWR4czV3TWkzNXdzZ3E3S1VvMFFtbVIwNWF1UDhyaDFHT0xvaU1WRWRiMTVoTHZmbElNNWpuTGhKbFNJRHlwV2k4Z2c4N3BtZDZKYWhqbnRDejlFNWEwY3g1ZG5OMmR4VUZLbmNzS1FDLThQV0ZPWHcxY1p2ZE1SZC11aWJxOWZEY0ZOZnBoR0R0bHloNnE1S0gydVZGRkZaNGJHTk1Pcmtsb2ZuUDRkMVk?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "US judge freezes approvals for stock perps on Coinbase and Kalshi",
      "summary": "CFTC Chairman Michael Selig said the agency plans to appeal the ruling, which affects contracts on Coinbase, Bitnomial and Kalshi.",
      "time": "2026-12-30T14:07:52+01:00",
@@ -205,6 +198,27 @@
      "verified": true
     },
     {
+     "title": "Bitcoin-Prognose 2027: Bodenbildung oder neuer Bullrun? Das sagen Analysten",
+     "summary": "100.000 US-Dollar oder Absturz auf 10.000? Bei Bitcoin gehen die Prognosen für 2027 weit auseinander. Worauf es im neuen Jahr ankommt. Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-30T11:00:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/bitcoin-prognose-2027-wie-hoch-steigt-der-btc-kurs-243108/"
+      },
+      {
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8zNkZRRE16ckxYcGQtWk01QlpXclFyOWFacmM4NmUySDBsb0M1YS1KanltRUhaUERIdXBGcmRtMkgxVlkzTktXMlZybFZ4RGxwWTJQRmtza045N0U5UXFmU0lOdm5zOVNmVlVydFlfQTlwSjNkZGd3a01ZZw?oc=5"
+      },
+      {
+       "name": "das investment",
+       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBZU3hjZXhYTjRSQTdKdTcwU0ZlVjlncTRFMGhvNVpZSXZkeVhmVmtSbDJ3QlhsN1F6R0VVTjdsOVZ0Unk2R1FNN2RTSjFSdXhvX2lScDQ2aUlNN19GeFk2Q0dZZUlDb1hYV3N1dTQzaTR6OHByaHZHSDFQOA?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
      "summary": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss. Heute Abend meldet sich noch einmal die Fed zu Wort. Source: BTC-ECHO BTC-ECHO",
      "time": "2026-12-30T07:56:32+01:00",
@@ -213,20 +227,6 @@
       {
        "name": "BTC-ECHO",
        "url": "https://www.btc-echo.de/news/bitcoin-vor-dem-fed-protokoll-kommt-die-naechste-zinserhoehung-im-januar-243198/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Fed officials float larger rate hikes as inflation progress stalls",
-     "summary": "Almost all Fed policymakers anticipated further monetary tightening, while Bitcoin held near $48,500 following the release of the December meeting minutes.",
-     "time": "2026-12-30T22:46:13+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
      ],
      "verified": false,
@@ -251,9 +251,34 @@
    "tint": "green",
    "items": [
     {
-     "title": "Kurs des Vanguard FTSE All-World High Dividend Yield ETF weist nach Süden",
+     "title": "Kurs des iShares STOXX Global Select Dividend 100 ETF im Plus",
+     "summary": "Berichtet von Börse Express, Finanzen.net, CoinMarketCap, Börse Online.",
+     "time": "2026-12-30T23:57:33+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3pRQnN3WGdrM1FIME9QT2hIZWRDdGpGVGNZU0tfU05RcmVhb25vZVdtRTkzNDJBTWFGZXpKYTlTNFdoR0ZhYnVpOUp3d0dDZHVwUi1RUnczSzI5bGRQTkJjRXc3bThSamJpMW9uekhscmRET0tVNGNNMXB6UHNkYThwS3ZXT3VVUTZKOUJYZzdEUmhSTExBcGEwTzc1dFRpZ0haTE93NWVuN0hKNjZvY0s1MVA5dHdEQ1NrQnRZYlNIUQ?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSmcxTmFLdnBCbzFSeW5FakFDNkVDX2dlWldOTnJpdDBmcnhyOEZYMnNiVVBjd1lDanJiQVJaNlkzLUpxRU9va1pSUkdldlFVdnhNaWxmaS10OW1HVzdLREZsU1pxMTNEdGp2MnRzQVp5Rkp5NWxkZU9BRl9UZ3h0bnpOM1BlS3BDNGdKdHBodjVTM1FXdWtv?oc=5"
+      },
+      {
+       "name": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXRBX3NNM3o5bXFsQjRRV1lFZE8xY0VxT2E4LTVxNUJualhLR051dGhpdGRjRmxTbVhzUTM2VG5YbDFvLXdSSUw1QUJSOUxoaVRCYldUdTg2VUVhcUJ5cUxlMGFIXzBNWExjaG5rbFlmMjdDUXpIMkU2ZEc1VTlfUENKZlU5cUJ2TWc?oc=5"
+      },
+      {
+       "name": "Börse Online",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTFCdk9mcGozMWZPdVlzOHJWM3NNbzMtQUUzNnZfZGZlWkkzd3AwakVaN3RNS1FKRVJ1NlZmTmhCSVpHMDVNdG9KLXRzQWF2cWxJMW9rd2d4cFNHSUtCd0xWV09Yd0VuNTVZM3FWRHViRVhfU1I4S2xrc1M3Z01JUGtLZ3RXWmRMS1NETk16eDdfMWMxd3hxZnJfRDZ1aXhfZm8tNERvWnhoRmFFdkgxY3VXVjBHd2dyaTlDTHM3ZmtuNThT?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Vanguard FTSE All-World High Dividend Yield ETF auf grünem Terrain",
      "summary": "Berichtet von Börse Express, Finanzen.net, Börse Global, Finanztrends.",
-     "time": "2026-12-30T22:29:29+01:00",
+     "time": "2026-12-30T23:56:23+01:00",
      "importance": "high",
      "sources": [
       {
@@ -280,27 +305,6 @@
      "verified": true
     },
     {
-     "title": "iShares MSCI World ETF: Schwächstes Jahr seit 2023 zeichnet sich ab",
-     "summary": "Berichtet von Börse Express, Börse Online, Finanzen.net.",
-     "time": "2026-12-30T22:02:07+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOa3pRQnN3WGdrM1FIME9QT2hIZWRDdGpGVGNZU0tfU05RcmVhb25vZVdtRTkzNDJBTWFGZXpKYTlTNFdoR0ZhYnVpOUp3d0dDZHVwUi1RUnczSzI5bGRQTkJjRXc3bThSamJpMW9uekhscmRET0tVNGNNMXB6UHNkYThwS3ZXT3VVUTZKOUJYZzdEUmhSTExBcGEwTzc1dFRpZ0haTE93NWVuN0hKNjZvY0s1MVA5dHdEQ1NrQnRZYlNIUQ?oc=5"
-      },
-      {
-       "name": "Börse Online",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTFCdk9mcGozMWZPdVlzOHJWM3NNbzMtQUUzNnZfZGZlWkkzd3AwakVaN3RNS1FKRVJ1NlZmTmhCSVpHMDVNdG9KLXRzQWF2cWxJMW9rd2d4cFNHSUtCd0xWV09Yd0VuNTVZM3FWRHViRVhfU1I4S2xrc1M3Z01JUGtLZ3RXWmRMS1NETk16eDdfMWMxd3hxZnJfRDZ1aXhfZm8tNERvWnhoRmFFdkgxY3VXVjBHd2dyaTlDTHM3ZmtuNThT?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ2MtMmNxaUZTUzc0SjZEREQzdzNFcWIyTElnbms5SFpjeEdod1hmY1ZBNmpxS0JMLXhVWGZTVENSNUkxMmY5bVdEQUczdVd5SkhXX2hNSFJRemdiQkxaYmF1Ui1oZWdOdi1MX2RncGRFUFAyTXYyVjlBOGN4c1luZ29zWnAxRVFTSllEZEtlM1ZKNGFyRnRkcWZNRkVFU0lw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin-Kursprognose: BTC nimmt Ausbruch über 51.000 US-Dollar ins Visier, da ETF-Zuflüsse und Spotnachfrage wieder anziehen",
      "summary": "Berichtet von Traders Union, Coinkurier, www.tmgm.com.",
      "time": "2026-12-30T02:08:29+01:00",
@@ -317,23 +321,6 @@
       {
        "name": "www.tmgm.com",
        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObG5WQ091azVrUHZrbG9BX0lOQ19WeVFaWG9NcmdkV1ZURXNjQVhjOGN6UzdSSHZqZVlGRllhdlREemdFWlRqNm01Z0ZqREszRFkyZ0c3WE16OW1pcnVfVllVeS01X3BUekQzRnQ2SUtPelY1ZWRDa2VDOTNEVTBaMDB6T2lCaDV6eWZoTUgyczFiVFlfbVg2TmdrLXcxU2JhbjFTSFcteXBZUE5MYnRkTG1GNjRfNHRmZi01aE5wdEJId0loT2tuRmltRG5TNHg5aEJpWGZQOTFwRzBxbThfQWdkcw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Kurs des iShares STOXX Global Select Dividend 100 ETF im Plus",
-     "summary": "Berichtet von Finanzen.net, CoinMarketCap.",
-     "time": "2026-12-30T21:49:31+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanVwZ0JzRnRPQW5WNXA3UGJib2RUbHVvNFdoUEZMdWhiZC1vdFdCNm5QYjIxZGwxWHRuT2JUbGhjVUlPM0xjSjBKYm04dUdfQ09zNkJIV1hyeFB4T0ZpYVFzTFVxcjJnc2dTOFZta0xNNE00SDZyNHByRmdmSGlHcHlFckdSeC1RVnptcjQyZ3o0TXhZ?oc=5"
-      },
-      {
-       "name": "CoinMarketCap",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXRBX3NNM3o5bXFsQjRRV1lFZE8xY0VxT2E4LTVxNUJualhLR051dGhpdGRjRmxTbVhzUTM2VG5YbDFvLXdSSUw1QUJSOUxoaVRCYldUdTg2VUVhcUJ5cUxlMGFIXzBNWExjaG5rbFlmMjdDUXpIMkU2ZEc1VTlfUENKZlU5cUJ2TWc?oc=5"
       }
      ],
      "verified": true
@@ -373,23 +360,9 @@
      "verified": true
     },
     {
-     "title": "Depot bei Scheidung – muss ich meine Aktien und ETFs mit meinem Ehepartner teilen?",
-     "summary": "Meldung von Anwalt.de.",
-     "time": "2026-12-30T23:05:26+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Anwalt.de",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOcEpxUERuT3dTU1dUczZOU0dLM19RSDE3dHVCY2loOVZRaktTbzFYMERmckVvdV9TVmRfMThsOXNXUXRvU095TkZaSkJNbVdCSEZfREVnYU1kZzZkaFNpWWdYTUFKc25icTBnQXV4bndPaC0yS3o1YkVpUEdfczVvRC1Zb2hac1ozV0VWczllVlY5QlBRREJ6M01uX0tSTTF2RmQ5TVNwRmRuOHVUc0hqMkZ6YklRd0hlXzkyR1B1NmlhQVE?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "ETF Compass 2027: 21 Anlageideen für Ihr ETF-Portfolio",
      "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-30T23:04:40+01:00",
+     "time": "2026-12-31T00:03:49+01:00",
      "importance": "low",
      "sources": [
       {
@@ -401,14 +374,42 @@
      "singleSource": true
     },
     {
-     "title": "Bis zu 29 Prozent Rendite: Das sind die fünf stärksten Dividenden-ETF-Schwergewichte 2026",
+     "title": "iShares Digitalisation ETF mit positiven Vorzeichen",
      "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-30T23:01:07+01:00",
+     "time": "2026-12-30T23:57:34+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQkczeXl3SFNET1o4ZEpfOFRCRklobVlyX2pmYmlyQlNBMEI5a2k0dFZfa05EaEhTd2xzZGlvRUc1cVJTRkIwSmlzUG5NWF90YWRPcmhDbVpZN1VjMjJjalhudFNHaENXTFpzcGVMQkhEdDl2MEpPMGFaRUxLTm9aaWVvaDRPMGYxR0RMQWtfM0dYa29kcHNIWmNOMEoxVFE5cmcyRlVFbVZIV1ozanpaOGpreDJwUHVBU0xsWGNqelRzY0RGMkI5dWNQRXNFeFJvTGYtQnZSQTczZjVnRlVZV2xIVURNSnIxWEdiUGRHZjBhaDFYMklhbXI3aw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVZDcWZTejBXNnJoWU95dUhRZFBRU2FBZ1RLd201NDJudW8yWkE1ekZIeVJDTlYtRUY5SUtSTERmN1kwN0d5VWtLSXVzUWJuR2VyZEpneW1FT09udUlBZE9ULWt0aENGQ0pDWDBnT1FTNy1odmFQSVVuNFplZlN1ZjBxNm5Eek9HdWs0UnZhbXAtRjBDRDB2RWZTSjVtZE5YTVdYUFpYS0E1QXRoN1pZa2twZHl6OHpDRDZrN0tB?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "iShares Healthcare Innovation ETF mit Kursplus",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-30T23:57:33+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeXR6S2h6ZGJvN1E3cnFZNU03a2E5Nll3OXFOVlVraFhhQ19Jb3U0Z1VnNlRuWUhlVWRWTGdwbV9SMHRkVTQ5Vld0UjR0ZFkxdFJWeDVLTjlfcXNrR3hSQ2N4cVdBZ01wOTJZVXhERlRHdEY0QW5pS3hZNUdlOFNCcE9Tcm1oWjNFS2ZsczdJVE1KUjBzcGJldUNVY2xmTGNjYThheE5xS3I?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Kurs des iShares Global Clean Energy ETF entwickelt sich fester",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-30T23:57:32+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU3RacVhneUJHbmxxX3BmLWF3eExIU3RLOFBwU2xweXNWLVdwWUtiSTdXNG9kLWVlWC16RW1TQ0JrQ3g3R3dPdzJYdGhxOVZOQ09qMUF1aV9tdHJsYWlndFNUM24xWUEwUEVfOFBXSDBsbTFZLURQdVZZVXhwanRYUFBuNG1BTlVvMGw2RHFGU3FrVHFzRDR5Y3lES1Y?oc=5"
       }
      ],
      "verified": false,
@@ -518,14 +519,10 @@
     },
     {
      "title": "OpenAI vor Börsengang: Bewertung über 1 Billion Dollar möglich",
-     "summary": "Berichtet von FourWeekMBA, TradingKey, Bilanz.",
+     "summary": "Berichtet von TradingKey, Bilanz.",
      "time": "2026-12-29T13:26:24+01:00",
      "importance": "medium",
      "sources": [
-      {
-       "name": "FourWeekMBA",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVXlRYWU0QUZIZVVUYWJLMENzSC0ybEgyTVoxbC16ajNQQlUxeFZmS3BqNmJPVWxfblJmNTh4cVZuVDA0OEh5UURiSUFROFZ3eThSMVd0MnZTRXNhcEU4OG1uaVpnMlg3YXJUX0trRG5TTXM1YzFYbGdKNmNoZGltVDVLWGJkT1N0TGlNUUl0UXE2ZzU4NlVyczBvb0QtZjdoRmh0aHlLNi1DZEx1b0g0T2Q0Qll0a0RtamtFcm15T3FjT3duVlRVNzVKXzVGQ0F1?oc=5"
-      },
       {
        "name": "TradingKey",
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbnJPci13ZlJRMDB3ak5HTE9MQUhrN2pqbThobndaS1pEMDRZcGNuLVR4dGV6QUYxTHdKLUMxcXR0UlZJLVdWdEw3OUkzZGI4OHRBTU9rZEgycE5DN0tIbkU1YUZMYl9nQ2JWNmRvUnZ5a2dlWFViOHl3SXpGZVNyc2EyNVYyeko2WGZPMkVDbUh5ZEQ2R0FDYW5iZFJtOHVrV1hOTEFWeXo2SWxVX3FBVWlwVGVhYVg4MWJQRGl3?oc=5"
@@ -828,14 +825,14 @@
      "singleSource": true
     },
     {
-     "title": "BGL BNP Paribas: Onlinebanking nach erneuter Störung wieder verfügbar",
-     "summary": "Meldung von L'essentiel.",
-     "time": "2026-12-29T15:37:29+01:00",
+     "title": "Stromausfall in Spanien und Portugal – Ursache endlich gefunden – Einwohner Portugals",
+     "summary": "Meldung von Portugal Resident.",
+     "time": "2026-12-29T20:23:20+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "L'essentiel",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRlpscExyNU56djNIcU5hYkN3N3d4UkREWHRCeU9KUDRCbjFYMWxNdGZYTUJzNGZjTUV4a1VkZjd1YXlNZDZ4REJ5bE1BdVg5TTNUY0p3cDZsbHZzM2JlaE1DSWFlZTEydHVtUUtyUlBuQWR1LWlXYnk3bFNyT3RRWGpCSTZyQkhlSEZFUk5DcnNmTTRfR05iQ0F0UFN0aVl5OUJiaDFJdGpZelZPSkdNTFNNQVVIZWR0?oc=5"
+       "name": "Portugal Resident",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPVGw5ZnpzYm1kTEpVT0hMbDhJMGZVb0hzTHJjcXFabDN6NVJyOFplX3l4UHVFa2lzN3BaVzkyYzVCWGdFSlFpaXFzWWt2cmtsWllXWUZZUVBsbHo0bEtUbEJQLWo4T0g4V2VjVjFfam50N3lGZm1Oa0hmQVcxU2pHc3dIQ3h4T3BaNXNjYk5uR256OXR6Yk1IRUhYUVpSOFpGLUE2dDdTSQ?oc=5"
       }
      ],
      "verified": false,
@@ -902,10 +899,48 @@
      "verified": true
     },
     {
+     "title": "Menschen sind „Schwachköpfe“: Wirbel um Aussagen von Meta-KI-Chef",
+     "summary": "Berichtet von ORF, WELT, Frankfurter Rundschau.",
+     "time": "2026-12-30T18:53:44+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "ORF",
+       "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1VczlyeUgzeldqbDZrcW5uSm5CLXllOVRZazdpRENiNXBfOUZMeFNsbUFhcWVUTmNNVXlnRG55Smk0OE1qeHc?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMFBPZi13dWZvS0tWSS1Gd21naXhRMER0czlDelhydy1SNzlkNEljVDktVF9hWTEzTWNNcWZoeUY0ckRmX05nZjZfV2x1SEhFU3VHa1ZqTFZTSk0wTmZ2blUxSi1MSW9TSFBKdGU5eFFDRkdEVVJibFFyblljQlprSEtmWGNpLWhLeFpRQUFLYXdVMnd5YUl5cGhadm9rejhnZEFEbml4aHl4Ymd2MUpyeEV1ZzZucUhTNUVvLXBUX012a3JlY1k4T0NPRnc2RTVjQmROV3E3Ym1TcWVPVVhvNFlIWEhyWkdYVDI5TQ?oc=5"
+      },
+      {
+       "name": "Frankfurter Rundschau",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb1YzOFhaZHhQajBTejhBT0Y5eFlvYVVlM182VVVndzB2T1E3UGZ2SlJvM2pNODFZWmdZUWNkZ2d6TVoxSVM4amJMd2s1cGxLRVY4QVdrQ251LXpIQjlzUWczeUE4X0xFX29hVTdmV3l2alJIMUlUb2VtbzNPNFd4VzM5NWlLSXhPZl9OV1Z0dzF1STdXRkFJNUdPQUFBWUoyN1ZkUXNtUlptRGVXYXI0bHA4aUVGM1VUd0xaUkl2bkVNc2VVRThwU0lXNVliNWlvSHNIT0N1amw4Zw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Musk bestreitet Bericht, dass SpaceX Anthropic AI verwendet hat, um Grok zu trainieren.",
+     "summary": "Berichtet von Trending Topics, de.qz.com.",
+     "time": "2026-12-30T22:31:14+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Trending Topics",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZeEJHU0E4eU8wcXV0cC1OVTJpcnc2cVQ0UXlRWnhpY3ZOTGwzNXNGSWNEOFVKNkVLaDlPUEhTZFI1VEtNY01xc3hnVUV0c1Jvd0dDTnR1MUZleElKZlhQdVJidFp4b3ByVndfLUg3bFdIcTdCRjNN?oc=5"
+      },
+      {
+       "name": "de.qz.com",
+       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1mYWJYclNHYUI5N0s1d3pGYzEtMjNPNmxNRi1KLVF6V2xSUV8wOG9BRzlqTURqSnZnckg2dEgzdjdsYmgxSEh3TE10ODk4dlk5OEJDaGY3T1BGb0RRWTB3cms2bk4zOG5CZlE0SEpyRlYtd0NQQmc?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Hackerangriff auf Google: Code von Gemini-Modellen gestohlen",
      "summary": "Berichtet von Macerkopf, CHIP, Yahoo! Finanzen Deutschland, SZ.de.",
      "time": "2026-12-30T16:30:00+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "Macerkopf",
@@ -930,57 +965,6 @@
       {
        "name": "Teltarif",
        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wZm1qRldVaXZmS1hkV1RldUVGaHRpMHFpUlRLRGNqWEFWWnZpQ0gzS25MS01tYXBHYWFrd0JXWVhpZGVGOUlkelZqaVJiTDk2dEdwczFHVm1lNWVlMFNoTTlKU2p5alJkNWpmNmJNd2laNmhLeXI0aFZqSQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "USA - Metas KI-Chef Wang entschuldigt sich für abfällige Äußerung über menschliche Intelligenz",
-     "summary": "Berichtet von Euronews.com, Deutschlandfunk.",
-     "time": "2026-12-30T20:20:02+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Euronews.com",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWHluN0hsdmRtWDRZOEpKenZrQzJHamFoN251TkdRcDZyY3gxSm9JSjNta1BEaWJrWnlJeEJXallvZzNlOXl2VHVQbnlVeko0a09EOTFoaGQ4ajZJYnE0OF9LVWt5OF9QLUZvckRwMmd1eFUyNVNUQWVQUUgzdzdKU1FZY0JJNWgybXlkRzJCY0J0QS1sbUN4RWFRRTdDWUZ4Y0Y3TmFoZ0szT3JYYTVHY09PYjNRMk56?oc=5"
-      },
-      {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZVBhZi00cElWbHRuYjJEb2F5bjg4c0VVSXNhbUxBblI4SkNRZjFZRmg1ZEt4RU1ZQk5JX3RTcnNXRC1pZ3MzNHBCVEhIS3A4ZXpEcWNSakNYZ1dmZV92cGxPNE9tS1BuNzFmWlZGLUtHd2pseWU2bk9FZ0cyY3kwNkRtV2xCTVJfenN0T0tKWThabVc1Rk5pMXBySURmNzJaNDlPSURxZGZNNUE3czR6T0Y0dmFXYlRKMEk5UWxaSnJZSk9lS3B2SG90WTl5UQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Menschen sind „Schwachköpfe“: Wirbel um Aussagen von Meta-KI-Chef",
-     "summary": "Berichtet von WELT, Frankfurter Rundschau.",
-     "time": "2026-12-30T18:53:44+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQMFBPZi13dWZvS0tWSS1Gd21naXhRMER0czlDelhydy1SNzlkNEljVDktVF9hWTEzTWNNcWZoeUY0ckRmX05nZjZfV2x1SEhFU3VHa1ZqTFZTSk0wTmZ2blUxSi1MSW9TSFBKdGU5eFFDRkdEVVJibFFyblljQlprSEtmWGNpLWhLeFpRQUFLYXdVMnd5YUl5cGhadm9rejhnZEFEbml4aHl4Ymd2MUpyeEV1ZzZucUhTNUVvLXBUX012a3JlY1k4T0NPRnc2RTVjQmROV3E3Ym1TcWVPVVhvNFlIWEhyWkdYVDI5TQ?oc=5"
-      },
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOb1YzOFhaZHhQajBTejhBT0Y5eFlvYVVlM182VVVndzB2T1E3UGZ2SlJvM2pNODFZWmdZUWNkZ2d6TVoxSVM4amJMd2s1cGxLRVY4QVdrQ251LXpIQjlzUWczeUE4X0xFX29hVTdmV3l2alJIMUlUb2VtbzNPNFd4VzM5NWlLSXhPZl9OV1Z0dzF1STdXRkFJNUdPQUFBWUoyN1ZkUXNtUlptRGVXYXI0bHA4aUVGM1VUd0xaUkl2bkVNc2VVRThwU0lXNVliNWlvSHNIT0N1amw4Zw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Elon Musks KI-Firma SpaceXSI trainierte Grok heimlich mit Claude-Antworten",
-     "summary": "Berichtet von Trending Topics, The Decoder.",
-     "time": "2026-12-30T18:25:15+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Trending Topics",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZeEJHU0E4eU8wcXV0cC1OVTJpcnc2cVQ0UXlRWnhpY3ZOTGwzNXNGSWNEOFVKNkVLaDlPUEhTZFI1VEtNY01xc3hnVUV0c1Jvd0dDTnR1MUZleElKZlhQdVJidFp4b3ByVndfLUg3bFdIcTdCRjNN?oc=5"
-      },
-      {
-       "name": "The Decoder",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXRZTm5LYlhfRnZCTHdlZVNlcUxaTVl1Q1VDX2xQQmVEcVpRLXQ1REhfVFltLW92aEJUX0RhV2F2aE9aZUdKanJ5dm9WOVNmUkQ1a1R5SnhSQ3V0NlpsNWllMkpfcWxMbEFKbE0tQnl3MTY1Tnp5U3RuZmkwUm4xYmRyU0c2M2tHd0x1MjlIa1RmZkxLQVItLU9kRzBZNFE?oc=5"
       }
      ],
      "verified": true
@@ -1068,6 +1052,20 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+     "summary": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+     "time": "2026-12-30T15:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -1088,6 +1086,60 @@
    "tint": "blue",
    "items": [
     {
+     "title": "Neujahrsansprache von Friedrich Merz: Friedrich Merz ruft für 2027 zu Zuversicht und Geduld auf",
+     "summary": "Berichtet von FAZ, ZDFheute, tagesschau.de, Oldenburger Online Zeitung.",
+     "time": "2026-12-31T00:04:45+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "FAZ",
+       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOUk5nX3JVenBxa1FkcV8xd2lqa2xCbFJpcU00ZTMydGNWOUFYVE5VMEVuS0VuakJoWVV0QUhLaUdvcEs4OFctOWRBMjF3bTJWNmZmaXllM3plQUFBMlRhOFhZQzhiMTBHbkV4YUQ4ZjVfVDRxMXJOSEtYc2VZekVWYVczNmhiNHc4NVJGVWtvUDRUNzhidzhtR1NrdGRBR0t0b01KdFQtQ1IxT3RQT1NfWXJqQWpvSUlJODFaTHBjXzFwdw?oc=5"
+      },
+      {
+       "name": "ZDFheute",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMTZxTnZiX3JmLWhVM1RyMUNVanNjM3loOUUzb3JnaWZMdjd3ZTNSRmNmLUc1VEFyS2Mtb3JaZFd6ZlRTblBkaXZKcThkZmJqRGExTVVIc29IUGMzQnJQS0FGVGlPeXp4YWZMVFdHUDVzc3RfZGQxMnRFQ211dDJXZGp6OThpOUlXekVzbU9mbzBIQ0F0eEdyXzdvOW54WmRfM3JLSDBhSnNoUDhHQ1E?oc=5"
+      },
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXVUZGtkZ3RTc3RpX3VLemJYSXA3cjhPbkZtZkZnRWpnNXVMcWRLSHpLN2hkYlhuLVRvbldkUjVtZEc4WE5qN285UnNjUnZjbUkxVE01QVg3Ni1EajZhS2R2S2pvbGs3YkhsYUFB?oc=5"
+      },
+      {
+       "name": "Oldenburger Online Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaE9SdHk0Wk1iaXdibmozbUdLdXN2MEJCcmdLcGNjd0dQX0kxc05HR0dvUWl0OElpMl9pc1dvVXRTVGx3ay0ydjZfaFh6RVlWelUyUzY2ZEczTUt4b1VtdnF3NXN6bGx4WTVIQUJZRlB5TTdZd012TjkzQjN3U0tJZ3Naa25TWndNcjRWOGw2UEFKek1SSVRkbnpwWjE3YW9XOHl0T2VtOF93UDZYQ3NWNU1sMzhDSjdqX2daVkZn?oc=5"
+      },
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1dic0R5VVdua0o0RjU5eHdnckVKdjVCOFFWZzhWVDhxMmFQeUF6UkVyYmR5eEluRGxUckpGanNrVnROSzRUVFl1UEZzaVNka01xR0pBa0VTbnhTYnpJd2Z5WEFWb1lSb3JqSVVoeXV2SFlkdUo3WElGYk0tQnE1cVJyMzRHV1R4dXBGVnAxSnR2OEZPZEd4Sy1rUnhzSlVwZWNhV20wTzN0MnBEM1BobUpZZ3F3dw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Neujahrsansprache des Kanzlers: Mitunter klingt Friedrich Merz weich, fast sanft",
+     "summary": "Berichtet von WELT, Der Tagesspiegel, News.de, RP Online.",
+     "time": "2026-12-30T23:59:00+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOEF2RG5vZzZMT1BDR3FUeVQzY3EzNXZlYkVxUzVNTVZDRlVzVzhFT245X2ZOeEJJVTJueG5kYXFIeW9ONEdmMXV3c19CYzJUVUFtU2lDcWxtNFVQSzFRVkVGcW9kYWVTN0Fkc1RuMTcwREsyR2hidDhCbE1DRE9OSXlUQ1B0MnVFaVFHa3hZZTBud3BSZnZCYlktUkE0VFJqMG9fQTdxUHRjZ3BKWnd3clc3bnpSMm9vY0NSX09NWFZvRmM1S05LQjktTXBkMHc3VkhUNVlHWGJNQUZYMVJyVUpzVk5iQ1B0bjVEQXJ5eEllNmUtRnYwazJNNDVQSU1pNEtlZQ?oc=5"
+      },
+      {
+       "name": "Der Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQl9DSGp6clQ4czlTLXpPQXJkQU9TMnBGN1JWTnoxRGZWdmN2SElOVVNpRE9QZFZKeWhSTUpreEtzSGR1dU9xS1hXWHRTVW1YOW5KT1NBVkdmR0ZXTWc0LUtLeGJaLUMyNTBpbHF6QzBCMTdfRkF3ZkNWZHNQaUY2N18tYWVXb3J4YzNNRmd6RjFlbEVBYVJQVm1xeU9XLUFvRFpKdzgyVXBqRWtJaGFFdEM4QTVXNmgteU10dko4Qmp6LVNIOE1GTHV0VWhCc1FKZWk2RkNnalh5UVFmcHZQM3lzYW8?oc=5"
+      },
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcEVhOE9saWZETGhsb2Y2TEdDZ0FkSU1mTndIWVVUcnpRMnFibTltckY1NnE0bGFweGhOSFBLUjN1Xy1mT2tEa3lZZTFBNDFkWlNJUXc3R0JhZk5kZjNQUzZLTHlMSS1Bd2Noai1aeDFtV1pENDN3eFQ0WEw1WE9jN1ozUFJPSzNVWUg2cjJsYUpWeG1ueGQ0N2hNZkd4R3hlOVdDMFRsRFFXRHVrLTB1TzlPOVJqUnl2Sy03Y2l0UXhfMFFRMlBHRG1HNExzbmdFa24xSEpZMEplTzBtX1d3LUtERXJWTUtfWENHYmczdzlxdw?oc=5"
+      },
+      {
+       "name": "RP Online",
+       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZENrSm9FOGUtUjBOV3kwZEFtZUdwSDRGQ2ZSRmR0cUh4X21LNk01UEctNW9fU1duOTZPNWlqTlFnYWxkNDdsS3RxZ2NDdWE3TDhHZW10VGQ4ZU01SmdyQWUwYmtGSkUtcGNwZ1VlS2lBV1AyS0tWbC1TVlozNVoyNW1SRURZU0xTbDN1MFNUWTFkQkw2UnFrbGFhVW93NGpFX2M3Q0JNWGxqZHR0RGdtYVhoQmo0ek05bF9SYg?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Kuba: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
      "summary": "Die Bundesregierung sieht den US-Angriff auf Kuba nach bisherigen Erkenntnissen nicht im Einklang mit dem Völkerrecht. Sie rief »alle Beteiligten« zur Deeskalation auf.",
      "time": "2026-12-30T22:53:02+01:00",
@@ -1096,10 +1148,6 @@
       {
        "name": "MDR.de",
        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGl4UVl0NU41Qm42amRucGJELXZ6YXVubDlkRENtYURra2hROXlkTjREMHl0Ml9ULVZWWjcxMGxiajFZeXdyTVNyTF83XzhhUXk3UTV0VG1sSG1iRXc5UmtFSUpiREhqcEE1TUZPN2FvaHJ6SllUM1lDeFVFYmVmQkdKTjZpMVAzelEtZGlNSVVyVjRSWGJraXVjMWllTTFEclVOLTJTT2tVaEwwNnAyMWhucVZlQzJTbWZ4N2dFMlBBMTA?oc=5"
-      },
-      {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdjQwd2V1b2ZOMlNSSkVBcW1qNXgzRzM1MWN0OTNlc3cxN0lyVHZEUVZ6TXhKclpiM29IQ29RWlhYRXNmVURlenpobDhCTHREYlFIOVNwcm1zbi14MFl3M1p0TnlXbDJUbkZhTEVCM0ZjOXZpcHE2UVBMUHZ5em9rdWRGbVVSNjJjZEl6LWRsZ0xXTEl4YkxoM2xZTktBTFk1V0hWYkZB?oc=5"
       },
       {
        "name": "Der Tagesspiegel",
@@ -1120,6 +1168,10 @@
       {
        "name": "ZEIT ONLINE",
        "url": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-havanna-voelkerrecht-gxe"
+      },
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcEZJMnBheDB5UjUweDQyRzJucWNsU0I4azI2SnUyVmNwaDlLZkF3MU1OMDRxQ0Vtb1B6QkJtTjJtbDdzZEdrVkVzTDRIaXBwakpjYUNYdlZDdWpVeVpWOTlfbnNSYmRBYU1JUnpPRGIzM0s4SDU3TXBudEM1U2xldzBQeFJ1T0t2YkVnVnl6SGp6RkpCZWFuRjUxUk1EUQ?oc=5"
       },
       {
        "name": "ZDFheute",
@@ -1144,7 +1196,7 @@
      "title": "Finanzwirtschaft - KI-gestützte Hackerangriffe: Bundesregierung sieht Banken bei Cybersicherheit in der Pflicht",
      "summary": "Berichtet von TradingView, n-tv.de, Deutschlandfunk.",
      "time": "2026-12-30T21:20:11+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "TradingView",
@@ -1157,44 +1209,6 @@
       {
        "name": "Deutschlandfunk",
        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSzIwemozSGZLT3gtNkZXdXV2OXd2OURWTzBqMzlkRTZWZjBoRElGQkdZRTNiVXlyU0F3MjF3U1l0NF9VTTZyVG42VlRCVENHRlpkZjZqWXFRdU9uUmlDcC1HMngwNVpodHZtNDlzVl9tMGZwQmZERmY3REh2d0EtcENIWjZNQlU1WjFESVQ4UFpXM0JNb0JfOHhSWEpYMFpETE01eEVjMmhZSThPOXdWejRITmE0YkdTOWxyeUw4d0VYa0psWEtpMkVJMXk?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "SPD-Schatzmeister Nietan rechnet mit dem Kanzler ab: Niemand hat „das Land so schlecht regiert wie Friedrich Merz“",
-     "summary": "Berichtet von WELT, Der Tagesspiegel, Aachener Zeitung.",
-     "time": "2026-12-30T20:00:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNOEF2RG5vZzZMT1BDR3FUeVQzY3EzNXZlYkVxUzVNTVZDRlVzVzhFT245X2ZOeEJJVTJueG5kYXFIeW9ONEdmMXV3c19CYzJUVUFtU2lDcWxtNFVQSzFRVkVGcW9kYWVTN0Fkc1RuMTcwREsyR2hidDhCbE1DRE9OSXlUQ1B0MnVFaVFHa3hZZTBud3BSZnZCYlktUkE0VFJqMG9fQTdxUHRjZ3BKWnd3clc3bnpSMm9vY0NSX09NWFZvRmM1S05LQjktTXBkMHc3VkhUNVlHWGJNQUZYMVJyVUpzVk5iQ1B0bjVEQXJ5eEllNmUtRnYwazJNNDVQSU1pNEtlZQ?oc=5"
-      },
-      {
-       "name": "Der Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQQl9DSGp6clQ4czlTLXpPQXJkQU9TMnBGN1JWTnoxRGZWdmN2SElOVVNpRE9QZFZKeWhSTUpreEtzSGR1dU9xS1hXWHRTVW1YOW5KT1NBVkdmR0ZXTWc0LUtLeGJaLUMyNTBpbHF6QzBCMTdfRkF3ZkNWZHNQaUY2N18tYWVXb3J4YzNNRmd6RjFlbEVBYVJQVm1xeU9XLUFvRFpKdzgyVXBqRWtJaGFFdEM4QTVXNmgteU10dko4Qmp6LVNIOE1GTHV0VWhCc1FKZWk2RkNnalh5UVFmcHZQM3lzYW8?oc=5"
-      },
-      {
-       "name": "Aachener Zeitung",
-       "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQVVqZFh2OV81bS01a2R6bzhEQlpNZFgzWVh3M1NyRERSSTE2NFVMSlNZS05ESXdoWDF1dUE5eEcwaURrTjF3NktNWFF0bDE0NWw5N2lFejlsbFl2dHJRallJZ09IUy1CY1Nid1ZZSThkbVZRazBrTnhYNDRBUUd2NFFMTVF5OGRudWZyRDV6SkVfY2tyQmdNaXR5VlI5cmZqTDRqT2JVTy05NXJCVmxhdlJkWTVzc1BsblM2elNYbk5GSC1YTUhQNEhUSkNQMWtYQ0FKMXZ6ZGFuSS0xQTNkNDZ6SjJDTjM1bHliZ2d0WUU3TVlGZ2xzXzY3RWd6OXF3WFNqNTBKQkU3a0JIcmM4d21KMVN1QQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": ":newstime – Merz unter Druck: Wie geht es 2027 weiter?",
-     "summary": "Berichtet von ZDFheute, Joyn.",
-     "time": "2026-12-30T20:51:34+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "ZDFheute",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeXRWc0E5Q2s4Vm5EeGhNSFZIUDlSaTlEbEhzX0JTZmI0Nm1MZndkZ0lIcFFKNkhwR3FUdTB2ZnRKcWt6MjZOaEY4amt1dGY4SktUdkJwSzZSdmRwUm1ra1Q1X2tLR29oOWpCZUI0NXhSNFhFaW9hdVlHVUwya2ZTM0ZLY3dYamlKcVp5RnExOFZNWmlfcC1MNGlB?oc=5"
-      },
-      {
-       "name": "Joyn",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYnpudUpaQ2NZZ1Jzb0s0MmR1SjhhV2dNbFprUjJlRlpCcEozU3NpaXJDanBnNW5OZ2VqNkJSNVRCV3NNVW05SkNwN1c5VE1EOGhfczcyMjdFYXhBckRWcXJUWTZPLVZQbFN5bzRNckxtU2Z3cklidTllVTRHQ0s0Y2dXN1F5aFJfalBJSGVrUWN6WjY3NEZ0dlpHZno?oc=5"
       }
      ],
      "verified": true
@@ -1359,14 +1373,14 @@
      "verified": true
     },
     {
-     "title": "Tonnenweise illegale Pyrotechnik in mehreren Bundesländern beschlagnahmt",
-     "summary": "Böller, Raketen und Kugelbomben: Polizisten haben in mehreren Bundesländern tonnenweise illegale Pyrotechnik beschlagnahmt. Besonders große Funde machten die Ermittler nahe Stuttgart, in Berlin und in Dortmund.",
-     "time": "2026-12-30T22:38:30+01:00",
+     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+     "time": "2026-12-31T00:00:35+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/gesellschaft/illegale-pyrotechnik-100.html"
+       "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
       }
      ],
      "verified": false,
@@ -1425,8 +1439,8 @@
      "importance": "medium",
      "sources": [
       {
-       "name": "inSüdthüringen",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMFEwU0o5am9wdWtvWWpsallaaHBJWUJsX3lGeFBJTmJZRGQzSG5GaGU5b3ZvUWNaTl95Vi1zcWlPSlFwQ1VJQS1pb3lReGVqS2xZUXIzeFR3V0J1U0pTT2RhNzZ6RVlFWVZ4UFpfZ1Ztc1VHSVNFa3dUM3MwOEROT01PMV9IZVQ3STRsZXBjRlJHeUtfNkRzaHRQMm01V2cxeldHdVZHRUJqZ0V0ZzhUNWpfZXFLdzRVTnBsaDVGdGYtZ3BLVnA1MWg4Q2ZVaklQenpnMm00ZkpBV1NzMWVj?oc=5"
+       "name": "Frankenpost",
+       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOYl9ZQVN5MGlBaUJnQWdxVTlIS1JsdWRyLWV3YnFfZ1BpSFl5SDd4V2NEWHhtaUltTFM4NjUzN2lVeDdaYk8zTC1yNFZqYWJtM2pibDlaZ1ZpTVpNOW82amx3b052dDFUY1dsUEt1bWctTWlGa2lPM3NmeTV2ZHhpbWkxNVE2cVdKbFlHaU1LMEtoOFZyZER5dE5ZU0dTLUZyQnFEa2l2dk05TV9XbF9zYWx0T3NCLVN3bmYzaXRRbmRfQjRXSTRvMGd5ZUh4aEp0UW95SWRKVjI?oc=5"
       },
       {
        "name": "tagesschau",
@@ -1434,6 +1448,34 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Liverpool come back to rout 10-man Aston Villa 5-2 in thriller",
+     "summary": "Liverpool were 2-0 down at Villa Park after 26 minutes but were revitalised by Mings' dismissal late in the first half.",
+     "time": "2026-12-30T23:46:57+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "How are Cubans reacting to the US attack on Havana?",
+     "summary": "Cuban leaders rally against US attacks, call for unity as uncertainty lingers over capital.",
+     "time": "2026-12-30T23:42:02+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
@@ -1528,34 +1570,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Greece to enforce social media ban for under-15s from January 1",
-     "summary": "Countries including Australia, the UK, Italy, France and Norway have already adopted or announced bans on social media.",
-     "time": "2026-12-30T21:35:04+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/30/greece-to-enforce-social-media-ban-for-under-15s-from-january-1?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "New Ukraine peace talks possible in January, Kremlin says",
-     "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
-     "time": "2026-12-30T21:26:15+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss"
       }
      ],
      "verified": false,
