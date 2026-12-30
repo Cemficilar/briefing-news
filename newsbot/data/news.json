@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T13:24:11+01:00",
+ "generatedAt": "2026-12-30T13:44:26+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -44,27 +44,6 @@
      "verified": true
     },
     {
-     "title": "Ethereum deaktiviert Sicherheitsregel aus Sorge vor KI-Angriff",
-     "summary": "Berichtet von TradingView, sharedeals.de, Newsbit.de.",
-     "time": "2026-12-30T11:31:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ENU1JRTRlcF9lUlRLblJSYWNEN3A1R3FnUk40NHFUbnFlTmVSdUhKSl9IbjYyWk5jVWN4TDlnZS1OQUpPV2dzcU9QazlINktIdEIzYktEUnVYUFhrYkFORnNMak9PbG1DcUJLMTFRaUs?oc=5"
-      },
-      {
-       "name": "sharedeals.de",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcDY5NTRCNkw1d3ZDOXBNekVRVzFrR0VTbERESVJWM3llb3ZCS1dIcHRDSjRRX2ZSajA4Y2pQUzhYNE4wQjdFWFZ6Y3NHUE9HU1RLRTBQVk00YWd3Y1BOR0hkSkFxSjdmYkJDZ21wTVFQVWt4VGRRTWdkaHVNYUNwM3dn?oc=5"
-      },
-      {
-       "name": "Newsbit.de",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWY2dk1ReTZLX3ZldFBVREZLbUpMOUk5U1MzZHZFSWRIVEY1cW5BYVZVMV84b1JiZ2E3a0ZSRDJ0a2VfOEozTS1zQ2N5UE0yb3U2ODk0dlBDYmZnaFdBdC1IS3ZvN1REaWZhNm1ZN3pncXltT3BDZ0JyYnNRMHI5T2ltMWM0NVlwN2c?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin vor dem Fed-Protokoll: Kommt die nächste Zinserhöhung im Januar?",
      "summary": "Während Zcash zweistellig zulegt, droht Bitcoin ein historisch schwacher Jahresabschluss. Heute Abend meldet sich noch einmal die Fed zu Wort. Source: BTC-ECHO BTC-ECHO",
      "time": "2026-12-30T07:56:32+01:00",
@@ -79,6 +58,27 @@
      "singleSource": true
     },
     {
+     "title": "Kasachstan füllt staatliche Krypto-Reserve mit selbst geschürften Bitcoin",
+     "summary": "Kasachstan tauscht günstigen Strom gegen Bitcoin. Private Miner sollen so zum Aufbau der staatlichen Krypto-Reserve beitragen. Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-29T17:09:30+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1hLNldRT1VNMElweGZJdXBmZFZmbTNSNlVPSV81blJkel9ybXNXaDNjR0RIQ2NJLWczS2p2QjZHdDVxSjFXd0l1bkI1RC1VMTlxWHp2dFJEUWJ5Zjc5NUJJMHZGbEREbjAzalc0cUhScmhRWGtjUHhHMlpxcktkQlJlY19CeWZiVHRub19LWEo1Y2h1WWh3?oc=5"
+      },
+      {
+       "name": "CoinDesk",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejkxb1ptdHZQcDNyMVIyLUhaSk5kUFc5eTBoSWU5M2pUUkpvaFpHSGZkSDhyb00wbXdLYlZTODBPOV9nc3VZaXdEUDVkNWtzU09jUk03RDZteWpkdnRHSmgwd2plUUt3YTUwZ1kxQVlZNXc1endwcEtHRGNWZlF2MVhWZzJ0VHR2ZkF2WEljbG9tMGtRNkVvLUxocjJ3eDFVQU9PWDdtazhnMzdHQ2lILV9CYU9PSUIz?oc=5"
+      },
+      {
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/kasachstan-fuellt-staatliche-krypto-reserve-mit-selbst-geschuerften-bitcoin-243181/"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Bitcoin Kurs: 21Shares schließt auch Ether-, Solana- und Dogecoin-Fonds – wie viel Nachfrage fehlt dem Markt?",
      "summary": "Berichtet von CoinDesk, AktienCheck.de.",
      "time": "2026-12-30T12:26:04+01:00",
@@ -91,6 +91,23 @@
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcUh1aUxfak5GV0Z5WFFudnk1ZWJFUUhocVZKZHFwSGg4YVBfVWFoUDdWV0V6YTg3ZUNDODM4X2lxUTd2b05oVXVvSjlWMlRZeXdsSGJLZTRFQi1ENGZEQ0pzc3BNcHhXMWRLYUFJbndOVWRYd2FzNFVNb2otTy13VktzRXdxNVZqR29fWEQ1bXI2S3VxdUlpc1dlVkJQLVdycFRHTlBuckFBQQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Ethereum deaktiviert Sicherheitsregel aus Sorge vor KI-Angriff",
+     "summary": "Berichtet von sharedeals.de, Newsbit.de.",
+     "time": "2026-12-30T11:31:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "sharedeals.de",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOcDY5NTRCNkw1d3ZDOXBNekVRVzFrR0VTbERESVJWM3llb3ZCS1dIcHRDSjRRX2ZSajA4Y2pQUzhYNE4wQjdFWFZ6Y3NHUE9HU1RLRTBQVk00YWd3Y1BOR0hkSkFxSjdmYkJDZ21wTVFQVWt4VGRRTWdkaHVNYUNwM3dn?oc=5"
+      },
+      {
+       "name": "Newsbit.de",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWY2dk1ReTZLX3ZldFBVREZLbUpMOUk5U1MzZHZFSWRIVEY1cW5BYVZVMV84b1JiZ2E3a0ZSRDJ0a2VfOEozTS1zQ2N5UE0yb3U2ODk0dlBDYmZnaFdBdC1IS3ZvN1REaWZhNm1ZN3pncXltT3BDZ0JyYnNRMHI5T2ltMWM0NVlwN2c?oc=5"
       }
      ],
      "verified": true
@@ -147,23 +164,6 @@
      "verified": true
     },
     {
-     "title": "Bitcoin fällt unter 49.000 Dollar: Renditen und Geopolitik belasten Kryptomarkt",
-     "summary": "Berichtet von Investing.com Deutsch, aktien.news.",
-     "time": "2026-12-30T09:06:40+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQ3hXMkkzRmwzQzhXV01YMElMOG1ISFRuQUlHM3NTbDE5VHFHZnFsWkJqNGVES19uWnVZZnl4Q1BWU1BQNlJTSVU2cjQ1SnhzTEE3MFFSMHRhR3NrcjlPR2JVeThNbU1EcldrOW9QeWxINnZKYmJYZEZmOFZVR1FIT19OV2M4TktVMkc3ejZ5YVZScTlCNnZ3bXJBY0VGbWhrcDFsOFBVRXg1Y29wMkV6Z0Vpdmt3MmZJQTdtYzhHSjU2Yk8zRktVUA?oc=5"
-      },
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM1JOcFNKZWJXR0w3OWtERlNpS09zR3FyREpaVmNfNU9zcjNfMFk0dW5mNjBBWFFqbktJOVFsV3lROHlYX2REY29aTDRQLXI3czFRaWczYTVQblhPU1FBV09ERlhWcEhaQzJabVZDcjZwRGcxcGJZYW9xVFpiSlVma0l2a3dpdWFhOFY3S1dtdEhMZ05nMWVQMGNTaG92ZkNocVBj?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Altersvorsorgedepot 2027: Bitcoin und Krypto nicht erlaubt",
      "summary": "Berichtet von Bitcoin News, Cryptonews.net.",
      "time": "2026-12-30T09:00:30+01:00",
@@ -198,26 +198,18 @@
      "verified": true
     },
     {
-     "title": "Kasachstan füllt staatliche Krypto-Reserve mit selbst geschürften Bitcoin",
-     "summary": "Kasachstan tauscht günstigen Strom gegen Bitcoin. Private Miner sollen so zum Aufbau der staatlichen Krypto-Reserve beitragen. Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-29T22:46:50+01:00",
+     "title": "21Shares weitet Schließung von US-Krypto-ETFs auf neun aus – darunter ETH-, SOL- und DOGE-Fonds",
+     "summary": "Berichtet von TradingView, Cryptopolitan.",
+     "time": "2026-12-30T05:53:02+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY1hLNldRT1VNMElweGZJdXBmZFZmbTNSNlVPSV81blJkel9ybXNXaDNjR0RIQ2NJLWczS2p2QjZHdDVxSjFXd0l1bkI1RC1VMTlxWHp2dFJEUWJ5Zjc5NUJJMHZGbEREbjAzalc0cUhScmhRWGtjUHhHMlpxcktkQlJlY19CeWZiVHRub19LWEo1Y2h1WWh3?oc=5"
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zazQ4NE5SdXZ0QllMWFV6RzRWekxjdnZsMlVqejRkbk5mdmROdzJzVmtJOEtRTGJfNnhQSDJCa2R4LWc3YjlMeTQyb3hna21uc3ZIVEpZczd6TUVBa0xwMTlZUmJFSk82UkhpTFpyQ3Y?oc=5"
       },
       {
-       "name": "CoinDesk",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOejkxb1ptdHZQcDNyMVIyLUhaSk5kUFc5eTBoSWU5M2pUUkpvaFpHSGZkSDhyb00wbXdLYlZTODBPOV9nc3VZaXdEUDVkNWtzU09jUk03RDZteWpkdnRHSmgwd2plUUt3YTUwZ1kxQVlZNXc1endwcEtHRGNWZlF2MVhWZzJ0VHR2ZkF2WEljbG9tMGtRNkVvLUxocjJ3eDFVQU9PWDdtazhnMzdHQ2lILV9CYU9PSUIz?oc=5"
-      },
-      {
-       "name": "BTC-ECHO",
-       "url": "https://www.btc-echo.de/news/kasachstan-fuellt-staatliche-krypto-reserve-mit-selbst-geschuerften-bitcoin-243181/"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1lVbGM1R2hValMxdHlLdlFrUC1PdkdiNUdDNmh6NHBCMklkSjBqTWhRdjBlcXZvRXNUNUs3dHZKTEFrUzZYR0NIME55UW9La1hXb2NmODcxR2hrUWhaRzQ1TEQ5WDE5NXhiQ01rb0FNcDFGcXNscEoxNEx2bWdTWmtQQWxlbUVlVU1Idm1NYW9hczgtVl9RVzM5ZFpVVmItTktfR0tvRWVIbTQ4bHc?oc=5"
+       "name": "Cryptopolitan",
+       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5qN3YzZVhYZFBCNi1RRkh2ejZXNldtVGdJa1BzdWRVbWNUVUdXN054RnRvYW1mRnhnQWs2WVJ1NVJWZ2Y0eEwzWTd5dHlpWGFPU2ZCQnVzWnVrWFF4NlJYb3gzaGZJVE1XaURmOWU4QV9DaXdf?oc=5"
       }
      ],
      "verified": true
@@ -342,23 +334,6 @@
      "verified": true
     },
     {
-     "title": "ARKK hinkte 2026 dem VOO hinterher: Ist Cathie Woods Flaggschiff-ETF noch kaufenswert?",
-     "summary": "Berichtet von Cryptonews.net, TradingView.",
-     "time": "2026-12-28T18:33:49+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Cryptonews.net",
-       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IMC11TDEtaFFkQkdyekNwSERtdU1CV2R5b1oxSW52ZURBQ25lMzdxSjVuQ19JSHo1Zzl4MGRnTEJyS3hybVBGM1N5Q1k3NFZib3hPbTlaWWlreXl6?oc=5"
-      },
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBaW1SM0MyRzJaZ29fUjB5VmpvS0ZvNDlwOGNZbGhTbXR0d194ekhDYVJCMk5EclNfUk1OdTFPRUpia2FTX2hlTEg2RWd4YlVSUkQ1NWZwejZpckUzQ3BSREJNTzFnUQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Zcash nähert sich erneut der Marke von 1.000 Dollar – ETF-Zuflüsse und Quanten-Upgrades treiben Erholung",
      "summary": "Meldung von Cryptopolitan.",
      "time": "2026-12-30T13:16:13+01:00",
@@ -422,7 +397,7 @@
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOS1lUGppOGpBT3pCTFV2ZGQ5Q0RtUFJEN2dmZjJaNGZESFpGTnN4WjVfdVlCT003Q01uaU5oQmx1eWdiN2FtQ3dJWGVGcVE3T3JyUVhoT2kxTHBqalBQQXgtNHQtYXFWVjEtRmV3bmFFcklTd25VZUNyVTJoT195d193UTVwOFNDTl9CR2I3M0JpU1g2WTBYQTFaUDVlQkFGTWcwT1BydDM1emEtLVFoOEFyNVVYUjFMR3EtdVZB?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTUphTnNIeDBQSUU0SFpFUWV3N0xKc2htc3EzajgyRFQ2blFQaklmN1ZleU90d1dBTWVPMzFtbGg0Y3dGSEJ0OTlBeHVhNFo3Sk1wczRJX09XSlZHMkJ6d2VSSGRzaW9nek8xMnpYRU5vNGVENndxVkxaTmJKOHdNM2ZnNlVLUkJHZDEwb0JnUVQwUGg2OGhOZXYwM211Wkk?oc=5"
       }
      ],
      "verified": false,
@@ -437,6 +412,20 @@
       {
        "name": "Börse Online",
        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPbTBacWUzU1JaczBnN2lHTlhDR2ZuNHJJQWpaZ01iTXIyd2I1Q1RYQ0ZIWGZwaWk5NWtMMThDSEFRUTA5SXhfM3FsR1JranlBTURtZjZfMzJSM0E2TERUZm9jRE5ZczdwOVlHN3NrZXI0QlA1dFhjVmpFVWVDTl9uZFJ2UDhPaEpHbHVTQVc5MnFtTjlDMWRfeUlaaEVpb0tpU2pOQ0xWdkR4Q2Ytd29LeHprclpNa1czOG5xMGdrS0w1elhMcDVnSzIwTjRSakQ3Q2kxc1c0cF9Mdw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "BetaShares Western Asset Australian Bond Active ETF gibt geschätzte Ausschüttung für den im Dezember 2026 endenden Monat bekannt, zahlbar am 16. Dezember 2026",
+     "summary": "Meldung von MarketScreener Deutschland.",
+     "time": "2026-12-30T11:35:32+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "MarketScreener Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdnpfUTJEYUtRbURSLXRCblJQR3pMTWtuWV9nX24tS0xhNndtTUdhRjBmYWRJbEZ3Q1E0QnRTakFKeFdFS0tNNWQ4M2dqR1lFLTI3dDdsdm1IcG9SMVRwZExkTlU3dFh0RWtrN2ZwclpXb1Z5LUp3YXRsT0tPVDFiNlQ5WmJDRm4wMS1rMVhHa1JkRE5hQ2pFamE4NDZIdE55RVBYajdhZDlfU2tNQUlNelRyTkcxM0hsOVh4clp2NFZla0ZkMVAxX0o4c0k2WDVlZVg4dDhkYTl4MWJ4eUxUS0VfOTVMXy1uTlZBWGFQY3pPMnBNd3hFaFJYMUQ?oc=5"
       }
      ],
      "verified": false,
@@ -695,6 +684,20 @@
      "verified": true
     },
     {
+     "title": "Stromausfall in Wittenbeck heute, am 30.12.2026: Hier liegen Strom-Störungen vor",
+     "summary": "Meldung von News.de.",
+     "time": "2026-12-30T13:28:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjgzdExVdVhlM3hMRmxzTnBBWHZib2taUVczbGlpRXNmNnBXNWpxMWhRUnZCUE1KOGVFSlh1WlByZW1HQ29XdmFPcFhTNnNTbjhva0dWUHoyeUxwOFBJclRQZ3k0bGowMHo2QTd5SHFvWFdfbnVfOVFBbkdMb0JVZVU2NWQ5LXhEd05wZjFST0o2MkphZE1IMFZnWndwbkZNUlNVOWVXWQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Stromausfall nach Raketen- und Drohnenangriffen: 146 Bergleute in Ukraine eingeschlossen",
      "summary": "Meldung von DW.com.",
      "time": "2026-12-30T12:31:14+01:00",
@@ -731,20 +734,6 @@
       {
        "name": "Die Sachsen News",
        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWtwYm1pX1ZGTkVnMjRGMUVHN0YwYmhjYWlHZC1FTzRoUnlBT2VuWml3T3NYTlJpQVJwOU44ZW9yVUxsMndNZHo0Wm54YzRVTXlDV2hCbGEzU0hDRUppTG5GMHc3cFBMdzZySnl5WGdjZ0xOYXZ5bFhsLVhVNkxONUtIYWZoLU9FV3JfTVZ5aWNqRWpoTzRaZFl6ZVR1MFFtN1pPSW1CS2ZBZVI2d0RLRg?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Stromausfall in Eching heute, 30.12.2026: Hier liegen Strom-Störungen vor",
-     "summary": "Meldung von News.de.",
-     "time": "2026-12-30T06:09:31+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "News.de",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjgzdExVdVhlM3hMRmxzTnBBWHZib2taUVczbGlpRXNmNnBXNWpxMWhRUnZCUE1KOGVFSlh1WlByZW1HQ29XdmFPcFhTNnNTbjhva0dWUHoyeUxwOFBJclRQZ3k0bGowMHo2QTd5SHFvWFdfbnVfOVFBbkdMb0JVZVU2NWQ5LXhEd05wZjFST0o2MkphZE1IMFZnWndwbkZNUlNVOWVXWQ?oc=5"
       }
      ],
      "verified": false,
@@ -867,6 +856,43 @@
    "tint": "purple",
    "items": [
     {
+     "title": "Hackerangriff auf Google: Womöglich zwei fortschrittliche KI-Modelle gestohlen - Wirtschaft - SZ.de",
+     "summary": "Berichtet von n-tv.de, Spiegel, Mac Life, Yahoo! Finanzen Deutschland.",
+     "time": "2026-12-30T13:40:55+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDluUWpQVXZ6YTl4Y2NOMGRlS0JMRnliOF9RV1czSXk3YzZ6bHBXemJKSG5LaENhS3BPeGtzTlFhMTBhZ21IZExHQWtJV3NRRnVWUUtqUDNiYzlIUnFwTkwwT2hfU1pTeXE0Z19Wd1BCemFydDZKOFRQaHhIU1JVdmVVNUxRaTI1aWIwZ0piZW1Pb0EyZENKMF93?oc=5"
+      },
+      {
+       "name": "Spiegel",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRzNuODliUUZvYUpHZ1I4NGU2elNQdEFZVEZmdFRFaEVDSjRkY19sNm1xdkdDdnVtOW1XaHkwZFhDT2czbEd1bTVrMTM1NmVLTnZMVVZmSmx2d0gtSnpPSjFpVkh6b1NUMkpVdTVPS05GaGRUVnNJLXFCTktkajZ4eDlGOW96ZkdJb3BWWHlJZVlzdGpSNWhrQUNELU55d2FablI1bmllUzktU1lRR0ZBQnJfU2pjNURQV05zbVJabE5kUlN3Yzh2Wk1oME5aWk0?oc=5"
+      },
+      {
+       "name": "Mac Life",
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWUozMkdPaVA3cEpfbEtUczJQLWMzdVJMWC1tUEJPYmdadzIzSVRTRkNpOGJ4T2ZSUHJ6dGgxY1BKdXMzdFQ2cktOcUNBYng2Qmx5Mmo0THR3aWM2Z1AyR1prZEloSEp6cEt1YkpZa2M5ZTYyRTZSU2ExY1phSmdNMTU4YXBBMkNMZlVKNjhnYldNeDJhak5ROHpR?oc=5"
+      },
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGZiVGZtRVBfRkpYQVNtNkpQQWQyTE9VWjd2RlRJYXJVT21xWUF3OG1MLUs2a1lGOGQzTzdVS2lOalRsWjAxVU0tcXF5LVg3c1RwckItRUk0bURYdy1UajlGQlJmc1pRWEJIU2cxY1NaWUtIZjBVUDJpVkxBRnhJVGlhUXNma0IwWmp5eTRn?oc=5"
+      },
+      {
+       "name": "CHIP",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5"
+      },
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWxnNFUySzJ6U2Z5RkRlYmF4MnhYN29aUGp4aHh2RTdxUHdUbFFZOFlmSUpoSXFMNnBtWjVGSXNDV3dpVjFiU280UlU1RXQzc1RLZjk3cVotNzdQSjFMaEIya2YxTHItd0J2VTZLcTc5RHVmVWtxcld6aWtPRGROampMT2xCTl9seXdYRHNYcjBHTjg2aWFjRnRFLTlYMDNDQ05wSjVjaXJEWEVEN1M0cmNkdTlLNFdxbmNuUWxZS1JfVzVITld6eldfNTUwUQ?oc=5"
+      },
+      {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXBqY2Q2M2FXX2gySWppLWRwUmNObEVPV1dxM1kzZ2NrWEhHcnJ5WXplUV8zRGtwcWItZ2wzYUREZERJcWFUcllVeEg0OWRBekpPUzFXS05QUHN4NDNMMVA2RXBiZ2RjSWFWckNNOGRYVVc4UzRFdXUxOWdObXJwUVk4ZnpUZVR6Q3J1Y2E3Sm9EdzV6SlhnSUo3VWV5ZGRNVU14ZEFXZw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Superintelligenz: Echte künstliche Intelligenz beginnt mit einer Fähigkeit, die Sprachmodelle nicht beherrschen",
      "summary": "Berichtet von Radio Westfalica, Radio Herford, vorwärts.de, WELT.",
      "time": "2026-12-30T13:07:36+01:00",
@@ -913,43 +939,6 @@
      "verified": true
     },
     {
-     "title": "Google says hackers stole code from Gemini AI models",
-     "summary": "Tech giant's announcement prompts calls for greater clarity about nature of the breach.",
-     "time": "2026-12-30T12:04:00+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDluUWpQVXZ6YTl4Y2NOMGRlS0JMRnliOF9RV1czSXk3YzZ6bHBXemJKSG5LaENhS3BPeGtzTlFhMTBhZ21IZExHQWtJV3NRRnVWUUtqUDNiYzlIUnFwTkwwT2hfU1pTeXE0Z19Wd1BCemFydDZKOFRQaHhIU1JVdmVVNUxRaTI1aWIwZ0piZW1Pb0EyZENKMF93?oc=5"
-      },
-      {
-       "name": "Spiegel",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRzNuODliUUZvYUpHZ1I4NGU2elNQdEFZVEZmdFRFaEVDSjRkY19sNm1xdkdDdnVtOW1XaHkwZFhDT2czbEd1bTVrMTM1NmVLTnZMVVZmSmx2d0gtSnpPSjFpVkh6b1NUMkpVdTVPS05GaGRUVnNJLXFCTktkajZ4eDlGOW96ZkdJb3BWWHlJZVlzdGpSNWhrQUNELU55d2FablI1bmllUzktU1lRR0ZBQnJfU2pjNURQV05zbVJabE5kUlN3Yzh2Wk1oME5aWk0?oc=5"
-      },
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/12/30/google-says-hackers-stole-code-from-gemini-ai-models?traffic_source=rss"
-      },
-      {
-       "name": "Mac Life",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWUozMkdPaVA3cEpfbEtUczJQLWMzdVJMWC1tUEJPYmdadzIzSVRTRkNpOGJ4T2ZSUHJ6dGgxY1BKdXMzdFQ2cktOcUNBYng2Qmx5Mmo0THR3aWM2Z1AyR1prZEloSEp6cEt1YkpZa2M5ZTYyRTZSU2ExY1phSmdNMTU4YXBBMkNMZlVKNjhnYldNeDJhak5ROHpR?oc=5"
-      },
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVGZiVGZtRVBfRkpYQVNtNkpQQWQyTE9VWjd2RlRJYXJVT21xWUF3OG1MLUs2a1lGOGQzTzdVS2lOalRsWjAxVU0tcXF5LVg3c1RwckItRUk0bURYdy1UajlGQlJmc1pRWEJIU2cxY1NaWUtIZjBVUDJpVkxBRnhJVGlhUXNma0IwWmp5eTRn?oc=5"
-      },
-      {
-       "name": "CHIP",
-       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbDY5UEpDejhXcDNSLTNBdl9TMk5yZ0Z5V3RxREFvNVU5SFlObm1tSU56ZVZJWl9DYU1xT2xLZzE5RkpCT1dvbmd0NHBxdWRnS0thYU01SzYtSTdBMnZJRzgtbjhEQzdIOFA1VnhCSDdLandPYlFQZVh5MmdQMnFYdG8tbjE4S1RXcktsenczZzRfUWRxY2dueFJzZ2Fma2N0OTdVWnFwX2V0ZkJKLVp1YlNqWHhQaGV6YkhRUDNzTzZzM2dkSUF1UF9Pc1VkXzBZaXA0YXdYYkQ4bkJnWjlMUG9IelVhRHdN?oc=5"
-      },
-      {
-       "name": "Tagesspiegel",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQcWxnNFUySzJ6U2Z5RkRlYmF4MnhYN29aUGp4aHh2RTdxUHdUbFFZOFlmSUpoSXFMNnBtWjVGSXNDV3dpVjFiU280UlU1RXQzc1RLZjk3cVotNzdQSjFMaEIya2YxTHItd0J2VTZLcTc5RHVmVWtxcld6aWtPRGROampMT2xCTl9seXdYRHNYcjBHTjg2aWFjRnRFLTlYMDNDQ05wSjVjaXJEWEVEN1M0cmNkdTlLNFdxbmNuUWxZS1JfVzVITld6eldfNTUwUQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Verbraucherzentrale mahnt Meta wegen KI-Agent Muse und fehlendem Impressum ab",
      "summary": "Klauseln in den Nutzungsbedingungen von Metas KI-Agent Muse benachteiligen Anwender laut Verbraucherschützern unangemessen. Auch beim Datenschutz hapere es.",
      "time": "2026-12-30T12:07:06+01:00",
@@ -962,6 +951,23 @@
       {
        "name": "BornCity",
        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWXhKYTd5eFlJYWo3V3BweGY0MUpuUnRsX2xSd1JGY0w0TnpjN3BQeTJ3aElhU3YtVWZZa2pDSHVYcGFWYUlWZWs2SENOUHoyTGQ4cC1fVlpsQWt5eUluay1Fb1BwaHliZmRISlF3SEZjQTFYUlhrbEVlcE9hRlpmaWhveWhGRS1pMzBWUmhSejYtZ0hJa3VzV3VhMTFYel8tMHc?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Metas KI-Chef: Menschen sind \"Spasten\", die künftig von KI ersetzt werden",
+     "summary": "Berichtet von The Decoder, derStandard.de.",
+     "time": "2026-12-30T12:03:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "The Decoder",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTG13TWRQOTVTNnlpSEFDa1hiX3F5M1dCMTBoNXFNU3FTc25FOGFwcXNwaG1lVjRzRlFFbndGWnotdXJJME5oc0tKNDZ5eEw5bUYxdXgySXdaNTFzVzhJNE9LNjl4LUZ4cjh5ZC1IRzl5Y3VoT3Fqc3RNWkVKcGFtS0tNREd4MnR5cEdsZEE3QkgyTVBPcGN6eFhnX19xbzd4S2hSQkI3cVNhZ1hkaUROLUlGMmI4VTlhMXhSZkNTZw?oc=5"
+      },
+      {
+       "name": "derStandard.de",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRkRzZHhwSmh3Yl91REh3eVlVUUVHTk5KWDVpUGlVT1N0VVFLWlJ1RnJRR1VtNXJoV3NZNC1IUTFtZGtzQWQ4Q3JRcHM0Qk1WS3l3UjdoRTM5R205aWx0T0txM0IwUmhsU0VfbzRSODdNdjE1OWNTZU9DOWFpYnN3QnloaUZqcUFCbXVqLXpDNzUzNnFqVXhxOHc2Ti1uR2ttbjRUVWZyLXRKYWlHd3BtTTJyOF9yVl9U?oc=5"
       }
      ],
      "verified": true
@@ -1026,31 +1032,14 @@
      "verified": true
     },
     {
-     "title": "Angebliches Gedankenspiel: Metas KI-Chef nennt Menschen \"Zurückgebliebene\", die von KI ersetzt werden",
-     "summary": "Berichtet von n-tv.de, The Decoder.",
-     "time": "2026-12-30T10:17:34+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxONFlxb2dzT1N6S1FSN0tSR2dSajZwbmZ1S3N4SURqcFRZaDhGb3VjYnVrUmtQNHdNUDI0NnhiYjdDNTVYVVFQNDhwNU82SXdlajRyRGcwNkd6QUhKT0MzbWpMSXptaXBkUUZ6ZmJ4RUdqLTZfQ2w3SWNDdmZHMTkzdkk5aDA5VUNXLTlqMjlKV29pSldiSENOWHRXR3ZVelBHNzFSb3Z2T0xTTXk3SkNycTBR?oc=5"
-      },
-      {
-       "name": "The Decoder",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTG13TWRQOTVTNnlpSEFDa1hiX3F5M1dCMTBoNXFNU3FTc25FOGFwcXNwaG1lVjRzRlFFbndGWnotdXJJME5oc0tKNDZ5eEw5bUYxdXgySXdaNTFzVzhJNE9LNjl4LUZ4cjh5ZC1IRzl5Y3VoT3Fqc3RNWkVKcGFtS0tNREd4MnR5cEdsZEE3QkgyTVBPcGN6eFhnX19xbzd4S2hSQkI3cVNhZ1hkaUROLUlGMmI4VTlhMXhSZkNTZw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "„Hunderte Seiten lang“: Mit KI erstellte Anträge überschwemmen deutsche Sozialgerichte",
-     "summary": "Berichtet von hessenschau.de, Tagesspiegel.",
+     "summary": "Berichtet von tagesschau.de, Tagesspiegel.",
      "time": "2026-12-30T09:54:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "hessenschau.de",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQN0JMa3FPNnVMTkt2RjJDUmw4a1FDdHJjTjdFc3lLMzU0bWtDVlZtM09aV29kREtBLUlLZnMtcmJPaHhYdFFVVFRYallNVGlFYjFtazg5dDd2UjhRWnZnVDBmWTlLNHYzbkJXbExzaGFtTnpEaHZaSDBTVjZCTkYtQl9Ncm41TTUwY0M1Rmd6WjJDMWFIZE5vbEhlQXM4dzU0RzdsZGpaT1JtRlNCZnBkLWtjQk9Rcm81Q0tyRjNEYjF6bmRFLW5WalAyekgwdDcweDJzc0xVT0JVcFI0LTZHZURmUDY?oc=5"
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVlMta0NRX0lFNmRTanRVcWVubmhKc0dJNGgzTEMtNFRIRDRPUi1zY3BUalZ2TnVCMWNwbWFqRURFZjFLQ081X2JsNkF2dm9CTnpoYTNIWkh0eDdITHdQNktRbkhXbVlmc1FnZzV5VzZzcjNaQkZwUXFkSGVGTDdZVVlJX2MyZUNCNEZDRmM1eXFqXzJKMTFIS0UxMXdGbUhacWZYZmlzQmN6TmVXcU9Ld3hjcURJWmZCa1g5OGdBTTl3M2l6cUk3OEJGZFo3V0tjU0E?oc=5"
       },
       {
        "name": "Tagesspiegel",
@@ -1091,21 +1080,18 @@
      "singleSource": true
     },
     {
-     "title": "Verfahrensflut bei Sozialgerichten - immer mehr KI-Anträge",
-     "summary": "Berichtet von STERN.de, Traunsteiner Tagblatt.",
-     "time": "2026-12-30T05:04:00+01:00",
-     "importance": "medium",
+     "title": "The year AI hacked it all",
+     "summary": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them. Starting in April, AI…",
+     "time": "2026-12-30T13:00:00+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "STERN.de",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQTjJ6OHRZa2pnRDB3NE4tS3QxWmMydHlFRGwxODIxYkpIMnRRN3dYcFlWZGc3MTVadlFIcVQxUUo0S2NJZWd6MUxpWFIyT1JlSVhMdDBkNGtrZnpmeUFGRXNiTVJNZVIwLURTWE96LWxJR1JpcTR1dHl4VklKbVcwdHZXcDhBWEJRTC12amp0S0M5MWxyTHA4T1hqYlNWMFpPNDJjZ2JMVnBlQ052WFBWYkFQcFM3eFRzSXY0Qk1MM0NZYUhNUGhpeG9kZFYzSERaRlFKaDJn?oc=5"
-      },
-      {
-       "name": "Traunsteiner Tagblatt",
-       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcUpyOHVXR1kxd1ZaSTNLMC1CSmtfbnRzRDlzZTVmMlBHSktoUzNvcTJXbWdqUXZtbjdaRmZGT0FOb2FFa3Y2emJnSW5mdVNVaEVJUTNBai1teGQ4QzBzSG5QRXl2TG5wZmZIdTF2OUFGYTNqOFBTeW5uZXVwTW5NS3I0Yjc2RnpMWDZLeWFybGFYQ0ZOTWdmU1ppLUowVWFqSzBhZnMwaEVka1pGRmZ3SktnLW1KdnRhak42UkpacmsxWHJUNlZ3dUV5bU1yZw?oc=5"
+       "name": "The Verge",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -1128,13 +1114,9 @@
     {
      "title": "Kuba: Bundesregierung hält US-Angriff auf Kuba für völkerrechtswidrig",
      "summary": "Die Bundesregierung sieht den US-Angriff auf Kuba nach bisherigen Erkenntnissen nicht im Einklang mit dem Völkerrecht. Sie rief »alle Beteiligten« zur Deeskalation auf.",
-     "time": "2026-12-30T13:03:17+01:00",
+     "time": "2026-12-30T13:32:31+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNMWR1Rl81Y1RVbjFlSS1KX1c2NVgxWXg1RENycmVHaE5za0dXWER4cWN2VFgwRlFoZGZhdnk5YVltanQwR2E0Z0d6eDNCcW41dzBHNmFuOTZqUGZjdzZtMG1vWmNlUFpZSHRHdndmRGdXaHVQekR4ajdSX0ZHOGdVNG9xZlBNMF9yYTZ4U0tMbE9TX1RDcFoyWE1DVXVySjF5UmpYWDdDYXp6ZGxvMWF6NTdxUmVCWWZIQWV3LTQxTnF1RENmbmFLNU1vQUxxdkVtSF9oQ3RlS2I2MHY1Mml3RnFJaVFPNGhIaW5xZkNoSHVXWWxkb1h6ZUY2YzBlQQ?oc=5"
-      },
       {
        "name": "DIE ZEIT",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORTdQYmJlRmFuMG5BcllYUmQzbF9WeW1pNUF4ZGVuQzQzMEEtMjlnSlVvLXB1VzJFMThQSEdDYy1Bbzc4Tzl1S1RQbEFQTUhVbGxOZy1QV21rMDh3RHBGQ2tiMDJ3VUxST1c2UnkyeHF6X3Njd29ncDRFODdzVDVYTFJWUHZjOXZFeDhqR2NReTliSC1HLVhDaU4ybGlWZUVXd2toVE9tdi14YmxIZmtHYVBWbTY?oc=5"
@@ -1144,12 +1126,20 @@
        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZGl4UVl0NU41Qm42amRucGJELXZ6YXVubDlkRENtYURra2hROXlkTjREMHl0Ml9ULVZWWjcxMGxiajFZeXdyTVNyTF83XzhhUXk3UTV0VG1sSG1iRXc5UmtFSUpiREhqcEE1TUZPN2FvaHJ6SllUM1lDeFVFYmVmQkdKTjZpMVAzelEtZGlNSVVyVjRSWGJraXVjMWllTTFEclVOLTJTT2tVaEwwNnAyMWhucVZlQzJTbWZ4N2dFMlBBMTA?oc=5"
       },
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-havanna-voelkerrecht-gxe"
-      },
-      {
        "name": "SZ.de",
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNb2xiX2E2WFY4N3lBamZkZ1hCOElubkFDNXJaNTJDa1VXdGVhSDRKdUxGdnZOTXVHU252T1JSZWRTTUM3UnZuTmtzUkZVV3FoeHVRUWxjY2pzWXVoNFRRUzd2ZHoxaTIyV2Z1RERtNUtnRUhFelhWY0dhbEZJNVNoOWpBb2F5elppOE45cHNZcTBicGoxMEJYdFJhZUkybWFsUkpVcERrczk?oc=5"
+      },
+      {
+       "name": "Stuttgarter Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPRFBJdFh4T2ZYYTBoVXdEaUZ6eHY1OGRDclFQV2c4WVo2cmI4bTlISkphQlIzY0lLNVhPX1RqTG5IMFB5Z0lJY2wzOGRNS1JpNXZmUGs3dzluXzF5cVFYRGxubEJYZXNxWUV2TmhhNVZsbWJidEg1aFRCbUxFcl93c1dnbU9xTkdkVGViVHB1cG94bUNLQkRBY0dPblU5SmVHVTM5My04eWxBM1lVOGN5QjJ1M3BCU2tGdHNLWWUxMm5FWXBHUjVoT2I3Rm5yTUl6ZnlXZHJLdmpTQWNvcjY1QWcyeE9oeUcwNEE?oc=5"
+      },
+      {
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/kuba-bundesregierung-sieht-keine-voelkerrechtliche-grundlage-fuer-us-angriff-auf-kuba-a-3e564d9b-920c-4887-ace0-f4bfa6ffa0dc#ref=rss"
+      },
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-havanna-voelkerrecht-gxe"
       }
      ],
      "verified": true
@@ -1176,8 +1166,8 @@
      "verified": true
     },
     {
-     "title": "»Dinosaurier des Jahres«: Nabu verleiht Bundesregierung Negativpreis für Energiepolitik",
-     "summary": "Der Naturschutzbund wirft der Bundesregierung vor, Klimaziele zu gefährden. Als Zeichen der Kritik erhält Energieministerin Katherina Reiche den »Dinosaurier des Jahres«.",
+     "title": "Bundesregierung bekommt wegen Energiepolitik Dinosaurier des Jahres 2026",
+     "summary": "Berichtet von tagesschau.de, RP Online, Berliner Morgenpost, Spiegel.",
      "time": "2026-12-30T11:51:00+01:00",
      "importance": "high",
      "sources": [
@@ -1208,10 +1198,6 @@
       {
        "name": "WELT",
        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1p3eDdRd0dRX3M5VDlOS1pKVzJhamVwSFBsWVZoRFYxV1k4bW9CeW43Y1JseVoxdjVLdTM2TkJXMzBicEdqa2NQZGYyTWpsQkw5TnV4UmgzUVByNlBPSnA0VUNTWHFRSWVjS2VyYnMtUzJJVlk5YVVWZmJaOEpRNV92OXRyMWJLcmMyRUgtSGxtbi11dXVmcGZvaU9nSmJTR1RRR0cxbU9yLXRmalN0Q1NwTW1xTkJTX0NCY1M3bEZjNUJqYW90cExKZ1lPRFRtOFg2aGNlTHliQjljNEJPWEtOWURJQ2VvTU1ySHdHSzVuRkk?oc=5"
-      },
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2026-12/nabu-dinosaurier-des-jahres-katherina-reiche-cdu-energiepolitik-gxe"
       },
       {
        "name": "DIE ZEIT",
@@ -1368,27 +1354,6 @@
      "verified": true
     },
     {
-     "title": "Luigi Pantisano: Linken-Chef bezeichnet Trump als „Lügner“ – Merz „auf Tauchstation“",
-     "summary": "Berichtet von WELT, Frankfurter Rundschau, Stuttgarter Nachrichten.",
-     "time": "2026-12-29T21:17:21+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQdE9UTnFQME1wcDNGYTBMWEc0WF9WbHM3YlZHZXZmcUpMekRBMlFEYVkyWlB4MjVQOVhNRzFEZEw0RlJSLU5QYVlLS3hXVVBacllEUWZlUXdGcVY4Rno5T1N3U3ZkeEdoWm82OVVzVHVOUHUyLUF2V1Z1ZUR2bEpGck5md1c0WEo4eU9ZVDZoTjc4REM1RjNrWG1ZZkswUDVzbW96TjJqOWVZNHZhZHVySDdTZ3RSWmNXeXNxaVVMTzVZeDFla3lhY2dMUVI4eGRPZFJWaEYwbDZ1LU5WQ1VDclkyQ0g2NnRvSTNacTBubDVkUHU5T1E?oc=5"
-      },
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYTNUa2hMdnRpcXFacm0wX0prMHJVdVNJSm5YSEhhTHI1MndueFNoSUF2WkVGYW5HQk4wdW45OEtCcTU0VmhpUGhoUDNtb0tUU0RCNlhmei1McFpXTjZ4SkZNSjNvUlR0LTNXdHJsdndRTlFKZ2VfMjBIc2s3RS1pT3FFTTRha184MDBDSm5IRVhHV3FpNDJONlE1bEZDR08t?oc=5"
-      },
-      {
-       "name": "Stuttgarter Nachrichten",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMjlrQlpocndsOHZGRUdtb2xORElDaVYwOXlFRmVzb2lJRXlNVUlHNE9VbFBwUFVoMEdtaW5QZlpmWlJKSVBkemlCNGFwM1hpWTE4QWZVTk5jTk02NVdaQk13T001eXp4dGNwb1lLWmJNazRrWVRJVFpWVUlQeVlfQWxqQVFzSDlZdmR4NW9TamJMdGNWVG9PNnZsTW5aVzloeVlHcUl4UERvZkt1cUZha21xNG1ySFZYNE1OSVVLb0tYRFdvSzQtODliNGk0aUdKSFdQX2tB?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Harald Kujat: BSW schlägt Ex-General für das Bundespräsidentenamt vor",
      "summary": "Nur sieben Stimmen hat das BSW in der Bundesversammlung, mit Harald Kujat schickt die Partei einen eigenen Kandidaten ins Rennen. Der Ex-General vertrat laut Kritikern immer wieder russlandfreundliche Positionen.",
      "time": "2026-12-29T11:24:00+01:00",
@@ -1404,6 +1369,20 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "US-Angriff auf Kuba: »Eine unmittelbare Bedrohung sehe ich nicht«",
+     "summary": "Donald Trump rechtfertigt den Angriff auf Kuba mit dem Drohnenprogramm des Landes. Der Militärexperte Fabian Hoffmann erklärt, warum er die Gefahr für überschaubar hält.",
+     "time": "2026-12-30T13:38:15+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/us-angriff-kuba-donald-trump-drohnen-militaer-fabian-hoffmann"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -1472,6 +1451,34 @@
      "verified": true
     },
     {
+     "title": "Why is Israel joining UNICEF’s board despite killing 21,000 children?",
+     "summary": "Israel joins executive board of UN children's division, sparking outrage over grave violations against children in Gaza.",
+     "time": "2026-12-30T13:23:20+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Tensions flare in Beirut as Hezbollah supporters block major roads",
+     "summary": "Major roads in Beirut have reopened following renewed protests by Hezbollah supporters.",
+     "time": "2026-12-30T13:18:53+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Ukraine: Russland mit neuen Angriffen vor der Feuerpause",
      "summary": "Wenige Stunden vor der geplanten Silvester-Waffenruhe hat Russland die Ukraine nochmals massiv mit Raketen und Drohnen attackiert. Auch Russland meldete Angriffe mit Toten und Verletzten. Heute sollen Gefangene ausgetauscht werden.",
      "time": "2026-12-30T13:14:04+01:00",
@@ -1500,6 +1507,20 @@
      "singleSource": true
     },
     {
+     "title": "Giant hailstones pelt Argentina during severe storm",
+     "summary": "Giant hailstones battered the city of Cordoba during a powerful storm, as torrential rain dumped 43mm in 35 minutes.",
+     "time": "2026-12-30T12:59:18+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Nigerian singer Seyi Vibez wanted by police after concert no-show sparks deadly rampage",
      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
      "time": "2026-12-30T12:56:25+01:00",
@@ -1508,6 +1529,20 @@
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "UAE orders trial of flydubai co-pilot for attempted murder and hijacking",
+     "summary": "Prosecutors say they discovered video material produced by the man intended to promote al-Qaeda.",
+     "time": "2026-12-30T12:51:06+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1536,62 +1571,6 @@
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Begegnungen, die ARD-Korrespondenten im Jahr 2026 beeindruckt haben",
-     "summary": "Beim Blick zurück auf 2026 gibt es genügend Nachrichten, die sorgenvoll stimmen können. Doch was ist mit den positiven Geschichten? ARD-Korrespondenten berichten über Momente aus dem zu Ende gehenden Jahr, die ihnen für 2027 Mut machen.",
-     "time": "2026-12-30T12:35:41+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/rueckblick-2026-bewegende-begegnungen-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Fan violence halts football game in Mogadishu",
-     "summary": "According to local media reports, young Somali footballer Ahmed Zakariye has died following fan violence at a game.",
-     "time": "2026-12-30T12:33:35+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/fan-violence-halts-football-game-in-mogadishu?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Resident investigated after eight killed in German building collapse",
-     "summary": "A seven-year-old girl was among those killed. Police say they are investigating footage that appears to show a glow in the building before the incident.",
-     "time": "2026-12-30T12:30:30+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
-     "summary": "The attacks took place as a large prisoner exchange between Moscow and Kyiv was due to be carried out.",
-     "time": "2026-12-30T12:29:11+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "verified": false,
