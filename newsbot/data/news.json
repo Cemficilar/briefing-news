@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-30T03:02:13+01:00",
+ "generatedAt": "2026-12-30T03:38:01+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -16,6 +16,14 @@
      "time": "2026-12-29T22:46:50+01:00",
      "importance": "high",
      "sources": [
+      {
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/bitcoin-mining-vor-historischem-jahresminus-bei-der-difficulty-243122/"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGFGZENyWnIyWlMyc21GTnBLTTFHS3lEaERqLXhiQ2psM0FxUjZ1enNpNnpfYnp0RUtveUo2cjhZOVlpT3I3cklfQVQ5Y1N3bGhpQkRiSUFSWENxQTdQT1hpM2xLRk0wNGgxYURRTHBoQ2dSdGU5d1ZRem93MXZEeGNER1p5U19ZOXc3SkxqUF9NaHNmdmNnelRKRHR6QkRQU0ZpQkFkOTNkSXJPUmc?oc=5"
+      },
       {
        "name": "BeInCrypto",
        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeUVoYnRwblZXNkUtQV90WlZUMXlGX1NucFNWemRjTW1aZVFtYU03QktSOTg0TFM4Mmg1dlpHUThWaU1XUmlab1ItMWMyc3AxN3d0T2prdUNSVzBWQlFDUEYtdUMzY1JBbU83aTRJd1BhdUl2RzRoWkJObDJocTUyeXo0RktUQQ?oc=5"
@@ -35,14 +43,6 @@
       {
        "name": "Cryptonews.net",
        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RN0tWOEQ3eVducFlLVHg5ZXl4aHV1SnNkTWJsOGNtR0JBQzVTSFRQQzZaSVlIenluTEkyb05yQ0p3VHB1NmVhbWZrLVh5cTFZYzhubktkcW9BRlJu?oc=5"
-      },
-      {
-       "name": "BTC-ECHO",
-       "url": "https://www.btc-echo.de/news/kasachstan-fuellt-staatliche-krypto-reserve-mit-selbst-geschuerften-bitcoin-243181/"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPb1lVbGM1R2hValMxdHlLdlFrUC1PdkdiNUdDNmh6NHBCMklkSjBqTWhRdjBlcXZvRXNUNUs3dHZKTEFrUzZYR0NIME55UW9La1hXb2NmODcxR2hrUWhaRzQ1TEQ5WDE5NXhiQ01rb0FNcDFGcXNscEoxNEx2bWdTWmtQQWxlbUVlVU1Idm1NYW9hczgtVl9RVzM5ZFpVVmItTktfR0tvRWVIbTQ4bHc?oc=5"
       }
      ],
      "verified": true
@@ -69,6 +69,23 @@
      "verified": true
     },
     {
+     "title": "Ist der Kauf beim Bitcoin-Dip ein Mythos? VanEck analysiert fünf Abstürze",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
+     "time": "2026-12-30T02:54:41+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDg4MFZFRE9lbjBWa0hrWHNxS1BDeU80TjlEY1AxT0J4cHlhMDRRbi1sdlRkYnFwLVY1ZmRZYU9uYVNhZTROT2hHWUVfQTlRbzRNRlJPcjRTc0kydFBpWGZwQWxmNm9wX0ZJQW5FVW9EWEd3M3VXRzBlTjJYVHhmNnN1SnBNQ2RMMnlvQQ?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wRGtRX01lTms4YW9KMTBrZFBqV0ZMZGJwakt2V0ltMTAwX3BOQ215eURKTW5uY2tKUUdWM0tsQUtFd0hMNThtS0NCZTRfclg5N29YLV9EcUxaSGdMcUZyMGp3?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "21Shares to shutter 9 US crypto ETFs in January",
      "summary": "The latest closures include Ethereum and Solana staking ETFs and a Dogecoin ETF, following a “routine review” of the asset manager’s US product lineup.",
      "time": "2026-12-30T00:02:40+01:00",
@@ -81,6 +98,23 @@
       {
        "name": "TradingView",
        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zazQ4NE5SdXZ0QllMWFV6RzRWekxjdnZsMlVqejRkbk5mdmROdzJzVmtJOEtRTGJfNnhQSDJCa2R4LWc3YjlMeTQyb3hna21uc3ZIVEpZczd6TUVBa0xwMTlZUmJFSk82UkhpTFpyQ3Y?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Milliardenbewegung bei Mt. Gox – was steckt dahinter?",
+     "summary": "Nach mehr als einem halben Jahr Funkstille kommt wieder Bewegung in die Wallets der insolventen Krypto-Börse. Der Verbleib der Bitcoin wirft Fragen auf. Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-29T22:46:51+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/milliardenbewegung-bei-mt-gox-was-steckt-dahinter-243128/"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZGltN3JEU0RFaktwX21aMUFtUlNNTUJWWkFMUWN5UkRrZGhOUkNXUzZsX1RmWmsybFJhXzFEd3FOVS1heFR3MnJxSnliVm1HVnNvOWppVHc5TWJQYnpKZW52d1RudW56bjUxTkgwRDlsb3dSNjNvcW0tbzdzbXh3UC1pa0Z6RklQRjB0czJ6d3pKVm1EQ0c0M2JDb21HV0lzNG5ybmtzcw?oc=5"
       }
      ],
      "verified": true
@@ -115,23 +149,6 @@
       {
        "name": "BeInCrypto",
        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZdzlKQmZUUTFLdXkwNE1xbU9vWkZGc2g3c3hPVE14RlVUajBicEFxc1RMOU12RXJJbm9iZHRmdF9hNy1yOEc3SktGY1RBOXhOSlBMelgtbmhaSU9ZS3YzRHJrVHlOOHJIakQ2THZxNA?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Ist der Kauf beim Bitcoin-Dip ein Mythos? VanEck analysiert fünf Abstürze",
-     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
-     "time": "2026-12-29T19:28:52+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPSDg4MFZFRE9lbjBWa0hrWHNxS1BDeU80TjlEY1AxT0J4cHlhMDRRbi1sdlRkYnFwLVY1ZmRZYU9uYVNhZTROT2hHWUVfQTlRbzRNRlJPcjRTc0kydFBpWGZwQWxmNm9wX0ZJQW5FVW9EWEd3M3VXRzBlTjJYVHhmNnN1SnBNQ2RMMnlvQQ?oc=5"
-      },
-      {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8wRGtRX01lTms4YW9KMTBrZFBqV0ZMZGJwakt2V0ltMTAwX3BOQ215eURKTW5uY2tKUUdWM0tsQUtFd0hMNThtS0NCZTRfclg5N29YLV9EcUxaSGdMcUZyMGp3?oc=5"
       }
      ],
      "verified": true
@@ -191,23 +208,6 @@
       {
        "name": "FinanzNachrichten.de",
        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOZTl0RFUxV2hqM2VoeklkbGFMc2ZiTG9Pd2U5RVk3X183WllmNEx5dm53ajYtaWtacGFmMVFURms5S2M0UHQ2SzdnRDd1V19PV21uVE9TVTJ1VHRxUVNLemk4WWFwRVB5RW1Xc3YwWTdSUEk2ZEhyRDRqN3NfRUl2Rk9tdUJyV0RwNnFjQlo5MzF5OUVvZGVDUW1ka1NzSkJTY3lwcDl3ZVJRd3pJT1NuYmw2eWFib3prLVNKV3ZlRU9iajg2UXVMNmt0TU9ManNISmNWUFJFdXJyRGd3bDhjUGhUczZGMXlVOTVFakxVYWdZMGJBc2dOSng0a1pjQQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Russland will illegale Bitcoin-Miner bis zu fünf Jahre einsperren",
-     "summary": "Berichtet von Yahoo! Finanzen Deutschland, Bitcoin News.",
-     "time": "2026-12-29T16:43:41+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNS05LQmtyb2J0OTRUeWRCZ19fY3RiTnNSNnNUQzFfcHhHaDBMMTVlVk8zdG1sN1UtTEplY0xlUVpfUU1WRkItY0V2ZG9kdnNfRUt5V0pZS09NZzVha2VzOTlyek00SmhtQlA3TGVEX1ZUTm9BUVNENjRnekExX29ncW5tS3Fld1dQYndVcDJZTDlOUHVMeHEw?oc=5"
-      },
-      {
-       "name": "Bitcoin News",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNno2Y1dIU1NjVXR6anpndWE4OFQxZHlnRE8tV25selN2MkkweEJvN1V1dkhGZW1BUkFaRWtCMUNuSU1rWVFHMU1QVnN5eHdIZFlWUllySVdQS0QtRmdyRkhRTGJ2N3p2NVkwV1FranRPX1lEcE9RdjVvV2xncjZtc1dLT1p0WjZQU2xjN3RtSUVjUHdI?oc=5"
       }
      ],
      "verified": true
@@ -279,14 +279,14 @@
      "singleSource": true
     },
     {
-     "title": "Amundi MSCI World Information Technology ETF in Grün",
+     "title": "Kurs des iShares MSCI World SRI ETF macht Boden gut",
      "summary": "Berichtet von Finanzen.net, Börse Express.",
-     "time": "2026-12-29T22:29:02+01:00",
+     "time": "2026-12-30T03:22:21+01:00",
      "importance": "medium",
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQenNfYjVIb2k4YW5uanZuS2Ywc3VqX0xxVWd0NmpDU0pPb2hpcGFsNXRkOVRkcTVNYTZlMDFiU2NLTEl2WWNFd3BweHdaZTFBMF83OWUwaTAwV0I0WlBOTDNHSFY3d2hTMWVJVnpXdEJfN2NYTDB2V0NHT1RHOVV1OExvTFhjdHc1TDQ1QXI5X1E5d2FwRVA2WjhrYlA4enlObjZr?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbFBBZnBIV0FKUDBFZEtMVUFLY0RScVBnSEFzaHJtU3h5TkllbmZjZms1eW9TWi1McmFiaEg5ZDctZ3JRLXFPcVNOcnU1M0VxWjI3UmszaEVwVGpiM29WVWlFSHp4SlhNTTJva0F2YWxvNlU4bUNaSVFISlNGWHRCQXJIdDFvM3pLLXRSTXZkVDE5MGNSc2NSejNB?oc=5"
       },
       {
        "name": "Börse Express",
@@ -349,12 +349,26 @@
     {
      "title": "ETF Compass 2027: 21 Anlageideen für Ihr ETF-Portfolio",
      "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-30T02:56:40+01:00",
+     "time": "2026-12-30T03:24:54+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45SHJ2Uzl1WmRzMmxWRDdWUVBjdzJvY19xcGRLejFURnhfM3VGWF9wSDhDeGY4VFd2NHdISERZN3hSSURMakFiUXZBSElVejNHbkZXdHVxZTRWWTFsQjZIVw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Bitcoin: US-ETFs sammeln wieder Geld ein",
+     "summary": "Meldung von Börse Express.",
+     "time": "2026-12-30T02:50:07+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU21EcW9mSE9NT2dLT3JxSWM2dEJsQVlfQWlOcm9wQks5aS04dFhXYm9fQlF0Y0lSQW9XOFdLcS04UU9PVHVRWGVfMEtIZWtzZW5qWFRGY3JZVVNJUVlna1pPRmotWU5Mckt2UnA1R1BmdldjZ1RBY2NTRHVRTFhqczFwbjNBWEZlZ215ZTFNal80Z0JnTnc?oc=5"
       }
      ],
      "verified": false,
@@ -383,20 +397,6 @@
       {
        "name": "tmgm.com",
        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxObG5WQ091azVrUHZrbG9BX0lOQ19WeVFaWG9NcmdkV1ZURXNjQVhjOGN6UzdSSHZqZVlGRllhdlREemdFWlRqNm01Z0ZqREszRFkyZ0c3WE16OW1pcnVfVllVeS01X3BUekQzRnQ2SUtPelY1ZWRDa2VDOTNEVTBaMDB6T2lCaDV6eWZoTUgyczFiVFlfbVg2TmdrLXcxU2JhbjFTSFcteXBZUE5MYnRkTG1GNjRfNHRmZi01aE5wdEJId0loT2tuRmltRG5TNHg5aEJpWGZQOTFwRzBxbThfQWdkcw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "iShares NASDAQ 100 ETF steigt",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-30T00:08:58+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQeFZ3c1l0UTdoa3lDQWQtRldCX2hYQW1VQkFEMms5ajFGUUNZN3F1VHZDX1ItLU5YWlZtMEFUV0xWN0tzaDVXZWlsWUQ3emhLWWNZTXBOVHpMWG9TMEVzbmcyOThET3E5a1dZR211aUJPV3RnWDFkdEVuWGtTU1Uxb010d1NhMXdoMzFTdlBQandRSEl0ZFVyTmo2OGRLcXM?oc=5"
       }
      ],
      "verified": false,
@@ -868,10 +868,6 @@
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPRzNuODliUUZvYUpHZ1I4NGU2elNQdEFZVEZmdFRFaEVDSjRkY19sNm1xdkdDdnVtOW1XaHkwZFhDT2czbEd1bTVrMTM1NmVLTnZMVVZmSmx2d0gtSnpPSjFpVkh6b1NUMkpVdTVPS05GaGRUVnNJLXFCTktkajZ4eDlGOW96ZkdJb3BWWHlJZVlzdGpSNWhrQUNELU55d2FablI1bmllUzktU1lRR0ZBQnJfU2pjNURQV05zbVJabE5kUlN3Yzh2Wk1oME5aWk0?oc=5"
       },
       {
-       "name": "STERN.de",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOWU5aLUtkUFhmcXFFTXNqMUhlcWRIcmNJUTRxd1JFTjUwd2c2dGdfSl83TjJraHRpRGpqUmlLa0k1SHVCNDIzS1hIbkN3MGN3TS1rdHpOSnIxbFdpTnJrUVIwLUx5LTk0Z0tQakdSSGtjZ0x2Nm84Sk5tQjMxNjlCbm9lSmEtZ0NxSGNZdC1BdU4yYkRmUkJqdHZYbjVjeVptNlE?oc=5"
-      },
-      {
        "name": "BILD",
        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOaVR4YlhuWlVmdUxRZVFHRDFGVHptX0RHTmt4TGItWEdneWVXT01UUVlTS3lyWU1qYVF4WVIzUFJkRnByVkcyWEc4Tjc0ellWY3VTQWtIcy0zRGlXN2xacWtrbV84VlMxenNUMkNGLVJmNXdJYmVIMDEyR2tjUkhmb1drTEtUNHhNeEhWR29MSGhEYVpoR3I0ZGVmVENLcnZlWVpCTF9ScVNqVHRVbkpuV2lCMUdNc2NMWFB1M2MxRQ?oc=5"
       },
@@ -880,16 +876,29 @@
        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzSThScV95WHYyOEhKVW9jSkltZDFzSV9uOFNMNmtMeGRORkRkUE9YUGFnd2RzRVRjVUx2dUw0cHBueURyNnYxcmkwWlA3S0Jtc1NaX3F3ZGZoRDZFR1NZQ0szM3RxTjl1OEFpejJfODlNVkVFdlHSAXtBVV95cUxOa0E0bjQzLXd4dG5maUUzWk1mZzYtWE94NDJDY2wyaG9YdlRiY2Y0VlJocHJfbUhQelRwemtXVENZY0h6dGdLVUZFUm13eXctQ1Y3cHA1VGRLMlFhZDQ5SktzTXhhUjVBdEh4WmI1aFMwcGtpbk4yZVJaUWM?oc=5"
       },
       {
+       "name": "OrcaRouter",
+       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMXY1UFRaZldOaG1kNzgwMzRlclo5T2JxODdLTmV2N3ZaTmNPSF9pcW1KVWIxMk9XbzVZNHgwVGF0eWpINmRSaG55LWVDNGNNaFlic20wb1BlVFdVQjhHVWU2YWNLa0VYZVVGWlBnX28xay1KWGQ4WkN1TGVFUUVrRzIyb1pmUQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Angreifer erbeuten den Code von zwei Google-KI-Modellen.",
+     "summary": "Berichtet von Augsburger Allgemeine, Pokipsie Network, turi2.",
+     "time": "2026-12-29T21:45:00+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Augsburger Allgemeine",
+       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUzhMcWlQeVFoellzdjRkaUE0VmY1SVBhRVMxZ1FiMlRVZjRnTUtxME0tOEhzYXRWMUstMGppQzNDQXRtbk4yUjVaMWVmQ25LdlgwT0xuNzQ1NlRjazNQN3QwTXpUQmcteFdPcUo1SXRMbFRzWHZ1SmlwLXNQSTNHUkRSVm0tRk9vNnIzMXBfbVdxYnhNcmlOOEJRWldXU0ZlSHAyV3VzeU5BWHZ5NmU3ZnV4dXQ3UzJwQkxleHJvc09Qdkxyclpnd0dtNndSU0haOGpOOQ?oc=5"
+      },
+      {
        "name": "Pokipsie Network",
        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5RmpjYkxkOEpUMW1zQUpFMkhoYi1TV0ZHS3ZQTkVfWVZvNEZXbHVaUERpMlVKVjV4OEpJOVJkcGYzWVhDbFo0NWtHaTEzR0t2VHVROHB5NDNpaTZDRXdTbDNsekRDVnZK?oc=5"
       },
       {
-       "name": "MarketScreener Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUU1TSGd1cXlBMWpBM0o1NV9jbW91Y2dJZkk3M2hfZnpkRlFtZ2NsU3V3emRxbVVyTmNsT1NjVHY0THkyeGdsUmc1RVo5UXBKNzl5TFl6dVpkU0ZFYmxBMGtfMzdfR1FieGVSTThYNGtNbDRieEhkellSM21jTEVvZEJWR3F6UTRaVG5qZ0RTVkdUNXNrbU1POTJTTmVLMHZWcGdlOFZnbWlYZ1E?oc=5"
-      },
-      {
-       "name": "OrcaRouter",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMXY1UFRaZldOaG1kNzgwMzRlclo5T2JxODdLTmV2N3ZaTmNPSF9pcW1KVWIxMk9XbzVZNHgwVGF0eWpINmRSaG55LWVDNGNNaFlic20wb1BlVFdVQjhHVWU2YWNLa0VYZVVGWlBnX28xay1KWGQ4WkN1TGVFUUVrRzIyb1pmUQ?oc=5"
+       "name": "turi2",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQOWpIVml4Uy1XUXViTGI4NGpFOW9yMGFxa1RpUFg4LTYyNm82VnpYb2U3UE1CVmsxX3FIVVV3c1lWV0tBV2t6RnpHUHZRYmt2U1RZRXduWnBhTWFNNDVtRmdGN2JiZDRZbDFWd09RLVpZNUlrWVQ2TEk3TFhVeURSMEM5cWdYdlZ2MFZ0dGtn?oc=5"
       }
      ],
      "verified": true
@@ -1045,20 +1054,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-     "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
-     "time": "2026-12-29T17:05:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1121,10 +1116,6 @@
      "time": "2026-12-29T23:34:40+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOQ2hpcmhTNk1JMmVkNGYxcTFEWl9vdUQ3bG0zSDR3ZnlWb3pQNGxSV0RfZWRELWtvdFdTRzVGUXM4Tk1ZNExVdmI4WmFXMDFabEZ4aUdYV2FnTmdwYnJ4TEdnVXd6WWxWaUtEMklfWFdQcWZpWTl0Y1FDOHg4YTVxb0l0VC1XOUNXVDlsRDh2b2lOaEdGVy1EcDVfZzRrcmU5am1vWE9ieExrMjJDU1BacjRHX2NFaUFDTU5aZDktWFM2cEtGdFBXSkNQMi1WcGgzNlJNeDR6QUN6ZU9weEtvNlhjaG01TTg?oc=5"
-      },
       {
        "name": "Berliner Zeitung",
        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPck1aN3FNRFI1NEdaNDFINWpkNVJ1TU9wWEExUGhnWHhtWDRYNjZ2QnBEY2dRMEktanlyLTZ1a082d0kxaTV4OG9pbmx3UndIMGVBempnSE5ObmhGR1Y4bm16YWZQeG90dXI2emZGcW56aFRfQTJ5cFRwNVJKcjZFQm9EV1gwTGNVVU1GNThZR29CMk4zVW94cVgzZ0NRRFRSb3lXS25vQ1lXNVU0c2x1ZUtERUgzdnlkNHZycnRTNWxGdVBjcXU2V3lDSzVvRmtONWc5YQ?oc=5"
@@ -1466,21 +1457,60 @@
      "verified": true
     },
     {
-     "title": "Kandidat der Studentenliste Saicic gewinnt Präsidentenwahl in Serbien",
-     "summary": "Im Oktober hatte die Studentenliste schon die Parlamentswahl gewonnen, nun siegte ihr Kandidat Saicic bei der Präsidentenwahl. Nach Jahren unter Machthaber Vucic hoffen viele Serben auf einen Neuanfang. Von Verena Fücker.",
-     "time": "2026-12-28T14:33:11+01:00",
-     "importance": "medium",
+     "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+     "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+     "time": "2026-12-30T03:28:36+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/serbien-praesidentschaftswahl-saicic-100.html"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNaWRVVnFvVGJPdVpNTFNzM3FySkhEcWhmeDBVQ2tTaENZV0FqbWZSTGlkdnItazI3eHRjNkhUZWIycE1aVkMzLThNa0hPaDVlOWhBRWo2YjF4MXVOVFZWbnp1MDRwRzloS1pYdnAwUURHSUN3c19naFlIbGxhUmpzMFJpNVBtcEczUl9qWGJvS2ZUcjhKLXF4QWhHblByQ2ROM1V2czQ4MDQ1c0k5SVFMVVhySFV4MEVjMlVlcTdnRVZaZ0ItMnE5QTlscmhOLUlUMjZnNGNDanhUbTY1SzQyOWZHOUVSeFdIOFJQdC01UjVGUjhDMjl1VXhSSmRMdw?oc=5"
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+     "summary": "Atiku Abubakar, 80, backs simpler taxes, state police and tougher security ahead of Nigeria's election.",
+     "time": "2026-12-30T03:19:40+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Google says cutting-edge AI code stolen in Christmas hack",
+     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
+     "time": "2026-12-30T03:07:18+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Eleven-year-old becomes Mongolia's top Buddhist leader",
+     "summary": "The Dalai Lama publicly recognised the child as the latest in the Bogd lineage in 2023.",
+     "time": "2026-12-30T03:07:07+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Cuba backlash puts distance between US and European allies",
@@ -1491,20 +1521,6 @@
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/videos/cvgll0pk1pzzo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Google says cutting-edge AI code stolen in Christmas hack",
-     "summary": "The breach adds to a wave of cyber-attacks that have been linked to the rise of advanced new AI systems.",
-     "time": "2026-12-30T02:21:01+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "verified": false,
@@ -1547,34 +1563,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2026/12/30/muslims-in-german-town-to-lose-prayer-space-after-afd-resolution?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Adoption rights campaigner Philomena Lee dies aged 93",
-     "summary": "Her search for the son she was forced to give up for adoption inspired the Oscar-nominated film Philomena.",
-     "time": "2026-12-30T01:47:02+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "‘Keeps hope alive’: A year of seeking accountability for US foreign policy",
-     "summary": "As 2026 saw escalations of US military actions abroad, some groups have pursued domestic justice.",
-     "time": "2026-12-30T01:45:12+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/30/keeps-hope-alive-a-year-of-seeking-accountability-for-us-foreign-policy?traffic_source=rss"
       }
      ],
      "verified": false,
