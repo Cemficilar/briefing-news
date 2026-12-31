@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T19:50:34+01:00",
+ "generatedAt": "2026-12-31T20:49:09+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -10,6 +10,59 @@
    "icon": "bitcoin",
    "tint": "orange",
    "items": [
+    {
+     "title": "Bitcoin-Prognose: Kann der Kurs seine Erholung fortsetzen?",
+     "summary": "Bitcoin (BTC) versucht, die Schwäche vom Monatsanfang abzuschütteln. Die nun wichtigen Kursmarken verrät die neuste charttechnische Kursanalyse. Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-31T20:26:39+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/bitcoin-etfs-ziehen-zum-jahresende-nochmal-an-guter-start-fuer-2027-243168/"
+      },
+      {
+       "name": "Siam Blockchain",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUkxBTmZtNC1pOXBGSDF5bU9wOTZEMjlFWkpmdDRRem5FWjFodUFkZXZxaThoZ1RqcUJ2bXBSQXZfNEV4c0xFajJ6ZXpjdkUyQUd6eHU5SlphRTZIQ1dGZkVuMUxWekpuUFlsa0dkZ3ZpaHNoNVBpS1lSVjBEUEVjUEdtNGE?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRE1DYXRzc25jM3o4V21WbDdZS2R5TXJEMVdiOURYbldCMFhvbS1YbmU5bXdCbkVuX01iSnBNVFBPcGgzZWdlM1dEYkhJd1NaLW1yX09zQkRFZWJhSmw3MkpfaXh0ck9EcUJnajJjX2c3WVBhLVZqSzdESnBsX1JpX1FZSmhVbmpJUGJLU0xYcGZhU3poR21DRHhHWEF6cmlfTnJFU2J5SDViZVBaS2Ftaw?oc=5"
+      },
+      {
+       "name": "Investing.com Deutsch",
+       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeFRMcFh0aDhPbjYzS2VWR3hrZmswTmJ6OFd3Tm9SeFdLWk5fb2RibF9Lb0Z0a1NCazhZMWJXSVJmbTRDZlZRQ2FNaWttY25vb1BZYU9BdnRQeFQ5eUdmVXJrZ3pyVFhCTnQ0R09mbDNTMl9KaC1DVFVZMkxGUm03dDR0MnE5Y1dCUHJqWVFzQk8yTHlSMWhTTEVaVDRDZnJIeXBtNE9ZMWlDZjU3X0staEdaYkRWTWt4X1h6YzRuWEwtWERidjh6Vk9lU2VMSWlMYWgwcW9HdVN5WUZBUjIxSWxRekE?oc=5"
+      },
+      {
+       "name": "Volksfreund",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3dYLWoxTWdfb3lOOFJpODV0SmZzUUNjM3VPLVliS3JRNFZLNHlDejVlRXJmUjZiTlA3UDYzR2R5bEJ2cl9TMDRXbDF0akoyYkExSGhOb0I4WGs5X0s3ckRIZTdkV2hKZFdtdEhRU25pMkprTnlXTmp6dldBRDFZREpqM1UwYlNWOC1pM19NSjUzQmZCZXZpRDZvSVpKakF1cERvbU9SQzJLMEE2ZkVFaEFGRHY0NHNq?oc=5"
+      },
+      {
+       "name": "CEO Magazyn",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5keGF6aTluNkpEdXlqX0tSN3FOV3BTR3owaHlPdERxT0VzbjVrOTd0YV9YSUpzZW5mR2hreFRqZXczaDlJb3ctbktHMmFIcTZtVXpQcnNWVlAtSWxLTEVmOUV3TlRKZXZRenNn?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFVoeTA0YUE1cHU1bWxhSW1OQ3RVZ3B0eHhiaGVWZmpWNVlPNlNMUV9NaS1FMURnUmRpOVFOdHdpZy1OWS1jTWd5VTZYM2xsSndHejBuTUM4bVlpVlFTR1plTmZkdElNWVZCSHgzUzNrdEpfcnpZcE1ETGFmYW42SGRWX0hrZ1UzcGFsNGhWMVdSanowNFY2bg?oc=5"
+      },
+      {
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5PUG5TQ3ozUXlRcTNMYjFwNHNrSVlRT0lBWERKQmdsVjhzZTJkWlZlVXZuYV9pRlFGc2xEU0FkVVdoRW5HM2Y3eF94NmRDbzFIaGRCTk5yWDFPU0taNlE0NUVoaTNNRnZyRUk0TTJ3TnZfU3hfT0o0bg?oc=5"
+      },
+      {
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQk45anJLLUxGcktPUEtJbGFxdV9PeVdaeU8yeEpnbjNqMmY4dTNYT1VlZmZFcFRqb2RIcmgyUHk2TnA5c1pvd1hWLXlXR3JkY3VhUzVoTlpoN3VDVG9uT0YxbHZpNGhLeldhbGc1VnQweVZ3U0kyT1lfUlMza2F5Yg?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNDdTMEJSemJGc0p2RmRfWFl5UXJlN250cW94UERqSmVzVFJQa1ZzemxNd0FFcGcwUl9XQlFvOG5GdTdRRTJHTHhOM3hXdTdkTk5Rb3NtRUx6UmpnNEpLOXVoRkRjNUVIejZpdnM2UTNJMkNIcUlhLWpJUnBKajQtMHpURHhSYjRoUTBHSWhBQkZzLWVRVFM5alpWYkI2ZG1LZEgwRkNLYUxfckN3dWRNZU55UWJoaUJfVlNRandrYmpiMDAwcHZrdDRZUmljV25TajhKcXFrZHFzcVVZLXNHd0ZR?oc=5"
+      },
+      {
+       "name": "finanzen.ch",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObFZQeHhCdmh6T1FDOFZjM2pFWjBSTjJxZWxHdHFoTmJUZVlIc1Y1bk96UlBzQWF2OV9zZHRzWDZiOW5yQWRXYXM5MTJQenVJZm9RYVM2RjVBUG9hSnJLdTVWUUF6bmVud0NQUU1XTWZ0TUMzdEZxNnBVR29CVWg3N193aHJrekd2YW9YMjFnYnJaX3pMSC1hU3B4Z0dIYTBSMHhFMmdrRHMzckRpdTZ2Ug?oc=5"
+      }
+     ],
+     "verified": true
+    },
     {
      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
      "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
@@ -41,18 +94,10 @@
     },
     {
      "title": "Bitcoin über 50.000 Dollar und Quanten-Konsens: MicroStrategy dreht gegen die schwache Softwarebranche",
-     "summary": "Berichtet von Investing.com Deutsch, Volksfreund, upday News, FinanceFeeds.",
+     "summary": "Berichtet von upday News, FinanceFeeds, Finanz und Wirtschaft, heise online.",
      "time": "2026-12-31T18:34:21+01:00",
      "importance": "high",
      "sources": [
-      {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeFRMcFh0aDhPbjYzS2VWR3hrZmswTmJ6OFd3Tm9SeFdLWk5fb2RibF9Lb0Z0a1NCazhZMWJXSVJmbTRDZlZRQ2FNaWttY25vb1BZYU9BdnRQeFQ5eUdmVXJrZ3pyVFhCTnQ0R09mbDNTMl9KaC1DVFVZMkxGUm03dDR0MnE5Y1dCUHJqWVFzQk8yTHlSMWhTTEVaVDRDZnJIeXBtNE9ZMWlDZjU3X0staEdaYkRWTWt4X1h6YzRuWEwtWERidjh6Vk9lU2VMSWlMYWgwcW9HdVN5WUZBUjIxSWxRekE?oc=5"
-      },
-      {
-       "name": "Volksfreund",
-       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV3dYLWoxTWdfb3lOOFJpODV0SmZzUUNjM3VPLVliS3JRNFZLNHlDejVlRXJmUjZiTlA3UDYzR2R5bEJ2cl9TMDRXbDF0akoyYkExSGhOb0I4WGs5X0s3ckRIZTdkV2hKZFdtdEhRU25pMkprTnlXTmp6dldBRDFZREpqM1UwYlNWOC1pM19NSjUzQmZCZXZpRDZvSVpKakF1cERvbU9SQzJLMEE2ZkVFaEFGRHY0NHNq?oc=5"
-      },
       {
        "name": "upday News",
        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmU1c29tbnpaZUhraTVudzcyVGtCRzgxMkxWcGdwTllVWWIwdm5Qd1NfTVNCOFg1QlB2TGdOdlh4VEdTSjZ2ekpZNjhCU0JRUVA1WkhsR0RCb3ZlZ1lWaWozcGkxM2h3Y3N0M0pfaTRUNFFQSHB0dzExVGlQZGlsRmZCWmZMNjFnaW5XQzJkb1NHRkRmUFF4YnY4QUxqd1BvLVQ5SHNCRHNWVjVD?oc=5"
@@ -72,48 +117,6 @@
       {
        "name": "wallstreetONLINE",
        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU01PZWZyeVphZ3RGZ1VSNDg1SFBMTFhyVkRQd1VuMWJ0TWFIY2dSdlRMVDJWeUc1dkdVU1dhSVJJTy1OLVhJRnh4M1hBWmV2YUYyWjVQWUpPdTFpWmp1QkdUcUpJOVI4Q0NBTUVnSFRXMlh6UzJFSWdQcUJTZnVQQkdiaUlINFI3V3VQbVZ5Rl9MbFBHc1ViVHZTekxNTlRkYXdNQ3puOTJCRVFzdEZqc0dwaFIzN1pkOUExYUZhYjNDMFhUcndfTFNMZXBmbjg?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-     "summary": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.",
-     "time": "2026-12-31T18:26:35+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Cointelegraph",
-       "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRE1DYXRzc25jM3o4V21WbDdZS2R5TXJEMVdiOURYbldCMFhvbS1YbmU5bXdCbkVuX01iSnBNVFBPcGgzZWdlM1dEYkhJd1NaLW1yX09zQkRFZWJhSmw3MkpfaXh0ck9EcUJnajJjX2c3WVBhLVZqSzdESnBsX1JpX1FZSmhVbmpJUGJLU0xYcGZhU3poR21DRHhHWEF6cmlfTnJFU2J5SDViZVBaS2Ftaw?oc=5"
-      },
-      {
-       "name": "FinanceFeeds",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFVoeTA0YUE1cHU1bWxhSW1OQ3RVZ3B0eHhiaGVWZmpWNVlPNlNMUV9NaS1FMURnUmRpOVFOdHdpZy1OWS1jTWd5VTZYM2xsSndHejBuTUM4bVlpVlFTR1plTmZkdElNWVZCSHgzUzNrdEpfcnpZcE1ETGFmYW42SGRWX0hrZ1UzcGFsNGhWMVdSanowNFY2bg?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNDdTMEJSemJGc0p2RmRfWFl5UXJlN250cW94UERqSmVzVFJQa1ZzemxNd0FFcGcwUl9XQlFvOG5GdTdRRTJHTHhOM3hXdTdkTk5Rb3NtRUx6UmpnNEpLOXVoRkRjNUVIejZpdnM2UTNJMkNIcUlhLWpJUnBKajQtMHpURHhSYjRoUTBHSWhBQkZzLWVRVFM5alpWYkI2ZG1LZEgwRkNLYUxfckN3dWRNZU55UWJoaUJfVlNRandrYmpiMDAwcHZrdDRZUmljV25TajhKcXFrZHFzcVVZLXNHd0ZR?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Krypto-Aktien zur Mittagszeit in New York: Strategy-Plus schrumpft von 7 auf 3 Prozent, neun von 13 im Minus – wer folgt dem Bitcoin Kurs?",
-     "summary": "Berichtet von Investing.com Deutsch, AktienCheck.de.",
-     "time": "2026-12-31T18:21:12+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Investing.com Deutsch",
-       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxORW9rcHRQVTgzZ01JYWlMbnBIbHIzQnBBSGxVT3YwbzllX2JMbUJBemRxUDJqV0FQSWRNM1pLb1FhTXhmWUNmdmlCS19rbTQ4Z0FmR0VWcWdnRF94N2R6ZVNFZnFsQzZ5N0w5d3JQUU56TDBnSVptX2dCai1FRnZwNktqNlYzQy02Z0tfUGR6eGVjX25Kak11QU5sVUROcmdHYTRONVpNVFpaTlI5NnFsSS1yRlNFc3BKWVl4VFZHQTFJQ1phMmlwRHdyanVVbGc5bWhJV2VpaWlGbXpLVHpUb29oZw?oc=5"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYXlwMmxXZGRVbWd2WmRaMUZqR2dvZTV1NEVhYzV1LVlTX3VzSkdLU29XRzlqa0gzd3hsNG5aMTg2NjV4OEw0WWVWMXhEaFlyOUJWRUZIUU1MLTk4aWNYdy0xY0l0QXctTnhpamRCeHF5d3B5ckRobHN5YXNMVkhtY3JHWmNadklXbm8tVTJMUEV0eERJSm81VFBmSnN6WHhyT2JnekJsbkFSbGVS?oc=5"
       }
      ],
      "verified": true
@@ -177,6 +180,23 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Zwei Rekordserien senden ein wichtiges Signal für den Bitcoin-Kurs im Jahr 2027",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
+     "time": "2026-12-31T16:04:01+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjNlTmNkbFppcXN4STFzQXB2ZkNVdXNCVVpOSThRU1FQTV9NYXFXcEJQcng0SkUyWHFGLVlKQmJKUlJCNFExdl8wakl2dnhKOC1zaUFibnFHcURtUzJJS3VlZUlpQ1NvTWxwekFYdTI1RWpjcTdEOXpQcHdYU2d0anBEMVdzT3hnWDVscTFIRndYdw?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXa2IxQ2JWMnlrczRIR0lQTWtJOFpzbzMxV3lJSm1OSlk5UjB2ZFc4ekdRV1VBdEpVUWs1d3NISV9lM2I5bE5nellzNDdCR1FVZ0k4Q0tzT3R2eW84UDF1eEJrOTV4cW8zejBRMWNrakM2aWs?oc=5"
+      }
+     ],
+     "verified": true
     },
     {
      "title": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
@@ -338,21 +358,18 @@
      "verified": true
     },
     {
-     "title": "Kurs des iShares NASDAQ 100 ETF macht Boden gut",
-     "summary": "Berichtet von CoinMarketCap, Finanzen.net.",
-     "time": "2026-12-30T09:39:03+01:00",
-     "importance": "medium",
+     "title": "Bis zu 29 Prozent Rendite: Das sind die fünf stärksten Dividenden-ETF-Schwergewichte 2026",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-31T20:15:06+01:00",
+     "importance": "low",
      "sources": [
       {
-       "name": "CoinMarketCap",
-       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXRBX3NNM3o5bXFsQjRRV1lFZE8xY0VxT2E4LTVxNUJualhLR051dGhpdGRjRmxTbVhzUTM2VG5YbDFvLXdSSUw1QUJSOUxoaVRCYldUdTg2VUVhcUJ5cUxlMGFIXzBNWExjaG5rbFlmMjdDUXpIMkU2ZEc1VTlfUENKZlU5cUJ2TWc?oc=5"
-      },
-      {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMEtyaWw0T3l0ak92QXhPQTY1ckR4VU5EZTl0aVNMLXhobElvMXp1ckN1OXBVQlJoSmZoOWpabnNXTkRCOUlLbEpTWTQzak9UNjIzeTdkQV9GMHhYaWUxTXNFbkh5bWRNci0zVHdnejR1bktEc3pXREdpTHNJMklTMXVMQ0JHaTFQRU5sdG42V3dUTlVjb2NMMkNn?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQkczeXl3SFNET1o4ZEpfOFRCRklobVlyX2pmYmlyQlNBMEI5a2k0dFZfa05EaEhTd2xzZGlvRUc1cVJTRkIwSmlzUG5NWF90YWRPcmhDbVpZN1VjMjJjalhudFNHaENXTFpzcGVMQkhEdDl2MEpPMGFaRUxLTm9aaWVvaDRPMGYxR0RMQWtfM0dYa29kcHNIWmNOMEoxVFE5cmcyRlVFbVZIV1ozanpaOGpreDJwUHVBU0xsWGNqelRzY0RGMkI5dWNQRXNFeFJvTGYtQnZSQTczZjVnRlVZV2xIVURNSnIxWEdiUGRHZjBhaDFYMklhbXI3aw?oc=5"
       }
      ],
-     "verified": true
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "ETF-Abflüsse stellen die Stabilität von Ethereum infrage, während Händler Risikobereitschaft und Liquidität bewerten",
@@ -371,7 +388,7 @@
     {
      "title": "ETF Compass 2027: 21 Anlageideen für Ihr ETF-Portfolio",
      "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-31T18:25:11+01:00",
+     "time": "2026-12-31T18:55:24+01:00",
      "importance": "low",
      "sources": [
       {
@@ -397,20 +414,6 @@
      "singleSource": true
     },
     {
-     "title": "Bis zu 29 Prozent Rendite: Das sind die fünf stärksten Dividenden-ETF-Schwergewichte 2026",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-31T16:15:07+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNQkczeXl3SFNET1o4ZEpfOFRCRklobVlyX2pmYmlyQlNBMEI5a2k0dFZfa05EaEhTd2xzZGlvRUc1cVJTRkIwSmlzUG5NWF90YWRPcmhDbVpZN1VjMjJjalhudFNHaENXTFpzcGVMQkhEdDl2MEpPMGFaRUxLTm9aaWVvaDRPMGYxR0RMQWtfM0dYa29kcHNIWmNOMEoxVFE5cmcyRlVFbVZIV1ozanpaOGpreDJwUHVBU0xsWGNqelRzY0RGMkI5dWNQRXNFeFJvTGYtQnZSQTczZjVnRlVZV2xIVURNSnIxWEdiUGRHZjBhaDFYMklhbXI3aw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "Investoren trennen sich vermehrt von iShares MSCI World ETF",
      "summary": "Meldung von Finanzen.net.",
      "time": "2026-12-31T16:15:03+01:00",
@@ -419,6 +422,20 @@
       {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQjl1OGx4Zi1IRlNuSU9IYU83QWRuTXQwdUZxVjdKc2gteHhfRzN6ZmF2dEhBWXg1Z2dOenVSeEJSXzVoZG92eTM1ajkyTFlpcm4xcHVBRGUzcFhxTFpyRHZrbUNfSTlPcEE2REc2bjNLcTB5TGtpSV9kV3Y0dndFVXcyeUswOGdONl9uME5DWEYtcUFPRXVZc3dSdXc?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Vanguard S&P 500 ETF billiger",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-31T16:14:58+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY2Y4NWN4d1RiajdiWUcwOU1mV2wya2dUODg5NzZWUy1VandXYXNic19qbUdpbEgxRnVacnVSd2hKYkh1YjlWYnVfejYyRzJrQzlMU09KTEZNYmE5ejRmRHJZQ0xkOUZkMy1FT1NYVDZkdWVZNTV1ZTZQRldZdnFId2xCbnF6SzRVaVU3eE40d2Q3aHhoV0Mw?oc=5"
       }
      ],
      "verified": false,
@@ -885,24 +902,7 @@
       },
       {
        "name": "mobiFlip",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBob2hGQ1FUb09yVlRyWE9sVlY5QzMwUzNsVkFZbXl5Q19IamxZNjJoZl90QmJNU0R5X19pbE5hWE1NdnQ1Q0Z5RkR6dWNhQ0lJaUpwUWZVV2J5c0F4bGdhUGxkV3dJdDlKajVOUnFFMGllbUYtV2tpdkZvY1k?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Game UI Database: Sechs Jahre Arbeit mit KI kopiert? Schöpfer attackiert OpenGame -",
-     "summary": "Berichtet von Eurogamer.de, PLAY3.DE.",
-     "time": "2026-12-31T16:59:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Eurogamer.de",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5xQl9ZS09yY1pVYkRmNkhfSWpSWGE0ajd5ZjJvenFlSFd5N1J3cHoyLUMycFExNTYxRGYwekVmd2hlQUYzejZfbVdLdTFCZUtGMVdBVmRrbE9jTFFiUnB1LUJyckszUGppNzRuOE1sSmRZeUE?oc=5"
-      },
-      {
-       "name": "PLAY3.DE",
-       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOXVpU3RFMDQ1cm90c1NuMWdyc2J3ZVEwamRZZ2dqTHhQamhodXhadzRibFJWU1VFSXBkV0ZBbmVRZ0tTTGxISnF4LTlFZEpscXVQdHRGd00zdkNGRWRRWEd2WEJZSHFHVkV0YTQtSjdwbDAyTDFySlBFOUJRNFlQdTA1WnRZck5va1J3WmFtLXVkajM5cl9FQmctSHlaNWd1d3I3eXc5RzNLajZ2UV9KRzEwMA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBob2hGQ1FUb09yVlRyWE9sVlY5QzMwUzNsVkFZbXl5Q19IamxZNjJoZl90QmJNU0R5X19pbE5hWE1NdnQ1Q0Z5RkR6dWNhQ0lJaUpwUWZVV2J5c0F4bGdhUGxkV3dJdDlKajVOUnFFMGllbUYtV2tpdkZvY1nSAYIBQVVfeXFMTnlMVWU5SnV4c1VmZ2swQWliS29YclZSRDhyMVRQRjU1RWZneWlOV2dnbUY5cmx4UlozTXFrNmo4SjlldllicGhXMG85elVRRjIwa2ViNmQ2WEZ3MFlhVkUwc3g0LVNST3l2cXhqeWRjOHRHUWlMYkZ3WVV6b1QwV0EtZw?oc=5"
       }
      ],
      "verified": true
@@ -957,6 +957,34 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "AI is coming up with math that even experts find strange",
+     "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+     "time": "2026-12-31T20:27:58+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+     "summary": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+     "time": "2026-12-31T19:30:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "TechCrunch",
+       "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "„Grief-Tech“ auf dem 40C3: Geschäft mit der Trauer und seine Risiken",
@@ -1027,20 +1055,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "40C3-Einblick: Wie Datenhändler Bürger durchleuchten",
-     "summary": "Auf dem 40C3 beleuchtet Kim Albrecht die Praktiken von Daten-Brokern wie Oracle und Acxiom – und deren drohende Rolle beim KI-Training.",
-     "time": "2026-12-30T16:30:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/40C3-Wie-Daten-Broker-unser-Ich-vermessen-11573441.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1063,7 +1077,7 @@
     {
      "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
      "summary": "Kanzler Friedrich Merz bittet in seiner Neujahrsansprache um Verständnis für das schleppende Reformtempo. Laut vorab verbreitetem Redetext sagt er: »Seien wir geduldig, wenn die Demokratie Zeit braucht.«",
-     "time": "2026-12-31T19:36:28+01:00",
+     "time": "2026-12-31T20:18:45+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1083,6 +1097,10 @@
        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaVXVUZGtkZ3RTc3RpX3VLemJYSXA3cjhPbkZtZkZnRWpnNXVMcWRLSHpLN2hkYlhuLVRvbldkUjVtZEc4WE5qN285UnNjUnZjbUkxVE01QVg3Ni1EajZhS2R2S2pvbGs3YkhsYUFB?oc=5"
       },
       {
+       "name": "Berliner Morgenpost",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNGEtY0xBeG9PcXJTcEJRamhjdE0tMEVKRzZ3cnpHc0ZtQkpoR1FZT0E4WWZWSmozWGloMVpldTRXdHZYT2tOazRKLTAxUHVaNjViT3dCMHI0LVZuUmhZQzI3c20tTHZPVHJ1a3JCclRSX3VmdmczcUs3M2lRUDRYb1lvU0RDdkctMFc4RVkxNzJGQjhTWGllbWF6TFRXa2M4Q2p0NV9NRHJhY1R6N29jNkNlblF5bUJyUXdmSzM3Q3B0SVBxcnd6bEpQaFpIdlY4?oc=5"
+      },
+      {
        "name": "Handelsblatt",
        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQZFl6UloyaFJOYnRWSGlhMm9VczRFMTBhOHJTQ2JCX1JRS0I5RDJUZFppZnpILXl4d3VKMEc1ZDBiRDJKSWJ2STgwd3BnUDlHNFFuaVcxNDRaZUloNm84eWFwYVVkQUdZQ3lORGhIbFljX0lURTd5dFZMTTU0T3dHbVZkemZLZXNyaDJNR1VKTHpNLVZwMTZBZEdNSkNMZDQ2LThoTVNXb1BuT0NJQTdNQllCY0lSa1QyN3IzM0c5OUJJNDVRcUlmUmIwTmlpLVEwVFNNVmpn?oc=5"
       },
@@ -1095,73 +1113,16 @@
        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPT1dic0R5VVdua0o0RjU5eHdnckVKdjVCOFFWZzhWVDhxMmFQeUF6UkVyYmR5eEluRGxUckpGanNrVnROSzRUVFl1UEZzaVNka01xR0pBa0VTbnhTYnpJd2Z5WEFWb1lSb3JqSVVoeXV2SFlkdUo3WElGYk0tQnE1cVJyMzRHV1R4dXBGVnAxSnR2OEZPZEd4Sy1rUnhzSlVwZWNhV20wTzN0MnBEM1BobUpZZ3F3dw?oc=5"
       },
       {
-       "name": "SPIEGEL",
-       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss"
-      },
-      {
-       "name": "Joyn",
-       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjRuTHNzb3ltWGRwaDVhUGVzcGcxMTYwa3JqQXdySUtMRjhGSE5RRWpkaXd6Z2YzT2IxdEdEM2RaUi1fSkpPNGlNbWtkYmJfTk1kQWRWZkh3WV9fOHNRY2lXa3NjVS1vS1ljU2p0QmVCRl95MFQ3WmJNY3QzNV94UGtB?oc=5"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNNmRidkcyRFNRUmNHNFdtY2o3VnlzdFpXQlc0WWpJNlFXb0pPSHJnU0ZqNm1rcGg1eDV6TnV4REJTaXA3eEJ3d0NkQnJKcEJsTVBESkEwZzY2NFNhb2xLZVl6aWhFZG1CRXd3UTY3VFZ0N1YzOWh2RnRxVGhGSGV3Y2ZYWW0wek9xVC1nc2o3MnRSdVNHNXZHMElaRFl2Z2llMzdxaUxDOUdoTEtXQkJESXJSdldiZGN3ODliTlpBZXJtOGEyamhIQzQ4Qi04eGFQMlhqMFdFVUQ4eGpiNHNTTmF2ejZYMHpfcDJ4dzNn?oc=5"
-      },
-      {
-       "name": "BZ Berlin",
-       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0llNFotWkhWeXhpamtDcWZlcVpkQ01BQkRxR3FQSUlrTHlMaUkzTy0xdVpJSTRFTnpoRElRZERhc2NabTNUSF9LMXRvaThERWZnWEVfQXpfTS1yVHhiQW94enllSFRrTDg1dlNtTnBRdEZ3bXl1M19XWERZTS14OEp6aVBMRE5SYm9HcDU4QVZ1dU1hcmdDdVIzTnBHSHBNZ3ZmYmZwNm45NXFUcENjV2tsV3dPMTJSTTV5V0ZfRXk?oc=5"
-      },
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRlE2bEViUUtKbzdSSXBDTjZ3ZmpNOXJZbmVnZl9pRkQ3dHZDN0t4d3lJb1g2eEVlWFpyVGZMWVJsVHpwSldxY1JJLWJObmF2ellvTEhsd3JGWXZPTTFkMFlFU3VlMFlmUjNwWGFXT3NJZWpCUlc4Qi1od1pmNUJLNmFRWFhha1V6TFBKUFZXeTVWMG5HaHpsR3Q0OHh2cDNsdk9CZ0FnYzNSelI3QmRLdGlZRDV2OXlhZVY1ZFdB?oc=5"
-      },
-      {
-       "name": "Yahoo Nachrichten",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWW9BbDFKb0wxcV9zdk05M3lZS1ZBQjJidHlqUE1xby1LeVNzWXZTZWwyNFB3bUpCT2hUbzRtZTJPd1FLakdoMjlEUXNVSnVBSGpXY2tCZk9DNURPYUVzUi1QY2xnYmxHMHB4T2RTVTVIVWZVejUzdUt6ZFRnQXF1cm5VeUEtNFh1cFdITjQ2THo1YU00VkdBSXp3ejg?oc=5"
-      },
-      {
-       "name": "Berliner Morgenpost",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNFlkTUNCTU0yVDYwbXc4VFlMbDc2WUZxZm1pT05vX2NXWXdzRmpmT1N6Mkp4Q0JOTzc3bnZDMHFwV1N4UGltbHpwRG42UkM4SUpFd1ZXOVl2Wk1GTEZYQVJQOW9qcDVtWENxcWxaWkJ0Ry1HWEJyZEN6eTlWai1WZjhsY2U4YlJ5Z0s0UXVqdmhvVmMtcUZWbmlmVlJObXVtMURaS1VHSnp0bi0xa1BJa1hqVWhjMjRab0U5dmNNcmZQZzFyUm9j?oc=5"
-      },
-      {
-       "name": "Hasepost",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFORE1wRGVteU43bHg2NFFEYlptTmZXelU1cWdnOC1BUUZ1YzIyeUVlVjRkcDFjZjZOaTJGRnBCdTZ0LTZoVE5sUWZNRmVjU3dNak5qOU4wZDJCOEdOLTFhUGlLNzdfbnZPSk5fQUdXclNZYnB1c2VoaXZIV2FHRUx5VHhPNFVqVjhBNlpHOHpzdw?oc=5"
-      },
-      {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVGxEaUpJOFAySldJLVk3bERTNmpscGNfWWRpQVFVTUk1TzJ5VEkzSTdtQUFvNU5mcElEUXUyVmhfYi03OUdTblVPYVB2QzVJTF9PMDJ3NmdYYzNHTmdOWldWVGQyanZFNERIcG1ZVGFmcFpHQk96bTZxQzZNTk5BN05aaF9WdlNOYk1QSFhZVXkzcDlCeGdoelpzWVFodnhIcmtvbWRB?oc=5"
-      },
-      {
-       "name": "Mittelstand Nachrichten",
-       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXpjQ3UxX3Z5ejB0Y2JhV3dJNWRYNFkyZ3dWWTA2emlOQ1B4OWtnZlJwQldmbTRZeDhKaXRMeGI0Vmo2Rjg4c21jTFdDNms5bzBhS1dXVVVXVFlyYktjYlVBRUVNOUFEZk5kZ0pxdnVmNWNCbDAxU3NtaFllTE5GaktpejlOZ3ZhQkctWjRRVWN1dHFHU0R2ME1aQnlZTjJyelJPelNQSDNLOEZIdFFrbVRsQm5RZGd0bXc?oc=5"
-      },
-      {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNak9NUDZqa3Z0bzFqNThBTkNvdVdHazk5dWtFT3N3S284c01XZHk0NVFiMW55Qk9Oc0ZEa1o1NFBkajRpalpHQmktcTU4Tzh4OHdDcFMyYU1IaVBSWGJuT0t6LWo0Wm05R1ktUEtoMXhrU3dhOVFMS1ZSYy05X2Y3TThqT2Q1c1ZUZzVGMVp6bU9ybzlnSzlhMGxJTlBQVDVE?oc=5"
-      },
-      {
-       "name": "WDR",
-       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbm5wTnNGMS1DdE9yN18xUDFaajJPWk1uOXN1aXFlTDFhbTdyVmdBUWNGcU9nWHJLRkhCSGUzVTI3WVJOZU5ycERudTRlWGtWWHFYaTlKazJ4N21hYTRsUmxGcTZOb18xZFhpdzcwQ1Vtd3UzenduLVMzTmpwT2xvVGFPYlhqN21qeGRFZWxsYkpXUmFrQnI1LTZnXzF5Mm9FLXpZSFhqVTk1R1JqZTUtakRhZTRQWDNQa0JsLUxZUEwwcFAyVEJfZ3hXVG3SAcsBQVVfeXFMTzR6QmJIbmhHa1UyU3NxTjkxMHcxOHc1X0RwZG9sOVA0cVV2djFJQjJaNzNlZjRXT1FwQmpsaGUwaVd3UXlzRFFxalNVMEpBMmRRNEgzRGIwX2dFeVdrWDF2bmV0b1ZBWXJ0bHJBd1pwNjE5MjA3NGpYSmZFNS1kOHFCM0VYaEFKS1dDc1l2X0hiTXFrYVllZXpwQUEzZ3NRVWc0dW9RYXMzT3BZNFUyZ05kLVNmSGFscW1IMFVtQ0Y2QnJtc3RySmU0czA?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
-     "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
-     "time": "2026-12-31T19:15:18+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Berliner Morgenpost",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNGEtY0xBeG9PcXJTcEJRamhjdE0tMEVKRzZ3cnpHc0ZtQkpoR1FZT0E4WWZWSmozWGloMVpldTRXdHZYT2tOazRKLTAxUHVaNjViT3dCMHI0LVZuUmhZQzI3c20tTHZPVHJ1a3JCclRSX3VmdmczcUs3M2lRUDRYb1lvU0RDdkctMFc4RVkxNzJGQjhTWGllbWF6TFRXa2M4Q2p0NV9NRHJhY1R6N29jNkNlblF5bUJyUXdmSzM3Q3B0SVBxcnd6bEpQaFpIdlY4?oc=5"
-      },
-      {
        "name": "WELT",
        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNN3dUaDE0a25sMmZHWVlmR25tMGtFcms3RmhYSnhBanRfcDhGRkZHR1hfSV9UTndIUjRtTkRybUlpVWtWaGVkdUlSVEtoSks2MFlDTks4cHd1d25OUzBYV1A2T0YyRWREZDBzcWEyLTc4TWlWbk00OVdyUWlvNnVXem45VFJaR01mbGxQVFp4QkwtVE53Z09QeHJxV3d1U0Fwa3JJQlpDNzBrdVNZS3lSSGJjclB5Z3pMdnAxSUFDcy13VHc0aHZwS1ZlVUJCRVV6N3hCLW5PaEdSblJIMG8taVJpZUxfWVFiYzVTVDhtUlJJSFF5NGlycGlKWkRHTzhRNGFaZWF3?oc=5"
       },
       {
        "name": "RND.de",
        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRHlXLUdCNmVmODM1dzVWOVI0NnhOejI5MDhWN2daenRuSW04S2NJTllEdVJWbmwxU0hQMDhPVVNxR3RTa3pjUWx5dTM5RXRsbXVqMFA5ZGV5QWc5Qk82RC1iMkVyM01DblpPMjVCcEZSN1c1YzVjbS1tNFZNcTRlTGZMcG9KYTBpNFZCcGFKMmZBWFJRZWxtcTZxN1FJR3BGaG1fSF82d1AzYmJZZlE?oc=5"
+      },
+      {
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-fordert-in-neujahrsansprache-geduld-kompromissbereitschaft-und-ausdauer-a-d30f5917-8bf3-4462-84f2-04f03fccf362#ref=rss"
       },
       {
        "name": "SZ.de",
@@ -1172,8 +1133,16 @@
        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaUxkQVB3UjZmRTZSOVNNeXNyOFJEbXpIZENha01HZlMyZE9TTzlwQXk5YnRBSENrczRPVHR2SkYzclJaZjBhSWw0UDc3d0VOTmJ1NHdYOFI2Y0JrR2dSemw2ZEthZGVBOUpkcVlOa3BsUDFLb2tUcTZEdE9sM1BPbUdWMWxtbEJGb2FsWElkbWZJckVrSEZPZW5ZekVndEJqUHdQS3BR?oc=5"
       },
       {
+       "name": "Joyn",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjRuTHNzb3ltWGRwaDVhUGVzcGcxMTYwa3JqQXdySUtMRjhGSE5RRWpkaXd6Z2YzT2IxdEdEM2RaUi1fSkpPNGlNbWtkYmJfTk1kQWRWZkh3WV9fOHNRY2lXa3NjVS1vS1ljU2p0QmVCRl95MFQ3WmJNY3QzNV94UGtB?oc=5"
+      },
+      {
        "name": "Yahoo Nachrichten",
        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVmRpeHZvVmFTR3V6VTN4LXh0ZWJpTElCOWRiU1A0d01fNU5IZEFoTzVlM2lkcnQ4b2NxbkhMd1BVQUNrNHdwMTBkamIxLWJtbnNSaDJwd3FvY0g4MkFXc0d2MXNzd0JIczZnVUNwdHlPV3RhZER4R3Z2WEMweDhzd1dUSmlkTGNhZDJDLTNPS3dGbE45TFpWZlUyWFRfbm9HeFNNQw?oc=5"
+      },
+      {
+       "name": "BZ Berlin",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0llNFotWkhWeXhpamtDcWZlcVpkQ01BQkRxR3FQSUlrTHlMaUkzTy0xdVpJSTRFTnpoRElRZERhc2NabTNUSF9LMXRvaThERWZnWEVfQXpfTS1yVHhiQW94enllSFRrTDg1dlNtTnBRdEZ3bXl1M19XWERZTS14OEp6aVBMRE5SYm9HcDU4QVZ1dU1hcmdDdVIzTnBHSHBNZ3ZmYmZwNm45NXFUcENjV2tsV3dPMTJSTTV5V0ZfRXk?oc=5"
       },
       {
        "name": "Nacionale",
@@ -1192,20 +1161,41 @@
        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNZVlzZy14aVBkekUxNWhoQXhQbW4yWmQwYU5IWXlLR3RwcUg1Q3NTTDNTSkh4cUFNNnltbXNwMy1BbkV3X0ZrNmJfWEIyR044Y2c4N2dPN1ZzNjQ3WU1WT2RnYkEtUngwUWxzcVdfN2QyUk1ONS1HcFNQR2g3MEItaDEyV0JKbmtKV3NHNzh1YWxhLW5iSjdFU0FrZ2hhd1ZxVHJhZm51R2gzZmN1S2tSLUlfYmhqYUJBbHdtWnJRSkVoMGQyaHNWTkszVFlfS1lMY1M1ZDhzTHotZ053elZEeGNjaw?oc=5"
       },
       {
+       "name": "Hasepost",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFORE1wRGVteU43bHg2NFFEYlptTmZXelU1cWdnOC1BUUZ1YzIyeUVlVjRkcDFjZjZOaTJGRnBCdTZ0LTZoVE5sUWZNRmVjU3dNak5qOU4wZDJCOEdOLTFhUGlLNzdfbnZPSk5fQUdXclNZYnB1c2VoaXZIV2FHRUx5VHhPNFVqVjhBNlpHOHpzdw?oc=5"
+      },
+      {
        "name": "MDR.de",
        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQYmZWWGg5M2JBQ1RBTWZnelRJZkJjcEctMW9TbXYwU0xWWVZidzQwR1B0MDVoVU9RblF3UWtwUGd6QzBRUTl3UjRnejNzNzRvcmNaR2RsTTM4TFhiQV83bHNRbmlfU2pnQk5KM25mY29HVWY5bThZX0RMOUNyVUtocTRaQW5EaHd1aDRHaXZvWkRUWVdobkgtd3Z3QU1UYXpHZjVMWlBMRDFpQjNmQ2dEV0xKWTdRSVV1Znk5TFZJaUc1Zw?oc=5"
       },
       {
+       "name": "Mittelstand Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYXpjQ3UxX3Z5ejB0Y2JhV3dJNWRYNFkyZ3dWWTA2emlOQ1B4OWtnZlJwQldmbTRZeDhKaXRMeGI0Vmo2Rjg4c21jTFdDNms5bzBhS1dXVVVXVFlyYktjYlVBRUVNOUFEZk5kZ0pxdnVmNWNCbDAxU3NtaFllTE5GaktpejlOZ3ZhQkctWjRRVWN1dHFHU0R2ME1aQnlZTjJyelJPelNQSDNLOEZIdFFrbVRsQm5RZGd0bXc?oc=5"
+      },
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNak9NUDZqa3Z0bzFqNThBTkNvdVdHazk5dWtFT3N3S284c01XZHk0NVFiMW55Qk9Oc0ZEa1o1NFBkajRpalpHQmktcTU4Tzh4OHdDcFMyYU1IaVBSWGJuT0t6LWo0Wm05R1ktUEtoMXhrU3dhOVFMS1ZSYy05X2Y3TThqT2Q1c1ZUZzVGMVp6bU9ybzlnSzlhMGxJTlBQVDVE?oc=5"
+      },
+      {
+       "name": "dubisthalle",
+       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUDJBSldjbl9oRllSWlJJeTdpWUdVWXhrYzB4XzNwMVliQWJyOV9fc1c1OEU2YVE5WnBHR0pjdGhFajRSZHpuVWNmUkYxUk9JWnRXdjA3STJvR3I3bzRiN1h2amFQTVZIak9wQzA1bHdreXd6QS02dGIxVHhycTI1bTJVRGl3OHdoWWs5VTVnVVN5dGFqRlhKRUs4OFBZX3ZsWE1IV093NjdqUXpzeU01SnF6cEx1b0k1M0FyOUJXUlpPM3NaTGlIam9oQkpkbWxOeW82YzN3VE9vNTAwdzZTdHJESERoeEVwM3Q0?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
+     "summary": "Berichtet von n-tv.de, Joyn, Deutschlandfunk.",
+     "time": "2026-12-31T19:15:18+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOMkJIY0NrVWNYZTBYRkYzcWR4RWlxRFktb2ZfLUJPelJyUUZpdnpNM3hGeF9md2V2Vnd6aG1PWVZNMmhsd1hpYzdVSEdJRTd2TFNSN05VNUVLZDJLNFlSTXpnZ3dZenZQazlSYjUxMnkyOWVDWXdXc2pBbXVIUzNwdE1zdEU1OHF6dGN6TWx4Y2NYR2I2Q2QxeG43SndmM3BCVWlXcEhLZFE0SmpKR0E?oc=5"
+      },
+      {
        "name": "Joyn",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVHJ4Sl9yeEJqU08zdDA2NnhhYWFWQm9sbkw5bnBMU0tLOV9TTGlIRzMtMm9BcEk2Yy1iUTkyc1pPS2k4Nk9DR1pyQTFlbklOckJwbC03SW5fNktjcTNNZTVwTTNzbkJ0cGtoRF85RlVMbDFPUkttcGw0Y3lYOE1NZGY4by14cVU3N2lsQklrT0J5U3lPdnBDdWVNUTNwLVJzZm1aTnpTMUM1MWJmSUdF?oc=5"
-      },
-      {
-       "name": "tagesschau.de",
-       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BRXQ1TzNFdTRValkzMjZnNmRpUmVEOWEzaGVDUktFaDJvdG82ZXBEbTloZ19lTDgtV2o5OHZXbUUzcFlMNzNUNVJjYUVDa21tOEwzb0xuZW5EOHhIbV9Z?oc=5"
-      },
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXJRd3hvOWxQSkxfcHl5b19MYnlwTjhhZy1YSmZZR0Zmb1pYUlN6bW5XNXRsOFB1Z2RhQzMwY19XUWJxaTVWQUJER0RqWVVBSVA2c2hnalhwSVlCdEF4OUlWbm1UNGRoSVBONzlTNXFsYjItQmtnMXl2YXZZX3ZoUTZIVEp1bVBOSVFGXzFoOG1EZXdmMmc?oc=5"
       },
       {
        "name": "Deutschlandfunk",
@@ -1287,26 +1277,9 @@
      "verified": true
     },
     {
-     "title": "„Seien wir geduldig, wenn die Demokratie Zeit braucht“",
-     "summary": "Berichtet von BILD, SZ.de.",
-     "time": "2026-12-31T00:11:01+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "BILD",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEw0bEhXal8tbllUZkhHREdsYVdEZWdFSGItd1F4eG5qVkJ0cUlqOHJwSnNwN19Gd3ZKUXc0bl9idDM1MmlOMWdfYjdOekVlbDVFamNvazlvZVUzODBXQmYtSWVtQlMyMUQxSW9ieXFKX3NSU2dDRjFEc0dKaGFNNDZVOTVTV1VHRUR1aTFkQmw1d3NQSGRmNkFZSWhfSjZQTWJ4cWp1UVNVNkhoSXNWczFhTzZ3aFI4UV9obnRpQQ?oc=5"
-      },
-      {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVFVenBVQUs1WnlFTWo3MHBma1k2SEpTeExtN1c0WW5SYW1ud0k5elMtOEZDTjhZVEVFU1JvVkUtYlZpWXl3eTc5Ny1STUxfVjk2MzhtbEdLUGhQd2lBXzN2OUcwcU1EZGdPVVkwMXVJQ0k2NnhtWWpiSnN2eVVfLTh2SXFtcVh5dmJDdEhmMEJkQQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Kuba: Bundesregierung sieht keine völkerrechtliche Grundlage für US-Angriff auf Kuba",
      "summary": "Die Bundesregierung war zunächst zögerlich mit Kritik am US-Angriff auf Kuba. Nun distanziert sich Deutschland stärker und fordert alle Beteiligten auf, das Völkerrecht zu achten.",
-     "time": "2026-12-30T22:53:02+01:00",
+     "time": "2026-12-31T11:56:40+01:00",
      "importance": "medium",
      "sources": [
       {
@@ -1323,7 +1296,24 @@
       },
       {
        "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcVJ3ZXdnWWlPZXdVc2ZhRm1ZcXV2NWw2UTVNUVZXOU43S0tmRXlpeW1xNExPa3N5TUhaVG8xNEtSOGxfTHF4eU4xYUdQYUNBRWlJRGJNRHJsYkhVZ1FkdU53eGFiNWEyTEd1bERxVnczc1BHRzlzbHBnOFBWZnpRQndKSGNFTTZTVWhFdEdKekxicFdVMGhmbnR0QkVQWF9kYUJVLUhjQmhISlJLeS1NVVQ4Q2VoQ3hJNGFEcXgwQWN0NHg2UFphdg?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTFIM0tLTHplT3czenpuWU9uNUtPS1A1aFFoalNBekNUU1ctRXFYUTBUc1RKYnI3Z3N1TmN6eG4zWE85TjFNdGpveHJTREgwanBvdHV4QTdTVHZTeXg5ZDgxb3JnN3I5RG5vN1ZmSmxpbG5xM1FYUUxpNVJxLWVUZ3dHVGZOblNGNndjNVRFa0FIVUd6eFFWNXV1V0ZuRWFuREFBM1ZneHdlaGk4d09BczBSVV9UZGFvWElodWJxazBlR21JbTh0SQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "„Seien wir geduldig, wenn die Demokratie Zeit braucht“",
+     "summary": "Berichtet von BILD, SZ.de.",
+     "time": "2026-12-31T00:11:01+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "BILD",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTEw0bEhXal8tbllUZkhHREdsYVdEZWdFSGItd1F4eG5qVkJ0cUlqOHJwSnNwN19Gd3ZKUXc0bl9idDM1MmlOMWdfYjdOekVlbDVFamNvazlvZVUzODBXQmYtSWVtQlMyMUQxSW9ieXFKX3NSU2dDRjFEc0dKaGFNNDZVOTVTV1VHRUR1aTFkQmw1d3NQSGRmNkFZSWhfSjZQTWJ4cWp1UVNVNkhoSXNWczFhTzZ3aFI4UV9obnRpQQ?oc=5"
+      },
+      {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQOVFVenBVQUs1WnlFTWo3MHBma1k2SEpTeExtN1c0WW5SYW1ud0k5elMtOEZDTjhZVEVFU1JvVkUtYlZpWXl3eTc5Ny1STUxfVjk2MzhtbEdLUGhQd2lBXzN2OUcwcU1EZGdPVVkwMXVJQ0k2NnhtWWpiSnN2eVVfLTh2SXFtcVh5dmJDdEhmMEJkQQ?oc=5"
       }
      ],
      "verified": true
@@ -1346,6 +1336,34 @@
      "verified": true
     },
     {
+     "title": "Rüstungspolitik: Türkei fordert Zulassung für Auslieferung von US-Kampfjets",
+     "summary": "Weil die Türkei ein russisches S-400-Flugabwehrsystem besaß, erhielt es keine F-35-Kampfjets der USA. Nach der Abgabe des Systems fordert das Nato-Land eine Freigabe.",
+     "time": "2026-12-31T20:34:33+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/tuerkei-s-400-raketenabwehr-usa"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "US-Angriff auf Kuba: Kubas Militär zeigt nach US-Angriff Präsenz in Havanna",
+     "summary": "Der US-Angriff auf Kuba galt der Hauptstadt des Karibikstaats. Kubas Militär hat dort nun Soldaten und Militärfahrzeuge an strategischen Punkten positioniert.",
+     "time": "2026-12-31T20:23:59+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/us-angriffe-kuba-havanna-militaer-miguel-diaz-canel"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Vereinte Nationen: António Guterres nimmt Abschied als UN-Generalsekretär",
      "summary": "Der UN-Generalsekretär hat sich am letzten Tag seiner Amtszeit in einem Beitrag auf X verabschiedet. Er verlasse das Amt »ohne Illusionen über den Zustand unserer Welt«.",
      "time": "2026-12-31T18:40:14+01:00",
@@ -1354,20 +1372,6 @@
       {
        "name": "ZEIT ONLINE",
        "url": "https://www.zeit.de/politik/ausland/2026-12/antonio-guterres-un-generalsekretaer-vereinte-nationen-gxe"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Manuel Cuesta Morúa: Führender kubanischer Oppositioneller Cuesta wieder freigelassen",
-     "summary": "Nach Angaben seiner Organisation wurde Manuel Cuesta Morúa aus einer Zelle in den Hausarrest entlassen. Seine Festnahme folgte kurz auf den Angriff der USA auf Kuba.",
-     "time": "2026-12-31T17:23:06+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/manuel-cuesta-morua-kuba-opposition-hausarrest-gxe"
       }
      ],
      "verified": false,
@@ -1548,28 +1552,28 @@
      "singleSource": true
     },
     {
-     "title": "Trump signs law targeting Chinese vehicle technology over US security fears",
-     "summary": "The new legislation expands restrictions on foreign involvement in the US auto industry, drawing criticism from Beijing.",
-     "time": "2026-12-31T19:20:35+01:00",
+     "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
+     "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
+     "time": "2026-12-31T20:25:01+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/12/31/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Cuba deploys military vehicle in Havana after US strike",
-     "summary": "Cuban soldiers and an armoured vehicle were seen in Havana’s Revolution Square after a US strike on a naval shipyard.",
-     "time": "2026-12-31T19:16:35+01:00",
+     "title": "Could the war in Sudan spread beyond its borders?",
+     "summary": "Tensions between Khartoum and Addis Ababa are surging.",
+     "time": "2026-12-31T20:24:50+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss"
+       "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss"
       }
      ],
      "verified": false,
