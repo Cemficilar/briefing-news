@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2026-12-31T09:30:28+01:00",
+ "generatedAt": "2026-12-31T10:29:03+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -17,12 +17,8 @@
      "importance": "high",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXpjS0VVR1FCNDRfaG9FWlRJY3QtdncxdlVtWnpjQmZIbkJFNk91cFNFYk1wUzBFYTdqNzh6dmQ3NDIwSTJEZTVRMkFuM0RVVDg1Mzh4bkRoWkRUMUFFQlpna3hwQTc4U0VWeXpHRWxybEJwTDV3RXZTVDJCT2VybEV0LWV2NnpoTUFKbno1Y242aGVBTklvdmNTYUk0ekhYQmJkcnRGd1FTMjBnYUVZRzhIaHlyR2c2SDlKdTVZNFhQbFRQdlYwdVBFZXUwd05CQjU0UEdR?oc=5"
-      },
-      {
        "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOd0l4Z01GUEMta1laZ3drVWVvVlJXSGtRdFpFLVYzZVZKQURzMEI1R0dYRjZnR2Q3SWVaQUppUTNLREVJcGZCT1NyVFM4RUlzQl9qc3VGMDlSbGlOMEtVVlQtVGVfU1V3NTJ0eDg2Q1BGR3REeVdYUWJMd29palQ4aXJ5dDhwS2lvSFNta0lfSTdJM1U2NHJxQ2FOQ2dPeElN?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcDdtZGNIaEc5R1Q0eGF2eVZFVjZSNlNMVUtLdENNeHFPa21Eek5objdNWTJKNHFjck0xRDVObGtqSmhiTGJFUDhVeWF2cUhNTTY5UUZ0ampWZDhTNEtOS21HLU51TURHRkh0LV92X0p2eW1CXzRONjdMTXlLYWRIemNUNzh1OUJyeE9jelVId0NuTjBjMjhEWTZ4a2doZVdTSnh3Sk5jLVQxMk5CM3ZyNA?oc=5"
       },
       {
        "name": "Cointelegraph",
@@ -33,8 +29,20 @@
        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeFRMcFh0aDhPbjYzS2VWR3hrZmswTmJ6OFd3Tm9SeFdLWk5fb2RibF9Lb0Z0a1NCazhZMWJXSVJmbTRDZlZRQ2FNaWttY25vb1BZYU9BdnRQeFQ5eUdmVXJrZ3pyVFhCTnQ0R09mbDNTMl9KaC1DVFVZMkxGUm03dDR0MnE5Y1dCUHJqWVFzQk8yTHlSMWhTTEVaVDRDZnJIeXBtNE9ZMWlDZjU3X0staEdaYkRWTWt4X1h6YzRuWEwtWERidjh6Vk9lU2VMSWlMYWgwcW9HdVN5WUZBUjIxSWxRekE?oc=5"
       },
       {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOLVRJa2x1Qk5XZXRHcGVSZFM0SEZyS2drdGttc0VzZURKMFpMYTFKZm1EckR0UndVMzZrcmFMekREYTFQckx2RXpWVklNZlRQclVwNi1JTlZTRjY0MUhXNlZpdUNCMGdUMGJhZ3R0RHJUV0IzVExHMHB6V1lNQlpCaDkwT082c1p3V1dFNk5PTW1FOUZG?oc=5"
+       "name": "shz",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdlFXeDhtaExxNktZaWpPTUpSYmkzN1pIUk9IRm01WVVwWFFPODZPLU51OE1FSW5RUFZUSFotRWZMQ2RRdG1NVDlnNm1wUW5aZ0NXdHZFMzFvQ1prcF9LWWlaQl9MbXFQZWtRQmFSM0dBUEF0dFM3ZmdJUlZOMVJfaVd0TlVralFqSzBUUHl1WDBWVWtTVTZMNmtGaC1taHZaNjFzOHZFdUhNQkNZcjcyeEpVUHVPSkEweFE?oc=5"
+      },
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONXVndjI4eFZrSzF0eEk1RTJBbzNWWG90VGJPd3BRUXk1cHdtT1dmaGZFd2ZtVjFzOHJDRzdQaHB1Z2FxRkVSYUZWREp2NE02N2VLSjJoMmpNZ0w0am5FeENKdE45bzBLZGI0ZzRYdkhLXzdQQmZoWjNjTHpDWkUyTVFtMFhiOTM0ZjBhM3p1SHVwWElVZFhUemlNWHFKaGpndlVvTFpPcEQtaU9MSWp3UkpNeHB2ZFRUd0E1YTZYWmV4T0xDU0d4dXA4ZTd0YW1H?oc=5"
+      },
+      {
+       "name": "upday News",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmU1c29tbnpaZUhraTVudzcyVGtCRzgxMkxWcGdwTllVWWIwdm5Qd1NfTVNCOFg1QlB2TGdOdlh4VEdTSjZ2ekpZNjhCU0JRUVA1WkhsR0RCb3ZlZ1lWaWozcGkxM2h3Y3N0M0pfaTRUNFFQSHB0dzExVGlQZGlsRmZCWmZMNjFnaW5XQzJkb1NHRkRmUFF4YnY4QUxqd1BvLVQ5SHNCRHNWVjVD?oc=5"
+      },
+      {
+       "name": "Handelsblatt",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQUjFGLXZIX1VMc0pfT1BwYXVLR1Z5RXBjT1d3clRaVDFBOWVBemk5Uk95RS1rVWNvRldoSUpwRjVTa3lETXdSaFdQVEljY0Z0UEt2NXhlTV9kUWh1THRBVUszcVNDVlZoZVBuaFZkY2IxSXZwSkdobDJiMDFaYkZLd3h6d1F2LWtObHUzb08waGxMRVU1Q1dTV3lnUzVtaXFudjBmSkd0Z19VLTdmU2hOUkFSZFpWSnc3UURudnZRd0VPNUx2dHFmdnNIY3EwWHBoLUFhZENnQQ?oc=5"
       },
       {
        "name": "Tages-Anzeiger",
@@ -46,7 +54,7 @@
     {
      "title": "Lernen Sie die drei größten Krypto-Gewinner 2026 kennen: Diese drei Coins stürzten am stärksten ab",
      "summary": "Berichtet von Anwalt.de, Finanzen.net, Cryptopolitan, tippinpoint.ch.",
-     "time": "2026-12-31T08:21:00+01:00",
+     "time": "2026-12-31T08:21:40+01:00",
      "importance": "high",
      "sources": [
       {
@@ -55,7 +63,7 @@
       },
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUGdBWmVYU3VPQUFCNWlwaFkzRTNkNjdsdEY2ckNqREx4RzJNV0lJanlQdThkcGRWVFVjZjRvdmJhaDRnbl9fRnMwc29QQnlrTHFwS2d2cmUwaTJTbGl3eWN5dk15OXQzUXJrWEw3Z2hlc0NjeE9zTXRNTi10THo4WDFLOA?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONzFYWVZoTXUzaFlhZ2pIeHN6VGNiU3FDcWZBUFNNNnpKclRKdktKMjhNbUpjd2NiS1BkUUlLNzZOTE5aLXlKa3BKcmRXT0NCYldHQ242d1NqZ05kZEYyVnByVTJ0VGVCNmR2LVQ5ZEREMFlHY00tejZUY29aWGN5WDdhRV82dzZCa3hndFYtVWo1Z3dUeHdoaV9jMDZBWGRrY0czdHk5Xy1KRmlOcVFsV2ZiNGJ4TDhtNTJvSUp6RzR0ZmZWZkhXRVQwYl81Ty16?oc=5"
       },
       {
        "name": "Cryptopolitan",
@@ -66,29 +74,29 @@
        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13T0xtT2xlMUI0eXo2dTVIQVN5WEF3eWNVel9LdnhycXRkbDVSTFZEMzU0UGc4bnhHZUFuY0pTYkFlNVZ1QnpmRVB0WWdsV1laR0V5MzExWkdVQjRxNWhzRDBHeWdIeTBLaFBKLVJBdw?oc=5"
       },
       {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9sOVplQXhrMHRnWDhTdTgzWU5OeF9aRExRaENiX1RvT0lOc0lCekhYdXhGNXFFUWVsSEtjUWJNUVJ5cUh5eU5NbTdPRHh0NDBvZFhzbmpXcE1waTlPWGJrNGZLWXFIZWc0YTNPSkVB?oc=5"
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEU0VkZuUzl2bExpd3N0SUhxTFB5bGdXa3o2VFpEMkZQSlFWZGx1M3dMYXZnczVPYl9VbmFLWENuSFpZVHdFV3o5UEFLVFdHYWdoTkVlMC10bWFucjFOYjJXbS1DTVBUdVAtb3VYMDAyVXVNVUZxcmFhZnFiQkUyVVhsQkZUdnpnTnNqWFdSZWtCZm1ac0ZDVXM2ZHVBTmVENkNZ?oc=5"
       }
      ],
      "verified": true
     },
     {
-     "title": "Bitcoin Kurs: 51.000 Dollar zu Silvester, Shorts für rund 350 Millionen liquidiert – hält der Ausbruch trotz Fed-Gegenwind?",
-     "summary": "Berichtet von TradingView, sharedeals.de, AktienCheck.de.",
-     "time": "2026-12-31T07:02:30+01:00",
+     "title": "Gerüchteküche auf X: Bitcoin aus der PlayStation 3?",
+     "summary": "Satoshi Nakamoto soll Bitcoin mit einer PlayStation 3 gemined haben. Was steckt hinter dem Gerücht und wie reich ist er wirklich? Source: BTC-ECHO BTC-ECHO",
+     "time": "2026-12-31T03:50:01+01:00",
      "importance": "high",
      "sources": [
       {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5lTkYwMTVINzlzSmNkT3JOcmJLeWhyelM1dkJQRWxmb3FVdElTS1VTbEJ3ZWx2eW5CeE9FdnkzS2hfczRwemNJSzNGYkJ4OEExVWV6bXBjcWlPbVFYUGxPd1NZcnNJeUpDa2tWNVNQVQ?oc=5"
+       "name": "Blocktrainer",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGRZV2FLOEFDcGxoNXpLS21lMkxiLTd0MFRvbTl4Z2pKTWU3VnNMeWVuTUV2d2dKcEdTYTBXcE5hQ1paODMza20yd0RMTGpWcnBwSHFUZjdpUWpUMTFLNllkbVU2ckpubGk5QTRITGtQbXNZek1rZ21OczZwMGlnWVp2MGx4VUdfaVJwZFZhMXFPSktNQnc?oc=5"
       },
       {
-       "name": "sharedeals.de",
-       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTmFvMUNTTzJvU2Z2WGE2TGc2TnloUmd5WTZQRVBLSnVtcjRjbUFkZ0JPREtjdkJ5bzZheEd1Qld2TGFOcjJMYzZ5T0xuMURrUVNjY0xCVmhYdldGektwcWN0eURGQ3had2w5el9yZDduZ3hfNHpNR0xhMHdYTDFTVW53dWpiaTJEUV8zUk5Yd0VqUQ?oc=5"
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/geruechtekueche-auf-x-bitcoin-aus-der-playstation-3-243238/"
       },
       {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRE1DYXRzc25jM3o4V21WbDdZS2R5TXJEMVdiOURYbldCMFhvbS1YbmU5bXdCbkVuX01iSnBNVFBPcGgzZWdlM1dEYkhJd1NaLW1yX09zQkRFZWJhSmw3MkpfaXh0ck9EcUJnajJjX2c3WVBhLVZqSzdESnBsX1JpX1FZSmhVbmpJUGJLU0xYcGZhU3poR21DRHhHWEF6cmlfTnJFU2J5SDViZVBaS2Ftaw?oc=5"
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YbXoyaXBoQllvcTN6d1VCNjdCdGswYUpJZlRyaU5iekRidkFIcHRNR19pUk5XUVN6MDR6emhGbllSX0NLNzFxQklVMnpOQVdMNEl3em9HcjllZ3RlZEJSSGRidXVvQ0Z0TWlWUGYxTXo?oc=5"
       }
      ],
      "verified": true
@@ -145,22 +153,18 @@
      "verified": true
     },
     {
-     "title": "Gerüchteküche auf X: Bitcoin aus der PlayStation 3?",
-     "summary": "Satoshi Nakamoto soll Bitcoin mit einer PlayStation 3 gemined haben. Was steckt hinter dem Gerücht und wie reich ist er wirklich? Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-31T03:50:01+01:00",
+     "title": "Warum diese zwei Altcoins den Bitcoin-Kurs im Jahr 2026 übertreffen",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
+     "time": "2026-12-31T04:16:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Blocktrainer",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdGRZV2FLOEFDcGxoNXpLS21lMkxiLTd0MFRvbTl4Z2pKTWU3VnNMeWVuTUV2d2dKcEdTYTBXcE5hQ1paODMza20yd0RMTGpWcnBwSHFUZjdpUWpUMTFLNllkbVU2ckpubGk5QTRITGtQbXNZek1rZ21OczZwMGlnWVp2MGx4VUdfaVJwZFZhMXFPSktNQnc?oc=5"
-      },
-      {
-       "name": "BTC-ECHO",
-       "url": "https://www.btc-echo.de/news/geruechtekueche-auf-x-bitcoin-aus-der-playstation-3-243238/"
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONjNlTmNkbFppcXN4STFzQXB2ZkNVdXNCVVpOSThRU1FQTV9NYXFXcEJQcng0SkUyWHFGLVlKQmJKUlJCNFExdl8wakl2dnhKOC1zaUFibnFHcURtUzJJS3VlZUlpQ1NvTWxwekFYdTI1RWpjcTdEOXpQcHdYU2d0anBEMVdzT3hnWDVscTFIRndYdw?oc=5"
       },
       {
        "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1YbXoyaXBoQllvcTN6d1VCNjdCdGswYUpJZlRyaU5iekRidkFIcHRNR19pUk5XUVN6MDR6emhGbllSX0NLNzFxQklVMnpOQVdMNEl3em9HcjllZ3RlZEJSSGRidXVvQ0Z0TWlWUGYxTXo?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBXa2IxQ2JWMnlrczRIR0lQTWtJOFpzbzMxV3lJSm1OSlk5UjB2ZFc4ekdRV1VBdEpVUWs1d3NISV9lM2I5bE5nellzNDdCR1FVZ0k4Q0tzT3R2eW84UDF1eEJrOTV4cW8zejBRMWNrakM2aWs?oc=5"
       }
      ],
      "verified": true
@@ -174,10 +178,6 @@
       {
        "name": "Cointelegraph",
        "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
-      },
-      {
-       "name": "FinanceFeeds",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOG5iNzJfOW0xRklpYWRIb2tqV2wxcmVpeFptb1BqaHRUa1ZIUmZ0U1Y5VVlVVnNJN0l4T0VoNzB3M0FLb3ZqRDBiR0ZiYm4wbV82dWZxVmkwcXJxT1FLR2NvbkV6R1V0d3o0STJOR2VYUllfekJLaXllQVp3aHIxd01INlBQdDNYTGdoWDF2UGducFowWVE?oc=5"
       },
       {
        "name": "Bitcoin News",
@@ -270,27 +270,6 @@
    "tint": "green",
    "items": [
     {
-     "title": "Investoren trennen sich vermehrt von iShares MSCI World ETF",
-     "summary": "Berichtet von Finanzen.net, Börse Online, Börse Express.",
-     "time": "2026-12-31T09:09:03+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPa3UtTlZHZzFidDkzR19ISVhJcm1BLV81VE1QQjQyb3Z2TXNYb3N1Tk81MXR6VjM1NG9mQ2Vlc2U4ci1oa19URlBscTdDZVV5NGdrZGtDMHBIU3dRRzUtVDZiSXk2cEhsZ0p1NEdjbzdodTBjV25FRkVVVndoOTkzSXNSUDVLUFFVSzF2RHY3SlBqWmV2amVKZ2tjVkg?oc=5"
-      },
-      {
-       "name": "Börse Online",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVTFCdk9mcGozMWZPdVlzOHJWM3NNbzMtQUUzNnZfZGZlWkkzd3AwakVaN3RNS1FKRVJ1NlZmTmhCSVpHMDVNdG9KLXRzQWF2cWxJMW9rd2d4cFNHSUtCd0xWV09Yd0VuNTVZM3FWRHViRVhfU1I4S2xrc1M3Z01JUGtLZ3RXWmRMS1NETk16eDdfMWMxd3hxZnJfRDZ1aXhfZm8tNERvWnhoRmFFdkgxY3VXVjBHd2dyaTlDTHM3ZmtuNThT?oc=5"
-      },
-      {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWVhU2FnWFBBOG00aDN1dUVIT245VkduU3ZkUTQxZE1lZndiVVRhT1ZjRThLUlVpamlkcFZiOWRMX3hIeW90RktGYUVsem43d3JCR3N2RnhiQ2hfREFKT0xveXF4U25QbVJmZ2E4RW1uN3Z5aXNiNjdJdUlhM0RpM3piUEJyT2lRRWVod1ZGYUNFX3kzSkpJSmQ1bnYtQXUxNk8xYjhlMUhBcFlxaEhPX1EwTmR3bHVZMzVyeTlxSQ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Vanguard FTSE All-World ETF: Fed hat für 2027 höhere Zinsen im Blick",
      "summary": "Berichtet von Börse Express, Finanzen.net, Börse Global, Finanztrends.",
      "time": "2026-12-31T05:43:06+01:00",
@@ -311,6 +290,57 @@
       {
        "name": "Finanztrends",
        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbE9BYlFtSTVaNk1BRWFNZ19UVWJvaU5LN0pVc0RxMjRQZjRvYjNWMHVoa1VVUmN3d1lVLUt4ZjBwYXZCaXM4UXVtbno2OThZRWRzVU1wOEM4ckF1T0MwYl8zSXVDWThDTldSMGpUQV9PTUxiWnhWdXNvTUdaM194M3o0QzZBVkVkU1VSeEtFbmRSeDVLU1NEZkQtdVh3XzdqRl9jV0FLM2E?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Monatliche REIT-Einkünfte bis 2027: Warum der iYRI-ETF trotz Zinsrisiken attraktiv bleiben soll",
+     "summary": "Berichtet von Ariva, FinanzNachrichten.de.",
+     "time": "2026-12-31T09:41:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Ariva",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXVRMTZJQVNHTUV4M1p1M3p5SkhEVWI1ZHJEUlB5Rnd2X3NpMk5saVhMMW9LcWJVNUx4akt6R0ZmYjhFalpwS3hrWU5lTXh6d3doemxtM2c3Qk8yUzFZRkI4WVp5by1RWTd3US1BcERCUmRybUItUk1ES3FkYTV0ajhZNmRyd1p1VVNtT0VjS2w0MUt6NHBic3hLNA?oc=5"
+      },
+      {
+       "name": "FinanzNachrichten.de",
+       "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPY3dLWmtvSTVJSHBxVkZES3J5R2pqZVJ6X1o2UW9KOHdEYnh4aDRVQ3ZuZkNSLXBnOHpJQ0xCTzNRU0FLZ2V0X2UzTEJBWUtzZnJBN0FtbHJuQjZlbzdVdjdNUHVRLUcxd1owWUZmOHN3ZnlKdEJUa1BDY3Eta0JHdTQzZlpKby13SnNLVEgwckhqX0RqMk5TZnJmbFktcEtuSW1lOWF3eXJyQk1UYVB0ZUJVczNCUTRqLVFzOEJneU1SaWVGWUQyNUZrOUF4NHJmVUhZdG5QdllRdmk3aDJwUEdHVzRzNmNkTS0zZzlETFYwTkhUai1mNw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Kurs des iShares STOXX Global Select Dividend 100 ETF stärker",
+     "summary": "Berichtet von Finanzen.net, CoinMarketCap.",
+     "time": "2026-12-31T09:39:03+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQanVwZ0JzRnRPQW5WNXA3UGJib2RUbHVvNFdoUEZMdWhiZC1vdFdCNm5QYjIxZGwxWHRuT2JUbGhjVUlPM0xjSjBKYm04dUdfQ09zNkJIV1hyeFB4T0ZpYVFzTFVxcjJnc2dTOFZta0xNNE00SDZyNHByRmdmSGlHcHlFckdSeC1RVnptcjQyZ3o0TXhZ?oc=5"
+      },
+      {
+       "name": "CoinMarketCap",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOXRBX3NNM3o5bXFsQjRRV1lFZE8xY0VxT2E4LTVxNUJualhLR051dGhpdGRjRmxTbVhzUTM2VG5YbDFvLXdSSUw1QUJSOUxoaVRCYldUdTg2VUVhcUJ5cUxlMGFIXzBNWExjaG5rbFlmMjdDUXpIMkU2ZEc1VTlfUENKZlU5cUJ2TWc?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Amundi Core DAX ETF präsentiert sich fester",
+     "summary": "Berichtet von Finanzen.net, Börse Express.",
+     "time": "2026-12-31T09:09:03+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeTF3bERreEkwQWdoTkhyV1F5bXUwdlpkdE11ZzMxdG4yZENndnl4bjRhaWdVakVubGo5Smo1SHdQRGVJWkxXRmNwNXZRMThGckFIN3ZCNFRFQjJXZVN3ZEM5ZWlvN05GRzZwSzZXWmJlZDQ2T0VRd3hZRmZ2cGI3eTZ3MDh2M2c4WjRMVl9QZUE1V3Y1andXSnBtcnlNUERFRlJkd2lHQQ?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMWVhU2FnWFBBOG00aDN1dUVIT245VkduU3ZkUTQxZE1lZndiVVRhT1ZjRThLUlVpamlkcFZiOWRMX3hIeW90RktGYUVsem43d3JCR3N2RnhiQ2hfREFKT0xveXF4U25QbVJmZ2E4RW1uN3Z5aXNiNjdJdUlhM0RpM3piUEJyT2lRRWVod1ZGYUNFX3kzSkpJSmQ1bnYtQXUxNk8xYjhlMUhBcFlxaEhPX1EwTmR3bHVZMzVyeTlxSQ?oc=5"
       }
      ],
      "verified": true
@@ -367,56 +397,28 @@
      "verified": true
     },
     {
-     "title": "Amundi Index Solutions - Amundi NYSE Arca Gold BUGS ETF fällt",
+     "title": "iShares NASDAQ 100 ETF mit roten Vorzeichen",
      "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-31T09:09:03+01:00",
+     "time": "2026-12-31T10:05:09+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFpTM25YZ1hXOTEzXzFlWDdVRFZfZVY2NkhtRENMQXkzYWdvWkFfU2wydGJIZXdnLXp1WFJneGtTQkpsbGQwdTNRMlROQVlucGZtZkF4UDBnRmhaVlFwTXJqbkZKQzFjMW43WFpyZWhYQk1CQWhmVmdsQU9waGpreThOd3dvVUxpVUlYcG8zN0lsV3lmaEg2RS1MQzFiU2RDTGh3dnZTSDg3T2VaM3V6ZTlDdDlVMk44a3VuRUhnWmNqZGM?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVctbzNtNXJ0ZFJuOE1SdjVmSTdwclFUbnZqcUk2aEx4LTRDS0FjY1lOYjVBV0laT3M4UXVXV1QteFJGeDdoRmxXOTQxbzNEMVQtU3hEZHprY3RUN2NZY0l1MW9KZ1VlZUlhNW9jMVZHWnVobEJxVWJJUVZpbEZubjRnRHFOQ2FkLXhBQUdheDRWcDFEUERJU0FR?oc=5"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Amundi Core DAX ETF präsentiert sich fester",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-31T09:09:03+01:00",
+     "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+     "summary": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
+     "time": "2026-12-31T09:38:29+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRzFwY1EzTGZHcFJFR0NvWGhqTFhURkl2N3BZRHVaaWZoV2NQZ0hFS0JoRHhERkVpVjVadWJ2dWhtazUxTlBvZ1phdW9DTE5saEx1blpaVTJsWVRueUZyZ1ZhWUU0U0lPZVVzZ2ExMlo0eFZ0SDRqWXdQRmY2SXh1RDRWQkVXM01UQW5jXzJiclp0dUxEVHNJblByUi0tY2VPRTBwdE5DTXpwRUdISndOVWxrUjF4dGsyV3NjYUln?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Amundi DJ Global Titans 50 ETF schiebt sich vor",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-31T09:09:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnlpeVF2azZMNWJQMTZzamp5VkY1VVgzXzFaeWVpM1djdnFWWjZTNVd0VVpFbVM4Rl82THBPNHU2RW5EY0NRVnN4bjRhTTNFck9xY3BuQm1TNFRVSWJXNkE3Z25nTU1HMWJncjQ0b2hRSHozMmpWYVNxLXJ5aGhjOXptNkZxSkJjY1Z6Ry1hX1NkcTdvWGFRdkhtc3BIR05iNVlOQw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "iShares Global Water ETF mit Verlusten",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2026-12-31T09:09:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQWVsUGhNTWc5X3BsaVYwdThjQWFnd1BHdllHQUVNeDY0em5aS1dSZ1pfQXBkODk4N3FCTVUtYmhTNDFMcW04MXk0OGVBQnZsMzF2QzNOX0NOVmtkY3hETVB0RjhtMkVXSWtoMlVFeVgySmVJcE5CX2NTbHlFeWY5Mll6bGwxZ2xBeGNzT3I1NmFKaDZqYWUtWlVfNy0?oc=5"
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       }
      ],
      "verified": false,
@@ -469,6 +471,20 @@
    "tint": "indigo",
    "items": [
     {
+     "title": "IPO-Markt USA",
+     "summary": "Meldung von GoingPublic.de.",
+     "time": "2026-12-31T09:37:22+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "GoingPublic.de",
+       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XM3dFSkpxLTBuRjN1THA4QjIxTi1XUlVLN0lCUERpNGVYZEFfeW8xSWFnejJGcVQzMXhicEh2YTRyMjlUOS1WQlZqbGVRYkJSTVVyRHl0QVpFdUE4OThaYkkxNTl2dktK?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Morgan Stanley Aktie: IPO-Provisionen könnten trotz höherer Gebühren sinken",
      "summary": "Meldung von Goldesel.de.",
      "time": "2026-12-31T08:48:06+01:00",
@@ -483,10 +499,24 @@
      "singleSource": true
     },
     {
+     "title": "Anthropic IPO: 83 $ Ausgabepreis, Bewertung & ANT kaufen",
+     "summary": "Meldung von Fello AI.",
+     "time": "2026-12-31T08:43:52+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Fello AI",
+       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1teGs0STdVTkphczJxb2lSYWo4MTVKNkt4TTMzZ0lhMkNNckxWQ2NIQTIzeG52MXlkZ0dlUk9XbFhCY0Y2T21EcEk5dDFpQQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Tesla und SpaceX: 10.000 Dollar seit dem SpaceX-IPO fast unverändert",
      "summary": "Meldung von aktien.news.",
      "time": "2026-12-30T21:20:39+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "aktien.news",
@@ -500,7 +530,7 @@
      "title": "Helsing Börsengang: Verlust hat sich mehr als verdreifacht",
      "summary": "Meldung von AktienCheck.de.",
      "time": "2026-12-30T11:30:32+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "AktienCheck.de",
@@ -547,13 +577,13 @@
     },
     {
      "title": "OpenAI-Investoren erwarten vor dem Börsengang 2027 eine Krisenphase",
-     "summary": "Berichtet von MarketScreener Schweiz, L'essentiel, aktien.news.",
+     "summary": "Berichtet von MarketScreener Deutschland, L'essentiel, aktien.news.",
      "time": "2026-12-29T11:40:40+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "MarketScreener Schweiz",
-       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPUHhmdGVJQWU3ZGtQMTlKNGVPY2M3bVFGZ1g2NXlDMDJOcjJkVDlTbllmMXB1MmFQaHFFUE10bEQ5OGZncmdsSnNQeURzSTY1bDZUMWlqdjY4SEtZZkdvLTdIWGVycS12VEdCejJjdXpOekNFR3hzNnRxWWVDdThRTzJMWTNWUUNZVDZpaUVGaHg1VVlwR0JGbXZWeXdKUFV0LWp1aERKczlEMUpXcFpkQXhpT01nSm5la2dhZXFvQkRuLXhjM2NyeWNjOTZlamtpcWxQWXRJOXpOcWhfdElB?oc=5"
+       "name": "MarketScreener Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeFJ0cXY5NEVqbmdRdFJBM3JPR284U09BYnFYOEkxVERtVVdOVTZONVlaS3lqUG8tOVhIWHp3ZGtYSEhQNW4zNFBNR3lRaGNlQ2steDc3UEc3S0pSalBLa1Q3T1FFTUpNTzdGMjZzM2Y3QTRmZ0lKZG56R29aZ0ZPaHB4YzN6eFU1YjdtMHZJeF8wVHZZeEEyZC16VVpFVGRQWU0tN2N2UDl5N0Q2TFZiQ0RwZEJWUTBtYXJuX3lfbnRGelJZalBLaXFUQVZaX3JpTzVKTnJXRGZOZWl3akdN?oc=5"
       },
       {
        "name": "L'essentiel",
@@ -628,34 +658,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "OpenAI Börsengang: Profis zögern, Spekulanten wetten höher",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-28T09:31:07+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBKMjduOFpWRFZzZHpyM0F1MVREN2FMNWtranZpNVBITFZJT19hSWY3dG1GZ2k2SWozQ1U3NEkxUXlRRktWRG4xVno3Y3RHaFJBYmM1VDJIYUYxR193MUJfaHRKc090OTE3MjZwOXZwMjY0QUMxTVhZWA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "OpenAI verschiebt IPO auf die erste Jahreshälfte 2027 nach schwächerem Umsatz und verfehlten Geschäftszahlen im Q4",
-     "summary": "Meldung von Siam Blockchain.",
-     "time": "2026-12-28T09:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Siam Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5XdnRIcDJGZlItQUFtSndmNUhPQzltdmtadmNDdERVb2xMZXUzaW5RWEtHOXlOSHhDZjJfYkFESkZsZWdwRmVaTnBiNExzRGFzMGF1M2YzRVNfaEFWRjNFa2JqS1dVdFN4Uk5ScW1YNTZ6VGI0?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -708,6 +710,20 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Stromausfall in Vormwald: Kabel an Holzmast brennt",
+     "summary": "Meldung von Siegener Zeitung.",
+     "time": "2026-12-31T09:16:01+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Siegener Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQcE5VX3hSRVF4U2xGMTBCTUEtaGZQNDk0TTlIeFltTzYtWlA3N3pyWnBWaFlwaE9ITWFRZDJSRmx1M2FzczRSd0ZHN0ZvYzRmeTlhaTR5OElQYk1TSFNNYkQ5Q1RkYmFGUXB2RFljVm44NEpzVTlldlFDRlNpN2VFRFZnbFJ3T0w1RHdLNXYxc0xJdVpWeGU3YlFZanJGTk4tLU15eWhHVHF4MmRCY1hMOEZ5clhOa3ZBZ3l0SGtPS05XUmtzMjJrekJDRzJ4Wm9heWc3c3dfZXY1V0Jl0gH4AUFVX3lxTE9zb19hUlRSaEtiOVZtVDlXYmg3Y3RVNUlNVmM3dVMyVGUxYWdNekpNV1h4MXFOQ0piTWt6Q0E4X01BRC03d1hBS29fYmdsbUY5bjVNQVpnMGUwcDNFc0ltaENEVW1rVi1DdExZaDlvVmhXQTQ0WVVjTExkOWx0VGtUMnAzanQ4X3lWUWFWc0Y1MXg4V2hNYVlaNDhWWW14UGU3UjNVbDV1NmpZQ3M0TGh0dmJlZEFrRnNhR0pyeUN0Qlg2cmlSUU11eGxwcF9GYWxJZmN3T0JUMUpxRFpKYmVucm1SVEU2QU42SXRtUWRKbE1SYXRjZ2gx?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "„Unter uns“-Vorschau heute auf RTL+: Ist Esma für den Stromausfall verantwortlich?",
@@ -834,20 +850,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "Meißen: Nach dem Stromausfall blieben Fernseher und Telefone tot",
-     "summary": "Meldung von Die Sachsen News.",
-     "time": "2026-12-30T07:11:04+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Die Sachsen News",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcWtwYm1pX1ZGTkVnMjRGMUVHN0YwYmhjYWlHZC1FTzRoUnlBT2VuWml3T3NYTlJpQVJwOU44ZW9yVUxsMndNZHo0Wm54YzRVTXlDV2hCbGEzU0hDRUppTG5GMHc3cFBMdzZySnl5WGdjZ0xOYXZ5bFhsLVhVNkxONUtIYWZoLU9FV3JfTVZ5aWNqRWpoTzRaZFl6ZVR1MFFtN1pPSW1CS2ZBZVI2d0RLRg?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -868,19 +870,45 @@
    "tint": "purple",
    "items": [
     {
-     "title": "Elon Musk und Anthropic: SpaceX soll Grok heimlich mit KI Claude trainiert haben",
-     "summary": "Berichtet von Trending Topics, The Decoder, Spiegel, Berliner Zeitung.",
-     "time": "2026-12-31T09:13:38+01:00",
-     "importance": "high",
+     "title": "Anthropic stoppt Cyberangriff: Google meldet Diebstahl von KI-Code",
+     "summary": "Berichtet von t3n, Yahoo Nachrichten.",
+     "time": "2026-12-31T10:00:10+01:00",
+     "importance": "medium",
      "sources": [
       {
-       "name": "Trending Topics",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBZeEJHU0E4eU8wcXV0cC1OVTJpcnc2cVQ0UXlRWnhpY3ZOTGwzNXNGSWNEOFVKNkVLaDlPUEhTZFI1VEtNY01xc3hnVUV0c1Jvd0dDTnR1MUZleElKZlhQdVJidFp4b3ByVndfLUg3bFdIcTdCRjNN?oc=5"
+       "name": "t3n",
+       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE56dHEyNFFGTUtKYmI0Y1JEb3gzWkFYMThZY1A0UHZxWlRVSEdQWE1ZeDRGOGlOeElFeUFVcGJ5NFJBZnVoMjVCdzVDcTUyWG5McVBnalRBZDZJeU9zSTI3elZpRWs2UElaT2I0?oc=5"
       },
       {
-       "name": "The Decoder",
-       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNXRZTm5LYlhfRnZCTHdlZVNlcUxaTVl1Q1VDX2xQQmVEcVpRLXQ1REhfVFltLW92aEJUX0RhV2F2aE9aZUdKanJ5dm9WOVNmUkQ1a1R5SnhSQ3V0NlpsNWllMkpfcWxMbEFKbE0tQnl3MTY1Tnp5U3RuZmkwUm4xYmRyU0c2M2tHd0x1MjlIa1RmZkxLQVItLU9kRzBZNFE?oc=5"
+       "name": "Yahoo Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS01dTJHR3pBcTJRYWtaWG9MQTMyX1NjWTh5UlpPVG9HbmxwN01PVDlfQVA0V19nam82dXZpaE1JcjVtcExLLXE0Rmprb1N2NXNYRWltWXRCUWo5U1R3dXFqZkM5RjEzN1RTR250dFVGX21DRjQxTFh0dFpKZk5wd3gzeW4wX1VSdEIzVzhBYVFkTU1Db2c?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
+     "summary": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
+     "time": "2026-12-31T09:50:16+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       },
+      {
+       "name": "All About SECURITY",
+       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOajRKREtNVHpqcTdmVDRXLXVBcGNwclJSNnVsb0t4UGE2RE1qME40X0FHQWFFWFdBVTI2Njd0MktJSm9MR1BnUzNsZlkzTExmR2xMNHpmdkNlSjZOWm13bWNfQ1p6YTAxbzVuSDF3SzV3WkN2T2F0NUExT3M3d2diWUplV2Q1bE41dmJTa3B3?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Elon Musk und Anthropic: SpaceX soll Grok heimlich mit KI Claude trainiert haben",
+     "summary": "Berichtet von Spiegel, Berliner Zeitung.",
+     "time": "2026-12-31T09:13:38+01:00",
+     "importance": "medium",
+     "sources": [
       {
        "name": "Spiegel",
        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOY1B5SU1KcDRaTUpvZC14NUR5V1loQzJhQm53N1d2WE1relBnaEZNbEpRck9YUVhDMVBVR1MtMnV4OExOVmtqZWJYRUQyTmVFM2NwVExfQ1hDRTB5N2M1enI3VUN6bWFEWXdQU2Y3Mzc0N3lQUWp6NmNUVUdScXBERTRKZEp1NUZMd1V6a1hkcjZYd3EtYU9yaENqQkZKUWx6d3hqVXVnM3hCOWtSbHRmY0ZVbndsQnEwSWdUbUtqTktYUV9oakxoQ05sUGNLbDN0U3RmZ1pZNnl0M29fLU5XM2lFODJWajlTNHh2UA?oc=5"
@@ -910,40 +938,6 @@
      "verified": true
     },
     {
-     "title": "Künstliche Intelligenz in der Schweiz: vier Herausforderungen für 2027",
-     "summary": "Berichtet von vorwärts.de, SWI swissinfo.ch.",
-     "time": "2026-12-31T06:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "vorwärts.de",
-       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNSWVxQ3hZbjI2Z2owTWpWU19WZzFOUWxuQUxpVm9BQ181elZEeUJIRzdSMndEY3ZaM2VuLW5GeHotY0ZpVWJOMEExdVVPem93UTJka1Jja2pKT0tlQ1BpSFpNOVBoUkc5Vmhzb2k4U0lYdFBzZ3NIWUFHQ0ZXbHEtb09LTTl6dw?oc=5"
-      },
-      {
-       "name": "SWI swissinfo.ch",
-       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa2lHZGx0NEdfbWRjS3NZa3I5ci1ZNTQyTUp2RU1TM1hacXduN2lSRFRIaEk1U1hibGh1LTJPclc2ZXNJQWl6UXA1WGc0dGNEZGxoSXkycERnZnZTZUdsREhwUVlJbjZ0WWptZTFoczRfanRwZUJqckltZVhuTVJ1ZGRYRjNSZERRd2ttYWc3cEF5Y2VxSllfTUd0X3R6NWxmQ0lGdTZGTnFGQlAyVjFrOTdKMEUzR2pQYnBUcE55cW1YZ1ROMURnbWV3?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Claude: Anthropic zieht Überwachungsfunktion nach Spyware-Vorwürfen zurück",
-     "summary": "Nutzer entdeckten ein mutmaßliches Überwachungsprogramm im Code von Claude Desktop. Anthropic räumt Fehler ein und entfernt die Funktion per Update.",
-     "time": "2026-12-31T00:16:26+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Claude-Anthropic-zieht-Ueberwachungsfunktion-nach-Spyware-Vorwuerfen-zurueck-11573129.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      },
-      {
-       "name": "Joyn",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNaGloOFY2d1lubEE1b05VdGtycTBkSzhmMXZJWlRBMkxGdEl0OFVMekVXc1RFVDJnMmVlVndhalh1dWVXZDVYbWFxc0I2Ni1nS1ZEWGs5dWVOcHNVWDJhZUlxMjlPWjlpUzUwNzVITU1VQ2NKOVNxUHVkUFpDVDNvRUVDdUd2WV9oemhRRmVHRFFHaDdveWhBVzlka3huVDJ5dk9OTWpuRUVnc1QzWFAwYUp3dlZTT0FFc0FFMVRGLUozYjls?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Menschen sind „Schwachköpfe“: Wirbel um Aussagen von Meta-KI-Chef",
      "summary": "Berichtet von WELT, Frankfurter Rundschau.",
      "time": "2026-12-30T18:53:44+01:00",
@@ -961,23 +955,6 @@
      "verified": true
     },
     {
-     "title": "Hackerangriff auf Google: Womöglich zwei fortschrittliche KI-Modelle gestohlen - Wirtschaft - SZ.de",
-     "summary": "Berichtet von n-tv.de, SZ.de.",
-     "time": "2026-12-30T13:40:55+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "n-tv.de",
-       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPbDluUWpQVXZ6YTl4Y2NOMGRlS0JMRnliOF9RV1czSXk3YzZ6bHBXemJKSG5LaENhS3BPeGtzTlFhMTBhZ21IZExHQWtJV3NRRnVWUUtqUDNiYzlIUnFwTkwwT2hfU1pTeXE0Z19Wd1BCemFydDZKOFRQaHhIU1JVdmVVNUxRaTI1aWIwZ0piZW1Pb0EyZENKMF93?oc=5"
-      },
-      {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXBqY2Q2M2FXX2gySWppLWRwUmNObEVPV1dxM1kzZ2NrWEhHcnJ5WXplUV8zRGtwcWItZ2wzYUREZERJcWFUcllVeEg0OWRBekpPUzFXS05QUHN4NDNMMVA2RXBiZ2RjSWFWckNNOGRYVVc4UzRFdXUxOWdObXJwUVk4ZnpUZVR6Q3J1Y2E3Sm9EdzV6SlhnSUo3VWV5ZGRNVU14ZEFXZw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Agibot stellt humanoiden Roboter Nora als KI-Bühnenstar vor",
      "summary": "Agibot präsentiert Nora als seinen ersten „Hyper-Humanoid“. Der Roboter soll als KI-Idol auftreten, tanzen und Klavier spielen.",
      "time": "2026-12-30T18:33:00+01:00",
@@ -986,20 +963,6 @@
       {
        "name": "heise online",
        "url": "https://www.heise.de/news/Agibots-Hyper-Humanoid-Nora-KI-Idol-mit-Model-Massen-11573621.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Audio-Leak: Metas KI-Chef hält Menschen für „so dumm“ und warnt vor Jobverlust",
-     "summary": "In einer Gesprächsaufnahme malt Metas Superintelligenz-Chef ein düsteres KI-Bild, das Zuckerbergs Optimismus widerspricht. Der 29-Jährige entschuldigt sich.",
-     "time": "2026-12-30T17:28:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Audio-Leak-Metas-KI-Chef-haelt-Menschen-fuer-so-dumm-und-warnt-vor-Jobverlust-11573757.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ],
      "verified": false,
@@ -1060,6 +1023,34 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "KI-Update Bonusfolge: KI braucht einen menschlichen Kompass",
+     "summary": "Niedersachsens Digitalbotschafterin sieht in künstlicher Intelligenz große Chancen – und fordert zugleich mehr Schutz, Bildung und persönliche Begegnung.",
+     "time": "2026-12-30T15:00:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/KI-Update-Bonusfolge-KI-braucht-einen-menschlichen-Kompass-11561953.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Anhörung von fünf KI-CEOs im US-Kongress im Februar",
+     "summary": "Im US-Kongress steht im Februar eine Mega-Anhörung mit KI-Bossen an. Die Demokraten wollen über Regeln für Künstliche Intelligenz reden.",
+     "time": "2026-12-30T14:34:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Anhoerung-von-fuenf-KI-CEOs-im-US-Kongress-im-Februar-11573541.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -1082,7 +1073,7 @@
     {
      "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
      "summary": "Kanzler Friedrich Merz bittet in seiner Neujahrsansprache um Verständnis für das schleppende Reformtempo. Laut vorab verbreitetem Redetext sagt er: »Seien wir geduldig, wenn die Demokratie Zeit braucht.«",
-     "time": "2026-12-31T09:13:30+01:00",
+     "time": "2026-12-31T10:20:32+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1150,10 +1141,6 @@
        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQQVVqZFh2OV81bS01a2R6bzhEQlpNZFgzWVh3M1NyRERSSTE2NFVMSlNZS05ESXdoWDF1dUE5eEcwaURrTjF3NktNWFF0bDE0NWw5N2lFejlsbFl2dHJRallJZ09IUy1CY1Nid1ZZSThkbVZRazBrTnhYNDRBUUd2NFFMTVF5OGRudWZyRDV6SkVfY2tyQmdNaXR5VlI5cmZqTDRqT2JVTy05NXJCVmxhdlJkWTVzc1BsblM2elNYbk5GSC1YTUhQNEhUSkNQMWtYQ0FKMXZ6ZGFuSS0xQTNkNDZ6SjJDTjM1bHliZ2d0WUU3TVlGZ2xzXzY3RWd6OXF3WFNqNTBKQkU3a0JIcmM4d21KMVN1QQ?oc=5"
       },
       {
-       "name": "Joyn",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTjc2RjlzcV82d3lHS0ZhNlRyMTUyNVUzblBEUWU4cF9NWFY2TmtjNUk1ekk0UGZIM0lGM1l0ZEt5UmlZbWZZbl9zVW53R0w5clJnREhpT3hnOHJRYzVLNkVtUlNzaW9yVUtadzAwOEo2elFuRFFDcDd2S3drSVd5b1pVSlN6ckF5Ylp3WERUMHM3emVJaXhkcFZteldRT3p5U29tSw?oc=5"
-      },
-      {
        "name": "DW.com",
        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNQjk1cEVaQ0VVVG94QUl0WlUyNmhOOEVUZ1VkOE85SWh3OTNLajNRTXoyUS1Lcm9vUU1ZTUhzNzhLSGhsRDFmVlplcmxzcnljcUtrN3g3S1hIaGtybGRnYzh0YTdBeFlJZnMyc01TdEs4ZXVqeExEUU14dnd4V3U0SUFBWFBhTVXSAYcBQVVfeXFMTVZOWS1HMGNwVjRRVmZNZmxnWWw1S0hHaE9Sdkd1MVhDOWJaSkFXVE9FXzZXRWtPeFJ1dC1UejJ1emR3QUdRMm52ejUwMVBVYjNmTlJzdWNnMi10LWVVU0MzWmV0VEt3WENMRDJNY2Z2R1JzR3NRV25aOXlMRV96MGVDOVp6VkZr?oc=5"
       },
@@ -1170,16 +1157,16 @@
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWphVWJYR0RQVkIzUzNRVVFZSGp1M0VBT1pTbjNrVlpmcmgxTzNvN2wzSno2cHZlMTBGaDZUWkNxSWg5RXZmQ0k1OTZfMi11RnV0bC13OFRlNmlHTFc5eFpQT2tPTng0NEU2a0ZVbjRYSkNDbVZzaE1EU3hHYlV0ckJXUThrNlc3dXpRa0wzd2lXby1ac3hKa0JMY3NwazZf?oc=5"
       },
       {
-       "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1RSWEdBLUFyR1Q3YmtLa0V2VFlwM2NEYXAtb0hBNmpQU1BnTzh5UkNxVWY1VHZFbkxCdEZnY19yaWZXTHNmbnBpNjJUdUtXRmdkUUFzWHRwdHN3SWlVcjJTQ0EyREVveUVRMUplTEhJcUNsbVN0OGcySnNiNl91dDd4SnJUNVFfa014SU1pemlHdmE3Y2ZsMmljRnViZ1U3SUl2eUVlejZXOTZGSGJ0eGxnZjE?oc=5"
+       "name": "Joyn",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjRuTHNzb3ltWGRwaDVhUGVzcGcxMTYwa3JqQXdySUtMRjhGSE5RRWpkaXd6Z2YzT2IxdEdEM2RaUi1fSkpPNGlNbWtkYmJfTk1kQWRWZkh3WV9fOHNRY2lXa3NjVS1vS1ljU2p0QmVCRl95MFQ3WmJNY3QzNV94UGtB?oc=5"
       },
       {
        "name": "fuldainfo.de",
        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPZ01fZE1RMlBLWkt6TVNJejU2ZkpVbmcwcUFYVGZHd09YWnlZMGxfNm5MMXFGb1RmUGtIdmVwUEt3ZFNKeEF6aTVXQU5qZHVIb255dGhXb19TUG5GdlpwRmd6RVM1Um5rNFU0ZDJ3VUwzVkNLSFF3MmswN2NSVFNmQU5kcVpLNTZjOWc?oc=5"
       },
       {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZHNXNy1QT29WLTVaODVaYlBUZVdRLXpnZU9hN294dVgtdWpwWEtzaU4wRFBOWlp4SWQtT2wtVGEtMkNoQ1dENzNvVFhHajZ1NVNYWnp6Y0I0ekloR2NKX3BuandXRnlxRzk4NzRudHdsNWwxVGRrLTAyWDY5QUJQa0EwRnl1TUt6OUl5LWIwdG9hdzJoa24wdE4xY3YtamFabjRkU1JNQjhqUC10?oc=5"
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1RSWEdBLUFyR1Q3YmtLa0V2VFlwM2NEYXAtb0hBNmpQU1BnTzh5UkNxVWY1VHZFbkxCdEZnY19yaWZXTHNmbnBpNjJUdUtXRmdkUUFzWHRwdHN3SWlVcjJTQ0EyREVveUVRMUplTEhJcUNsbVN0OGcySnNiNl91dDd4SnJUNVFfa014SU1pemlHdmE3Y2ZsMmljRnViZ1U3SUl2eUVlejZXOTZGSGJ0eGxnZjE?oc=5"
       }
      ],
      "verified": true
@@ -1344,28 +1331,14 @@
      "verified": true
     },
     {
-     "title": "Maga: Steht die Maga-Bewegung vor dem Ende?",
-     "summary": "Was wird aus Maga ohne Trump? Ein Thema der Bonusfolge des US‑Podcasts. Und wir beantworten Fragen zur Lage der US‑Unis und dazu, ob sich die Hosts auch mal streiten.",
-     "time": "2026-12-31T09:13:34+01:00",
+     "title": "US-Gesetz zu chinesischen Autos: China kritisiert US-Importverbot für chinesische Autos",
+     "summary": "China hat verärgert auf das Auto-Importverbot der Vereinigten Staaten reagiert. Das Außenministerium kritisierte, die USA nutzten Wirtschaftsfragen als politische Waffe.",
+     "time": "2026-12-31T10:15:43+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/maga-krise-donald-trump-ok-america"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Sudan: Kameramann von Al-Dschasira bei Drohnenangriff in Sudan getötet",
-     "summary": "In der sudanesischen Stadt Gedaref, unweit der Grenze zu Äthiopien, ist ein Hotel mit Drohnen angegriffen worden. Es gab mehrere Verletzte, ein Kameramann wurde getötet.",
-     "time": "2026-12-31T09:08:49+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/sudan-drohnenangriff-gedaref-al-dschasira-kameramann-rsf-gxe"
+       "url": "https://www.zeit.de/politik/ausland/2026-12/us-gesetz-china-autos-donald-trump-gxe"
       }
      ],
      "verified": false,
@@ -1374,7 +1347,7 @@
     {
      "title": "Migration nach Europa: Mehr Migranten starben 2026 auf der Flucht nach Europa",
      "summary": "In diesem Jahr sind mit 3.250 mehr Migranten auf dem Weg nach Europa gestorben oder verschwunden als im vorherigen Jahr. Die Mittelmeerroute bleibt besonders gefährlich.",
-     "time": "2026-12-31T09:07:14+01:00",
+     "time": "2026-12-31T09:56:51+01:00",
      "importance": "low",
      "sources": [
       {
@@ -1386,14 +1359,28 @@
      "singleSource": true
     },
     {
-     "title": "Polizei: Sorge vor gezielten Angriffen auf Einsatzkräfte an Silvester",
-     "summary": "Während sich viele auf ausgelassene Silvester-Feiern freuen, stehen Polizei und Rettungskräfte wohl vor einer arbeitsreichen Nacht. Die Polizei warnt vor gezielten Angriffen auf Einsatzkräfte.",
-     "time": "2026-12-31T08:46:08+01:00",
+     "title": "Kuba: Die neuen Götter heißen Sex, Macht und Kapital",
+     "summary": "Wie geht es jetzt weiter auf Kuba? Ein prophetischer Roman des Schriftstellers Michel Houellebecq schildert die Faszination der Insel – und kennt ihre Zukunft.",
+     "time": "2026-12-31T09:36:32+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/gesellschaft/silvester-vorbereitungen-100.html"
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/feuilleton/2026-12/kuba-zukunft-trump-kolonialismus-roman-houellebecq"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Sudan: Kameramann von Al-Dschasira bei Drohnenangriff im Sudan getötet",
+     "summary": "In der sudanesischen Stadt Gedaref, unweit der Grenze zu Äthiopien, ist ein Hotel mit Drohnen angegriffen worden. Es gab mehrere Verletzte, ein Kameramann wurde getötet.",
+     "time": "2026-12-31T09:31:53+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2026-12/sudan-drohnenangriff-gedaref-al-dschasira-kameramann-rsf-gxe"
       }
      ],
      "verified": false,
@@ -1471,6 +1458,23 @@
      "singleSource": true
     },
     {
+     "title": "Dozens feared dead after avalanche buries Kashmir village",
+     "summary": "Rescue teams are trying to reach the area and the death toll has not yet been confirmed.",
+     "time": "2026-12-31T10:06:05+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
+      },
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
      "summary": "Al-Tayeb Hassan died in an attack on a hotel, Al Jazeera says, amid reports of multiple explosions across Gedaref city.",
      "time": "2026-12-31T09:06:57+01:00",
@@ -1502,6 +1506,76 @@
      "singleSource": true
     },
     {
+     "title": "Ein Jahr nach Brand von Crans-Montana: Der schwere Weg zurück",
+     "summary": "Vor einem Jahr starben bei einem Brand in einer Bar in Crans-Montana 41 Menschen, die meisten Jugendliche. Die Aufarbeitung der Katastrophe ist ein Mammutverfahren, das Hinterbliebene und Überlebende erneut fordert. Von S. Dodt.",
+     "time": "2026-12-31T10:01:51+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/europa/schweiz-katastrophe-crans-montana-ein-jahr-danach-100.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Oil prices spike after reports Trump considering new strikes on Iran",
+     "summary": "Brent crude rises more than 4 percent following reports the Trump administration could resume major combat operations.",
+     "time": "2026-12-31T09:39:21+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/economy/2026/12/31/oil-prices-spike-after-reports-trump-considering-new-strikes-on-iran?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Hezbollah protesters block roads near Lebanon’s central bank",
+     "summary": "The Central Bank of Lebanon has been at the heart of the ongoing dispute between Hezbollah and government.",
+     "time": "2026-12-31T09:36:54+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2026/12/31/hezbollah-protesters-block-roads-near-lebanons-central-bank?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Exhausted Cubans want lives to improve but question whether US strikes will help",
+     "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+     "time": "2026-12-31T09:35:33+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BBC News",
+       "url": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Dozens killed after tour bus plunges down slope in Turkiye",
+     "summary": "23 people were killed and 25 more injured after a tour bus veered off an icy mountain road and plunged down a slope.",
+     "time": "2026-12-31T09:30:17+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Nigerian singer Seyi Vibez apologises to fans after concert no-show sparks deadly rampage",
      "summary": "There have been several deadly crowd-related incidents in Nigeria during the festive season.",
      "time": "2026-12-31T09:27:19+01:00",
@@ -1510,90 +1584,6 @@
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Silvester-Reise: Viele Opfer bei Busunglück in der Türkei",
-     "summary": "Sie wollten in Georgien Silvester feiern und hatten sich mit dem Bus von Diyarbakir aus auf die Reise gemacht. Für mindestens 23 Menschen endete der Ausflug tödlich. Offenbar war der Bus bei Glätte zu schnell gefahren.",
-     "time": "2026-12-31T09:09:28+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/europa/bus-unglueck-tuerkei-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Upheaval in literary world as online sleuths hunt for AI-generated works",
-     "summary": "AI-detection tools are flagging numerous short stories and poems, prompting divisions within literary circles.",
-     "time": "2026-12-31T08:55:36+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/economy/2026/12/31/upheaval-in-literary-world-as-online-sleuths-hunt-for-ai-generated-works?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Heaviest snowfall in decades kills at least 25 people in Kashmir",
-     "summary": "Avalanches kill at ‌least 21 ​people, including 4 Indian army personnel, while 4 more killed after boulder hit a car.",
-     "time": "2026-12-31T08:46:48+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2026/12/31/heaviest-snowfall-in-decades-kills-at-least-25-people-in-kashmir?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Argentinien nach drei Jahren Milei: Ein Land der zwei Geschwindigkeiten",
-     "summary": "Im Oktober stehen in Argentinien Präsidentschaftswahlen an. Der selbsternannte \"Anarcho-Kapitalist\" Milei hat angekündigt, wieder zu kandidieren. Nach drei Amtsjahren ist sein Land zunehmend gespalten. Von Kai Laufen.",
-     "time": "2026-12-31T08:32:48+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/milei-argentinien-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Who can hold the US accountable for the Havana strike?",
-     "summary": "The UN must not allow a permanent member of the Security Council to use the veto as a licence for impunity.",
-     "time": "2026-12-31T08:24:23+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/opinions/2026/12/31/who-can-hold-the-us-accountable-for-the-havana-strike?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Trump signs legislation to ban Chinese cars from US market",
-     "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
-     "time": "2026-12-31T08:20:23+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss"
       }
      ],
      "verified": false,
