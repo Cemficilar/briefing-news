@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-01T05:48:34+01:00",
+ "generatedAt": "2027-01-01T06:46:59+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -38,24 +38,12 @@
      "importance": "high",
      "sources": [
       {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXpjS0VVR1FCNDRfaG9FWlRJY3QtdncxdlVtWnpjQmZIbkJFNk91cFNFYk1wUzBFYTdqNzh6dmQ3NDIwSTJEZTVRMkFuM0RVVDg1Mzh4bkRoWkRUMUFFQlpna3hwQTc4U0VWeXpHRWxybEJwTDV3RXZTVDJCT2VybEV0LWV2NnpoTUFKbno1Y242aGVBTklvdmNTYUk0ekhYQmJkcnRGd1FTMjBnYUVZRzhIaHlyR2c2SDlKdTVZNFhQbFRQdlYwdVBFZXUwd05CQjU0UEdR?oc=5"
+      },
+      {
        "name": "BTC-ECHO",
        "url": "https://www.btc-echo.de/news/bitcoin-etfs-ziehen-zum-jahresende-nochmal-an-guter-start-fuer-2027-243168/"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxONzFYWVZoTXUzaFlhZ2pIeHN6VGNiU3FDcWZBUFNNNnpKclRKdktKMjhNbUpjd2NiS1BkUUlLNzZOTE5aLXlKa3BKcmRXT0NCYldHQ242d1NqZ05kZEYyVnByVTJ0VGVCNmR2LVQ5ZEREMFlHY00tejZUY29aWGN5WDdhRV82dzZCa3hndFYtVWo1Z3dUeHdoaV9jMDZBWGRrY0czdHk5Xy1KRmlOcVFsV2ZiNGJ4TDhtNTJvSUp6RzR0ZmZWZkhXRVQwYl81Ty16?oc=5"
-      },
-      {
-       "name": "Siam Blockchain",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUkxBTmZtNC1pOXBGSDF5bU9wOTZEMjlFWkpmdDRRem5FWjFodUFkZXZxaThoZ1RqcUJ2bXBSQXZfNEV4c0xFajJ6ZXpjdkUyQUd6eHU5SlphRTZIQ1dGZkVuMUxWekpuUFlsa0dkZ3ZpaHNoNVBpS1lSVjBEUEVjUEdtNGE?oc=5"
-      },
-      {
-       "name": "CEO Magazyn",
-       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5keGF6aTluNkpEdXlqX0tSN3FOV3BTR3owaHlPdERxT0VzbjVrOTd0YV9YSUpzZW5mR2hreFRqZXczaDlJb3ctbktHMmFIcTZtVXpQcnNWVlAtSWxLTEVmOUV3TlRKZXZRenNn?oc=5"
-      },
-      {
-       "name": "FinanceFeeds",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFVoeTA0YUE1cHU1bWxhSW1OQ3RVZ3B0eHhiaGVWZmpWNVlPNlNMUV9NaS1FMURnUmRpOVFOdHdpZy1OWS1jTWd5VTZYM2xsSndHejBuTUM4bVlpVlFTR1plTmZkdElNWVZCSHgzUzNrdEpfcnpZcE1ETGFmYW42SGRWX0hrZ1UzcGFsNGhWMVdSanowNFY2bg?oc=5"
       },
       {
        "name": "TradingView",
@@ -76,6 +64,10 @@
       {
        "name": "finanzen.ch",
        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxObFZQeHhCdmh6T1FDOFZjM2pFWjBSTjJxZWxHdHFoTmJUZVlIc1Y1bk96UlBzQWF2OV9zZHRzWDZiOW5yQWRXYXM5MTJQenVJZm9RYVM2RjVBUG9hSnJLdTVWUUF6bmVud0NQUU1XTWZ0TUMzdEZxNnBVR29CVWg3N193aHJrekd2YW9YMjFnYnJaX3pMSC1hU3B4Z0dIYTBSMHhFMmdrRHMzckRpdTZ2Ug?oc=5"
+      },
+      {
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeDF5RkpyRjU1V1RLeVV4U0RhQ1FNZUxNMW9TcW1FbGFSVWl4cDdEZFZBRXFWcXptQ0R1aFdqZTF6Z0J0VWF0anhBLWdZVThKSXlOUU9ZODlFWEo2S0VoTC16NGc1S2ptbzZ4ZmNCT2ducmdHTi1Ra2JwUzRaa1RLTw?oc=5"
       },
       {
        "name": "Goldesel.de",
@@ -101,6 +93,23 @@
       {
        "name": "AktienCheck.de",
        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2k1elE3bkNsSjllbk1xMERfcThxZ1hwczJxd1BpSThLMXJkUklYRU5MaUxxR2JiVV9Dc1hJeHlRZm82Q0dZWXlkYUFuSDFSUmhvbWI3SW81cWU4V0gtYVBLNlVRNFBhNmZvQl8zZXZnV2o1QzBvRlIyWGt6Umd6d3UtQ1hUeElKZ0pERnJ0eFYyRkg5TUQ0d0NfUHhteU8y?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Kann KI das älteste Bitcoin-Rätsel im Jahr 2027 lösen? Franklin Crypto ist überzeugt",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
+     "time": "2027-01-01T05:47:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEpzR1RMYTZmV181SG9LMlNpNXdrQ3hqX3R0cDZmTUNiVE5XRVhWbkxqaVlienJLNC1QeHM0T1RmMDZ2RVdTSVdKSjVsUEVGUmxaUzZwV2U1UHpNWkw0MnBOS1AwRVpDbnA1dWRlRnA2OGNsV1JBU0IyamdlRzVfanVRZExTLWltU2ZTSzRWVkZHTUJsZkN3VVFtdkI?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53TXJ5ZS01YXlOTFdhM3RRM1RKdm9KWVFRV2NZallsSDM2bHBLOVpYX3FucHY3MURaQUF6WEdIbkRRZTloZzNQaTA4bEZndXJIMU02MUUwSzBlYXpKVXlNZ0N1aV9jVnJDQ05OVERpQUFJNldTMVFF?oc=5"
       }
      ],
      "verified": true
@@ -175,31 +184,6 @@
      "verified": true
     },
     {
-     "title": "Bitcoin über 50.000 Dollar und Quanten-Konsens: MicroStrategy dreht gegen die schwache Softwarebranche",
-     "summary": "Berichtet von upday News, Finanz und Wirtschaft, heise online, wallstreetONLINE.",
-     "time": "2026-12-31T18:34:21+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "upday News",
-       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYmU1c29tbnpaZUhraTVudzcyVGtCRzgxMkxWcGdwTllVWWIwdm5Qd1NfTVNCOFg1QlB2TGdOdlh4VEdTSjZ2ekpZNjhCU0JRUVA1WkhsR0RCb3ZlZ1lWaWozcGkxM2h3Y3N0M0pfaTRUNFFQSHB0dzExVGlQZGlsRmZCWmZMNjFnaW5XQzJkb1NHRkRmUFF4YnY4QUxqd1BvLVQ5SHNCRHNWVjVD?oc=5"
-      },
-      {
-       "name": "Finanz und Wirtschaft",
-       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdTQxZmFzYnplSWhMbGR4NVZLS3pKRGdoUjlLVEpxMENJT1gtX29SeVVuMkI1WG5tTWdXU2p3R25pOU5WYW1nRmF4RVpWY0U4T3Fvb1RSWEc0LXpSQWdUV1oxY0g5Q1BJVmNhTHN6NWRvU18wWE9rWU1nT09uOUFDeHNiOE4?oc=5"
-      },
-      {
-       "name": "heise online",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN2oxN241OGlNeFl0cUl3NDFNbXJZdEd2S2swRzFocjRZeElSZ0lORE52a19FcXg1QUsyVHk5Z2xKNDhtUjFjMmhnaklPT2U0T2pTOWlucHFIbUw5SWZKT0R5aE5GSlpyQ2ZuN0VvbjlRQkZqVldXZlVibVEwcndZaHVJTUJnWmNkbTA0MzhIUDFzSmE5VVpQZVB0REVGX1lYcHhZejVYWVdIdw?oc=5"
-      },
-      {
-       "name": "wallstreetONLINE",
-       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQU01PZWZyeVphZ3RGZ1VSNDg1SFBMTFhyVkRQd1VuMWJ0TWFIY2dSdlRMVDJWeUc1dkdVU1dhSVJJTy1OLVhJRnh4M1hBWmV2YUYyWjVQWUpPdTFpWmp1QkdUcUpJOVI4Q0NBTUVnSFRXMlh6UzJFSWdQcUJTZnVQQkdiaUlINFI3V3VQbVZ5Rl9MbFBHc1ViVHZTekxNTlRkYXdNQ3puOTJCRVFzdEZqc0dwaFIzN1pkOUExYUZhYjNDMFhUcndfTFNMZXBmbjg?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
      "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
      "time": "2026-12-31T17:01:03+01:00",
@@ -214,18 +198,18 @@
      "singleSource": true
     },
     {
-     "title": "Hat Bitcoin seinen Boden gefunden? BTC-Kurs steigt über 50.000 US-Dollar",
-     "summary": "So viele offene Bitcoin-Futures gab es zuletzt im Oktober 2025. Die US-Notenbank stellt derweil weitere Zinserhöhungen in Aussicht. Source: BTC-ECHO BTC-ECHO",
-     "time": "2026-12-31T08:04:15+01:00",
+     "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+     "summary": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+     "time": "2026-12-31T12:45:07+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "sharedeals.de",
-       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV3c0UGRZRUVPQWV2SGl2OVM2eVhSc2lFMHVVOXh1d3dKUEVFc1JGNzFacXhrY09mZ0RQalFSV3pCWV9UNzVLSG5tOGV3aWxUNENhWUJ3enNieFZ1cEpLUHVSWVkwSUFsakF2NE1BWlpjZHh0Z1o1cm9nbFJvbzV4N1hObVhXV0I2R3hfMzJ3?oc=5"
+       "name": "Cointelegraph",
+       "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound"
       },
       {
-       "name": "BTC-ECHO",
-       "url": "https://www.btc-echo.de/news/hat-bitcoin-seinen-baerenmarktboden-bereits-gefunden-243255/"
+       "name": "FinanceFeeds",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSFVoeTA0YUE1cHU1bWxhSW1OQ3RVZ3B0eHhiaGVWZmpWNVlPNlNMUV9NaS1FMURnUmRpOVFOdHdpZy1OWS1jTWd5VTZYM2xsSndHejBuTUM4bVlpVlFTR1plTmZkdElNWVZCSHgzUzNrdEpfcnpZcE1ETGFmYW42SGRWX0hrZ1UzcGFsNGhWMVdSanowNFY2bg?oc=5"
       }
      ],
      "verified": true
@@ -281,7 +265,7 @@
    "items": [
     {
      "title": "iShares MSCI World ETF: Anleger toppen 30-Tage-Zufluss an einem Tag",
-     "summary": "Berichtet von Finanztrends, Finanzen.net, Börse Express, Börse Global.",
+     "summary": "Berichtet von Finanztrends, Finanzen.net, boerse.de, Börse Express.",
      "time": "2027-01-01T05:27:19+01:00",
      "importance": "high",
      "sources": [
@@ -292,6 +276,10 @@
       {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMTVHRmtQalZ4aVIxbVUwNHhxTzlBZS1nQmhwZ1ZCWlRjb2VtaUVmbVJyVkpnRXhjeUk2YTBCNUNxT0NIbVlZekFta0cyN2FfQXFqbGZPd2liSVBrVUoxUkdablVRSkN2UGNQekJWT0FLTVlsTFREdGh1ckxNVEpwQUkyNVB1RGR3N1BxZ1U3cXhYdlpzVGVXY0Fic21CUVU?oc=5"
+      },
+      {
+       "name": "boerse.de",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNd09xODJwU21rYmVXTVZoZk5acnB3MkhicmNMN2MxQjBpTklLRWxhYlFRZTVoMUtiell2LVdhYl9ZNFZIamRkVHphRU05dm9uaXo5SG8tbUg5S0hxNVN4cWVaX1R6eE5WQ3NhZzZ2Mk5Md3RsNmRYaUQxWG5TZlRpX3dJQXhpZjdjTFZ1RmlnQUVyNEcwNWh0SnZaZw?oc=5"
       },
       {
        "name": "Börse Express",
@@ -341,26 +329,12 @@
     {
      "title": "ETF Compass 2027: 21 Anlageideen für Ihr ETF-Portfolio",
      "summary": "Meldung von Finanzen.net.",
-     "time": "2027-01-01T04:28:44+01:00",
+     "time": "2027-01-01T04:41:53+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45SHJ2Uzl1WmRzMmxWRDdWUVBjdzJvY19xcGRLejFURnhfM3VGWF9wSDhDeGY4VFd2NHdISERZN3hSSURMakFiUXZBSElVejNHbkZXdHVxZTRWWTFsQjZIVw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Moonvest ETF (MNVT) Saisonalitätsdiagramm",
-     "summary": "Meldung von Yahoo! Finanzen Deutschland.",
-     "time": "2027-01-01T03:05:53+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Yahoo! Finanzen Deutschland",
-       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE50Nm4wOEc4eWxoanRxZnFIX0VyTXdsVVBKNWNvZmZmbTdvT0FoVHUtUUNueDhlNTc2VW0wbHJsX3lOM1FLTnpBdEFsaDVSeFJMRG8zbDUyTnlMWDY4LVU3Y3dB?oc=5"
       }
      ],
      "verified": false,
@@ -402,7 +376,7 @@
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSnlpeVF2azZMNWJQMTZzamp5VkY1VVgzXzFaeWVpM1djdnFWWjZTNVd0VVpFbVM4Rl82THBPNHU2RW5EY0NRVnN4bjRhTTNFck9xY3BuQm1TNFRVSWJXNkE3Z25nTU1HMWJncjQ0b2hRSHozMmpWYVNxLXJ5aGhjOXptNkZxSkJjY1Z6Ry1hX1NkcTdvWGFRdkhtc3BIR05iNVlOQw?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZGxHVm52TUlDTkJSSWhtbk91Ri1yZ0JTZm1ySFlkbkQwYTBCTkc2NHpqNkhQMS1qOGRHVmZ4QkRFcFcxT21raWw2U3NxTWpRTGZmZktQZ3Q5RVhDb2JadlNrdTFpUW93Vmx2VFBnMFRuY0JucGZnLU11eGFjV0hlVDByVnJMbGxIYW91eE5sanlRMTh6VTM1QV9maUxpV0k?oc=5"
       }
      ],
      "verified": false,
@@ -416,7 +390,21 @@
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNM2hnNXAxRzdDUnFodjA1ekNNX2d2bVhmcDJ4U1VyVXlSUkliakxNSW9mZTRfVmhHSjhwZ205UC1RY2RYdW82eUtaS09TZXB0RXg0cG1hYUJsanVZTHE0Vzg4cnhRR1RucjhxZTFQejJqNUpZNEx0ZmpWR1ptWUJUdUFiOWF0YlI4WU5UUlRWd0FiZ2NrcWVFTUlfM25RbW9F?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzNNNjJNcGI2SGZPV2lESjJjVzc0UXJwVUZCYzhnT3h3Mi0tTkFnOXRJdzFqQkwzaWhZSzJaNjFmZGFFRW4tNjZRMHZ4UldsV2s1OWdNV29oZ3pSS21xNnpxdjZiMFdNNWk0cWtnZHp0TGhxbXY5anNfbU5WX3JnUVZoWmp1UEEyaks3UVlpd1k5aVM4emFmYXRTeFdiY1U?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Kurs des iShares UK Dividend ETF fester",
+     "summary": "Meldung von Finanzen.net.",
+     "time": "2026-12-31T23:35:18+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV0VCMkl5Wm5oYm52aDR3aG1OTlVyOTZDVTdOWHh4NGNMSHZKa2ZmY3EwdmdVSGZ5TDVESmU2cnRoQUVFNzZDdmhVeE9jU3JZdGIwSG9CTm9OcEZ3bjg3Q01naWFaWVF5Wk1SMkx4UmNNQ2g4NVpRaHVpdDZEYXdkR1A0TmhBMV9oRXkwYXh2NXYyT284aU9MRDhKUHBYZ0pINmc?oc=5"
       }
      ],
      "verified": false,
@@ -469,6 +457,20 @@
      "singleSource": true
     },
     {
+     "title": "Anthropic wird sein erstes Börsenjahr nach Rekord-Börsengang mit deutlichem Kursplus abschließen",
+     "summary": "Meldung von TradingView.",
+     "time": "2026-12-31T14:34:57+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "TradingView",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1neFFlVHJTZnphRlNZRGdpLWM0ZWZpX015amp1MGlxYzRqQWRCVThNZUZfS25SaE5FMldjX1ZmRXBES0h4QUxXMng2LXRIYXgtNUlIUHBHdHJsS0pPNVRWX3RhMHlJM1hvQmdrd1dnVU0ydDRYMlhF?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "SpaceX- und Anthropic-IPO-Suchspitzen: Wie die Börsengänge Google-Trends und Aktienrankings prägten",
      "summary": "Meldung von AktienCheck.de.",
      "time": "2026-12-31T13:15:30+01:00",
@@ -486,25 +488,11 @@
      "title": "SpaceX dürfte erstes Jahr nach Blockbuster-Börsengang mit Plus beenden",
      "summary": "Meldung von TradingView.",
      "time": "2026-12-31T11:38:29+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ySVZUS3FSNVoxYmdMY01Qd0NmaUNzdWQ5NXNSWFFmRGtpNmxPa0VrRUlfS2UwRlJ4b25zVXVDYlRlWk5pWENJZFF5a0d3T3BmZzlnWlIyZm9BRlRiRVExSk5ZQzcxUHMzQ25VUzNoRGROaTlqV2hCdA?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "SpaceX verso chiusura primo anno sopra prezzo Ipo dopo debutto record",
-     "summary": "Meldung von TradingView.",
-     "time": "2026-12-31T11:38:23+01:00",
      "importance": "medium",
      "sources": [
       {
        "name": "TradingView",
-       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE95TFBRWkVaS0xOWlk0bVg3bWdjU0JkZDJnRHZyMXRDbzM0RWtzTWFOLUJubWZrTnNsdTF3cmRzTlBWZktsVHRYbmFaYmYtMXFkYi03MVdocE9fSElNM3JvcGlibVRES2NZT21UN0t2ZW9ZTFF2cDFr?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0ySVZUS3FSNVoxYmdMY01Qd0NmaUNzdWQ5NXNSWFFmRGtpNmxPa0VrRUlfS2UwRlJ4b25zVXVDYlRlWk5pWENJZFF5a0d3T3BmZzlnWlIyZm9BRlRiRVExSk5ZQzcxUHMzQ25VUzNoRGROaTlqV2hCdA?oc=5"
       }
      ],
      "verified": false,
@@ -772,7 +760,7 @@
      "sources": [
       {
        "name": "News.de",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUjgzdExVdVhlM3hMRmxzTnBBWHZib2taUVczbGlpRXNmNnBXNWpxMWhRUnZCUE1KOGVFSlh1WlByZW1HQ29XdmFPcFhTNnNTbjhva0dWUHoyeUxwOFBJclRQZ3k0bGowMHo2QTd5SHFvWFdfbnVfOVFBbkdMb0JVZVU2NWQ5LXhEd05wZjFST0o2MkphZE1IMFZnWndwbkZNUlNVOWVXWQ?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPazVSNElrNzQxT3NkaWRkenk4LUp5WTRqc0N3cEJmWTlKQXRIeU9ERVhaTkZ4QUxSQlR2bzJmYkpBQWVZM3dBU0xQX05sS3UxVW81ZzVTdXctQkQ4Qmc5YkpEeFlieF85OGRiSU84Y2NWZHo1SXRCSklfRHVsM01qd252MWlxY3RpNHplaFhrR2oyUGFjR0tNOTNPOE5SSWRCM3lBSG93?oc=5"
       }
      ],
      "verified": false,
@@ -839,6 +827,23 @@
    "tint": "purple",
    "items": [
     {
+     "title": "Anthropic Cyberangriff abgewehrt, was passiert ist",
+     "summary": "Berichtet von WirtschaftsWoche, Meteora Web.",
+     "time": "2026-12-31T18:16:06+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "WirtschaftsWoche",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUx6Z2JuV0NPNXZTMzNxQWd1a1FJRFBYQUdzUTBMblEzUjRWYjZRaVBNNjV2ZkVjM3d1R1RscjhXdUNNYW5hTGQ2eXcwdWk4VGljTEpudFo2WGpfVGtVcW9pbmZMVUYzQTZocW91ekVaSmFiYzFXai15S2wzUWFGcDlWMnlOVWVBWXBGZnFCelo5MFdjbHVZeW1pNU9NNGhjUHNET1dZazJITjhnaUE?oc=5"
+      },
+      {
+       "name": "Meteora Web",
+       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWmI1WEhOWXh3MFhJMGFfek9Zcm9zSXI3WGtkMGRqRk5zMm5VdVdmbFgwRnRtbjhJV25BYmN3dFFtdHlZU1cxSWx2YmNpYmE0LTlXM2JiN3dfQ0c4X2tFdUVmTTNESFZUNXFwVG5IUzJLQzhkWXhPSzRvcGU0ZW1nY2F0SWN3RGwzcnMxM1dTQ0luT3F3aGdV?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "KI-Streit bei Tesla und SpaceX: Musk sperrt Mitarbeitern den Zugang zu Claude",
      "summary": "Berichtet von Spiegel, BörsenNEWS.de.",
      "time": "2026-12-31T15:50:00+01:00",
@@ -868,6 +873,23 @@
       {
        "name": "mobiFlip",
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTHJHZGVhZDY3UHBKUXdZSEkyeFJoalhGU2wxUE85VmEwUXR5cWdxZnBlN3h1ZzRxM3RMTVpvcnpPMGFRVlN6XzFxb3pRLWd3UUdGQUxBaWdCNFlZU3U4dWdLUHBsRjdEaWlfOVlKQXl6MnRMYVR1S3p0d2VrT2NGeFV1UVpFeWpI0gGOAUFVX3lxTFBBSjNtTTV6Wlc0bUIxaWFYU0JpTENxQlVkT2t2VTNscWV6akdEMkh6QUxybVc4WFQxWHVOV3J1WGJjUXY3VHZ2RTBicmhXV0t4Y0VDXzdqZjZySXhWaXpLdEFadXdwMjlZV0tvUEJiMmlaT0VQc0ZDMGdlSTI2YmZ6UU1yR2c3UC1OTlE3dWc?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
+     "summary": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
+     "time": "2026-12-31T12:50:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Manager Magazin",
+       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNaHJBcWI3MHpKVkFHbVlqWFFMODN5YnEwanJockVqeUhuOTRYcm9xVzllMWdSUTBYek40RG9qTHQ1Sk1qZXUtSDNMai04REpaZG5tTkV0ay1VVWw3SW1CVWU0Z2tHOTAyVVlmUEhlWGtoSk8yemNkazNNWU9ja01zYVpJeUtQcXBDNEVSaW54NGROQ0xQeVFVMzh5RnNteE92aXJGZTJldlhxSmpNTENvcDlMTzlaOVp1Tm02cjREWlVBTHNDRVoxMTFmX25lSUdoYXhjV0tFMFJCaFVDZnItaGkwMmJZNkhwNkQ1S1pJRQ?oc=5"
+      },
+      {
+       "name": "heise online",
+       "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
       }
      ],
      "verified": true
@@ -946,20 +968,6 @@
      "singleSource": true
     },
     {
-     "title": "Bahn-Chefin Evelyn Palla will Durchsage-Chaos mit KI eindämmen",
-     "summary": "Auf Bahnreisende prasseln bei Gleiswechseln und Störungen oft zahlreiche Ansagen ein. Die Bahn-Chefin will das nun mit Hilfe von Künstlicher Intelligenz ändern.",
-     "time": "2026-12-31T12:50:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "heise online",
-       "url": "https://www.heise.de/news/Bahn-Chefin-Evelyn-Palla-will-Durchsage-Chaos-mit-KI-eindaemmen-11574005.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "Tag 4 des 40C3: KI-Überwachung, KI-Rechenzentren und Sicherheitsalbträume",
      "summary": "Am letzten Congress-Tag ging es um KI-Kamera-Überwachung in Hamburg, Schweizer Proteste gegen KI-Rechenzentren, Sicherheitsalbträume und Zahlen zum Congress.",
      "time": "2026-12-31T11:07:00+01:00",
@@ -1000,20 +1008,6 @@
      ],
      "verified": false,
      "singleSource": true
-    },
-    {
-     "title": "How to get the AI pop-ups in your Google Docs to go away",
-     "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-     "time": "2026-12-30T16:27:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "TechCrunch",
-       "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     }
    ],
    "more": [
@@ -1036,7 +1030,7 @@
     {
      "title": "Friedrich Merz fordert in Neujahrsansprache »Geduld, Kompromissbereitschaft und Ausdauer«",
      "summary": "Kanzler Friedrich Merz bittet in seiner Neujahrsansprache um Verständnis für das schleppende Reformtempo. Laut vorab verbreitetem Redetext sagt er: »Seien wir geduldig, wenn die Demokratie Zeit braucht.«",
-     "time": "2026-12-31T23:34:44+01:00",
+     "time": "2027-01-01T06:29:28+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1096,10 +1090,6 @@
        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPcjRuTHNzb3ltWGRwaDVhUGVzcGcxMTYwa3JqQXdySUtMRjhGSE5RRWpkaXd6Z2YzT2IxdEdEM2RaUi1fSkpPNGlNbWtkYmJfTk1kQWRWZkh3WV9fOHNRY2lXa3NjVS1vS1ljU2p0QmVCRl95MFQ3WmJNY3QzNV94UGtB?oc=5"
       },
       {
-       "name": "Yahoo Nachrichten",
-       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVmRpeHZvVmFTR3V6VTN4LXh0ZWJpTElCOWRiU1A0d01fNU5IZEFoTzVlM2lkcnQ4b2NxbkhMd1BVQUNrNHdwMTBkamIxLWJtbnNSaDJwd3FvY0g4MkFXc0d2MXNzd0JIczZnVUNwdHlPV3RhZER4R3Z2WEMweDhzd1dUSmlkTGNhZDJDLTNPS3dGbE45TFpWZlUyWFRfbm9HeFNNQw?oc=5"
-      },
-      {
        "name": "BZ Berlin",
        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOX0llNFotWkhWeXhpamtDcWZlcVpkQ01BQkRxR3FQSUlrTHlMaUkzTy0xdVpJSTRFTnpoRElRZERhc2NabTNUSF9LMXRvaThERWZnWEVfQXpfTS1yVHhiQW94enllSFRrTDg1dlNtTnBRdEZ3bXl1M19XWERZTS14OEp6aVBMRE5SYm9HcDU4QVZ1dU1hcmdDdVIzTnBHSHBNZ3ZmYmZwNm45NXFUcENjV2tsV3dPMTJSTTV5V0ZfRXk?oc=5"
       },
@@ -1146,6 +1136,31 @@
       {
        "name": "Erftkreis News",
        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOMkdjNjZoQkw3UWdSTUtnQzZBUjlxYVF5amhvOXJ5U2hSbGlYa0xLeEFfc0Ytc3hudkZXSXk4b1B3T1FHWXFJczVORkhpREQ5VTA0ME1CMUlXbUR1Y3IyZlROVWVZUTFlTXV6UTVFbUVqQlJMTGNpbVRTNWlGcGxZeXhYZk9Ja1VDMXZ6RzJuc1lmWW5aaU50S3NOTQ?oc=5"
+      },
+      {
+       "name": "Merkur.de",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFlaYXhCOHUzckw2RnlEcUNIMGhHVG1rZWlMck1VeThtZ3MyT3g0TmtHa1FURjBkUE1CMEJVdGFXU3lPb2duYkxfOWtOWFVkRkdIZXFzTDZZQ05qTTlnZ3I0bTRhX2t5RThBNmZIcGpHT1ZobWVaZE83VW9DdVZVUGVoMHEtTVRYd3BkSXV1amoyM1VoU0FiZnRFdnN4SE1BbFprcGpJbTc1akNFdlBRY0FB?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Neujahrsansprache - Merz wirbt für Zuversicht und Geduld: \"Koalition wird Reformkurs fortsetzen\"",
+     "summary": "Berichtet von Joyn, SZ.de, Deutschlandfunk.",
+     "time": "2026-12-31T23:34:44+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Joyn",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaXJRd3hvOWxQSkxfcHl5b19MYnlwTjhhZy1YSmZZR0Zmb1pYUlN6bW5XNXRsOFB1Z2RhQzMwY19XUWJxaTVWQUJER0RqWVVBSVA2c2hnalhwSVlCdEF4OUlWbm1UNGRoSVBONzlTNXFsYjItQmtnMXl2YXZZX3ZoUTZIVEp1bVBOSVFGXzFoOG1EZXdmMmc?oc=5"
+      },
+      {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWVpqNnRESEU3eVI5M1Jid3pjUFowRVlzRGFDSHdmQk1FemE5eXN4NUZJMkxpRElsVTZ1dUsyQ0FWek5jNXBDTFN3SkV4OTlaNE9zMkZKV0pmOEZlLWt1SzV4b0pZdXIyYlZNUjkwYmktUnFpd2FqN3d1clg1aklNbWVyVWctdzQ3UlpzM3dEWFVlNld3MjgwZXY5MTR2U3ZpOE9GUHh3V2hOQXJrN1dHYjB3T2x1a3kxdk4zTE96dw?oc=5"
+      },
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1RSWEdBLUFyR1Q3YmtLa0V2VFlwM2NEYXAtb0hBNmpQU1BnTzh5UkNxVWY1VHZFbkxCdEZnY19yaWZXTHNmbnBpNjJUdUtXRmdkUUFzWHRwdHN3SWlVcjJTQ0EyREVveUVRMUplTEhJcUNsbVN0OGcySnNiNl91dDd4SnJUNVFfa014SU1pemlHdmE3Y2ZsMmljRnViZ1U3SUl2eUVlejZXOTZGSGJ0eGxnZjE?oc=5"
       }
      ],
      "verified": true
@@ -1153,7 +1168,7 @@
     {
      "title": "Kuba: Bundesregierung sieht keine völkerrechtliche Grundlage für US-Angriff auf Kuba",
      "summary": "Die Bundesregierung war zunächst zögerlich mit Kritik am US-Angriff auf Kuba. Nun distanziert sich Deutschland stärker und fordert alle Beteiligten auf, das Völkerrecht zu achten.",
-     "time": "2026-12-30T22:53:02+01:00",
+     "time": "2026-12-31T11:56:40+01:00",
      "importance": "high",
      "sources": [
       {
@@ -1174,28 +1189,24 @@
       },
       {
        "name": "Deutschlandfunk",
-       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcVJ3ZXdnWWlPZXdVc2ZhRm1ZcXV2NWw2UTVNUVZXOU43S0tmRXlpeW1xNExPa3N5TUhaVG8xNEtSOGxfTHF4eU4xYUdQYUNBRWlJRGJNRHJsYkhVZ1FkdU53eGFiNWEyTEd1bERxVnczc1BHRzlzbHBnOFBWZnpRQndKSGNFTTZTVWhFdEdKekxicFdVMGhmbnR0QkVQWF9kYUJVLUhjQmhISlJLeS1NVVQ4Q2VoQ3hJNGFEcXgwQWN0NHg2UFphdg?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMTFIM0tLTHplT3czenpuWU9uNUtPS1A1aFFoalNBekNUU1ctRXFYUTBUc1RKYnI3Z3N1TmN6eG4zWE85TjFNdGpveHJTREgwanBvdHV4QTdTVHZTeXg5ZDgxb3JnN3I5RG5vN1ZmSmxpbG5xM1FYUUxpNVJxLWVUZ3dHVGZOblNGNndjNVRFa0FIVUd6eFFWNXV1V0ZuRWFuREFBM1ZneHdlaGk4d09BczBSVV9UZGFvWElodWJxazBlR21JbTh0SQ?oc=5"
       }
      ],
      "verified": true
     },
     {
-     "title": "„Dinosaurier des Jahres“: Merz-Regierung kassiert Nabu-Negativpreis für Energiepolitik",
-     "summary": "Berichtet von Spiegel, DIE ZEIT, Frankfurter Rundschau.",
-     "time": "2026-12-30T19:29:31+01:00",
-     "importance": "high",
+     "title": "Das Ende der Merz-Episode: An diesen fünf Hürden scheitert die Koalition 2027",
+     "summary": "Berichtet von Ostdeutsche Allgemeine, Berliner Zeitung.",
+     "time": "2027-01-01T05:55:00+01:00",
+     "importance": "medium",
      "sources": [
       {
-       "name": "Spiegel",
-       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc2RUZmE1Mi1VQnhxY3V1c0Mtb1ZOdGxwMGpmRzJKb1N3eTNPZG5tM1pMLUxqWUpNX2xjaXFKVW5WTUxQM2Z1UlMyeVp1Y0ZfUC1rLVFkYUhKdXZRVGRBS2FTTXd4YVM4WXVSaEtvZWJaMmoybmRkUER2WkJDV3NrdzNwZmlWM0ZsVTBMMmtEWnZ2TUxiU1gwWGFsSGxrYm1OR3hWbjFLcEhZdC1ZRUtXZDkxallZcmdiTzNTQWV3TW1nbFV2cG81ZFhBTHkzRmVzWnl0UFVKLVREbFM5Q00zZkVIcDNpR1hBNnRLRXhn?oc=5"
+       "name": "Ostdeutsche Allgemeine",
+       "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWUpiQWNLMHhTN3RSWGR1UkxyNkp4WkhZbTYwOGE3bDJzeFZoY25zcWM4VGhLZTNSSkQ2NHgwMS0tLTRsMVF1ZVR2RVdCeDU5clF4M2JJMmZZQWpQQ0oyYUlmNk5QR1NkbFpJOGVHZllnY2ZseUhKTThVMGFKZWowS09yZ09WNGpVMWdtSzBZajIya3BMc05mSVNCelBQVUFYNUQ1WTQtT1ZrNWhDQ2YtSHFmb3FmRnMyNW51UlJtdWJuVi13UkxTRA?oc=5"
       },
       {
-       "name": "DIE ZEIT",
-       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT3kzMWxub0dBWmwzNlRoZ1V2R1ZRQzR5aUZncGtNdG8tajZfc0hpTFFKMU1aZ1lnNTZKbHcyRi1NblYwZEJtRzdxT25yTldvM3RiSGpubkdVeUc1aFN6OGFpNXhaQV9tOUwwTk54d2dLVUdTeW5hRzQxZGxrckE2ZTBZSU5idVllT3V6Y3BwZ0JmcmVhcjBJVDNYWUdheEZsZE9YTUxpLUR0WV9BY0xvQ3dYc3Qtdw?oc=5"
-      },
-      {
-       "name": "Frankfurter Rundschau",
-       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQMV9uS2owaW1QUjZOTWR2MXNYd2JvS3JzTzhySzQ2ZlJrcExLTmktbVpQUk1iWmxPWGVCa3VTelpZZWYyQnZfU1F1LWdwcG9DVkhDWm9SVnlZR25LamdfeGF0YXhfQ2FOUVBVRUpMaEZobVlIWnVwUWl1YjNzM0lHdWNsa0ppLUJidHV2Y3duUlh5TVJ0WklOSQ?oc=5"
+       "name": "Berliner Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZVJuc0pKSmlGOGJWNVJ0dUdxTmJGbldaUUlxXzRDVExvMDJEckJwNWd3TVdfU3lWLTdZUVA3RXBEQ1Y3dHRuX3lNMEhQNTAzdmFqcnBqOTlnZEh4TF9DcmxxSDhEU3Z4TkR1NmpqeEZVcUUyWHYweDF5YTNwNnFNY0luNkFNcmctX3NUZTRfUEZuNkFaZnJKRWpSWUZqVXI3Z3E3WmZoRVFuOVFqM3p6dEMxNUN6czRsSllTdWc5b3RIZ3UyU0E?oc=5"
       }
      ],
      "verified": true
@@ -1269,6 +1280,41 @@
      "verified": true
     },
     {
+     "title": "»Dinosaurier des Jahres«: Nabu verleiht Bundesregierung Negativpreis für Energiepolitik",
+     "summary": "Berichtet von Spiegel, WELT, DIE ZEIT.",
+     "time": "2026-12-30T09:07:16+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Spiegel",
+       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOc2RUZmE1Mi1VQnhxY3V1c0Mtb1ZOdGxwMGpmRzJKb1N3eTNPZG5tM1pMLUxqWUpNX2xjaXFKVW5WTUxQM2Z1UlMyeVp1Y0ZfUC1rLVFkYUhKdXZRVGRBS2FTTXd4YVM4WXVSaEtvZWJaMmoybmRkUER2WkJDV3NrdzNwZmlWM0ZsVTBMMmtEWnZ2TUxiU1gwWGFsSGxrYm1OR3hWbjFLcEhZdC1ZRUtXZDkxallZcmdiTzNTQWV3TW1nbFV2cG81ZFhBTHkzRmVzWnl0UFVKLVREbFM5Q00zZkVIcDNpR1hBNnRLRXhn?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQN1p3eDdRd0dRX3M5VDlOS1pKVzJhamVwSFBsWVZoRFYxV1k4bW9CeW43Y1JseVoxdjVLdTM2TkJXMzBicEdqa2NQZGYyTWpsQkw5TnV4UmgzUVByNlBPSnA0VUNTWHFRSWVjS2VyYnMtUzJJVlk5YVVWZmJaOEpRNV92OXRyMWJLcmMyRUgtSGxtbi11dXVmcGZvaU9nSmJTR1RRR0cxbU9yLXRmalN0Q1NwTW1xTkJTX0NCY1M3bEZjNUJqYW90cExKZ1lPRFRtOFg2aGNlTHliQjljNEJPWEtOWURJQ2VvTU1ySHdHSzVuRkk?oc=5"
+      },
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQT3kzMWxub0dBWmwzNlRoZ1V2R1ZRQzR5aUZncGtNdG8tajZfc0hpTFFKMU1aZ1lnNTZKbHcyRi1NblYwZEJtRzdxT25yTldvM3RiSGpubkdVeUc1aFN6OGFpNXhaQV9tOUwwTk54d2dLVUdTeW5hRzQxZGxrckE2ZTBZSU5idVllT3V6Y3BwZ0JmcmVhcjBJVDNYWUdheEZsZE9YTUxpLUR0WV9BY0xvQ3dYc3Qtdw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "USA und Kuba: Trump dringt auf Ermittlungen gegen mutmaßliche Unterstützer Kubas",
+     "summary": "Donald Trump will ein Gesetz aus der Zeit des Kalten Kriegs nutzen, um Kubas Sympathisanten in den USA zu verfolgen. Kritiker fürchten um die Meinungsfreiheit.",
+     "time": "2027-01-01T06:13:05+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/2027-01/communist-control-act-usa-donald-trump-kuba-democratic-socialists-of-america"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Neujahrsfeiern: Deutschland begrüßt das neue Jahr",
      "summary": "Millionen Menschen haben in Deutschland um Mitternacht das Jahr 2027 begrüßt. Die größten Silvesterfeiern unter freiem Himmel haben in Berlin, München und Hamburg stattgefunden - auch wenn das Wetter nicht überall mitspielte.",
      "time": "2027-01-01T04:17:31+01:00",
@@ -1291,51 +1337,6 @@
       {
        "name": "ZEIT ONLINE",
        "url": "https://www.zeit.de/politik/ausland/2027-01/usa-kanada-zoelle-autos-handelskonflikt"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Vereinte Nationen: Trump ernennt Lee Zeldin zum UN-Botschafter",
-     "summary": "Lee Zeldin wird die USA bei den Vereinten Nationen vertreten. Er kündigte an, die UN »für JEDEN letzten Cent an US-Steuergeldern zur Rechenschaft« zu ziehen.",
-     "time": "2027-01-01T01:51:31+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2027-01/lee-zeldin-un-botschafter-usa-donald-trump-epa"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
-     "summary": "In der Waffenruhe um den Jahreswechsel meldet die Ukraine drei Tote. Neben harten Wintermonaten erwartet der ukrainische Militärchef für 2027 auch Erfolge. Das Liveblog",
-     "time": "2027-01-01T00:32:02+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
-      },
-      {
-       "name": "WELT",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVo0Qm1wR09RRW81eTZkUnYyNlplbjB5SVVpYUlkUm5pRUtvWUxpbGw5T3FjeEhNSjZQZFhPYU1wZi02MnJxUjRXYm5WOTU4c0VfaUtSY2RacER4cW5Oc0lLTVZxOUtMWXRNUC1pbDJ4M29FWlowQjV6NlpBT3pfZmVGSDU2V1JDMncyYVlYelFac2RQSXNpazY5QjNBUEVDcTZ1MXl6LUhxSjBQRnF1ZG15WVNUV003XzhyOVhRN0JsQmlGdVJTZEViazNSb3l6dXVV?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Pakistan: Bewaffnete Kämpfer töten 18 Soldaten in Pakistan",
-     "summary": "Im Südwesten Pakistans ist ein Sicherheitsposten angegriffen worden. Bewaffnete Kämpfer töteten dabei 18 Soldaten.",
-     "time": "2027-01-01T00:29:01+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2026-12/baluchistan-angriff-pakistan-soldaten-nushki"
       }
      ],
      "verified": false,
@@ -1413,6 +1414,23 @@
      "singleSource": true
     },
     {
+     "title": "Krieg gegen die Ukraine: Russland und Ukraine werfen sich Verstöße gegen Waffenruhe vor",
+     "summary": "In der Waffenruhe um den Jahreswechsel meldet die Ukraine drei Tote. Neben harten Wintermonaten erwartet der ukrainische Militärchef für 2027 auch Erfolge. Das Liveblog",
+     "time": "2027-01-01T00:32:02+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVVo0Qm1wR09RRW81eTZkUnYyNlplbjB5SVVpYUlkUm5pRUtvWUxpbGw5T3FjeEhNSjZQZFhPYU1wZi02MnJxUjRXYm5WOTU4c0VfaUtSY2RacER4cW5Oc0lLTVZxOUtMWXRNUC1pbDJ4M29FWlowQjV6NlpBT3pfZmVGSDU2V1JDMncyYVlYelFac2RQSXNpazY5QjNBUEVDcTZ1MXl6LUhxSjBQRnF1ZG15WVNUV003XzhyOVhRN0JsQmlGdVJTZEViazNSb3l6dXVV?oc=5"
+      },
+      {
+       "name": "ZEIT ONLINE",
+       "url": "https://www.zeit.de/politik/ausland/ukraine-krieg-news-liveblog"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
      "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
      "time": "2026-12-31T22:17:56+01:00",
@@ -1438,6 +1456,48 @@
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Tesla showcases humanoids amid growing fears over AI-related job losseds",
+     "summary": "Tesla showcases humanoid robots amid growing fears over AI-related job losses.",
+     "time": "2027-01-01T06:17:12+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Biggest sporting events of 2027: AFCON, Cricket World Cup and more",
+     "summary": "From the FIFA Women's World Cup to the World Athletics Championships, Al Jazeera picks the key tournaments to watch.",
+     "time": "2027-01-01T06:00:35+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "California Supreme Court blocks Newsom’s bid to commute all death sentences",
+     "summary": "Outgoing governor sought to commute the sentences of all 548 prisoners.",
+     "time": "2027-01-01T05:47:57+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1480,48 +1540,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Gaza families live in dire conditions as world ushers in New Year",
-     "summary": "Thousands of displaced Palestinian families in Gaza continue living in extremely desperate conditions.",
-     "time": "2027-01-01T03:45:44+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "California's Rose Parade postponed for first time ever over relentless storm",
-     "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-     "time": "2027-01-01T03:43:08+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba",
-     "summary": "Presidential memo says US attorney general will determine how to apply the 1954 Communist Control Act.",
-     "time": "2027-01-01T03:18:25+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss"
       }
      ],
      "verified": false,
