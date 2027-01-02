@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T16:01:27+01:00",
+ "generatedAt": "2027-01-02T16:59:55+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -17,14 +17,6 @@
      "importance": "high",
      "sources": [
       {
-       "name": "BTC-ECHO",
-       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS0p2eF9fcjhqdmNqWFJCcWYyWXI0YS1jeUR5VmllSGdDcnRyOE1PSGl3YW9xdTZlYkJWWmpKRzhVTy1fV1psdmZGN3RaYVNIa2hGNVFVZXhPLTFoOV9UZ0RwbHRWQy1iZFMxazNac0JGUHlsbktYNEtDb0ZfU3A1RGstSTNtR2FFbW1yTjYxMUJXRDdMWXBoY0ZIN2ZDWjE1MTBLdFZncGZMV3d6UVE?oc=5"
-      },
-      {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbnlEY3ptWTNUWDh0cVJ2MmVuU3poYUk2R3RBeThuc0JlNV9ZcXMyak1wak5mT0t3cFJOTjdYYkIydzdBem1mWmp4TGdHWUhhWmVGdE1mM1J5OW9aOE9jT3k1RF9hMnFpa3BVUEo3VVduc1pLTFBhbm1fV2tDVTh6UQ?oc=5"
-      },
-      {
        "name": "Around Prague",
        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPS1c5cU52cFJyTTBKNGNlUktlclExTHR0SG5ZVzJTdmVaQWtTVFU0cEtiM1V3d2xhLXJRQ3RMNkJiX3NsWjdwdnR1cWkyUVl3dl9yS0s5QTIyREFpbVpDaDhKTWJTdXNhOHNnekhudzlKdGR5NW92Y2hXNXhLSllPT1J6UTVNZk1CTV9xQ1U3VzJmMVB6bkcwXzliV2NzQV9Lc2lIWWpydFQ2aV9KTVhV?oc=5"
       },
@@ -37,6 +29,10 @@
        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHJyMkNEWC1YTm1WWDc5RjY2Uy1OaHVoLS12c1dtWE5HNkJ4T1RYU1pBRlhpNGl1UHVkcEZ2Y2NrSFNGVHRWMDJGcTlUc0Y1QzBsV2xfWlFnMVhYWGVYek1pMjN0dWloVkFJMG1KcGZ5TDd0cnF3NWhrMUl5V3BxUlF1cWR0SnBH?oc=5"
       },
       {
+       "name": "BTC-ECHO",
+       "url": "https://www.btc-echo.de/news/usa-und-israel-greifen-iran-an-bitcoin-verliert-seine-neujahrsgewinne-243278/"
+      },
+      {
        "name": "Admirals",
        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQjM0MGVsbU10RUloXzVLVlg4UXMxYk55eTBzOVVZX2ozaGlNUGE1b19Ub2duTEZLcWVBcHhPUDRkNlRyTjVxM3laWDRKaUFZSlNkNEpYbkk4QVNzUDJLVUc5dm55aU9selA3UTlRMkRZanZsQVQ4OUdLZ3Nsb2oxYnNwWnk5dk5UUE8xcjZKVlV2TGFr?oc=5"
       },
@@ -45,8 +41,12 @@
        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQelItZEduWm9tTjFVcmZKaDVaMEoyenRwUmQ3cHhCdzlUYlZ4a0NWYUU5dEVRUnNlQTlFdklXeGNaaXgxRXRPUHF3OWtfUk8ySnJRQkc3SDBEU3NpTENlQjVGNE8za0MzN2IxTHNNZWVUc0p4VTB0aDVhVmFqTlRlMDFwQ25yVklXVFNQdHRCQ0ZiS2M0T1B6QUw2aF9lbm5qYlVhQllYZG10Q3UwYzhEeg?oc=5"
       },
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/deutschland/2027-01/usa-israel-angriffe-iran-atomprogramm-gadi-eisenkot-gxe"
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+      },
+      {
+       "name": "Ruhr Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNVmN0UEVHQXNzY2xxTGhTeEUteHl0SHMxUjBnZTFfUnFrRWIzeEsxVTVESk9lY213RDJEVV9vZVVxVlRzMkVCR2Q3ZGNvQ0x1QWpSempFNy1DZHZPbllsOFhhMUVyVk1zLW5TOGlIVkJvbWJKLVZjeTliWW5HNGZDRDE4d01tMHNHa1pGN0QxQTZJSGg4VWhuTGlnNmdQemhOOU1jUlVqcHdIajZqUXFyWGsxVWkzOENmMEVRa3ZtMHg3OTdPdW5TVm9VWF90S0Q2c0E?oc=5"
       }
      ],
      "verified": true
@@ -155,23 +155,6 @@
      "verified": true
     },
     {
-     "title": "Bitcoin, Ether & Co.: So schnitten Kryptowährungen im 4. Quartal 2026 ab",
-     "summary": "Berichtet von finanzen.ch, Finanzen.net.",
-     "time": "2027-01-02T08:32:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "finanzen.ch",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPR0dmLWtvaVhpaXhxeTdTVklUX09IcGN6ZWJnSW8tSWxNcGRzQTJCbWhLXzZfSVNqV1pMamJuTlRERDk1SlhxRnpaSTBJZU42TWxUenZINWViVHdRTmh1djF4cTJzSVhsQ1Z2WXBKdXJQbzVwalowSHJsaDc1Nl9aLU9kalhIbWFodERkYjVMOW4xVFVSWnZ4OUVibTJYV0N5LUVrNEtWZXNEVXVhZjZtdl9HR3JXZGdSZU5DV3o0T0M0a2JqSHVv?oc=5"
-      },
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNUw5cHladmwwckphUEZ5VVI5aGV3NTZDRjhnSzB3R2NidFhkajBqV1lTcWlrZHJyS0VIdm1kM1ZHaTBpM09lTEVpcWFNNWRiVllvak9EZ3J6UXVoV1BlUEVDY3Zvck9oSE1yMjY5TnRoVVprSmhuMUFaT09VZ2syc0V5TzcxbHFhNlNyNGRjb2FoRERMenp0STJZV3pKWXRwM3lOdlR6WldOWEI0YmtVQlR0MkU2YkRna3A0T0V6MlViT3FFMVZ5ZXhsOVBFVFRWZzJZ?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin: Quantenfrage als Risiko für 2027",
      "summary": "Berichtet von Cash, Finanztrends.",
      "time": "2027-01-02T06:20:07+01:00",
@@ -238,6 +221,23 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Kann KI das älteste Bitcoin-Rätsel im Jahr 2027 lösen? Franklin Crypto ist überzeugt",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
+     "time": "2027-01-01T05:47:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEpzR1RMYTZmV181SG9LMlNpNXdrQ3hqX3R0cDZmTUNiVE5XRVhWbkxqaVlienJLNC1QeHM0T1RmMDZ2RVdTSVdKSjVsUEVGUmxaUzZwV2U1UHpNWkw0MnBOS1AwRVpDbnA1dWRlRnA2OGNsV1JBU0IyamdlRzVfanVRZExTLWltU2ZTSzRWVkZHTUJsZkN3VVFtdkI?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53TXJ5ZS01YXlOTFdhM3RRM1RKdm9KWVFRV2NZallsSDM2bHBLOVpYX3FucHY3MURaQUF6WEdIbkRRZTloZzNQaTA4bEZndXJIMU02MUUwSzBlYXpKVXlNZ0N1aV9jVnJDQ05OVERpQUFJNldTMVFF?oc=5"
+      }
+     ],
+     "verified": true
     }
    ],
    "more": [
@@ -258,18 +258,60 @@
    "tint": "green",
    "items": [
     {
+     "title": "iShares MSCI World SRI ETF zeigt sich gestärkt",
+     "summary": "Berichtet von Börse Express, Finanzen.net, Börse Global, Finanztrends.",
+     "time": "2027-01-02T08:47:22+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1lHVjduc3UtSXAxUnBYaGRGSVZwRktLeDVfaXV1ZGo1eVJ6alFMMjJEX2NGclJ1NmNtZ2htNG1ENmZ5dEs4cUlwbHQxbWFiMzJzQ1czMHRhVkN2aFI1RXZQcjNZVV9mZEdPRnpMbDJYbzNfQkFjTkUxMktCMldNa19EOE9DRXV6SXhYS3lOS05CRXJtalJSZU9rZTJCODc4Z0pnRlUxaWVrZ1JsZXBBOWhQLW1Wdjg?oc=5"
+      },
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQamZWMTJrUTJuVVo4WVlTRVBkZkJ1TnQ4VlE2TDRIa1FlSWhlbHp2cDIzQllRbTNraVZDVURic2lPcE5EN3dGUl8ta0N4VnN1NGJ0SWYzZldRdENsY2sxbk9pbnh6VUJuZXNJZHpiTnFKVkRCSWpXY3RmUlJwOHowMTU5aWptamU3ajYzaGxFTVRLdDljeTdnTUZSTkx1YWM4cGt5dFNKbW9oWVBQYkc0bA?oc=5"
+      },
+      {
+       "name": "Börse Global",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlJTRENjTE1uVGhDblFFTXQxZXQ4OUlJbHMyZElpWXVjNzJXMjBKaF9icDdNa1phdU44ZnluclYwa202WE9IMEwybENUbWRQdkZyQWNBMkpCTFBrRmY0ejNYZ2JLLWx4NFdPY01mbDJoMFRZZF9HbEJpUDFaWVBYbnRZRmJRNDREOXk0TVZSenU2SlpaVUtNRnRqUG9NeG9CSEVERQ?oc=5"
+      },
+      {
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1JZamlucE9mU1BDRVRaYmdQS1A0bnFJbFhkdjFUeklvVHVHVkNrNmU2c05aY3NYNTVLVnBZczRTcmlMU3pWanFKczk5aHJpMTdYWHdkdWtZUlFmekU5YTVha3I4cGhDOVd0QjNJQWN6aW1mbHpKU1h2djB3V2o5NHprWlZhOUtEQkR0c0thQ3JQQ2s0TFdXdi15a1RBQQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Vanguard FTSE All-World ETF: Der Weltindex verabschiedet sich mit Minus",
-     "summary": "Berichtet von Finanztrends, Börse Express.",
+     "summary": "Berichtet von Börse Express, Finanztrends.",
      "time": "2027-01-02T10:19:04+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Finanztrends",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzNPTlVNcDRiQm1Rbl9xV0I1SWZyUWtJS0VWMEs5TnlIenZINE1wNlNpTEVsdUZLb3NyTzJyeUF5MGtxS0NTOTBNS2h2QTQwQ2tQU0xSVnBYMUY5LUk0UGxkaTM4RGxfUzg0UHlVT21OblpYNWEtWllJd19SRnZYTHJ2bWluMXNBc0lnNlhRX1Y5d0ZnVDhueTVnTjBJNUdv?oc=5"
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQel9scWdocTVzYzhaZ2lLalcxYXlZT25CbVZ6VU4teGlWS2NmeGpVSU1FbWVGNXZ2b3o5QVR0MWlRWTVyd3diYlVQc2VIM3JIZThyMHpMeGl0NElLbzdOSjNIR3M0MGdtc2pqX2c3SDBCXzJGVll0OHBrZ1hhOEtHLWR2NTdlSDNUWkFzNDYwejc5a0kzbGlzeFhyNnhweUhyaWNmSTFSeTE4RVJtdjVCME1sTzFxUQ?oc=5"
       },
       {
-       "name": "Börse Express",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdTktWFE3MXlfMjR6Vl8ycW1UaUotbDFnV2tab3ZEbGZmSEFYR3VpYlduUzZtR19MTnV5ME5jNktsTjBZZXlrRGExQUo4TjVzRFlmdV9uSHQ3eUNzQVo1RTlOcGVsaFlUM053bnlZbUhpbTV5cER2SEtCMmJIeUZ5Q2NGY0UwczBiMkRkWFMyd1lFdm8zYXE3X0dUSTJZblNjX0ROWGlZUVlZTFFOSlpFV3JWUHB3VGlMbm1fdU5iRQ?oc=5"
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORzNPTlVNcDRiQm1Rbl9xV0I1SWZyUWtJS0VWMEs5TnlIenZINE1wNlNpTEVsdUZLb3NyTzJyeUF5MGtxS0NTOTBNS2h2QTQwQ2tQU0xSVnBYMUY5LUk0UGxkaTM4RGxfUzg0UHlVT21OblpYNWEtWllJd19SRnZYTHJ2bWluMXNBc0lnNlhRX1Y5d0ZnVDhueTVnTjBJNUdv?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Vanguard FTSE All-World ETF: KI-Rendite-Zweifel zum Jahresausklang",
+     "summary": "Berichtet von Finanztrends, Kapitalmarktexperten.",
+     "time": "2027-01-02T09:34:49+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWxwU2gzanAyZ2RmSUdlaFp0ZE1WcmpZVHFOUExIbzlCWFM3amdvY0xRbURtaUx0X2ZoWWloZDgyRjBmUGVvUkk0SE1Xb01sVzZKOHVBSkhQWkkyaXd2X19iM293WFUteEpnNUtCcXg4MjFwdGxOMzB4MU5BY3VvcWFPbTVDTnp3N0tWMUJEbXNBWXpGNUhTbU9FM2NxYVNt?oc=5"
+      },
+      {
+       "name": "Kapitalmarktexperten",
+       "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOeng0SmJFOTlBTjBHZjFMVlJSZENMSUtJU296SHFTYzc4a1AzSC1JNi1MeURBUHN1RU93ZF82OHU0LXpPclZnZWhrTFVQOVZyTWJUaExCaGl0LTFZdmc2UzJqNHZJa0hIOV9KRGxyRjA2Yl9odVVCczZxcXVZTWMwZjN1cjEzZzNPTWFLWks3R1R5ZDhkZGNEZ0g1ZWNud1RUWFlHQ2hlN2M1a1Fo?oc=5"
       }
      ],
      "verified": true
@@ -343,6 +385,20 @@
      "verified": true
     },
     {
+     "title": "Motley Fool nennt drei ETFs für 2027 als Schutz gegen Abverkäufe",
+     "summary": "Meldung von aktien.news.",
+     "time": "2027-01-02T16:44:38+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUkNEYWx1d0FYMU1fb1Z6QllBMjQwRWxraXpoSG12Zk5fQW9hU2R1RUdPa3U0OFhweG1vNlNhWGpoQkxuMXBiUzRjc1Fsa21MUVdXZHZScUNWNFEzRnp6azJ2OTlwVC1fZnJ5WmI1NzRqaWNETjVXdFZsX3ZDc2pha0cyWXlHdndqUmJIaGV6ZU4zQQ?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Vanguard Growth ETF beendet 2026 einen Cent unter dem Startkurs",
      "summary": "Meldung von aktien.news.",
      "time": "2027-01-02T15:44:39+01:00",
@@ -359,54 +415,12 @@
     {
      "title": "ETF Compass 2027: 21 Anlageideen für Ihr ETF-Portfolio",
      "summary": "Meldung von Finanzen.net.",
-     "time": "2027-01-02T14:25:53+01:00",
+     "time": "2027-01-02T14:59:23+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Finanzen.net",
        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45SHJ2Uzl1WmRzMmxWRDdWUVBjdzJvY19xcGRLejFURnhfM3VGWF9wSDhDeGY4VFd2NHdISERZN3hSSURMakFiUXZBSElVejNHbkZXdHVxZTRWWTFsQjZIVw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Steuern 2027: Was ETF-Anleger jetzt wissen müssen",
-     "summary": "Meldung von Börse Online.",
-     "time": "2027-01-02T14:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Börse Online",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaklKcC1nTzN6M0Q3ei1LWEgwMjFpUUNqQzZjQ1Z6WVRPZkIwNE9VaXNPN2J0dDVLMDJ3aFBfMnJTbWJTeVM3WlJxLTlpUWxiUTlZQ29QYnpvZHN5aU1CTEQzR2cyR2ZjYktwUnNEZkRMeTBVMkpOYzE2S1MyNGYwSTVhLUV6M3E0X25xVzhuZUtjb3FlM0NvSGZ5aXhUNVpHVHFMQlRYaE8zcDJpRTJz?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Bye, Bye MSCI World: Deutsche ETF-Sparer haben einen neuen Liebling",
-     "summary": "Meldung von Börse Online.",
-     "time": "2027-01-02T14:00:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Börse Online",
-       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOckwwNVU4WElSR1lHZklrem1wenpVMUhwX2UwVFhISzZOakpPUHBLaWRyZ0ZPM29MU2stcjdNY2tHV2tLaERlUklUbVdRVUxUUGtqMmJ3cGdlQUNOZjZmbjM4WG9DQjExcVhFSGwtWEl4YlRwcUdlLW9Vc1M0TS1meEJIN2dCN2NCYkdFQXJFYWNFWjJHZjRrRGREZkZPYUdXaVpDUlJnb1A1bFNRVkhHWVRUN2F1bGY0M05ZdmRaS2xDTnps?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "ETFs oder Altersvorsorgedepot? Was sich für die Rente mehr lohnt",
-     "summary": "Meldung von Capital.de.",
-     "time": "2027-01-02T12:20:36+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Capital.de",
-       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNLUZuTlJMZThhaEtTRV9UYWdxNlZtbTRCTTI2RER2cmlHek9KNjhqOUpkbmVROHVVUlFtRW5rRHNnV2NDcUhCOHdyMmlsNHF2enYzVHNtTmpXV1Nyem1RZ3NaWFRpMHgtUGdXTVVTZndLR1Z1M09JSWJhaTdsQVE4UmFIN0gzUnZ1TGZfaWszbi0zY0d1ZEZZZV9QNXBTOF9kWUlSc0kzbHNUeEM5c3V3TUoxTWJyR3pSQU5CZDMtSQ?oc=5"
       }
      ],
      "verified": false,
@@ -525,20 +539,6 @@
      "verified": true
     },
     {
-     "title": "SpaceX- und Anthropic-IPO-Suchspitzen: Wie die Börsengänge Google-Trends und Aktienrankings prägten",
-     "summary": "Meldung von AktienCheck.de.",
-     "time": "2026-12-31T13:15:30+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbWt5UUNJeTdrT3FwRldORE4zcExIczVGR2lPSExHazItZFNDSkRONmtNLWxUbkd2Wl9BbTRyV1BEVThVOEIyc3JEX2R3ZFl0MzFDdEVvZW93ZmQxZnlkSmRaTVl2dGc0LW5FMTJ3M1c4R3poTmhhcGRxTjZ0MlpWU3d0NTdMUTFYRm5vWWxWUndfVzBwczRF?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "SpaceX dürfte erstes Jahr nach Blockbuster-Börsengang mit Plus beenden",
      "summary": "Meldung von TradingView.",
      "time": "2026-12-31T11:38:29+01:00",
@@ -621,6 +621,20 @@
      ],
      "verified": false,
      "singleSource": true
+    },
+    {
+     "title": "Tesla und SpaceX: 10.000 Dollar seit dem SpaceX-IPO fast unverändert",
+     "summary": "Meldung von aktien.news.",
+     "time": "2026-12-30T21:20:39+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "aktien.news",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS2hVSHY1WDNRd000YVI4WHR0c2VUaFRrbkMyV0ZVancyM1JDSnJaYlNfMVBzZzZYSkFhVk1zWlZZa0R1b05YM1ZFQ3VPVFZ3d1lsamxGMHVvTjRBMFBjVGJJeDh3RHBGWEZNNGNJNFhrLWZkdldhaGthdTIxZXl6dXl1TVl0VEFkNUlkUEJpY0xwd3RU?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     }
    ],
    "more": [
@@ -641,9 +655,9 @@
    "tint": "red",
    "items": [
     {
-     "title": "Skyguide meldet technische Störung am Genfer Flughafen",
+     "title": "Skyguide meldet Störung am Genfer Flughafen",
      "summary": "Berichtet von Radio Central, Watson, March-Anzeiger, SWI swissinfo.ch.",
-     "time": "2027-01-02T12:52:24+01:00",
+     "time": "2027-01-02T11:55:56+01:00",
      "importance": "high",
      "sources": [
       {
@@ -663,12 +677,12 @@
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcEFwc051X2w1THFmYlBIczljeHI4R2dPS3BEZDIwaXkyTUZYV2M4NlF3VExUZVhQOEJsY2E0LVEyOGwtV2JuOG9CZ1hVRHUxdzRnNzZmVE9JV09lU3lZbzVMWnJ2TzRQRjdvZHFFdzAtcDNyUWh3UTdDOHhETmJ3VGhlcm5wX01RelNsTC1LNGk5NXRzOWdHNkpOUDZmZw?oc=5"
       },
       {
-       "name": "Sarganserländer",
-       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGl5MWtUMjJaYVdVMWc1SElTWjQ5Zmpwb0V3YVN4OWdzUXU5ZFZKVzNTa005SnlQMFVqTGZIMmFpWElsTGtoMlB2Qnk1UHp6MlVSZkI3M25OVU5MdkZtZWEtZkt6Vk5YTkk0ZGhfVEF4d2FpcnB4eHM0aGFZUkoyUExwVlplUE5odlZ5Mk1BeWJlZ0FBRy1Ya1QyYw?oc=5"
-      },
-      {
        "name": "Thurgauer Zeitung",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYVVfRE1xcE01S1VvVDkyb2d1d2JSNkJ6V2VXQXByQ1NjTVJ3MlZocXQ0dTlQS2liak1DaWpRRVJocm15cEdFSk04bWtCeENiNEZxb1BYb1pMTlZwVmxDelMzbEVENTRsRVhUNlBNOWZwZGpVUW10NE1hYS14OHAtNnY1MkZITWZwMUhtUF83RnY5MWNDaTIyMWhMRGcyRkFpeHh5d2gzWHIta2xkc2NBRG9udlA?oc=5"
+      },
+      {
+       "name": "Urner Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQXB4YnB2U2xXZTdtNkdQV1FhaVlGSWlVQ09tckRQMHpFS21UMUE0ZUhHWDlPdWF1dU1WQWVVYUpJdjhOTFVYck1ZWnJ4Qmh3cERnV3I0alotR2pYYkt0M1B3QUlqZUUwSk1NdF93SG9tcGx6dnN4RWhmeV9FekFmLV9wWTVxUVpUVG5FWkwzWGxwNkdtRUR4azJSWFQxbUFZOHptY084M2F3d3NEQmc?oc=5"
       },
       {
        "name": "reisetopia.ch",
@@ -677,10 +691,6 @@
       {
        "name": "Cash",
        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPUW5rRjFKUGRiSEFoa2RWRFpIR3I0WVpDWFAyZDBsLVFXUFFueGNnS0xUdklfUTQzN1VGT2dYNDhvZGhSYmpWelRrcWc1SXZBWld3OVpjVmlqZUlJN2pmSDU5b0lEa1JYUWhaZDMydzRwbmVGMkhZOG5iOTRIcS04ZUt5bUFXQWhCV0x2RQ?oc=5"
-      },
-      {
-       "name": "Moneycab",
-       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSnBjRUFVNGlWS0ZuVHQ1bXFIT0hRUDJfbmhfcEoxUzVUZVZLNTNIZmNhc0NKdk4zczNKb2xUSEtiVlNfemdfSXd6eHhNem1yTzJIQVVNNUNDSXRQSXlPYlRxdWlsM2FMdWx6dWJqa0c1eU5DbHpiSW5NU0xSRTMybVFzYkZtM0VfSVU5QldRekF1a2_SAZgBQVVfeXFMTnhCbnVvdUNOLVR1bC1mUURNQXhBSE5Wa05YNXNvb0RLemY1QTlURVNCSTRqQWR4RzNRdzZWVmlwcUM5dGkyVkRibGFvNzdnUVZNQjdsVlI4NVMyaFRDM0d2Z0xtRlNVNlJrSFpNdkhTUVBrLW13dVNWb3pUemxYVUFpd1Rxbm9JbWc5VjNhVTRGM3dqQ1Frel8?oc=5"
       }
      ],
      "verified": true
@@ -737,14 +747,42 @@
      "verified": true
     },
     {
-     "title": "Schnee in Südthüringen - Winterwetter mit Stromausfall, glatten Straßen und Langlauf - Panorama - SZ.de",
-     "summary": "Meldung von SZ.de.",
+     "title": "Biznet Gio Cloud: Ransomware-Ausfall, Wiederherstellung in West-⁠Java läuft",
+     "summary": "Meldung von BornCity.",
+     "time": "2027-01-02T16:29:09+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "BornCity",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUEdGMVpaMGNpbVZCZlFlUEVWclBURUoxRFlkZi16dWY2M0RzX0Y5dWgxUC0tY241eGNWNHdXMWp2V2dOa1JER2Rlc1o3WTNhLUU0QVZwaEs4RTZhQVJfTnQwQ0ZQZ0JRUUdhSnNmdkw3NmZQNHp1Z3ZXTU5PZm9xcnhnN0tvblVrdVJxZS01b3ZMSy1yWFZJWERoOFAweVpRVkE?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Stromausfall in Potsdam und Umland trifft Zehntausende Menschen",
+     "summary": "Meldung von Tichys Einblick.",
+     "time": "2027-01-02T16:23:18+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Tichys Einblick",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWFqbWtRd3FqNC1BT3FSS1p2REFIcDFBV3VDM2NQdFVuMkNLWVI3VkdOSHRodVpNQm91ek13ZHF4SW1MMXJzSWNoMEx5cVRnX09DZ1lOMHh6RmVRcXJaU2VyYlVxT2Y0LVhmVEJ3QXpHa0pTZUVpd1U4cks3TWhNV2UzYWZuaVo3R3RuT1V1SW50Y0dLYld6M1psaXdTQVM2?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Schnee in Südthüringen: Winterwetter mit Stromausfall, glatten Straßen und Langlauf",
+     "summary": "Meldung von DIE ZEIT.",
      "time": "2027-01-02T13:45:30+01:00",
      "importance": "low",
      "sources": [
       {
-       "name": "SZ.de",
-       "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVEtYWXI5QlRhWlBzLWtrUURkSWZBbjc0Zks0TmVSQjdxaUZtUm1fRTBmN1IwZGdxRzY1dmlETldNQWc0Zmg2ODZ6amltSUR4NUU2emEtbjczc2RvalI4NnJ3YVVvU01Ed1FVdG9oNUFfRkxKcnNpa3E4ZVdjZEk2MElVZ19xNUZSYmZDNE9TcFdkQWE1WTJXSlBWbUVxaHJfQ01NSldtRmN1WkpvQk44WUdicTZRSjJ3dl9RbFVoalkzaVlMTGVZN21LNkZzTHhTWHBwdkxWTGQ3d19WSmdEYWhNcjJ2SU1Gemh2RF8yTy1qQ21xMDRGei1yeUN0aUda?oc=5"
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSzluRHZWaTQ1OWFyOXBQNHRDaUxIWWo3SDJMWHNOS1V5SHdNX3R1bm9DWDNKVmJCMEZkVHZva09oNW1oWFIzQ1hqLUdxQzJvSTJtcUw0Y0NWMTAyU2FTN1ZVdkc0QkxiSTQzSGFvM3hTN3VpdkZVV3ozUWNvNFhCeU9TZUVQdFU3aVBTT3p5ZUthc3MtQThST3Y2aw?oc=5"
       }
      ],
      "verified": false,
@@ -815,34 +853,6 @@
       {
        "name": "BLICK.de",
        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcTVENGE5TG5wdEQzREVYT09mQjBPYnJFSHg5eDlELXhYVk05Zm0yUHFSblpOTlo4NUFXUkt3VXFKSU94cmk4WFJIWFhVUWg4dVVQWjBqa0JLTVEzLVlZT1Z2OV95ekY0MDdoS1luTEZzS3ZlZDF0am5yS2lXNHlPekkyNmkxYkxlalpBa3UxSVRqS3IxdmVZXzlIdmlxUnQtRHBGcTlpcnhRbVZIbTVZdlgwdjdrOXdqclU5QnYtbkNEZDkxaVM0YkJPcGg?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "\"Eric\" über Thüringen: Starker Schneefall führt zu Stromausfall im Kreis Hildburghausen",
-     "summary": "Meldung von MDR.de.",
-     "time": "2027-01-02T10:18:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "MDR.de",
-       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUjFYVEdfdXFPOHpOYU9WZDVPRFROdktSYXJXb29xdUtsQ21VdDBTNlI1a1RDNGtFSGpYZVhETUNHR3hzOTBwdm1KekdFMm1makVodDl4YzE2ZWxVYzFDaWZzb3ZXYV95WHZGVGZ6ZlFqVThNY3dSZ3QwTzhNRGhNdHBvNVJ1WTVndGhCQnRJSzZCRUlBcWZwZ2ppMEdod1dmYV8xT08yVlk?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Wind, Stromausfall, gesperrte Strassen: So tobte Sturm «Eric»",
-     "summary": "Meldung von BärnerBär.",
-     "time": "2027-01-02T10:07:12+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BärnerBär",
-       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOVlNcWZkLXVEQnVFT1I3QVY0TjZQVFdhZ3Q5T1hJbVdNbmJzUUllMU5ScVFJck4zYU9TTGxMMWZyY2dMalNEc1lCTWNTWXFkUnpzeFlKMTZQNllqVGk2bXdCNk1IYjNfbVBOSUJVUFE3ekpZUDFTZzF0VnE5X3BldHAxNWZxNU5WdGZkME5xSmNBbnRUcHRjc3RQRTVtaW5vNjhfbUhSdw?oc=5"
       }
      ],
      "verified": false,
@@ -1075,137 +1085,241 @@
    "tint": "blue",
    "items": [
     {
-     "title": "Irankrieg: Donald Trump spricht von Angriff auf ein »krankes« Regime im Iran",
-     "summary": "Der US-Präsident hat den Angriff Israels und der USA mit der atomaren Gefahr begründet, die vom Iran ausgehe. Trump erwähnt auch mögliche Fentanyl-Waffen. Das Liveblog",
-     "time": "2027-01-02T15:54:32+01:00",
-     "importance": "low",
+     "title": "Nahost: Bundesregierung gibt Reisewarnung für Israel und weitere Länder heraus",
+     "summary": "Bahrain, Israel, Kuwait: Der Krisenstab der Regierung warnt nach der Eskalation im Irankrieg vor Reisen in mehrere Länder. Deutsche sollen sich an sichere Orte begeben.",
+     "time": "2027-01-02T16:47:14+01:00",
+     "importance": "high",
      "sources": [
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/video/2027-01/trump-pressekonferenz-iran-usa-hegseth-live"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Fentanylwaffe: Geheimdienste sehen Hinweise auf Entwicklung von Fentanylwaffe im Iran",
-     "summary": "Nach Angaben von Quellen mit US-Geheimdienstinformationen soll der Iran versucht haben, eine Fentanylwaffe herzustellen. Es gebe keine Angaben zu einem geplanten Einsatz.",
-     "time": "2027-01-02T15:20:37+01:00",
-     "importance": "low",
-     "sources": [
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xWVJOQy1JbGhoWkdCSTZ6TzI1QkVMRHp3bmpXU1V1ckM3M3RLWDZWNFBsNDUtQTR3TXRvTXdRcnE3OWNBdUNEVnhGS1Bna0tCOEZKWHd2LTdySDhaeG1F?oc=5"
+      },
+      {
+       "name": "Main-Post",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTDV3SjhjdGY2VmhqdzJ6MXBzV0VvVVI0ejlYTjJEa2llZDJWbGs5MGlDNndzQm9HY0FqcEZXNkRTbzJ6OGs1UEw4WFZ1R2JaRkxYRWpkUVVjSjQwNWItdjlzY2E2S2FQVFlCSU83bE5xbDNjd0k1SGJ5NlQ3MDVjd1Z4YTA5TFVwMHFIRUJsZHdscGo3bTY3cTVZenYyTlhTN3JyUkZwaUJmcTZqakhqRUFR?oc=5"
+      },
+      {
+       "name": "Der Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNT2NObEVVLUx2RXJrWWM4X3liOWlRLTZyMFRtT2doUExPcVRTSEVXWjRZM2lGNjJiZ1ZFbzFUXzhxQXdWNUZJb0ExMktGYmdiTXFfdWRIcFgzc25WeWtMUEtWMndLeWI3UFZJVmE3UWN1M01YcUVDUGFSNmIwVi1qa21pcXhiTHhzMDFaUFdkUjN0ak5PNng3ZGtfbXhwajdHaUxYRW9PUTZGb1FzdWNuSWpFbGpOSjZkYlYyd2NnQ0NwRDdUeUJvclVpUU5FWU9peWlPbTZIUQ?oc=5"
+      },
+      {
+       "name": "upday News",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZmNyU1RRMkJSUk1LcGk1RzFFVndVQTBzei1rRGZRMnUycWRFZFVoaU9WUU41aHZhci0wYVhpMmhqdmJRQVMyYkFLNzc2TnRGdFJ3OHAydjBjWjNuNUlEYVEtZnJUQlBkY2FMYllnUWNZTG1PVG53YkQ0dEptVW1McnZRdDhxNXp5LW5fOElxNEwtMUJNaDZZM0JJdw?oc=5"
+      },
+      {
+       "name": "shz",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaElXY0VrVjZuQlRkUGRHT19jZ3FsdnlEOWg5SER5OG56d0lqMzBOaU50UWowLXI4aklFRUJnXzl2d21ZMFpjV2J4TjYtX1ItMnhuUHlnRWRNSHdlS2xPMnFLQnhIUmxtdWowOE1IMmdkN3FvcW5GOXp0LUVTR1NwSEpJZlh0dmZfa3p4V18wbGE4ZEZ5TWJ6SDh0bDkySDNOOWxieTQ0ck54N0lBM0l5X3doQlBJMnpkaFE2ZzVwZy0?oc=5"
+      },
+      {
+       "name": "MOZ.de",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTktFVTBZeF9WZUd5VWcwSzViaHlyVzlYQUVmOWFlU04tRFFLdXg0NTY4WTlycVZ1S1FOUXpzOUE0dU9HU0RKQkZzOGtvaExOenhlWUpaeEQ4YU15RGNxbm9wZURuUkNrZFAzOEN1ZlphQ0JBYVh2SXhOcDJCa0lnckxzN0xzS2FXNlBSS2dFNTZzM1g3WFFNYmpTOEU3dnNVLUVla2lxUXJJd3pRaWZz?oc=5"
+      },
       {
        "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2027-01/iran-chemiewaffen-fentanyl-donald-trump-reuters-gxe"
+       "url": "https://www.zeit.de/politik/deutschland/2027-01/usa-israel-angriffe-iran-atomprogramm-gadi-eisenkot-gxe"
+      },
+      {
+       "name": "Echo Online",
+       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZHI4cjRrRmxWZm93OXlycHRDSGxMa1EzN0JCX0RoRFlkX0h1M05yT21TN1J1V3FwYzExdHk4eHFlWnZsV1J5MEdKSXBBZ0ZQbVRYTkltcFEyRTR5U0hMZXFPT3lyd3ZwTHBFcklYZ0I2NDhTdE1pRS1pdjdkbVJ3RkxrYS1OdFV2aE52SWFGeFIwaUhINWVWb2Q2cVN6cmk0LTYzUUFta2J2bURVNk9kNElR?oc=5"
+      },
+      {
+       "name": "DIE ZEIT",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNmxrNlkwMW0wQ051OVFSM3k3R2IzU1NsVldObV9aTXhpYTB2MGdxRWRsdUdDeGZ5ZXowTFRjUlZ3LTR0enkyYTRQNGFDRDhzOE80aFpMWk5NWW1DLWRBaXpJVjlZYTJlYS0wOENETE95Nm5CUmdkR0VBY1NrRjJIMUhZM1F0V0VfdzAyVXUyT0hHbUR4anIxQUkwYw?oc=5"
+      },
+      {
+       "name": "Ruhr Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSUU0UFpfV3hXUkVpdmVMakJtMlNQVzRJRnBwOS14ajhfSkpkSDJSQ2VkY3RsclF0eEVOUkYydlAySFlEMC1LUFlHWm1pLUZFelRjTkttYUswcVZpd1drOTh6NFExb3p1YlNpeTNjWGRIVWZVVUwwenQtRFZFbndfOG1qWjljVlpUTHZkR0tvbTl2QjBRT21TbXFPUDNzOHZacmMtcFZ3bi1FelpBeElYY19uZkpJZW5CMjU0YURxYkkxRVMwbU9kNmtlLXdVVHRxMGtpeU5rUQ?oc=5"
+      },
+      {
+       "name": "inFranken.de",
+       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNREo3WVg1RFdrTjB4QzY0aGc5VExVdEJmVkZFcTM3aFlfT1NHTkR4cUd5TXhUVURpaUREZFRjcnB5aVRxY1A3MUZDYWxYSTNtUkNNZncyLVd5MGJZTzFRQnNIdnVjd1FlLW54T2Rza3lEdWEtUzU0aUwwY2hyV21zRHp2M1o1Uk9leEpZRm1BQmYwRmJRbVVJdGRBM09rLV9TLWJydGJPZG9NQVZURGdZcDE0cXhTRzRGaDZudWFiNDdpY01oUXZxZXZNaWdvNHJoZXQ1MV9WNnZ3TWM5Mmc?oc=5"
+      },
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPNVFQYU1uN3ZHTEgwT3pWVDZBRE8zOTdpTXNXRVdGdl93WUhKc2RDakRHTmtId0l1ejdDX1FNdVM0cVhaUFprN2tTUGhrLVJWYUJQOU45VUVrWU84OEhDNExiaWdkN1RPcFhmano2bTBkeW8tcXBQSHhMQUhDMW0xV1cxejNNS1ZIZWM0MThnQS16OFlZSDVtVUZPMERvMzhfZWVHX3cya0gxYTNiRmZaYW5ZNTVTTllrVEd1cDBvUmsxRnd4VzJUUTIxMWNFYkx0T0E3ei1IWWRrdEluSE1venhlUVpnZ01t?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     },
     {
-     "title": "App \"d-you\" startet - Ab heute dient das Handy auch als digitaler Ausweis",
-     "summary": "Das Smartphone ist für die meisten Menschen immer dabei. Es soll nun auch als Ausweis dienen. Ab heute lässt sich die dafür nötige App \"d-you\" downloaden. Bis zum Ende der Plastikkarte dauert es aber noch.",
-     "time": "2027-01-02T14:28:35+01:00",
-     "importance": "low",
+     "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
+     "summary": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
+     "time": "2027-01-02T16:46:28+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "n-tv.de",
+       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObmRhSjRnNk55N0FfYkxZNGhtS1FhX2pwYUxJc0QzSVQ2SGpORVd5VkVGOUxSUXdPdmJuRHIyb3R3NXh5QzBfdGxscXpvOTVldm5PSW5JSnNMSFZqMHlyMEgxRWJVc29UUnI0ZkllNFN3YjJ5X1VHd0tOeUlJaC1ENnBkQjc?oc=5"
+      },
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFdsVzNrZTVkR2tPYkNhSmlmMXc5c0xMZE5MZlljQ0ctV3ZYcV90aVNvSFJCWXM4eXpDTkcxb1NxZXFnOVAxTURqaWxyUlkySXg0WHhfeU5kUExubEl1ZU1tR1ZZbE9yOG1Ld3RZMXN2N0xuekdieUg2cFFiR1pkX0xJMldEQmotamp6MkZnWnlXNndSd1BJcVJXS0NhM1FNRkE?oc=5"
+      },
+      {
+       "name": "Euronews.com",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWklISG1uY3lzV3doUERxZGFJbDg3ZDU0bWZZNlRoOEpVbzVITkZRZ2d1VFZlQ1VoOUxlYWd4SXQ4dDZfZXdrcHplS01RRzc1STJ2ZFpscTZUTi1VSHZQUlNkcVM1aWlEYWp3c1U3X19NT0xDOWs3eUVyZnRPN0RLVTl5Nlk5a1hBZlVwRkJDMEJpU1hXU3AzNFhCMlQwWFk?oc=5"
+      },
+      {
+       "name": "Yahoo Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTUNqM1BPVFRTd2QyTGtmYnpGMmdSeUZlZ0E0SG0zQXdURHJWaFA2V2hCQXdCOFplc25JREdGYV91OHFWOTRDQkhRWFhHNVJfYnBtc3NzUWVIVVpIazN3TGlLSUsxVHBlVkpzTzhQZ2ctdHN5cDJlX2tndkhMZ0dqN3RIaExKdzNEQ1E?oc=5"
+      },
+      {
+       "name": "News.de",
+       "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZ1V4cEoxd0NzQmhhSXhFRy1PQVl4dTdscUJvcG03V2tvZEtEWkU3aDZiQ2JORGVOQUlXbDJtRVZQTm1FbVhSYXlzYk5KTnA0Qm9JOW9mVmJVU2JybThmZW9CZFJyeGRUTmRTRTY5cTBENTctU2dlXzF2dHFLQ09OdE5JWGlwV01yenM0M2JGZE51Y0RHSmh4RDQ2OWY4MmVSRl8xWE1yUDdQMlEzTVowSnRWbnkwTlFEWXJhNzNjMzY5bW1peFNCVkJOdElEWDBMOE1JWnY5alhrNmo5YTBEdUFTZ3NPRmpsSlNNd3NUSFJMQ0txZXpHakJhMnBZVFJlSjNicjZn?oc=5"
+      },
+      {
+       "name": "Presse Augsburg",
+       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdnNYU2htR3ZVb2tzZ21LZ24zZlFkd2VOak9UZ3RnSVRudVZZNGlLeFVfZlZYcjI3ZGxsYmlUT3FCaG1IUmpXSkRXd2F1MEFja0N3ZWdnUjFiSU9wMDRhMVhHZGU1eTN2Y1BmS251anBIbHpvQnczM2NkMWp0OVZjRHJGdzFpdG9HYjFyeXppVjVGV0E?oc=5"
+      },
+      {
+       "name": "GMX",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdUM1T0poOFladEtMNnA4STBteDczSHFYM190UkJjTTZxZzFkS0xWeFkwWFNLbFFxNmxvSkx0TFRTVmQ0Ykh1d1YybVZEMGUxU2t2Mnk2TTVEbm41T0lYMkpROTFZRXc0STFqU0Z1OTV0RVFiRWlrR3V3ZGlkcVQzUEE4OWNWeDkwR1BXNkxjZFl5Z0puWGFGVHRpeGpzWkt2TUJheXNSUlFqNVE3ZjFFYzlNVkJKM0xw?oc=5"
+      },
+      {
+       "name": "Hasepost",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd3B6Z3JEUlA3X3RVcEFneVY1a3dzc0VSZnV5dFJpb3BOOUk2c1JVQkpDWmtkMlZXZFVFNGtheTJzajNyNzZ5aF9JNTAwdjd4bFhRdm9uVXBhSENqMWktRTRLTnlraEV2R05pRV8wMWhDdGwteVhLQ1d3MDhNSWNKb2U3cWJpaWJp?oc=5"
+      },
+      {
+       "name": "www.dukagjini.com",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNkQzaWxWWjNYamZyeTFfZDVhUFlDZ0hPX2I5ZHFtMlcxd1Y1RUdqWTV4ZFh6Mmtic2F1VnZaaGx3UGhkaWlvYWVxSnV3NHlMZXQ4Qm93aVlqM3RsbUFRNm1hNHg3bkh2am4xTnAtT0IxMkhleFZqSmJydDBRSkJJb1Q1YmZWQlZOUm1LcHFwUmlUQy1qTTFOb2QyWkRLaDll?oc=5"
+      },
+      {
+       "name": "EU-Schwerbehinderung",
+       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNazVQWkM1d3A1VHpCN0Q0T3k2Y3BwR2UyT09MZXlrenFiNDdUVjJiMFFVaVZDQ3BlVlVtRk5yT3FGSE41T0hUM0dfT2JMcWdoYVpYaFpxaXdnU2Z2XzFwbHJfVVB1NzROMGVwVk5zOGVYSVk4aGpPRFJscmpVa1BzdjFxanF4ZTZHMkctUzhkSndLSGdndDJSMVR3eGIwdmQtU1duSzU0dVVfaDIwZmk3alAxcDlLQ1hlcmxRTTRBU3l3U21yWnZ3?oc=5"
+      },
+      {
+       "name": "MDR.de",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb1AyUGlHaExLZ19GdnU0VnctUEd4eV9RVkMzRlFFRUhqN0xUT1laWjFvSWtCOTVRWlI5OHAwbWJDRVFkVmtTSFdoMGNkNE1lQVFQMzE4Yk1kcmpib1hiUmNpYmRZeTI2ZTF6MzcyTkprZzVzUnRBM2R6aTFWYTdwcC04T3haX3V3bWRlVUtwTTVNYjg3ekZkakI5UXlMQnA4eWd1ZWZqV20yNHJaSVdvM3VCSEc5TjdCclpTWE4tSEE?oc=5"
+      },
+      {
+       "name": "Schwarzwälder Bote",
+       "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMkFHMjZWZHpGNTlLTE04X21CSHpoYVZWdXByWUR2UTAwZXNsb3d1bEFTaWJ2aGoxc19EQWlzTHA2QkI4LUxJOElCU0laN1FlT3NVeDVqamdPQU5odktmYmZ6WnpfVUhGeWVUaVE2NUtyZzZKaW9KSUIwUDZuWUtDXzAzVUhsTWRjNGJyTmRrV3dDZFlFYl9ZUnd0QzZxQTVmOTVHcktUa29kSlpCSW00NFkzVHlSVEg4VklKOFR0dFk2bFJCamJ0MTlaTEpkd1U?oc=5"
+      },
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE12LVNHeHF5cnBWMVg1TGxNNkh5bTlmSE1zMW02U3REc0Z4bl8zbVZ5V0dlakVES3BNNk1jWEJmbEozUDB1anB3TmFwYURRSHBkbGhKZjhMei0zT18xXzQw?oc=5"
+      },
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
+      },
+      {
+       "name": "tixio - Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR1Z2ejN5OG1UQndheUVoY3V1QnVzT0FnTHRXQ3hyZ3lvYUZ3TGFQcHlHZ0dkQWdteEt5angwRGREbHBaLVVDQmZsODRPd1RsV2xxcVFSVVVqVTJTa0ZIYkFIVXhqTUpjcmJXQjBBbjdRaW9oc0dETnc1OHpaWUtfdzIxaWtLZVVsNmJLRktzR1BtZGNZOHVIa2FOVnJEQW0xTEgxZA?oc=5"
+      },
+      {
+       "name": "IT Journal",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdnZqd0tqUVRKZjFUQ0JRMFNhdU55akpyY2RlQVY0Q0tLeGJXMXBzNE9ydWdDaUhBTHczSHdLLWdVRHB3dktfVUpYYmlMamhIZV9JYV9YRUI4Nnh4anB5WHBHSUNRelR4bktyNllwcERWR01DRVlQMWtTaTE2RjJaWUhIU1hnYkU5LWhvRjNwT3RHcFUzemhCclZvWWhfaHNUMUEwVElwbzVmQQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Iran-Krieg: So reagieren Merz und andere Politiker auf die neue Eskalation",
+     "summary": "Berichtet von Presse Augsburg, Yahoo Nachrichten, Hasepost, NZZ.",
+     "time": "2027-01-02T16:11:35+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Presse Augsburg",
+       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPa2x5bkFPQlppQjhoLXM2VzJTa2JYZ2pWYTJubzU3UVhGUzZ1eFV4OE1qbUpMcWsyUGVWVE44NzVTYjRSbVdGZEtTdFNfeWppNVhSWngxN0pNZHgxb19QUEtVdXZMeEg3R00yMWxKcjZSN1E2eWdDWkJ0VWNRRlBhUEFqckpmdFNKQ0wwMHlkTThLRUh1RVE?oc=5"
+      },
+      {
+       "name": "Yahoo Nachrichten",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOc0FMWU00SXpnZmNzb3d4M0NacXhwWkZ0MXBnZHlPVUltWWIxZVAzRUc5ZnZocjd2amp2NXM5dkcxblhQVEdBY2pGTndmNWpwOGd4aV80dTFLZy1sV0hrWnFmalVzREFDQ01oVHkwTFFSa25WMUg4SlpEczBXVFVITmdYU1dKUDI3aGlMaGlTS1k?oc=5"
+      },
+      {
+       "name": "Hasepost",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5jUGlaVzlVQ3JXTDRHeUd0T3BIc1BvNVFvVEVnMjFDM2o5LUU3R1dPOUV1RFBpUHJnakxsXy1uR1M1MFpLZVV6NDZVZC1jYkVfY3NiMGFpdnVvZ2RWNTdtdU1KRUROcGxxX0ZMTFBNUHdxYmM?oc=5"
+      },
+      {
+       "name": "NZZ",
+       "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPMWQ0b2IxT1ItTTg1VUZ5b1BmVGhHMENZbnh4eVdNWmdEd1NjbjVYcHdXdmNCMllCMGdVV0VSX3J1QWRqcVlqeExfRWd2cDdoYnZTRk9FajFZX3dHYndTTVF4VmJEMEVyMng5dmdfT0VHOGxoUlViaWtYcXFkTXM3WGYyWFE1U3FqQ2JTdmI5LXJZUGQzTWR3ZElwamU5NnJobjBUdERJZmNBbzA0dUNWRWh4MThyeEtITENmZnJQaHBwaF9WNDhoSDFyVHcwYnd3MFZ3SkpEdnpTNGlGeFppWmdvTlRyUjdvdUg3RVVGa3UtZGEtNnNuZUV3TmRwd0ZGcTZFdjNnNWJpSnc?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Darunter Katar und Oman: Bundesregierung beschließt weitere Reisewarnungen",
+     "summary": "Berichtet von Schwarzwälder Bote, FAZ.",
+     "time": "2027-01-02T16:26:53+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Schwarzwälder Bote",
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzRpaW5OXzVHd09icnZQak82bnFyeThiQjhnOFNhb2hvdGtZNFZDRmd1YnctODlMZTlqbFB2ZlNzeFRNbkRqSlpkQU9EYmdhYzFSUVd3NEFhNm9TT0k1MkUzTmRMM21aVEtXR3VZV2FDSG1tTGU0QzA2cDdKcGhYNXdSeXU1NWxWWDdNWHpLYlFSaXNNZEV3Tm9kUUNNR0p3Zkpoam02QzdfUlVaQU1mblFqZzkxTWtkWGc?oc=5"
+      },
+      {
+       "name": "FAZ",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM20tVU1xZE12SmExX0FjNWJPQW5naDBlMVRfV2NuYV9mM1drbHd5aDhCaU9XclJIdDlITW9uNFlUcFY0QVhIUTd4eGNIUFk5MmhETWc2TlNCTWZySnVHVi1zdjZmMG5VVzJmM1NWWmRBcVdFUTVfT0hhZVVuWjRLZ3BGSGpKMG1tc0s5NWdnOGdxYnVfRFdBYWlIU1VYaUFmYzc2bjdyV1M4SGFRN0pPTUtTV2tZUEx0cTRKTDl5LXAyZ3gyaHNfODBIeFI5Vmpi?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Neujahrsansprache von Merz: \"Mit Selbstbewusstsein auch die Erfolge sehen\"",
+     "summary": "In seiner Neujahrsansprache ruft Kanzler Merz zu Zuversicht und Zusammenhalt auf. Spaltung dürfe das Land nicht prägen. Nach viel Kritik an der Koalition kündigt er Entschlossenheit an - bei Sozialreformen und in der Wirtschaftspolitik.",
+     "time": "2027-01-02T15:25:50+01:00",
+     "importance": "medium",
      "sources": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/gesellschaft/digitaler-ausweis-d-you-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "US-Angriff auf Kuba: USA bereiten laut »WSJ« zweite Angriffswelle gegen Kuba vor",
-     "summary": "Das Pentagon bringe Militärgerät ⁠für Offensiveinsätze ​in Stellung, sagten Regierungsvertreter dem »Wall Street Journal«. Es fehle nur noch Trumps Anordnung.",
-     "time": "2027-01-02T14:14:34+01:00",
-     "importance": "low",
-     "sources": [
+       "url": "https://www.tagesschau.de/inland/innenpolitik/neujahrsansprache-merz-100.html"
+      },
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2027-01/usa-kuba-militaer-angriffe-pentagon-donald-trump-gxe"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "US-Militär: Den markigen Worten folgen schwere Bomben",
-     "summary": "Für ihre Angriffe auf den Iran haben die USA ihre Strategie verändert. Weil Marschflugkörper knapp werden, setzen sie auf andere Waffen – etwa die »Mutter aller Bomben«.",
-     "time": "2027-01-02T14:03:42+01:00",
-     "importance": "low",
-     "sources": [
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQ1RSWEdBLUFyR1Q3YmtLa0V2VFlwM2NEYXAtb0hBNmpQU1BnTzh5UkNxVWY1VHZFbkxCdEZnY19yaWZXTHNmbnBpNjJUdUtXRmdkUUFzWHRwdHN3SWlVcjJTQ0EyREVveUVRMUplTEhJcUNsbVN0OGcySnNiNl91dDd4SnJUNVFfa014SU1pemlHdmE3Y2ZsMmljRnViZ1U3SUl2eUVlejZXOTZGSGJ0eGxnZjE?oc=5"
+      },
       {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2027-01/us-militaer-iran-angriff-mutter-aller-bomben"
+       "name": "ARD Mediathek",
+       "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcFVkSmNxX0MwSHFnZl9pekRBNnBkSkFCTFQ3YWhsSUVaNXNPUTBybU1ESlZBRFJzSzhYQ3ZjOFBGVDRjZUZyOVVjYWNLdm5LUTdlT1lKYkR4U0JiTWdUNVNHQXo4V1B2X2VNb3JWQ21mTFFJUjctbjVscU9ZRzBDZnRETF9NM1ZIS2R1OTE0Sk5aYkZiSzFMTmNlU25JdDQ2VGd6OUJxODFTZ0RJNHBsYUQxVmhUY3BFTUJrT1d5bGtGRlkzVVFLNnQ1MFg3Vm10ZG1fbk5BYnN3MGxJWl91WHc2MlB5V0JpbFE?oc=5"
+      },
+      {
+       "name": "DerWesten",
+       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbGhIbEhVd3U4Y2NsSk1memU5dDVVblIxcUNjRnNTX05UeER4bHYwQy02Q3NyeTY3dlVOXzhJUkwxaVN1LTZKempVQzRwVWE5WDRaWlltRDN4R2hIelBBTTRYWXdWUEFKbG1BSVRHYzlSYXFhdGFEYzlKeVozb2Jid2d6ck5seXc4NjdCaHJXek0?oc=5"
+      },
+      {
+       "name": "businessportal24",
+       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNd1hCV0dHWDQzODMxbjl5RUJEVWhpa0MzSlpJZWhIbi1maGVoalEzeFhTelJLTW9jWlVzWDhkTDU1LXJXSlQ3QTc5d25sVHQ5N1lYSy15d0lwb1Z5NnhOTDA1T1pZQ2toLXpJRFpITGtZcWFhR09JTjQxcVd4aWQ2X3pJcnF0RXM3V29haFNXNA?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxON3EzSmM1a3ZXMzZIYURUYzF4ekVGRHFYdXZoRmd2bTBBRnd4LUdnSUYyTTIxbHl3ZHk5U3Q0SHZ1NS0xMTQ5NFlxbWFOaEozQTUxWFFsaV9tMjlRM1VrdEU2MGJvV1puNWdQeGxta01QaHZwVmVfWmF5VW9DMlJVSjNSTnhMWWptOHZwWlZpREItak82djlCQWo2b3BGNDdMSk5hTHRHcHlIMWZ0T1ktWlBUQ19kOTB1UDFuVHVLbEV3aXFUN2dxelE3QVhaU1M3dXdscWdB?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     },
     {
      "title": "Klausur in Kloster Seeon: CSU will härtere Strafen und ein Kopftuchverbot",
      "summary": "Die CSU im Bundestag startet mit der Forderung nach härteren Strafen bei Landfriedensbruch, Spionage und Sabotage ins politische Jahr. Zudem setzt sie auf ein Kopftuchverbot an Schulen für Mädchen unter 14.",
      "time": "2027-01-02T13:29:00+01:00",
-     "importance": "low",
+     "importance": "medium",
      "sources": [
+      {
+       "name": "SZ.de",
+       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQeWR3eEJPXzF2WDVzUGRRcHgwQlh1LUVRcDFQWjlZbkJCZjhweG9VNlNadXFHMXlydXhSVFFHNzJKdEc3ZnpMYjh3M09xY2hzeFNQNVBzQW1TNW42RlRRamMxNWF1YUdhLWNPVWpGVUtjMmZBLWdkYWpjU1JoNDNvZVJEY2JuR1IxTkV5NS0wUzRfX3g1SFY0NnRuZ1U2UnhEN1lxLURTQ0FmWS1heUdyX1NYWUltQnhTMm02bU4wejVsYVpNeUhVLXptTFNYZTEtR1BpVDhDTHE4Q25oQ2QwQmN0WHNOdEhDX0JFZVFncEZaYUl3M0w5QlhWNFNvZU12ZTBiSQ?oc=5"
+      },
+      {
+       "name": "Der Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOemc1NVlvbzZNbEhGdlctUlppeW1jOVRqcnBYdkxOWlZSRmFja2taZ2d5QVNZVzh3QlcwdHdnT3JSTE5lMkZaU0lNM2NyeWNnNWVwd0hiMEg0MEs0T1dBWEl1NkVjQ19NWE1uV0x3ekZRODNYNzlrSHdDZ2ZPX0w1YU1iVWNxcVlPZnNTRHJBcVlMeE0yc3hyYk1BUU4xV09Pc2NKaHFUMUFUSlp1RGtsT1hQbHM4NEZnLTZTdFBkN2JSLVhSeHNZWE84SUxvMmw0THVQb3BaRQ?oc=5"
+      },
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/inland/innenpolitik/csu-klausur-strafen-kopftuchverbot-100.html"
       }
      ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Angriffe auf den Iran: Wieder bombardiert Trump den Iran. Warum gerade jetzt?",
-     "summary": "Donald Trump setzt im Irankrieg auf Eskalation. Was der US-Präsident als Ziel ausgegeben hat und was wirklich dahinterstecken könnte. Eine Sonderfolge von »Was jetzt?«",
-     "time": "2027-01-02T13:00:32+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/2027-01/angriffe-iran-usa-israel-nachrichtenpodcast"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Neue Angriffe gegen Iran - Bundesregierung sehr besorgt",
-     "summary": "Nach den Angriffen der USA und Israels auf den Iran zeigt sich die Bundesregierung besorgt. Parteien kritisieren die Eskalation und warnen vor Folgen für Sicherheit und Energiepreise.",
-     "time": "2027-01-02T12:56:25+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "tagesschau",
-       "url": "https://www.tagesschau.de/inland/innenpolitik/iran-usa-israel-deutschland-reaktionen-100.html"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Irankrieg: »Gestärkt wird das Regime, das Trump zu schwächen vorgibt«",
-     "summary": "Deutsche und europäische Politiker sind bestürzt über die neue Eskalation im Irankrieg. Unterstützung für die USA und Israel gibt es nur vereinzelt.",
-     "time": "2027-01-02T12:46:33+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2027-01/militaer-eskalation-naher-osten-bundesregierung-iran-usa-gxe"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     },
     {
      "title": "Iran: Bundesregierung ruft Kriegsparteien nach Angriffen zu Verhandlungen auf",
      "summary": "Politiker mehrerer Parteien kritisieren die Angriffe der USA und Israels auf Iran als völkerrechtswidrig. Der Krisenstab für nukleare Notfälle sieht aktuell keine Gefahr für Deutschland. Die Reaktionen im Überblick.",
      "time": "2027-01-02T12:46:00+01:00",
-     "importance": "low",
+     "importance": "high",
      "sources": [
+      {
+       "name": "upday News",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPamNxc0ZZc0t2ZW9wcXp4RW1pNzRHcnNIaGZpendheWFNaFBIc1RUTUhEU2NleC1CWW9fZ3BxNk4xb0dnYWdZMTFISy1XcjNsRTI2VW92TEtobmNsTi10TVFTX0RDU0lFMDdxdGNVd0cyYW1hX1ZSaElSbzMwbVY4TGQzZ1dJYUo2emd1YUszX2lWdjFqcElZR2piand2ekw1Z3NTVVNmd3BtN0ZJY0NsV2wzVQ?oc=5"
+      },
       {
        "name": "SPIEGEL",
        "url": "https://www.spiegel.de/politik/deutschland/iran-bundesregierung-ruft-kriegsparteien-nach-angriffen-zu-verhandlungen-auf-a-fc2c25ba-d7fd-4ae6-a611-7bb4ab8fb2bb#ref=rss"
@@ -1218,14 +1332,80 @@
      "verified": true
     },
     {
-     "title": "MOAB-Bombe: USA haben wohl die »Mutter aller Bomben« gegen den Iran eingesetzt",
-     "summary": "MOAB ist die größte konventionelle Bombe der USA. Ein Video des US-Militärs soll zeigen, wie sie auf einem Marinestützpunkt der iranischen Revolutionsgarde explodiert.",
-     "time": "2027-01-02T10:05:33+01:00",
+     "title": "Friedrich Merz: Katharina Dröge (Die Grünen) wirft dem Kanzler Gestümper vor",
+     "summary": "Die Co-Fraktionschefin der Grünen hält Merz für den Falschen im Kanzleramt – und würde ihm gern eine Weiterbildung empfehlen. Sie spekuliert aber nicht auf vorgezogene Neuwahlen.",
+     "time": "2027-01-02T12:00:00+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "upday News",
+       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPM21Ma2F5VHdMbFk4ZWZ3UFlJR21IYmVyeDdvN0hRRFctY1BfUS1lNnUwcFJ5dEpDdjZyVmpiX0xGakdhbXNtWFV5ZzhPWnVqNExRM25xd2s5dGZ6cXVPdUxLNHEyazJCRU54emt4STVlQm5EMW5leEtiRDRsS2VJdXY3Y3hnV28zWndEdmM0ZU1Qamg5cU5aaXE0RURTZ2h4YkcxZmdNcDk?oc=5"
+      },
+      {
+       "name": "T-Online",
+       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOTHZ5R01OMDZqbTNjbFNHUHVXNHNVSXduNEhRNXIxN2MzbllxRVNOTXM4Ti1hOS0zT1hJT1BtWUhXcVR0c0gwU1pYOHFxN21RM2lVVENQbmxlOGtVQ29JYy1fdnRmakl1YW90SzhOcG9RNEQ4WC1jY3NzZExlMmE0SWtpQ3lwRmE0WEVTdjl3VXRsTGlJU2VEbk9Hc1lFaXhPZnVvN1R5YXo5dHJkRm9BR3BPbEFreGJENlYxMEhjUXlrZjVwYVE?oc=5"
+      },
+      {
+       "name": "WELT",
+       "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOczA1cDlkalJyZ3RNZjJSVTV2R1kzWHpPR0pPbk90SUpnbldfMzZDczdqMkZVdk9DTWlVWlN4b3EyUUdiQVNYbThkM0NCU3FqbTBQdXFhQWttbVN4elFyZ09nVjRHbXh6ZjBQWEhLQVVQMTkyZVlQYzV3alc0WVExNVpHU1hrcTVaM2h2UU1TSUJFaFR1MXUxc0NOVGZpdndVYjh6MHVRdUJqR0VyZVBKWS1UdVpnVE1ka2JGUU1xMUh5bmUwZUoxcmg0YlpqYmUwMTl5b1RDcHBqNE1WTXFiTnpONlRxTTZNM1d2bUN4TFItYmZEWEhfUkhKaUh3RW55MWZ3ampMYw?oc=5"
+      },
+      {
+       "name": "SPIEGEL",
+       "url": "https://www.spiegel.de/politik/deutschland/friedrich-merz-gruenen-chefin-droege-wirft-dem-kanzler-gestuemper-vor-a-46e206aa-ae29-40b6-9a6f-52be029fa66f#ref=rss"
+      },
+      {
+       "name": "blue News",
+       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxONlRWWXU5TXZQYkFGWkh3anl1VDVFd0hMZUgwOHNkeVR1bTNrQjZvWS1mOWhRakN5cnh3ZjRQZlNuTmxPdGFJcC1ZdnF4UlY5OXZpdWNsRW10OVlaZFpiRkJNX0tEZUp1LVVuUDRiQXdEVWxpRUtqcFZadGx3YVN1Vk5ZMFdfaGZfM3Z6UV9ta0g4WHJQTHQ2ZTV0bjFHX09YVnJIaElpUE43bGxtSGpDN21CbFJCWEp4MkNDWnZZTVE?oc=5"
+      },
+      {
+       "name": "Tagesspiegel",
+       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdFdNVjBXQXZReGVkUjRudGF0ME85ZmhIYk4tdXRpWEdHeXdHUzMySmEyai1iWHNMazJNVGluWTJhN0pmcW5lcU15Z0JtbTJ1YUlhSC1PZjByTGd4MjZ4YnR0SHFQb3dtWHNpR05mY3RWZ0w0c0lKMGlMbzFwSmJZVnkybjVNRUJDWmlYTWxudVRlN1lQQ0haOVEtZS1ranM?oc=5"
+      },
+      {
+       "name": "Berliner Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQy0yczFwX0JBRXV6VTdJODd2UTJ3M0ZxQi1VczFTSlN4Nld3SW15LVhuYTMxVnU3QWltSGpreTJ1eW03R3Z6a21wY0dXaTJkUVVZNlFmOGdWU2FyUXlsMlpxZUtBR1ZSaXIwcnlpN3R4SllnaGpkNi1nVnN2NnFkc1BaWElTN2ZaZzhieG43ZXJ1OHpC?oc=5"
+      },
+      {
+       "name": "Deutschlandfunk",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWdMRmNXRWdyZDc0ZVJpYjFGMnROalg1MFlqd0ZhVjc5RVZxNjRFd1U4S1NJYTQtaXJrR0o5QXBpRDdMZnVrTXI0UU03OWVoT0ZQNWVlLTFySWZSLW9TRGRxZE1pLUlmVWRWTGpMREJoS2NHNXRuTEpNT2dZNG54VDFyNjNuWGR6RExpTTVuX0Z5NVhRT3FlNg?oc=5"
+      },
+      {
+       "name": "Frankfurter Rundschau",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaEZLQ2Y2YlEtZWhlaEJ6dE5jX1EyUi1NR1lpY0pTRHNnTkpkU2IzenNMZl9KQzJYUFMxRTdUaHBmUW1WQkxGQ0x4UmVyU0JXTDNYNUN6VHJHV1JQMXE0czlIamVDbGZaTUl2N2trOUR0Tk9WSDdzRTNLd2R6SjF3VUQ4YWhYRnVzbl8yNkdHMk1MM2l5TFRkMzBwdw?oc=5"
+      },
+      {
+       "name": "WA.de",
+       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdy14M2hZRGJEUkM1ZEY1VUY2X2RKV2g4X1RtNGtQeEJnTEZnMzJMTGRxQjRDS2VqbGxzYW01ZUVRNWJQTjdOeVY2VzlJN3hmLUxrOTBYQnJ5ZDFsLVJDWWNFMFl0Y0Y3MHhDNmhzekhtZER2d2lhNEhDaXFnanZOZGV6R3A5NE81aV9qR2RKb0FxNlVRQWY3OGY4SQ?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Erneute Iran-Angriffe - Bundesregierung mahnt zur Zurückhaltung",
+     "summary": "Berichtet von fuldainfo.de, tagesschau.de.",
+     "time": "2027-01-02T11:25:40+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "fuldainfo.de",
+       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZjZ2bnFLU0xBdFNkUkFEaFY1aWh5eTFnUm5jQ3dveVBHWVNZbEFwajhnVGZ4dVVpRW1sUElRTDlyTDY5eG5YcEJwWVl5TVFVX3R5NkxJS3E5c3BIWmdWWFBSOERaZThGN3M0V0owaUktUUctcVd4Y3NNSmt2T3BNQmlWWE1BUXFsR1NVaW5jSGxlSXBtUy1qcS1BSHpnYjg5Q216a2FESmU3aUFSeHNlWkNDTWIteG1xRVNrRnVPaw?oc=5"
+      },
+      {
+       "name": "tagesschau.de",
+       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1VT2s0TjRiMTI3VmYxUEh5NXo1T1RCeEVaNHBvazZOXzZ1MG5FY0RoYWQ3SERzYXpyRW10UjVWZEx4TUhrLUw4a0FFT1p4YnJwanN2V0RDak4tMFRtUzBDci1XUVI5TTliaXBaX0Jn?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Irankrieg: Trump will Krieg gegen Iran trotz Widerstands im Kongress fortsetzen",
+     "summary": "Der US-Präsident will den Iran bis zum »vollständigen Sieg« bekämpfen. Die US-Armee hat nach eigenen Angaben mehr als 1.000 Ziele im Iran angegriffen. Das Liveblog",
+     "time": "2027-01-02T16:41:13+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "ZEIT ONLINE",
-       "url": "https://www.zeit.de/politik/ausland/2027-01/moab-bombe-iran-usa-gbu-43-farsi-island-revolutionsgarden-gxe"
+       "url": "https://www.zeit.de/politik/ausland/2026-05/iran-krieg-donald-trump-hormus-live"
       }
      ],
      "verified": false,
@@ -1250,10 +1430,10 @@
    "tint": "teal",
    "items": [
     {
-     "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
-     "summary": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
-     "time": "2027-01-02T15:50:50+01:00",
-     "importance": "medium",
+     "title": "Deadly strikes hit Iraq amid renewed US-Israeli attacks on Iran",
+     "summary": "Strikes hit PMF positions and civilian areas across 10 Iraqi provinces, killing at least 42 people and wounding 165.",
+     "time": "2027-01-02T16:40:39+01:00",
+     "importance": "high",
      "sources": [
       {
        "name": "WELT",
@@ -1262,23 +1442,14 @@
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "World reacts to renewed US-Israeli attacks on Iran",
-     "summary": "Countries from around the world are calling for restraint as new US-Israeli attacks have triggered an Iranian response.",
-     "time": "2027-01-02T12:19:59+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
       },
       {
        "name": "BBC News",
        "url": "https://www.bbc.co.uk/news/videos/c699915z3329o?at_medium=RSS&at_campaign=rss"
+      },
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/world-reacts-to-renewed-us-israeli-attacks-on-iran?traffic_source=rss"
       }
      ],
      "verified": true
@@ -1301,14 +1472,56 @@
      "verified": true
     },
     {
-     "title": "Iraq’s US embassy targeted in Iranian drone attacks",
-     "summary": "Smoke and flames rose from the US embassy in Baghdad after it was targeted in five Iranian drone attacks.",
-     "time": "2027-01-02T15:35:18+01:00",
+     "title": "Angriff auf Iran: Trump will vollständigen Sieg über Teheran",
+     "summary": "US-Präsident Trump will den Krieg gegen Iran so lange fortsetzen, bis dieser niemals mehr Atomwaffen besitzen wird. Er bezeichnete die US-Demokraten als \"beste Waffe\" der Iraner und erhob schwere Vorwürfe gegen sie.",
+     "time": "2027-01-02T16:52:13+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "tagesschau",
+       "url": "https://www.tagesschau.de/ausland/usa-iran-reaktionen-102.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Trump says massive US strikes on Iran aim to ‘demolish’ its threat",
+     "summary": "Trump has announced an expanded US offensive against Iran, involving an unprecedented concentration of military assets",
+     "time": "2027-01-02T16:32:11+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/2/us-embassies-in-saudi-arabia-qatar-iraq-targeted-in-iranian-attacks?traffic_source=rss"
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/trump-says-massive-us-strikes-on-iran-aim-to-demolish-its-threat?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Manchester City vs Tottenham: Premier League – teams, prediction, lineups",
+     "summary": "Premier League title challengers Man City face midtable Tottenham in Sunday's fixture. Here's what to know.",
+     "time": "2027-01-02T16:31:53+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2027/1/2/manchester-city-tottenham-hotspur-premier-league-predictions-teams?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Brighton beat Manchester United 4-2 to move second in Premier League",
+     "summary": "Brighton overcome an improved United, but defensive woes haunt relegation-threatened giants once again.",
+     "time": "2027-01-02T16:29:46+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/sports/2027/1/2/brighton-beat-manchester-united-4-2-to-move-second-in-premier-league?traffic_source=rss"
       }
      ],
      "verified": false,
@@ -1317,7 +1530,7 @@
     {
      "title": "What is the 'Mother of All Bombs' and how powerful is this US weapon?",
      "summary": "The US says it has struck Iran's Farsi island using a bomb thought to be one of the most powerful non-nuclear weapons in its arsenal.",
-     "time": "2027-01-02T15:34:29+01:00",
+     "time": "2027-01-02T16:20:32+01:00",
      "importance": "low",
      "sources": [
       {
@@ -1329,84 +1542,56 @@
      "singleSource": true
     },
     {
-     "title": "Jerusalem Daily: Israel kills people in Gaza and Iran",
-     "summary": "Israelis partied in a car park as sirens sounded. Earlier in the day, Israel killed at least 20 people in Gaza.",
-     "time": "2027-01-02T15:29:26+01:00",
+     "title": "Qatar condemns Iranian drone attack on learning disabilities school in Doha",
+     "summary": "Qatar’s foreign ministry says attack on school for students with learning difficulties 'violation of international law'.",
+     "time": "2027-01-02T16:14:25+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/jerusalem-daily-israel-kills-people-in-gaza-and-iran?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2027/1/2/qatar-condemns-iranian-drone-attack-on-learning-disabilities-school-in-doha?traffic_source=rss"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "US-Israeli strikes hit Karbala religious site, killing 11 worshippers",
-     "summary": "A reported US-Israeli strike hit a religious site in the Iraqi city of Karbala killing 11",
-     "time": "2027-01-02T15:25:09+01:00",
+     "title": "Falling Iranian missile debris kills several across the Middle East",
+     "summary": "Missile wreckage has been found from Syria to the occupied West Bank as Iran retaliates against US-Israeli strikes.",
+     "time": "2027-01-02T16:08:54+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-israeli-strikes-hit-karbala-religious-site-killing-11-worshippers?traffic_source=rss"
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/falling-iranian-missile-debris-kills-several-across-the-middle-east?traffic_source=rss"
       }
      ],
      "verified": false,
      "singleSource": true
     },
     {
-     "title": "Turkiye tells Iran ready to help restart diplomacy after US-Israeli strikes",
-     "summary": "Turkish foreign minister expresses concern about attacks by all sides, pushes for dialogue to prevent escalation.",
-     "time": "2027-01-02T15:25:03+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "What we know about US and Israel's latest strikes on Iran",
-     "summary": "US says it dropped the 'Mother of All Bombs' on Iran, reported to be their most powerful non-nuclear munition.",
-     "time": "2027-01-02T15:05:09+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/ck9ddqxx042do?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "An old enemy and new war: Israel returns to its decades old fight with Iran",
-     "summary": "Eisenkot pledges to cripple Iran's nuclear and military capabilities as Israel renews its campaign against Tehran",
-     "time": "2027-01-02T15:01:19+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/2/an-old-enemy-and-new-war-israel-returns-to-its-decades-old-fight-with-iran?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "\"Mutter aller Bomben\": Wie \"GBU-43\" wirkt - und was ihr Einsatz bedeutet",
-     "summary": "Das US-Militär hat bei den Angriffen gegen Iran auch den größten konventionellen Sprengkörper in seinem Arsenal eingesetzt: die Bombe vom Typ \"GBU-43\", die auch \"Mutter aller Bomben\" genannt wird. Wie funktioniert sie?",
-     "time": "2027-01-02T14:56:17+01:00",
+     "title": "Iran reagiert mit Gegenschlägen auf Angriffe der USA und Israels",
+     "summary": "Der Nahost-Krieg eskaliert erneut: In der Nacht haben die USA und Israel Iran angegriffen - nach iranischen Angaben soll es fast 100 Tote gegeben haben. Das Regime reagierte mit Gegenschlägen. International gibt es Kritik.",
+     "time": "2027-01-02T15:50:50+01:00",
      "importance": "low",
      "sources": [
       {
        "name": "tagesschau",
-       "url": "https://www.tagesschau.de/ausland/amerika/bombe-gbu-43-superbombe-100.html"
+       "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-130.html"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "The curious case of India’s lost property detective",
+     "summary": "For Rakesh Sharma, retirement has done little to curb an obsession that has seen him return 2,000 forgotten belongings.",
+     "time": "2027-01-02T15:49:25+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/features/longform/2027/1/2/the-curious-case-of-indias-lost-property-detective?traffic_source=rss"
       }
      ],
      "verified": false,
