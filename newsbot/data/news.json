@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "generatedAt": "2027-01-02T01:11:59+01:00",
+ "generatedAt": "2027-01-02T02:10:46+01:00",
  "windowHours": 48,
  "note": "Automatisch aus RSS-Feeds erstellt. Uhrzeiten in MEZ.",
  "categories": [
@@ -36,31 +36,6 @@
      "verified": true
     },
     {
-     "title": "Bitcoin beendet 2026 bei 49.322 $ und verliert 43,6 %",
-     "summary": "Berichtet von BeInCrypto, finanzen.at, Admirals.",
-     "time": "2027-01-01T19:53:55+01:00",
-     "importance": "high",
-     "sources": [
-      {
-       "name": "BeInCrypto",
-       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JaVhqaVowRzZmVndpcjRtUXNyX21aY0htVWhzRkNmV2s2aExkSkFzV3pmZWlSNUdjOVVqRjZoSUxVZkNNLVVEbDJtd3NPY1dvOWZkRU1kd0VaSWcwVTBvU2t4TUM5ZUpXbkFnOXVXTGtxZW8?oc=5"
-      },
-      {
-       "name": "finanzen.at",
-       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdWFDb0FET3llM0NsUl9tNE43RVllY1R5NzNwM2dOZzk2M1ozLW96WXJHYmVMM2dCc29GWWRVeTZkaUJzdE96MXBIN013dl96X18ybVotRVZGanRUVHdUYkVJb25DR3E3bWhKcFNzZkxwLU5nT0hCc1ZxVTl6Z3FJVjRTaE5PNlJPM1hzM096d1F5Y3hET2F1ZzN2am1HZ1EwMFVmeXFKNnhJWV91WXFXMWJSVVUzdnZLTGdaMjF1dGY5dEU?oc=5"
-      },
-      {
-       "name": "Admirals",
-       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDFpTlFtVER0emE0aEsyVVozdlVNS3ZCNGotY0I1SFBlcU1kZmNUN1hPa1ExQXNzclRjblZWZWlXdDFwMW1NZEpnS1BZMXVxb0VkcW1RY3J0R0lWcUlYeXhBOHBaQlJYWVhSaGQ3WEhWTEc2d0VJUzhtZGhMTTJrdWZZYVhCLTA?oc=5"
-      },
-      {
-       "name": "AktienCheck.de",
-       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2k1elE3bkNsSjllbk1xMERfcThxZ1hwczJxd1BpSThLMXJkUklYRU5MaUxxR2JiVV9Dc1hJeHlRZm82Q0dZWXlkYUFuSDFSUmhvbWI3SW81cWU4V0gtYVBLNlVRNFBhNmZvQl8zZXZnV2o1QzBvRlIyWGt6Umd6d3UtQ1hUeElKZ0pERnJ0eFYyRkg5TUQ0d0NfUHhteU8y?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "Bitcoin fällt unter 50.000 Dollar: Fed-Zinserhöhungen belasten Kryptomarkt",
      "summary": "Meldung von aktien.news.",
      "time": "2027-01-01T15:34:07+01:00",
@@ -69,6 +44,20 @@
       {
        "name": "aktien.news",
        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLTMxUDBsVmFYWEY2ZWMxWlZWWlZlT1MwamRISy1PUzhTN1N0LUs2cUQwQ0xhSF9xWW9Yc3BqYW9NYTlvdF9SWWctYVVZUWh2c3dnUkxMUXE3RTZNcWVPWjIwejZ6NlY4MEhIOTlyaVhXREtILThfSWZ6VVV5Z1J5R1lrc3dIRVhubFZMb0dDZw?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+     "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+     "time": "2026-12-31T17:01:03+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Decrypt",
+       "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
       }
      ],
      "verified": false,
@@ -98,7 +87,7 @@
       },
       {
        "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/trump-says-us-and-israel-have-resumed-strikes-on-iran?traffic_source=rss"
+       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
       },
       {
        "name": "Saarbrücker Zeitung",
@@ -111,6 +100,27 @@
       {
        "name": "tagesschau",
        "url": "https://www.tagesschau.de/ausland/asien/usa-iran-angriffe-128.html"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "Bitcoin beendet 2026 bei 49.322 $ und verliert 43,6 %",
+     "summary": "Berichtet von BeInCrypto, Admirals.",
+     "time": "2027-01-01T19:53:55+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JaVhqaVowRzZmVndpcjRtUXNyX21aY0htVWhzRkNmV2s2aExkSkFzV3pmZWlSNUdjOVVqRjZoSUxVZkNNLVVEbDJtd3NPY1dvOWZkRU1kd0VaSWcwVTBvU2t4TUM5ZUpXbkFnOXVXTGtxZW8?oc=5"
+      },
+      {
+       "name": "Admirals",
+       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNDFpTlFtVER0emE0aEsyVVozdlVNS3ZCNGotY0I1SFBlcU1kZmNUN1hPa1ExQXNzclRjblZWZWlXdDFwMW1NZEpnS1BZMXVxb0VkcW1RY3J0R0lWcUlYeXhBOHBaQlJYWVhSaGQ3WEhWTEc2d0VJUzhtZGhMTTJrdWZZYVhCLTA?oc=5"
+      },
+      {
+       "name": "AktienCheck.de",
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb2k1elE3bkNsSjllbk1xMERfcThxZ1hwczJxd1BpSThLMXJkUklYRU5MaUxxR2JiVV9Dc1hJeHlRZm82Q0dZWXlkYUFuSDFSUmhvbWI3SW81cWU4V0gtYVBLNlVRNFBhNmZvQl8zZXZnV2o1QzBvRlIyWGt6Umd6d3UtQ1hUeElKZ0pERnJ0eFYyRkg5TUQ0d0NfUHhteU8y?oc=5"
       }
      ],
      "verified": true
@@ -167,23 +177,6 @@
      "verified": true
     },
     {
-     "title": "Was braucht Bitcoin, um sich 2027 über 50.000 US-Dollar zu halten?",
-     "summary": "Berichtet von aktien.news, CoinMarketCap.",
-     "time": "2027-01-01T12:00:00+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "aktien.news",
-       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNW9mUk1faVNPcEN6QzBWVGhDZVZRNV9zZFNHZXk4YlJhT1U0OXA2azlrVDl3S01fc1dBc29xX2Y1NEJKYjl6V2Rxdkp6TEhKb0s5R0ZWR3RNNEhEaXd3UkxaR0JFOS1uRG1LUWs5clN5c1BuMGx2SF9DTmFfQ3FZTUhFdw?oc=5"
-      },
-      {
-       "name": "CoinMarketCap",
-       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5SMXVlM3owLXVxMXpQVmY0ejZZaGQxR2xwa0YtMUViZ0E4RzVRNTdfUENQTl9qTlR6eHhqUG1nUWhiZ2RTLTlLX0xLaXduNVVIVmFFMWdBT1RhLUdra0kxYmVEMGRpWi0yZW1Vd0JPTFZCRWpRTEZPYmpNR2E?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
      "title": "USA-Haushaltsblockade, Ukraine-Risiken und Bitcoin-Rally: Welche politischen Brandherde jetzt die Märkte treiben",
      "summary": "Berichtet von Ariva, FinanzNachrichten.de.",
      "time": "2027-01-01T10:11:00+01:00",
@@ -235,18 +228,21 @@
      "verified": true
     },
     {
-     "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-     "summary": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
-     "time": "2026-12-31T17:01:03+01:00",
+     "title": "Kann KI das älteste Bitcoin-Rätsel im Jahr 2027 lösen? Franklin Crypto ist überzeugt",
+     "summary": "Berichtet von Yahoo! Finanzen Deutschland, BeInCrypto.",
+     "time": "2027-01-01T05:47:00+01:00",
      "importance": "medium",
      "sources": [
       {
-       "name": "Decrypt",
-       "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+       "name": "Yahoo! Finanzen Deutschland",
+       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObEpzR1RMYTZmV181SG9LMlNpNXdrQ3hqX3R0cDZmTUNiVE5XRVhWbkxqaVlienJLNC1QeHM0T1RmMDZ2RVdTSVdKSjVsUEVGUmxaUzZwV2U1UHpNWkw0MnBOS1AwRVpDbnA1dWRlRnA2OGNsV1JBU0IyamdlRzVfanVRZExTLWltU2ZTSzRWVkZHTUJsZkN3VVFtdkI?oc=5"
+      },
+      {
+       "name": "BeInCrypto",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53TXJ5ZS01YXlOTFdhM3RRM1RKdm9KWVFRV2NZallsSDM2bHBLOVpYX3FucHY3MURaQUF6WEdIbkRRZTloZzNQaTA4bEZndXJIMU02MUUwSzBlYXpKVXlNZ0N1aV9jVnJDQ05OVERpQUFJNldTMVFF?oc=5"
       }
      ],
-     "verified": false,
-     "singleSource": true
+     "verified": true
     }
    ],
    "more": [
@@ -267,14 +263,14 @@
    "tint": "green",
    "items": [
     {
-     "title": "iShares MSCI World ETF tendiert südwärts",
-     "summary": "Berichtet von Finanzen.net, Börse Express, Börse Global, Finanztrends.",
-     "time": "2027-01-01T22:20:35+01:00",
+     "title": "Investoren trennen sich vermehrt von iShares Core MSCI EM IMI ETF",
+     "summary": "Berichtet von Finanzen.net, Börse Express, Börse Global.",
+     "time": "2027-01-01T22:26:34+01:00",
      "importance": "high",
      "sources": [
       {
        "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYW9IaUJaOG5BdHdhOW9wemVmWjg5S25Qd3BBSldXX0FJa2I0bExUVGpkMHd6b1g0YWlsTHc3S09uTDJtR2twSENoZjdXaW9uekxONm1YTm1mVnNDN3M0WnhuUk5MRjFrRGpFclJRS2w1d1p2NXFaQVJoTkRBbmRiNXdRTlJZX0xrWlNqVTJ0eXo1QmR0cjRmSVJSTmFFVmprQlBBbVhxb3dKbU84UUpsUg?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPM1d6X2p5R08zYVY2TFVHMlpLbGpqOW5jemZWLTNROTVkcmxDVm1FR2VRQ1BEWlZDM0RpUjVBS2k5ZzgxMTRxbWl5NmJBN2xYUFhjTXlSUENtR3habFItTzdVbDBmVFdqcldLUGlZMjNzREhKQUtIV2k0dEZFWGMzSi1MSk8ySkxLclAzb01QSzdLdXlZOG9CVy1IX1dKMUZTYUh2aHcxelZjdXhPMTUxTU02RGZLT0VIWlE?oc=5"
       },
       {
        "name": "Börse Express",
@@ -283,17 +279,38 @@
       {
        "name": "Börse Global",
        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3ZNN3ZsQm01cjFudTVMdFFxRVZONk9uS1AzcDhhek5va011Qk5YazhjdFJETXVGYnVobm5EbzBjLVVma3JwMnFLaGRsMHAyN1NiZVk4VUh4b0NEcTFPTHFZQURaRHVoaUliT3BLUmZMSmN3WkNNeUc2ak1Ka0hNX3pJbXo2MGpIVDBiUkN3S2ctTlRyZzloeXJQZ3ZGY2pQblZGYjZLaw?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
+     "title": "iShares MSCI World ETF tendiert südwärts",
+     "summary": "Berichtet von Finanzen.net, Börse Global, Finanztrends, Börse Express.",
+     "time": "2027-01-01T22:20:35+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "Finanzen.net",
+       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM0Npa3dJT1FQRGt0LWxYaHlPbHkzVmlKQUFLeU85Y2FzeVpaRThjRWRLZkNqSjd2Y24yT0I1MlBaMzJnUEpLLUZzeGh6U2JDVnlfV3A4OTVzUmFqX2tDdmd6M2p3NUplYXRoTnVRMGRaeWJxa3h5YmpheFRxVFA2dVRFdm9jd2FHVW0yQmFUdzctMS01VkpMMA?oc=5"
+      },
+      {
+       "name": "Börse Global",
+       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQlJTRENjTE1uVGhDblFFTXQxZXQ4OUlJbHMyZElpWXVjNzJXMjBKaF9icDdNa1phdU44ZnluclYwa202WE9IMEwybENUbWRQdkZyQWNBMkpCTFBrRmY0ejNYZ2JLLWx4NFdPY01mbDJoMFRZZF9HbEJpUDFaWVBYbnRZRmJRNDREOXk0TVZSenU2SlpaVUtNRnRqUG9NeG9CSEVERQ?oc=5"
       },
       {
        "name": "Finanztrends",
        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM1JZamlucE9mU1BDRVRaYmdQS1A0bnFJbFhkdjFUeklvVHVHVkNrNmU2c05aY3NYNTVLVnBZczRTcmlMU3pWanFKczk5aHJpMTdYWHdkdWtZUlFmekU5YTVha3I4cGhDOVd0QjNJQWN6aW1mbHpKU1h2djB3V2o5NHprWlZhOUtEQkR0c0thQ3JQQ2s0TFdXdi15a1RBQQ?oc=5"
+      },
+      {
+       "name": "Börse Express",
+       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPU0kwZUVlZzdsYUhVSzNaMXdJaGVwNG41Vl9rVFZEZ3RfWmtPVkt5cVJ4R2J5QjVfamctZW9IY1hHdDlUTFR1V3RMTVVHUlphOVRjVm5KN0hvMGFoazk0SVBjZ2NfODVuNklsdG5CY0paNldVNW9PYm5EQk1sd3FPTkVEM1VvSXp6czQ2aWk4YmdHbzJJQV9kSks4cUllZ18xWU5tckI1VVJUZlc0bEh2elQyRQ?oc=5"
       }
      ],
      "verified": true
     },
     {
      "title": "Vanguard FTSE All-World ETF: Zinserhöhungen 2027 belasten Jahresschluss",
-     "summary": "Berichtet von Börse Express, Finanzen.net, Finanztrends, Börse Global.",
+     "summary": "Berichtet von Börse Express, Finanztrends, Kapitalmarktexperten.",
      "time": "2027-01-01T21:55:57+01:00",
      "importance": "high",
      "sources": [
@@ -302,16 +319,8 @@
        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPM055UGdIQ0M5NTZqSXlJaE1kcUpxRGJLdmtrZTIydDlrS0RsWl9JQ3RjRUhBMWlmTEMwT0RCUmNmVUVHN2NGV3ZVRWpjYUFHdEpjckRKeWRMaEdELVJLVTJvSy1sUGJjQTVuOGVMOHNkSHlNVHlJS29JazhGcjhkNWdLeWJQczBMLVJhWXRTWnFUSEJUVTZJY21iRGxuTU1OTG1yZHl6aGh5LVk3S0dUdTU1N1l2M2JzLXNxYTJB?oc=5"
       },
       {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWJ5T3d5Z3pzajlxM01qX3huelFYSk5TRHFlZ1RQdGZFSzM4WDlYaDJ2MEJnSGpzOTlubXItQmxOVDZobDYyam10R3VVMGlHZTh2WUN0YzU2b255NUZiaFRwbkdYZFFNVzNxNjhsd1BJVkFobVhhbHdFeXlBUk50dlR3blRfUU4yRWY4REJOYkhqUk0zdjl0RmhQMUNObmhWZGZqNkhEb3padENKNndEcm5BSXVZbzk3cnNV?oc=5"
-      },
-      {
        "name": "Finanztrends",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUZoeVpWSDRucmF2SEc1SWRWZG10VFNGS0ROZVNkZ3RYX0huV0dpZk5zUUp4SXRiTmVacWZqTzJqUlVOemdiMXU3LS1SS1NyYWhiTGpfME1FMkhNYkRXVlJUVTRoQlU3aGhXV3p2Qy12LU0weDBmTm05RTdsQktsS2w1ajJPcEp4R0VTU2JLUzRIU0VkMU9pLUxYaWY4Vm5Gcnc?oc=5"
-      },
-      {
-       "name": "Börse Global",
-       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTlNS2NDUGFrQXlaSDV6bGtxQTRaMHNfN05NNm54Zi1mU2xsVXBhazJnSk84VjYwejhBZTdONEJFc0hfZUFueEJRb0Z3WXlwMFlqUGMyMzRLRnBEQXpzWW1Ea2c3ZGc3Z0NzbERKU0lSaTNJVzZSN0NjQUo3OFZrcDFHUVVadzhnUHhna3gyODlyZHJRM0lpLW5rSlRJRC00OXJ3Q040UFJSZm9vMEhv?oc=5"
+       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUWxwU2gzanAyZ2RmSUdlaFp0ZE1WcmpZVHFOUExIbzlCWFM3amdvY0xRbURtaUx0X2ZoWWloZDgyRjBmUGVvUkk0SE1Xb01sVzZKOHVBSkhQWkkyaXd2X19iM293WFUteEpnNUtCcXg4MjFwdGxOMzB4MU5BY3VvcWFPbTVDTnp3N0tWMUJEbXNBWXpGNUhTbU9FM2NxYVNt?oc=5"
       },
       {
        "name": "Kapitalmarktexperten",
@@ -324,7 +333,7 @@
      "title": "Bitcoin-ETFs in den USA verzeichnen erstmals Nettoabflüsse im Gesamtjahr; im November fließen allein mehr als 6 Milliarden US-Dollar ab",
      "summary": "Berichtet von TradingView, FinanceFeeds, Siam Blockchain.",
      "time": "2027-01-01T17:08:24+01:00",
-     "importance": "high",
+     "importance": "medium",
      "sources": [
       {
        "name": "TradingView",
@@ -376,6 +385,23 @@
      "verified": true
     },
     {
+     "title": "Vanguard FTSE All-World ETF: Dollar-Ausschüttung ist bei Anlegern gelandet",
+     "summary": "Berichtet von Finanztrends, Börse Global.",
+     "time": "2027-01-01T08:18:19+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Finanztrends",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOYUZoeVpWSDRucmF2SEc1SWRWZG10VFNGS0ROZVNkZ3RYX0huV0dpZk5zUUp4SXRiTmVacWZqTzJqUlVOemdiMXU3LS1SS1NyYWhiTGpfME1FMkhNYkRXVlJUVTRoQlU3aGhXV3p2Qy12LU0weDBmTm05RTdsQktsS2w1ajJPcEp4R0VTU2JLUzRIU0VkMU9pLUxYaWY4Vm5Gcnc?oc=5"
+      },
+      {
+       "name": "Börse Global",
+       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYTlNS2NDUGFrQXlaSDV6bGtxQTRaMHNfN05NNm54Zi1mU2xsVXBhazJnSk84VjYwejhBZTdONEJFc0hfZUFueEJRb0Z3WXlwMFlqUGMyMzRLRnBEQXpzWW1Ea2c3ZGc3Z0NzbERKU0lSaTNJVzZSN0NjQUo3OFZrcDFHUVVadzhnUHhna3gyODlyZHJRM0lpLW5rSlRJRC00OXJ3Q040UFJSZm9vMEhv?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Beliebter Dividenden-ETF SCHD: Warum er sich in eine Anleihe verwandelt - und was das für Anleger bedeutet",
      "summary": "Berichtet von Ariva, FinanzNachrichten.de.",
      "time": "2027-01-01T08:11:00+01:00",
@@ -408,34 +434,6 @@
       }
      ],
      "verified": true
-    },
-    {
-     "title": "ETF Compass 2027: 21 Anlageideen für Ihr ETF-Portfolio",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2027-01-02T00:23:59+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45SHJ2Uzl1WmRzMmxWRDdWUVBjdzJvY19xcGRLejFURnhfM3VGWF9wSDhDeGY4VFd2NHdISERZN3hSSURMakFiUXZBSElVejNHbkZXdHVxZTRWWTFsQjZIVw?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "SPDR® S&P US Dividend Aristocrats ETF gesucht",
-     "summary": "Meldung von Finanzen.net.",
-     "time": "2027-01-01T23:42:23+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Finanzen.net",
-       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMEQ0X3Zub29ubUxjWTI4eGJKN3psMTRrXzhlZjZ5LVg2RzhjNnV3S2VwNDJ5WGJYdXIxRDFLcGNfQ2twakZzMVJleUx6VW1KcEpfdjFhYzVIX3NfUElhTjY3MkxLeDdkZFMwLVNoWXJoeGhhZHRzQy1FYmQzYzR2cHA3NkV3OU9jZ2g5UmZlOVJhd2U4M1kybm95QklQSGsxNGZQTXgtdG0zZnpUblRrUHBn?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
     },
     {
      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
@@ -715,6 +713,20 @@
      "verified": true
     },
     {
+     "title": "\"Eric\" über Thüringen: Starker Schneefall führt zu Stromausfall in ganz Hildburghausen",
+     "summary": "Meldung von MDR.de.",
+     "time": "2027-01-02T00:04:00+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "MDR.de",
+       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTWNKN29Eek5vYXQxOTBod2xWeHNVZUJCcndnX092Y2t3Wnd3ZlY1a1NsRktJRzQyanFQR09kTWhvVTFDT1NCLXkydTRuODlKTTlpQzE1RjI3WWd4anZJZ3JFQ1RSMmtRWVN3MlZ4UjdodlhIN0s5LXUyYTJyZWNMN0ZMdldrS1NlcFZKRUQ0c2RBckpEUEpLTTNCRXJlTkNhVVE?oc=5"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
      "title": "Blue Light Card: Sicherheitsvorfall und App-Ausfall",
      "summary": "Meldung von KarloBag.eu.",
      "time": "2027-01-01T23:58:18+01:00",
@@ -737,20 +749,6 @@
       {
        "name": "Merkur.de",
        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYVZLeVlGc1kyOXo3Wl9tVWNRcnRoZmVIXzF0S1lDSUNhWTdDNktGdF9adTJOOHpsR0tzUzlWdWY4Z3JGb2kwTlY1bW9SZmtSN0NBbTZsWE5oMTNFbUtBbURyMnBjZGhvdFZ5Z1lRUncxR2FQZGtPZ0FQYnlXdTJ1V29PTVUtNGZDSDZZbGVqM0VXMXVBQ2NmcS11Wl9kbDFpbDd1aDJ5YUZFWktSeHFteEk5ZGZ2MmthSjE1TlVIcGVnNjJXYkZHeU42SWxkVzR2TVNwVzdIRQ?oc=5"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "\"Eric\" bricht ein: Starker Schneefall führt zu Stromausfall in Hildburghausen",
-     "summary": "Meldung von MDR.de.",
-     "time": "2027-01-01T23:33:00+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "MDR.de",
-       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTWNKN29Eek5vYXQxOTBod2xWeHNVZUJCcndnX092Y2t3Wnd3ZlY1a1NsRktJRzQyanFQR09kTWhvVTFDT1NCLXkydTRuODlKTTlpQzE1RjI3WWd4anZJZ3JFQ1RSMmtRWVN3MlZ4UjdodlhIN0s5LXUyYTJyZWNMN0ZMdldrS1NlcFZKRUQ0c2RBckpEUEpLTTNCRXJlTkNhVVE?oc=5"
       }
      ],
      "verified": false,
@@ -873,6 +871,27 @@
    "tint": "purple",
    "items": [
     {
+     "title": "Anthropic gab mehr als zwei Jahre lang Nutzerdaten von Claude an Sift weiter – jetzt folgt eine Prüfung",
+     "summary": "Berichtet von mobiFlip, Cryptopolitan, CEO Magazyn.",
+     "time": "2027-01-02T01:24:08+01:00",
+     "importance": "high",
+     "sources": [
+      {
+       "name": "mobiFlip",
+       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ25zUWNzYU95MGh6RkQ4a2g0cEFjYlpxbEU3VHdBMEFMNkhIbjFnWHVwTHdpRV9xaXNWZ0tqaGUzOW5tRDZ5ekhGVDJsUkppUkpkSXp3bVotbFQ0TTNadlllRmphb1pVUXF6Q2tXQzlKZXlDRWlWWEtWd0FaQTBLaHBQbjZqdk5v0gGOAUFVX3lxTE5jWTFNVnRvRXExd3dFZk1qTXI5TTFBelF4bzN0MDMxU0h0TmNvNFdZQzlLaUpqb25JbS0tS0lXSlRacXcwTTRCQ1ZqYnd6TGtuR0liMVJnc3Jnc2FDVEROQW53ckJ5d09PdGtQTTFETFgwZGg0SWFBcV9nMVlnM0ZDNUJQRHdsZ3N5UlFjTFE?oc=5"
+      },
+      {
+       "name": "Cryptopolitan",
+       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTdDMEt5dzRjVkNIVEZLMmVWc0FCd0NtYXJlQ3NsVHk2a19vWnhhMTNqY2lYbjloQk9aaUpfejAxaTZtczl4MFBCckk1a2FQZzRWdFp1V2VCOGpobmdqUlRoZHlPWnRWNGJ6anlkakhqVlpzRnNQTHdCbEFBYW4zcF91dFpuTTRSR1Ryd1FrYWVmQTVrUURFVkc0YUdTS1loblVwYU91eG5idw?oc=5"
+      },
+      {
+       "name": "CEO Magazyn",
+       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaWlZbFoxWm82RHR2OVp0Z1JoY2E1eTBOTjMzM2d0enJudFNHbkQzSEpGNmtHdXYwZzlQQVh4V2ZDS3FHZmZ3WkxDVWhTaHBSaGQwXzNpTUI0TXZEMy1uTEZVNTlGLURWLXl0RnB4RVVMdVhzek84VHB0bm1JM3RZZGp3?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "KI als Komplize: Verfassungsschutz warnt vor Cyberangriffen „in ungekanntem Ausmaß“",
      "summary": "Berichtet von BILD, Oldenburger Online Zeitung, Hasepost, Der Tagesspiegel.",
      "time": "2027-01-01T19:46:04+01:00",
@@ -893,23 +912,6 @@
       {
        "name": "Der Tagesspiegel",
        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPOEZHckhuc0RGSmkyUXpsenFjY05MUWV0aEJjRncwWHJvOWxYRm10VldzVDZ5a2FHN21DYUo3b2FVOF91MFpHdHMwOGNXanFObW85X1BBU1dmX0kwdUxWTEZUai1tV0wtcFdoNDNxVm9CdGtwVlZFU1NpdnJNa2JDZFZCTVFKYUxMdHhmUUVyQnBKd3FzZVZMSy1oVmkzVkNpOUMyeVhYRDU0cU44YU5sdWpXLXVqek5tWkdONFZHbEZ2U2lQR1NMSVVIYw?oc=5"
-      }
-     ],
-     "verified": true
-    },
-    {
-     "title": "Anthropic räumt ein: Chat-Titel von Claude seit über zwei Jahren an Sift weitergegeben",
-     "summary": "Berichtet von mobiFlip, Cryptopolitan.",
-     "time": "2027-01-01T22:02:07+01:00",
-     "importance": "medium",
-     "sources": [
-      {
-       "name": "mobiFlip",
-       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQ25zUWNzYU95MGh6RkQ4a2g0cEFjYlpxbEU3VHdBMEFMNkhIbjFnWHVwTHdpRV9xaXNWZ0tqaGUzOW5tRDZ5ekhGVDJsUkppUkpkSXp3bVotbFQ0TTNadlllRmphb1pVUXF6Q2tXQzlKZXlDRWlWWEtWd0FaQTBLaHBQbjZqdk5v0gGOAUFVX3lxTE5jWTFNVnRvRXExd3dFZk1qTXI5TTFBelF4bzN0MDMxU0h0TmNvNFdZQzlLaUpqb25JbS0tS0lXSlRacXcwTTRCQ1ZqYnd6TGtuR0liMVJnc3Jnc2FDVEROQW53ckJ5d09PdGtQTTFETFgwZGg0SWFBcV9nMVlnM0ZDNUJQRHdsZ3N5UlFjTFE?oc=5"
-      },
-      {
-       "name": "Cryptopolitan",
-       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTdDMEt5dzRjVkNIVEZLMmVWc0FCd0NtYXJlQ3NsVHk2a19vWnhhMTNqY2lYbjloQk9aaUpfejAxaTZtczl4MFBCckk1a2FQZzRWdFp1V2VCOGpobmdqUlRoZHlPWnRWNGJ6anlkakhqVlpzRnNQTHdCbEFBYW4zcF91dFpuTTRSR1Ryd1FrYWVmQTVrUURFVkc0YUdTS1loblVwYU91eG5idw?oc=5"
       }
      ],
      "verified": true
@@ -1135,7 +1137,7 @@
     },
     {
      "title": "„Merz kann nur verlieren“: Warum fünf Landtagswahlen 2027 für den Kanzler zur Falle werden könnten",
-     "summary": "Berichtet von Frankfurter Rundschau, Hersfelder Zeitung, op-online.de, fehmarn24.de.",
+     "summary": "Berichtet von Frankfurter Rundschau, Hersfelder Zeitung, op-online.de.",
      "time": "2027-01-01T06:23:00+01:00",
      "importance": "high",
      "sources": [
@@ -1150,10 +1152,6 @@
       {
        "name": "op-online.de",
        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOX0JUMzJ5b3g4cUpmZ0xaS3ItS2xjSllJVnpSdzNIcERtQWFKSEhkXzExeHZWWTladkhmUDlHV3NiSW1QNTRnSUtmbHVDWjU3eC1lV0FJUW9oQk03UUJ1QlMyTTViTmMybnJQMlNrR3dnVS1CMXlRc0lOVEFOS0Zjc09NNEtJdkJ3UWpORllMZDZsbVNKWDZGeGdqX3oxeXJjbW1GYXpXVWtVa00?oc=5"
-      },
-      {
-       "name": "fehmarn24.de",
-       "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM3B2Q1RXdklBTFp4MXpvVEVGbUtHLXMxWFBGeDcxbTMybXFVLVhmZ2lZZ0VaTkZrRHhsV3ZjM21QdWxNSlR5TzlYU0N2U0kwb1dBMzhLc1NMaDlUZXRMbGhrRWJyQmhJeVNUMUF0Ml85Y3Rsa0ViVFJFWlJuSi1iQzhfa3d3RjBfX295RG95NU9ZaVpSRzFjU0d1aVlZNDl6eUpjSFJPd3cxRDA?oc=5"
       }
      ],
      "verified": true
@@ -1267,7 +1265,7 @@
     {
      "title": "Irankrieg: Israel meldet Raketenangriff aus dem Iran",
      "summary": "Nach israelischen Armeeangaben sind Abwehrsysteme im Einsatz. In Tel Aviv und Jerusalem sind Explosionen zu hören. Das Liveblog",
-     "time": "2027-01-02T00:59:30+01:00",
+     "time": "2027-01-02T01:38:37+01:00",
      "importance": "low",
      "sources": [
       {
@@ -1370,6 +1368,23 @@
      "verified": true
     },
     {
+     "title": "Krieg gegen die Ukraine: Nur kurze Atempause für Ukraine durch Neujahrswaffenruhe",
+     "summary": "Berichtet von Lippische Landes-Zeitung, Saarbrücker Zeitung.",
+     "time": "2027-01-01T13:59:00+01:00",
+     "importance": "medium",
+     "sources": [
+      {
+       "name": "Lippische Landes-Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOXpIWFNoNXkxT0lnejhwVDNaVW1fR2lseDdNLWcydm9qR0djWUVKbHhrOElqZW5NNFpmUkVwZFdjN3MxMjVmSjY1dWJvNjlWX0VFZkNzbTFfNXViZ3EzZUZjcXQyTDFNN0VSek5QVVBxa1hyR0VTYjl6eENuU1M2aFA2TV9WWGprMGlCYWNoY1Y5VzVORDAzMm5KUDRVVFVHTVVZbW1LVHZFT2x1V1RjWThFdkpVMEFZ?oc=5"
+      },
+      {
+       "name": "Saarbrücker Zeitung",
+       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNmM0hYbnJSRzVUOFBlVFlQUGh3cERtamoyUm56cXUzMktpM3FDRzFFbDRTUGVBSC1WR2Q0dWJpY1kwTG5tODR2NUpBaU5IcWhZdlc3Rzc3TzVLdVFMYi1UYnJpRllobFFTUnVyTzBtblh5SjM2MUZTQjRac3k1WDN0b0I0N0FIeTR0MFQ5M25RUmYxeVpqRUpHN3hTQy1IS3REcklKV1BlWWxhaWg2WmNiSWtoQmt3UDUySVVOSEZaaFFrOFV6ZXhsUHloTzdr?oc=5"
+      }
+     ],
+     "verified": true
+    },
+    {
      "title": "Ukraine-Krieg aktuell: Zweite Feuerpause über Silvester – Was in der Nacht passiert ist",
      "summary": "Berichtet von WELT, Schwäbische Post.",
      "time": "2026-12-31T06:06:56+01:00",
@@ -1385,6 +1400,34 @@
       }
      ],
      "verified": true
+    },
+    {
+     "title": "Uganda’s Mount Elgon families fight to keep their land",
+     "summary": "Residents facing eviction over landslide risks say government payouts are too little to start anew.",
+     "time": "2027-01-02T01:55:24+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
+    },
+    {
+     "title": "Explosions reported in Tel Aviv and Jerusalem",
+     "summary": "Loud explosions have been heard in Tel Aviv, Jerusalem after the US and Israel resumed strikes on Iran.",
+     "time": "2027-01-02T01:24:43+01:00",
+     "importance": "low",
+     "sources": [
+      {
+       "name": "Al Jazeera",
+       "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/explosions-reported-in-tel-aviv-and-jerusalem?traffic_source=rss"
+      }
+     ],
+     "verified": false,
+     "singleSource": true
     },
     {
      "title": "Burnham urged alternative to Iran strikes in Trump call, No 10 says",
@@ -1429,20 +1472,6 @@
      "singleSource": true
     },
     {
-     "title": "Blasts heard in Tehran, Mashhad and other Iranian cities",
-     "summary": "Dozens of Israeli warplanes have taken off from their bases in northern Israel, Al Jazeera correspondents say.",
-     "time": "2027-01-02T00:14:56+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "Al Jazeera",
-       "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
      "title": "UK migrant crossings fall to lowest level in six years in 2026",
      "summary": "About 25,600 people crossed in small boats, 38 percent fewer than in 2025, as smugglers use larger boats and new routes.",
      "time": "2027-01-01T23:52:42+01:00",
@@ -1465,34 +1494,6 @@
       {
        "name": "Al Jazeera",
        "url": "https://www.aljazeera.com/news-analysis/2027/1/1/did-iran-supply-cuba-with-drones-what-we-know-about-us-claims?traffic_source=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Israeli attacks kill 20 Palestinians in Gaza, medics and witnesses say",
-     "summary": "There have been near daily attacks since Israeli Prime Minister Gadi Eisenkot took office vowing to end Hamas rule.",
-     "time": "2027-01-01T23:20:53+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss"
-      }
-     ],
-     "verified": false,
-     "singleSource": true
-    },
-    {
-     "title": "Rose Bowl halted for first time ever as tornado and heavy rain slam Los Angeles",
-     "summary": "Flooding, evacuations and a tornado threat forced the first-ever postponement of the New Year's Day game in its more than 100-year history.",
-     "time": "2027-01-01T22:48:47+01:00",
-     "importance": "low",
-     "sources": [
-      {
-       "name": "BBC News",
-       "url": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss"
       }
      ],
      "verified": false,
